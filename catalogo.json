@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-14 14:53:32",
+  "actualizado": "2026-12-14 15:48:33",
   "programa": {
     "version": "0.2.0",
     "notas": "Vistas, búsqueda y filtro de español; actualizaciones de mods; catálogo firmado.",
@@ -30,6 +30,12 @@
       "nombre": "Against the Storm",
       "deteccion": {
         "steam_appid": "1336490"
+      }
+    },
+    "alpha-centauri": {
+      "nombre": "Sid Meier's Alpha Centauri Planetary Pack",
+      "deteccion": {
+        "steam_appid": "2204130"
       }
     },
     "bad-dream-coma": {
@@ -306,6 +312,13 @@
         "steam_appid": "359870"
       }
     },
+    "final-fantasy-12": {
+      "nombre": "Final Fantasy XII: The Zodiac Age",
+      "deteccion": {
+        "steam_appid": "595520",
+        "archivo_clave": "x64/FFXII_TZA.exe"
+      }
+    },
     "final-fantasy-2": {
       "nombre": "Final Fantasy II (Pixel Remaster)",
       "deteccion": {
@@ -348,6 +361,15 @@
         "archivo_clave": "FFRS.exe"
       }
     },
+    "fire-emblem-gba": {
+      "nombre": "Fire Emblem: The Sacred Stones (GBA, con tu ROM)"
+    },
+    "football-simulator": {
+      "nombre": "Football Simulator",
+      "deteccion": {
+        "steam_appid": "1488560"
+      }
+    },
     "ftl": {
       "nombre": "FTL: Faster Than Light",
       "deteccion": {
@@ -368,11 +390,35 @@
         "steam_appid": "599140"
       }
     },
+    "graveyard-keeper-2": {
+      "nombre": "Graveyard Keeper 2",
+      "deteccion": {
+        "steam_appid": "4358690"
+      }
+    },
+    "grim-dawn": {
+      "nombre": "Grim Dawn",
+      "deteccion": {
+        "steam_appid": "219990"
+      }
+    },
+    "guildrun": {
+      "nombre": "Guildrun",
+      "deteccion": {
+        "steam_appid": "3669200"
+      }
+    },
     "hades": {
       "nombre": "Hades",
       "deteccion": {
         "steam_appid": "1145360",
         "archivo_clave": "x64/Hades.exe"
+      }
+    },
+    "hand-of-fate": {
+      "nombre": "Hand of Fate",
+      "deteccion": {
+        "steam_appid": "266510"
       }
     },
     "hearthstone": {
@@ -386,6 +432,16 @@
         ],
         "archivo_clave": "Hearthstone.exe"
       }
+    },
+    "her-story": {
+      "nombre": "Her Story",
+      "deteccion": {
+        "steam_appid": "368370",
+        "archivo_clave": "HerStory.exe"
+      }
+    },
+    "heroes-3": {
+      "nombre": "Heroes of Might and Magic III (VCMI)"
     },
     "house-party": {
       "nombre": "House Party",
@@ -413,6 +469,18 @@
         "archivo_clave": "Inscryption.exe"
       }
     },
+    "iron-lung": {
+      "nombre": "Iron Lung",
+      "deteccion": {
+        "steam_appid": "1846170"
+      }
+    },
+    "killer-frequency": {
+      "nombre": "Killer Frequency",
+      "deteccion": {
+        "steam_appid": "1903620"
+      }
+    },
     "killer-instinct": {
       "nombre": "Killer Instinct",
       "deteccion": {
@@ -425,6 +493,12 @@
       "deteccion": {
         "steam_appid": "525450",
         "archivo_clave": "KingOddball.exe"
+      }
+    },
+    "kingdoms-and-castles": {
+      "nombre": "Kingdoms and Castles",
+      "deteccion": {
+        "steam_appid": "569480"
       }
     },
     "kof-xiii": {
@@ -448,11 +522,55 @@
         "archivo_clave": "swkotor.exe"
       }
     },
+    "life-is-strange-before-the-storm": {
+      "nombre": "Life is Strange: Before the Storm (original)",
+      "deteccion": {
+        "steam_appid": "554620",
+        "archivo_clave": "Life is Strange - Before the Storm.exe"
+      }
+    },
+    "marvel-vs-capcom-infinite": {
+      "nombre": "Marvel vs. Capcom: Infinite",
+      "deteccion": {
+        "steam_appid": "493840"
+      }
+    },
+    "melatonin": {
+      "nombre": "Melatonin",
+      "deteccion": {
+        "steam_appid": "1585220"
+      }
+    },
+    "metaphor-refantazio": {
+      "nombre": "Metaphor: ReFantazio",
+      "deteccion": {
+        "steam_appid": "2679460"
+      }
+    },
+    "mk-legacy-kollection": {
+      "nombre": "Mortal Kombat: Legacy Kollection",
+      "deteccion": {
+        "steam_appid": "3454980"
+      }
+    },
+    "monster-prom": {
+      "nombre": "Monster Prom",
+      "deteccion": {
+        "steam_appid": "743450",
+        "archivo_clave": "MonsterProm.exe"
+      }
+    },
     "monster-train": {
       "nombre": "Monster Train",
       "deteccion": {
         "steam_appid": "1102190",
         "archivo_clave": "MonsterTrain.exe"
+      }
+    },
+    "monster-train-2": {
+      "nombre": "Monster Train 2",
+      "deteccion": {
+        "steam_appid": "2742830"
       }
     },
     "morrowind": {
@@ -474,6 +592,19 @@
         "steam_appid": "307780"
       }
     },
+    "mtg-arena": {
+      "nombre": "Magic: The Gathering Arena",
+      "deteccion": {
+        "steam_appid": "2141910"
+      }
+    },
+    "no-im-not-a-human": {
+      "nombre": "No, I'm not a Human",
+      "deteccion": {
+        "steam_appid": "3180070",
+        "archivo_clave": "NoImNotAHuman.exe"
+      }
+    },
     "octopath-traveler": {
       "nombre": "Octopath Traveler",
       "deteccion": {
@@ -486,11 +617,35 @@
         "steam_appid": "512250"
       }
     },
+    "oxygen-not-included": {
+      "nombre": "Oxygen Not Included",
+      "deteccion": {
+        "steam_appid": "457140"
+      }
+    },
+    "paralives": {
+      "nombre": "Paralives",
+      "deteccion": {
+        "steam_appid": "1118520"
+      }
+    },
     "persona-3-reload": {
       "nombre": "Persona 3 Reload",
       "deteccion": {
         "steam_appid": "2161700",
         "archivo_clave": "P3R/Binaries/Win64/P3R.exe"
+      }
+    },
+    "persona-4-golden": {
+      "nombre": "Persona 4 Golden",
+      "deteccion": {
+        "steam_appid": "1113000"
+      }
+    },
+    "phoenix-wright-trilogy": {
+      "nombre": "Phoenix Wright: Ace Attorney Trilogy",
+      "deteccion": {
+        "steam_appid": "787480"
       }
     },
     "plague-inc-evolved": {
@@ -507,6 +662,15 @@
         "archivo_clave": "PlantsVsZombies.exe"
       }
     },
+    "please-be-happy": {
+      "nombre": "Please Be Happy",
+      "deteccion": {
+        "steam_appid": "844670"
+      }
+    },
+    "pokemon-essentials": {
+      "nombre": "Fangames de Pokémon Essentials"
+    },
     "project-zomboid": {
       "nombre": "Project Zomboid",
       "deteccion": {
@@ -517,6 +681,13 @@
       "nombre": "Ravenfield",
       "deteccion": {
         "steam_appid": "636480"
+      }
+    },
+    "reigns": {
+      "nombre": "Reigns",
+      "deteccion": {
+        "steam_appid": "474750",
+        "archivo_clave": "Reigns.exe"
       }
     },
     "resident-evil-hd": {
@@ -544,10 +715,29 @@
         "archivo_clave": "Roadwarden.exe"
       }
     },
+    "rollercoaster-tycoon-2": {
+      "nombre": "RollerCoaster Tycoon 2: Triple Thrill Pack",
+      "deteccion": {
+        "steam_appid": "285330"
+      }
+    },
+    "sally-face": {
+      "nombre": "Sally Face",
+      "deteccion": {
+        "steam_appid": "541570"
+      }
+    },
     "samurai-shodown": {
       "nombre": "Samurai Shodown",
       "deteccion": {
         "steam_appid": "1342260"
+      }
+    },
+    "shambles": {
+      "nombre": "Shambles: Sons of Apocalypse",
+      "deteccion": {
+        "steam_appid": "2289630",
+        "archivo_clave": "Shambles.exe"
       }
     },
     "shank": {
@@ -556,10 +746,22 @@
         "steam_appid": "6120"
       }
     },
+    "sir-brante": {
+      "nombre": "The Life and Suffering of Sir Brante",
+      "deteccion": {
+        "steam_appid": "1272160"
+      }
+    },
     "six-ages": {
       "nombre": "Six Ages: Ride Like the Wind",
       "deteccion": {
         "steam_appid": "881420"
+      }
+    },
+    "six-ages-2": {
+      "nombre": "Six Ages 2: Lights Going Out",
+      "deteccion": {
+        "steam_appid": "2278010"
       }
     },
     "skald": {
@@ -567,6 +769,12 @@
       "deteccion": {
         "steam_appid": "1069160",
         "archivo_clave": "SKALD Against the Black Priory.exe"
+      }
+    },
+    "slay-the-spire-2": {
+      "nombre": "Slay the Spire 2",
+      "deteccion": {
+        "steam_appid": "2868840"
       }
     },
     "slice-and-dice": {
@@ -579,6 +787,30 @@
       "nombre": "Slots & Daggers",
       "deteccion": {
         "steam_appid": "3631290"
+      }
+    },
+    "smt-nocturne": {
+      "nombre": "Shin Megami Tensei III Nocturne HD Remaster",
+      "deteccion": {
+        "steam_appid": "1413480"
+      }
+    },
+    "soulcalibur-6": {
+      "nombre": "Soulcalibur VI",
+      "deteccion": {
+        "steam_appid": "544750"
+      }
+    },
+    "spacechem": {
+      "nombre": "SpaceChem",
+      "deteccion": {
+        "steam_appid": "92800"
+      }
+    },
+    "star-ocean-2r": {
+      "nombre": "Star Ocean The Second Story R",
+      "deteccion": {
+        "steam_appid": "2238900"
       }
     },
     "stardew-valley": {
@@ -595,6 +827,24 @@
         "archivo_clave": "Game.exe"
       }
     },
+    "sticky-business": {
+      "nombre": "Sticky Business",
+      "deteccion": {
+        "steam_appid": "2303350"
+      }
+    },
+    "street-fighter-5": {
+      "nombre": "Street Fighter V",
+      "deteccion": {
+        "steam_appid": "310950"
+      }
+    },
+    "street-fighter-6": {
+      "nombre": "Street Fighter 6",
+      "deteccion": {
+        "steam_appid": "1364780"
+      }
+    },
     "sunless-sea": {
       "nombre": "Sunless Sea",
       "deteccion": {
@@ -607,6 +857,68 @@
       "deteccion": {
         "steam_appid": "1714040",
         "archivo_clave": "Super Auto Pets.exe"
+      }
+    },
+    "super-robot-wars-y": {
+      "nombre": "Super Robot Wars Y",
+      "deteccion": {
+        "steam_appid": "1909950"
+      }
+    },
+    "suzerain": {
+      "nombre": "Suzerain",
+      "deteccion": {
+        "steam_appid": "1207650"
+      }
+    },
+    "tangledeep": {
+      "nombre": "Tangledeep",
+      "deteccion": {
+        "steam_appid": "628770"
+      }
+    },
+    "tcg-card-shop-prologue": {
+      "nombre": "TCG Card Shop Simulator: Prologue",
+      "deteccion": {
+        "steam_appid": "3103840"
+      }
+    },
+    "tekken-8": {
+      "nombre": "Tekken 8",
+      "deteccion": {
+        "steam_appid": "1778820",
+        "archivo_clave": "Polaris/Binaries/Win64/Polaris-Win64-Shipping.exe"
+      }
+    },
+    "the-bazaar": {
+      "nombre": "The Bazaar",
+      "deteccion": {
+        "steam_appid": "1617400"
+      }
+    },
+    "the-drifter": {
+      "nombre": "The Drifter",
+      "deteccion": {
+        "steam_appid": "1170570"
+      }
+    },
+    "the-longest-journey": {
+      "nombre": "The Longest Journey",
+      "deteccion": {
+        "steam_appid": "6310"
+      }
+    },
+    "the-quarry": {
+      "nombre": "The Quarry",
+      "deteccion": {
+        "steam_appid": "1577120",
+        "archivo_clave": "TheQuarry.exe"
+      }
+    },
+    "the-sims-4": {
+      "nombre": "The Sims 4",
+      "deteccion": {
+        "steam_appid": "1222670"
       }
     },
     "the-witcher": {
@@ -628,6 +940,18 @@
         "steam_appid": "1361510"
       }
     },
+    "tmodloader": {
+      "nombre": "tModLoader (Terraria)",
+      "deteccion": {
+        "steam_appid": "1281930"
+      }
+    },
+    "twd-definitive": {
+      "nombre": "The Walking Dead: The Telltale Definitive Series",
+      "deteccion": {
+        "steam_appid": "1449690"
+      }
+    },
     "ultra-street-fighter-4": {
       "nombre": "Ultra Street Fighter IV",
       "deteccion": {
@@ -641,10 +965,22 @@
         "archivo_clave": "data.win"
       }
     },
+    "until-dawn": {
+      "nombre": "Until Dawn (remake)",
+      "deteccion": {
+        "steam_appid": "2172010"
+      }
+    },
     "vampire-crawlers": {
       "nombre": "Vampire Crawlers",
       "deteccion": {
         "steam_appid": "3265700"
+      }
+    },
+    "vaudeville": {
+      "nombre": "Vaudeville",
+      "deteccion": {
+        "steam_appid": "2240920"
       }
     },
     "voice-of-cards": {
@@ -652,6 +988,59 @@
       "deteccion": {
         "steam_appid": "1113570",
         "archivo_clave": "VoiceofCardsTheIsleDragonRoars.exe"
+      }
+    },
+    "wasteland-2": {
+      "nombre": "Wasteland 2: Director's Cut",
+      "deteccion": {
+        "steam_appid": "240760"
+      }
+    },
+    "welcome-to-the-dark-place": {
+      "nombre": "Welcome To The Dark Place",
+      "deteccion": {
+        "steam_appid": "1135700"
+      }
+    },
+    "wendyquest": {
+      "nombre": "WendyQuest: Legend of the Four Corner Stones",
+      "deteccion": {
+        "steam_appid": "3339970",
+        "archivo_clave": "WendyQuest.exe"
+      }
+    },
+    "wingspan": {
+      "nombre": "Wingspan",
+      "deteccion": {
+        "steam_appid": "1054490"
+      }
+    },
+    "wolf-among-us-remastered": {
+      "nombre": "The Wolf Among Us Remastered",
+      "deteccion": {
+        "steam_appid": "3884860"
+      }
+    },
+    "world-of-warcraft": {
+      "nombre": "World of Warcraft"
+    },
+    "worldbox": {
+      "nombre": "WorldBox - God Simulator",
+      "deteccion": {
+        "steam_appid": "1206560"
+      }
+    },
+    "xcom-enemy-unknown": {
+      "nombre": "XCOM: Enemy Unknown / Enemy Within",
+      "deteccion": {
+        "steam_appid": "200510"
+      }
+    },
+    "yugioh-duel-links": {
+      "nombre": "Yu-Gi-Oh! Duel Links",
+      "deteccion": {
+        "steam_appid": "601510",
+        "archivo_clave": "dlpc.exe"
       }
     },
     "yugioh-legacy-of-the-duelist": {
@@ -828,12 +1217,25 @@
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "Content/*",
-            "destino": "{juego}/Content"
+            "origen": "*.dll",
+            "destino": "{juego}/x64",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "languages",
+            "destino": "{juego}/x64",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "subtitles",
+            "destino": "{juego}/x64",
+            "quitar_carpeta_raiz": true
           },
           {
             "accion": "mensaje",
-            "texto": "Listo. Abre el juego normalmente desde Steam."
+            "texto": "Listo. Si tenías una versión vieja de estos mods, borra de la carpeta Content del juego la carpeta Mods y los archivos modimporter.py y mod.log. Abre el juego desde Steam; la barra invertida activa o desactiva la lectura de subtítulos."
           }
         ]
       },
@@ -4711,6 +5113,2185 @@
             "vigilar": [
               "{juego}"
             ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "accessiblearena",
+      "nombre": "Accessible Arena (MTG Arena)",
+      "juego": "mtg-arena",
+      "version": "1.7",
+      "autor": "JeanStiletto",
+      "descripcion": "Accessible Arena: Magic The Gathering Arena con lector de pantalla y teclado; funciona en español.",
+      "descripcion_larga": "Su instalador pone MelonLoader y el mod. Habla en todos los idiomas del juego, también en español; F2 abre los ajustes del mod.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/JeanStiletto/AccessibleArena",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "JeanStiletto/AccessibleArena",
+        "patron_archivo": "AccessibleArenaInstaller.exe",
+        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7/AccessibleArenaInstaller.exe",
+        "tipo": "exe",
+        "sha256": "47c701b14acb04408cf8e3297e11920c90e518bda603e8bf6691e7b36548aa3d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "AccessibleArenaInstaller.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bazaar-access",
+      "nombre": "Bazaar Access",
+      "juego": "the-bazaar",
+      "version": "1.11.2",
+      "autor": "Ali-Bueno",
+      "descripcion": "Hace The Bazaar accesible con lector de pantalla; trae textos en español.",
+      "descripcion_larga": "Paquete completo con BepInEx incluido. Textos del mod en 9 idiomas, incluido el español.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/Ali-Bueno/bazaar-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Ali-Bueno/bazaar-access",
+        "patron_archivo": "BazaarAccess-full.zip",
+        "url": "https://github.com/Ali-Bueno/bazaar-access/releases/download/v1.11.2/BazaarAccess-full.zip",
+        "tipo": "zip",
+        "sha256": "2a567f87919abdabbcdb60cf685dd17c2690c0943491f8ba14d24954fbea1357",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beforethestormaccess",
+      "nombre": "Before the Storm Access",
+      "juego": "life-is-strange-before-the-storm",
+      "version": "0.9.0",
+      "autor": "ObjectInSpace",
+      "descripcion": "Lector de pantalla para Life is Strange: Before the Storm original (no la Remastered).",
+      "descripcion_larga": "Lee diálogos, menús, elecciones y desafíos de réplica, y te lleva caminando con la búsqueda de caminos del juego. Trae BepInEx incluido.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ObjectInSpace/BeforeTheStormAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ObjectInSpace/BeforeTheStormAccess",
+        "patron_archivo": "BeforeTheStormAccess-v*-windows.zip",
+        "url": "https://github.com/ObjectInSpace/BeforeTheStormAccess/releases/download/v0.9.0/BeforeTheStormAccess-v0.9.0-windows.zip",
+        "tipo": "zip",
+        "sha256": "9a4a8502c5ea44b49b5a3e8baa2cc0fb13f91004cbf05918d353ca895ba6af55",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "brante-access",
+      "nombre": "Brante Access",
+      "juego": "sir-brante",
+      "version": "1.3.0",
+      "autor": "rashadnaqeeb",
+      "descripcion": "Hace The Life and Suffering of Sir Brante jugable entero con voz y teclado.",
+      "descripcion_larga": "Trae BepInEx incluido. Las teclas están en BranteAccess-KEYS.txt, en la carpeta del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/rashadnaqeeb/brante-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "rashadnaqeeb/brante-access",
+        "patron_archivo": "BranteAccess-*.zip",
+        "url": "https://github.com/rashadnaqeeb/brante-access/releases/download/v1.3.0/BranteAccess-1.3.0.zip",
+        "tipo": "zip",
+        "sha256": "0d3bebb6aba7e56b9dc3f564d5e06b93edcf2753643c41448e563a163a5f74a1",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dawn-access",
+      "nombre": "Dawn Access (Until Dawn)",
+      "juego": "until-dawn",
+      "version": "1.0.1",
+      "autor": "Futyn-Maker",
+      "descripcion": "Hace Until Dawn (remake de PC) jugable sin vista con lector de pantalla.",
+      "descripcion_larga": "Al cargar el juego el mod avisa que cargó. Si sale \"Failed to load UE4SS.dll\", instala Microsoft Visual C++ Redistributable.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Futyn-Maker/dawn_access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Futyn-Maker/dawn_access",
+        "patron_archivo": "dawn-access-windows.zip",
+        "url": "https://github.com/Futyn-Maker/dawn_access/releases/download/v1.0.1/dawn-access-windows.zip",
+        "tipo": "zip",
+        "sha256": "587d6b9816a55ac60bf6424fd416772f8d5b31efe9fd5a8b03896063091baeb5",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Windows",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "duellinksaccess",
+      "nombre": "Duel Links Access",
+      "juego": "yugioh-duel-links",
+      "version": "1.4.3",
+      "autor": "zersiax",
+      "descripcion": "Teclado y lector de pantalla para Yu-Gi-Oh! Duel Links (alfa): duelos, tutorial, mazos y tiendas.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Probado con NVDA; abre NVDA antes del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/zersiax/DuelLinksAccess",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/DuelLinksAccess",
+        "patron_archivo": "DuelLinksAccess-v*-amm.zip",
+        "url": "https://github.com/zersiax/DuelLinksAccess/releases/download/v1.4.3/DuelLinksAccess-v1.4.3-amm.zip",
+        "tipo": "zip",
+        "sha256": "499eec9d039caa2e65a9967c3e5f0185abbc3464bdca5720e9d2a81f5026a8cc",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "files/*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "echo-stone",
+      "nombre": "Echo Stone (Marvel vs. Capcom: Infinite)",
+      "juego": "marvel-vs-capcom-infinite",
+      "version": "0.1.1",
+      "autor": "buu420",
+      "descripcion": "Echo Stone: lector de pantalla, sonidos de combate y descripciones de la historia para Marvel vs. Capcom Infinite (beta).",
+      "descripcion_larga": "Su instalador encuentra el juego de Steam, revisa la versión y guarda copias. Cierra el juego antes.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/buu420/echo-stone",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "buu420/echo-stone",
+        "patron_archivo": "EchoStone-*-Windows.zip",
+        "url": "https://github.com/buu420/echo-stone/releases/download/v0.1.1/EchoStone-0.1.1-Windows.zip",
+        "tipo": "zip",
+        "sha256": "7cc7b9afd59e90433cd8bb5c0a205518643c4a62aed221d79dc618d282b72f52",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Install-EchoStone.cmd",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ffxii-screen-reader",
+      "nombre": "FFXII Screen Reader",
+      "juego": "final-fantasy-12",
+      "version": "1.0.2",
+      "autor": "bladestorm360",
+      "descripcion": "Voz de NVDA, guía de caminos y lectura de menús para Final Fantasy XII The Zodiac Age.",
+      "descripcion_larga": "Copia sus cuatro DLL en la carpeta x64 del juego, junto a FFXII_TZA.exe. Los avisos de botones dentro de los tutoriales todavía se saltan.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/bladestorm360/FFXII-Screen-Reader",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "bladestorm360/FFXII-Screen-Reader",
+        "patron_archivo": "FFXII-Screen-ReaderV*.zip",
+        "url": "https://github.com/bladestorm360/FFXII-Screen-Reader/releases/download/V1.0.2/FFXII-Screen-ReaderV1.0.2.zip",
+        "tipo": "zip",
+        "sha256": "9125189a56891306f45277e66b9f0f8e8b95822596916d80879f915a14028af3",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*.dll",
+            "destino": "{juego}/x64"
+          }
+        ]
+      }
+    },
+    {
+      "id": "footballsimulatoraccessmod",
+      "nombre": "Football Simulator Access Mod",
+      "juego": "football-simulator",
+      "version": "2.2.0",
+      "autor": "PawsTogetherGaming",
+      "descripcion": "Hace Football Simulator accesible con NVDA: menús, elección de jugadas y eventos del partido.",
+      "descripcion_larga": "Necesita BepInEx 5 de 64 bits, que el gestor instala solo, y un mando (el juego lo exige). Juego en acceso anticipado.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/PawsTogetherGaming/FootballSimulatorAccessMod",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "PawsTogetherGaming/FootballSimulatorAccessMod",
+        "patron_archivo": "FootballSimulatorAccessMod-v*.zip",
+        "url": "https://github.com/PawsTogetherGaming/FootballSimulatorAccessMod/releases/download/v2.2.0/FootballSimulatorAccessMod-v2.2.0.zip",
+        "tipo": "zip",
+        "sha256": "84c3bc4a87e956051c9c0f1efbf380c7fecfc21ffa40b125e6cbad53092874c8",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "graveyard-keeper-ii-access",
+      "nombre": "Graveyard Keeper II Access",
+      "juego": "graveyard-keeper-2",
+      "version": "0.2.5",
+      "autor": "Svenja001",
+      "descripcion": "Hace Graveyard Keeper 2 jugable a ciegas: menús, diálogos, mundo, fabricar, construir y caminar a objetos.",
+      "descripcion_larga": "Versión temprana, con BepInEx incluido. Las teclas están en Accessibility-Mod-KEYBINDINGS.md, en la carpeta del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Svenja001/Graveyard-Keeper-II-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Svenja001/Graveyard-Keeper-II-Access",
+        "patron_archivo": "GraveyardKeeper2Accessibility_v*_WithBepInEx.zip",
+        "url": "https://github.com/Svenja001/Graveyard-Keeper-II-Access/releases/download/v0.2.5/GraveyardKeeper2Accessibility_v0.2.5_WithBepInEx.zip",
+        "tipo": "zip",
+        "sha256": "e9964f9bd288522b1b23d8e8f16ce3769499426fb905aa1d8c50859af1a0048d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "grimdark",
+      "nombre": "Grimdark (Grim Dawn)",
+      "juego": "grim-dawn",
+      "version": "0.7.0",
+      "autor": "ahicks92",
+      "descripcion": "Grimdark: lector de pantalla para Grim Dawn, con descripción de salas y sonidos.",
+      "descripcion_larga": "Su instalador deja elegir versión (elige la más nueva, no la de CI). Funciona con el juego base o con las dos expansiones. Importante: abre siempre el juego con su lanzador, no desde Steam; si no, reinicia el lector de pantalla.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ahicks92/grimdark",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ahicks92/grimdark",
+        "patron_archivo": "GrimdarkInstaller.exe",
+        "url": "https://github.com/ahicks92/grimdark/releases/download/v0.7.0/GrimdarkInstaller.exe",
+        "tipo": "exe",
+        "sha256": "2ea4549b66d55b3b396353c9d83527c6dc836584546e4410de621a61e612119d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "GrimdarkInstaller.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "guildrun-access",
+      "nombre": "Guildrun Access",
+      "juego": "guildrun",
+      "version": "0.1.9",
+      "autor": "amerikrainian",
+      "descripcion": "Hace Guildrun jugable a ciegas (juego en acceso anticipado).",
+      "descripcion_larga": "Trae BepInEx 6 incluido. La primera vez tarda unos minutos en arrancar; el mod habla en el menú principal. La guía queda en GuildrunAccessDocs\\index.html.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/amerikrainian/guildrun-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "amerikrainian/guildrun-access",
+        "patron_archivo": "GuildrunAccess-v*.zip",
+        "url": "https://github.com/amerikrainian/guildrun-access/releases/download/v0.1.9/GuildrunAccess-v0.1.9.zip",
+        "tipo": "zip",
+        "sha256": "1209992f5ed11c7dc99cf6573136e531b7476d05ef09b746f1bd45710b3318e9",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hand-of-fate-access",
+      "nombre": "Hand of Fate Access",
+      "juego": "hand-of-fate",
+      "version": "1.2.1",
+      "autor": "rashadnaqeeb",
+      "descripcion": "Hace Hand of Fate (el original) jugable sin vista, con voz y sonidos para el combate.",
+      "descripcion_larga": "Trae BepInEx incluido. No sirve para Hand of Fate 2.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/rashadnaqeeb/hand-of-fate-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "rashadnaqeeb/hand-of-fate-access",
+        "patron_archivo": "HandOfFateAccess-v*.zip",
+        "url": "https://github.com/rashadnaqeeb/hand-of-fate-access/releases/download/v1.2.1/HandOfFateAccess-v1.2.1.zip",
+        "tipo": "zip",
+        "sha256": "dc178d20e942c6f758ff88a64095dab96ef8de9480d00c3947fb68cc94766f35",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hear-her-story",
+      "nombre": "Hear Her Story",
+      "juego": "her-story",
+      "version": "0.5.0",
+      "autor": "ObjectInSpace",
+      "descripcion": "Hear Her Story: hace navegable con lector de pantalla la base de datos de vídeos de Her Story.",
+      "descripcion_larga": "Trae MelonLoader incluido (no instales otro encima). NVDA funciona directo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ObjectInSpace/hear-her-story",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ObjectInSpace/hear-her-story",
+        "patron_archivo": "HearHerStory-*-slim.zip",
+        "url": "https://github.com/ObjectInSpace/hear-her-story/releases/download/v0.5.0/HearHerStory-0.5.0-slim.zip",
+        "tipo": "zip",
+        "sha256": "0715b56670ac41748eb0d2e93a59e553261ca0a92a862aac65a8d131f899985e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "im-a-blind-human",
+      "nombre": "I'm a Blind Human",
+      "juego": "no-im-not-a-human",
+      "version": "1.0.3",
+      "autor": "ObjectInSpace",
+      "descripcion": "Lector de pantalla para el juego de terror No, I'm not a Human: diálogos, menús, avisos y más.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ObjectInSpace/im-a-blind-human",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ObjectInSpace/im-a-blind-human",
+        "patron_archivo": "ImABlindHuman-v*.zip",
+        "url": "https://github.com/ObjectInSpace/im-a-blind-human/releases/download/v1.0.3/ImABlindHuman-v1.0.3.zip",
+        "tipo": "zip",
+        "sha256": "7aa4fb16a5bb05889bff9ae303d84dbb49d71d219c1c4859a70a5c5960f8bf6f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "iron-lung-accessibility",
+      "nombre": "Iron Lung Accessibility",
+      "juego": "iron-lung",
+      "version": "1.0",
+      "autor": "liliancoghlan1-tech",
+      "descripcion": "Hace Iron Lung jugable a ciegas con NVDA: instrumentos, terminal, conducir, fotografiar y descripción de las fotos.",
+      "descripcion_larga": "Su instalador encuentra el juego solo (también en otros discos) y no funciona con el juego abierto. Trae BepInEx incluido. Para quitarlo hay un Uninstall.bat en el paquete del mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/liliancoghlan1-tech/iron-lung-accessibility",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "liliancoghlan1-tech/iron-lung-accessibility",
+        "patron_archivo": "Iron-Lung-Access.zip",
+        "url": "https://github.com/liliancoghlan1-tech/iron-lung-accessibility/releases/download/v1.0/Iron-Lung-Access.zip",
+        "tipo": "zip",
+        "sha256": "b4dfe84d2ac99d460bb684b9ffa128b8f1da38713f43d3d7c66adfd4d1a0b955",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Install.bat",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "kc-accessibility",
+      "nombre": "Kingdoms and Castles Accessibility",
+      "juego": "kingdoms-and-castles",
+      "version": "0.2.5",
+      "autor": "chripa85",
+      "descripcion": "Lector de pantalla y teclado para Kingdoms and Castles: menús, mapa y construcción.",
+      "descripcion_larga": "Se copia en la carpeta mods del juego; el juego compila el mod al arrancar.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/chripa85/kc-accessibility",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "chripa85/kc-accessibility",
+        "patron_archivo": "kc-accessibility-v*.zip",
+        "url": "https://github.com/chripa85/kc-accessibility/releases/download/v0.2.5/kc-accessibility-v0.2.5.zip",
+        "tipo": "zip",
+        "sha256": "323564d5a610a63049dc2633ec8d9cf88eeddecab0089bc85af93ee29308c527",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "kc-accessibility",
+            "destino": "{juego}/mods"
+          }
+        ]
+      }
+    },
+    {
+      "id": "killer-frequency-access",
+      "nombre": "Killer Frequency Access",
+      "juego": "killer-frequency",
+      "version": "1.0.0",
+      "autor": "objectinspace",
+      "descripcion": "Hace Killer Frequency jugable a ciegas: voz y tonos que avisan cuando un objeto o respuesta está a tu alcance.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/objectinspace/killer-frequency-access",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "objectinspace/killer-frequency-access",
+        "patron_archivo": "KillerFrequencyAccess-v*.zip",
+        "url": "https://github.com/ObjectInSpace/killer-frequency-access/releases/download/v1.0.0/KillerFrequencyAccess-v1.0.0.zip",
+        "tipo": "zip",
+        "sha256": "9ca5ba349e5dc0810db27bf685e9a82c89dd5c1c93154d3dc7845d8e9b79289b",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "melatonin-access",
+      "nombre": "Melatonin Access",
+      "juego": "melatonin",
+      "version": "1.4",
+      "autor": "VIPPotato",
+      "descripcion": "Lector de pantalla para el juego de ritmo Melatonin, con audiodescripción de escenas.",
+      "descripcion_larga": "Necesita MelonLoader de 32 bits, que el gestor instala solo. Textos del mod en varios idiomas, incluido el español.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/VIPPotato/melatonin-access",
+      "requiere": [
+        "melonloader-x86"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "VIPPotato/melatonin-access",
+        "patron_archivo": "MelatoninAccess-v*.zip",
+        "url": "https://github.com/VIPPotato/melatonin-access/releases/download/v1.4/MelatoninAccess-v1.4.zip",
+        "tipo": "zip",
+        "sha256": "b088af9155d24f5305186de6aada920f988b57889ffce0f8a5fe67b5f1941caa",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "metaphor-accessibility",
+      "nombre": "Metaphor Accessibility",
+      "juego": "metaphor-refantazio",
+      "version": "0.1.0",
+      "autor": "Sour-Dev-Home",
+      "descripcion": "Lee los diálogos de Metaphor ReFantazio en voz alta, con sonidos para moverte y pelear (solo capítulo 1 por ahora).",
+      "descripcion_larga": "Versión temprana: la mayoría de los menús todavía no se leen. Su instalador habla y hace todo el proceso.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Sour-Dev-Home/metaphor-accessibility",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Sour-Dev-Home/metaphor-accessibility",
+        "patron_archivo": "metaphor-accessibility-v*.zip",
+        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.1.0/metaphor-accessibility-v0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "5856691516b9e7c3ff3a04c37a90960c35a17890aff36c345e4ffdd7b7dd5509",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Install Metaphor accessibility.cmd",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk-legacy-kollection-accessibility-mod",
+      "nombre": "MK Legacy Kollection Accessibility Reader",
+      "juego": "mk-legacy-kollection",
+      "version": "1.0.0",
+      "autor": "Zatoichi420",
+      "descripcion": "Lee en voz alta los menús de Mortal Kombat Legacy Kollection.",
+      "descripcion_larga": "Es un programa aparte con su asistente de instalación (no pide administrador). Se puede quitar desde Configuración, Aplicaciones, o con \"Uninstall accessibility reader\" del menú Inicio.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Zatoichi420/mk-legacy-kollection-accessibility-mod",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Zatoichi420/mk-legacy-kollection-accessibility-mod",
+        "patron_archivo": "MK-Legacy-Kollection-Access-Setup-*.exe",
+        "url": "https://github.com/Zatoichi420/mk-legacy-kollection-accessibility-mod/releases/download/v1.0.0/MK-Legacy-Kollection-Access-Setup-1.0.0.exe",
+        "tipo": "exe",
+        "sha256": "c3365aafd6ef8269a5d0786fb234ce5b38fef36552b0825a24c88d1a628ca914",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "MK-Legacy-Kollection-Access-Setup-1.0.0.exe",
+            "vigilar": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "monsterprom-accessibility-mod",
+      "nombre": "Monster Prom Accessibility",
+      "juego": "monster-prom",
+      "version": "1.1.4",
+      "autor": "shaysters",
+      "descripcion": "Hace Monster Prom jugable con lector de pantalla: menús, eventos, elecciones, tiendas y exámenes sorpresa.",
+      "descripcion_larga": "Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom accessibility loaded\".",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/shaysters/MonsterProm-Accessibility-Mod",
+      "requiere": [
+        "bepinex-5-x86"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "shaysters/MonsterProm-Accessibility-Mod",
+        "patron_archivo": "MonsterPromAccessibility.zip",
+        "url": "https://github.com/shaysters/MonsterProm-Accessibility-Mod/releases/download/v1.1.4/MonsterPromAccessibility.zip",
+        "tipo": "zip",
+        "sha256": "e5116b3f108ea0594fe0dcfdd889a04dd47a58fdb7690537ad7ba9c53e19c2af",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mt2-access",
+      "nombre": "Monster Train 2 Access",
+      "juego": "monster-train-2",
+      "version": "0.4.1",
+      "autor": "amerikrainian",
+      "descripcion": "Accesibilidad para Monster Train 2 con lector de pantalla.",
+      "descripcion_larga": "Trae BepInEx incluido. La guía queda en MT2AccessibilityDocs\\index.html, en la carpeta del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/amerikrainian/mt2-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "amerikrainian/mt2-access",
+        "patron_archivo": "MonsterTrainAccessibility-v*.zip",
+        "url": "https://github.com/amerikrainian/mt2-access/releases/download/v0.4.1/MonsterTrainAccessibility-v0.4.1.zip",
+        "tipo": "zip",
+        "sha256": "13ab74be7ba72e2a98304c585b00792113782a682a009299d7df640c2fa2d4f7",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "nocturne-access",
+      "nombre": "Nocturne Access",
+      "juego": "smt-nocturne",
+      "version": "1.0.2",
+      "autor": "Artemis626",
+      "descripcion": "Hace Shin Megami Tensei III Nocturne HD Remaster jugable de principio a fin con NVDA.",
+      "descripcion_larga": "Paquete completo con MelonLoader 0.6.1 incluido. Se recomienda el DLC gratuito Chronicle Pack. La guía y las teclas quedan en la carpeta Nocturne Access del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Artemis626/nocturne-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Artemis626/nocturne-access",
+        "patron_archivo": "NocturneAccess-*-full.zip",
+        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.2/NocturneAccess-1.0.2-full.zip",
+        "tipo": "zip",
+        "sha256": "b8db3757c2137260b995d9e0a134c4cc0a6c42368fa9992915bd6775ed92c1b4",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "oniaccess",
+      "nombre": "Vision Not Included (Oxygen Not Included)",
+      "juego": "oxygen-not-included",
+      "version": "1.8.2",
+      "autor": "rashadnaqeeb",
+      "descripcion": "Vision Not Included: hace Oxygen Not Included jugable a ciegas; el mod habla en español.",
+      "descripcion_larga": "Se instala en Documentos\\Klei\\OxygenNotIncluded\\mods\\local\\OniAccess. Falta activarlo: descarga EnableMod.exe de la página del mod y ejecútalo, o usa el Steam Workshop. En Steam quita el overlay en el juego y el atajo de captura de pantalla.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/rashadnaqeeb/OniAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "rashadnaqeeb/OniAccess",
+        "patron_archivo": "release.zip",
+        "url": "https://github.com/rashadnaqeeb/VisionNotIncluded/releases/download/v1.8.2/release.zip",
+        "tipo": "zip",
+        "sha256": "e404001030d7aa53f239c608d34d7adfe6495d9696fe7b88b9a24956309164d2",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{documentos}/Klei/OxygenNotIncluded/mods/local/OniAccess"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta activar el mod: descarga EnableMod.exe desde la página de Vision Not Included en GitHub y ejecútalo. En Steam, en Ajustes, En la partida, desactiva el overlay y borra el atajo de captura de pantalla."
+          }
+        ]
+      }
+    },
+    {
+      "id": "openrct2-access",
+      "nombre": "OpenRCT2 Access",
+      "juego": "rollercoaster-tycoon-2",
+      "version": "1.2.2",
+      "autor": "RossMinor",
+      "descripcion": "OpenRCT2 con lector de pantalla y teclado completo para jugar RollerCoaster Tycoon 2 a ciegas.",
+      "descripcion_larga": "Es una copia completa de OpenRCT2 con el mod; se guarda en AppData\\Local\\GestorMods\\programas\\OpenRCT2Access. Abre una vez RollerCoaster Tycoon 2 desde Steam antes. Tus parques quedan en Documentos\\OpenRCT2.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/RossMinor/OpenRCT2-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "RossMinor/OpenRCT2-Access",
+        "patron_archivo": "OpenRCT2-Access-v*-for-OpenRCT2-v0.5.5-windows-x64.zip",
+        "url": "https://github.com/RossMinor/OpenRCT2-Access/releases/download/v1.2.2/OpenRCT2-Access-v1.2.2-for-OpenRCT2-v0.5.5-windows-x64.zip",
+        "tipo": "zip",
+        "sha256": "249c8db4ba152d99dcaa0d525efea34dc2fa8a5e89e5991fa2b5517d0be3ad1e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}/GestorMods/programas/OpenRCT2Access"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar: abre openrct2.exe en AppData\\Local\\GestorMods\\programas\\OpenRCT2Access con tu lector de pantalla encendido. Antes, abre una vez RollerCoaster Tycoon 2 desde Steam."
+          }
+        ]
+      }
+    },
+    {
+      "id": "paralivesaccess",
+      "nombre": "Paralives Access",
+      "juego": "paralives",
+      "version": "0.52.18",
+      "autor": "zersiax",
+      "descripcion": "Teclado y lector de pantalla para Paralives.",
+      "descripcion_larga": "Trae BepInEx incluido. Instrucciones del mod en inglés (README-ParalivesAccess.md en la carpeta del juego).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/zersiax/paralivesAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/paralivesAccess",
+        "patron_archivo": "ParalivesAccess-v*.zip",
+        "url": "https://github.com/zersiax/ParalivesAccess/releases/download/v0.52.18/ParalivesAccess-v0.52.18.zip",
+        "tipo": "zip",
+        "sha256": "d65a204af3c744d1067336fe4ca0b514f00b9350cdf59f5ee0d7ac82a0d220b1",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "persona-4-golden-access",
+      "nombre": "Persona 4 Golden Access",
+      "juego": "persona-4-golden",
+      "version": "2.2.6",
+      "autor": "AquaRose7",
+      "descripcion": "Hace Persona 4 Golden jugable a ciegas: lector, mapas descritos, sonidos en mazmorras y más.",
+      "descripcion_larga": "Su instalador pone Reloaded II y el mod. La voz del mod está en inglés, pero el juego puede estar en español.",
+      "idiomas": [
+        "en"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/AquaRose7/Persona-4-Golden-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "AquaRose7/Persona-4-Golden-Access",
+        "patron_archivo": "Persona.4.Golden.Access.v*.zip",
+        "url": "https://github.com/AquaRose7/Persona-4-Golden-Access/releases/download/v2.2.6/Persona.4.Golden.Access.v2.2.6.zip",
+        "tipo": "zip",
+        "sha256": "2e54308e3e23f0cd2f3ca7b695d7727d51934528d1e4153fc9671b87d9211d02",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Reloaded-II Setup.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "phoenixwrighttrilogy",
+      "nombre": "Phoenix Wright Trilogy Accessibility",
+      "juego": "phoenix-wright-trilogy",
+      "version": "1.3.3",
+      "autor": "LordLuceus",
+      "descripcion": "Lector de pantalla para Phoenix Wright Ace Attorney Trilogy: diálogos, menús e interfaz.",
+      "descripcion_larga": "Necesita MelonLoader de 32 bits, que el gestor instala solo (el autor probó 0.7.1).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/LordLuceus/PhoenixWrightTrilogy",
+      "requiere": [
+        "melonloader-x86"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "LordLuceus/PhoenixWrightTrilogy",
+        "patron_archivo": "PWAATAccessibility-v*.zip",
+        "url": "https://github.com/AccessMods/PhoenixWrightTrilogy/releases/download/v1.3.3/PWAATAccessibility-v1.3.3.zip",
+        "tipo": "zip",
+        "sha256": "d10d5b71a8b729968ee4c1670713439585a09749e1cb3585cb6248205065d012",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "please-be-happy-access",
+      "nombre": "Please Be Happy Access",
+      "juego": "please-be-happy",
+      "version": "1.0.1",
+      "autor": "shaysters",
+      "descripcion": "Hace la novela visual Please Be Happy jugable con lector de pantalla, con descripción de imágenes y personajes.",
+      "descripcion_larga": "Necesita BepInEx 5 de 64 bits, que el gestor instala solo, y la versión 2.0 del juego para Windows de 64 bits.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/shaysters/please-be-happy-access",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "shaysters/please-be-happy-access",
+        "patron_archivo": "PleaseBeHappyAccess.zip",
+        "url": "https://github.com/shaysters/please-be-happy-access/releases/download/v1.0.1/PleaseBeHappyAccess.zip",
+        "tipo": "zip",
+        "sha256": "471ed5000373f1fea2492b9a933f44946dde5b2f3a771537eb960cb315d0511f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pokeessentialsaccess",
+      "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
+      "juego": "pokemon-essentials",
+      "version": "0.10.1",
+      "autor": "tiflojuegos-com",
+      "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
+      "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "pagina": "https://github.com/tiflojuegos-com/PokeEssentialsAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
+        "patron_archivo": "PokeEssentialsAccess_v*.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v0.10.1/PokeEssentialsAccess_v0.10.1.zip",
+        "tipo": "zip",
+        "sha256": "28f11927c32d6a71b79fd05e5f1021f4cdf96cc3e4ae94bd1bfa2cbb5b684b54",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}/GestorMods/programas/PokeEssentialsAccess"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para usarlo: abre pokeessentialsaccess-launcher.exe en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Con Control+A añades un fangame y con Control+I instalas el mod en él."
+          }
+        ]
+      }
+    },
+    {
+      "id": "reigns-access",
+      "nombre": "Reigns Access",
+      "juego": "reigns",
+      "version": "1.1",
+      "autor": "leoguimaoficial",
+      "descripcion": "Hace Reigns jugable de principio a fin con lector de pantalla y teclado; habla en español.",
+      "descripcion_larga": "Trae BepInEx incluido. Textos del mod en inglés, español y portugués; si cambias el idioma del juego, pulsa F5 para recargar el mod.",
+      "idiomas": [
+        "en",
+        "es",
+        "pt"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es",
+        "pt"
+      ],
+      "pagina": "https://github.com/leoguimaoficial/Reigns-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "leoguimaoficial/Reigns-Access",
+        "patron_archivo": "ReignsAccess-*-windows-with-BepInEx.zip",
+        "url": "https://github.com/leoguimaoficial/Reigns-Access/releases/download/v1.1/ReignsAccess-1.1-windows-with-BepInEx.zip",
+        "tipo": "zip",
+        "sha256": "77167bf4bc0cfc9bc9eb2b685d18ff09f5c040b5ab92765b53364135f1231301",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sally-face-access",
+      "nombre": "Sally Face Access",
+      "juego": "sally-face",
+      "version": "1.1",
+      "autor": "president-lion",
+      "descripcion": "Hace Sally Face jugable con lector de pantalla: diálogos, menús, objetos, descripciones y sonidos en minijuegos.",
+      "descripcion_larga": "Versión portátil con MelonLoader incluido, para Sally Face 1.5.50. MelonLoader necesita Microsoft .NET 6 Runtime; si no arranca, instálalo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/president-lion/sally_face_access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "president-lion/sally_face_access",
+        "patron_archivo": "sally_face_access_portable.zip",
+        "url": "https://github.com/president-lion/sally_face_access/releases/download/v1.1/sally_face_access_portable.zip",
+        "tipo": "zip",
+        "sha256": "4c59853257e50ac40f5d373983a91881c7b2f07abc4695a74f167080b3a700b4",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "say-the-spire2",
+      "nombre": "Say the Spire 2",
+      "juego": "slay-the-spire-2",
+      "version": "1.6.1",
+      "autor": "bradjrenshaw",
+      "descripcion": "Say the Spire 2: lector de pantalla para Slay the Spire 2.",
+      "descripcion_larga": "Abre el juego una vez antes de instalar. Su instalador encuentra el juego, copia el mod y activa los mods en los ajustes. Para usar mando, desactiva Steam Input para este juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/bradjrenshaw/say-the-spire2",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "bradjrenshaw/say-the-spire2",
+        "patron_archivo": "SayTheSpire2Installer.exe",
+        "url": "https://github.com/bradjrenshaw/say-the-spire2/releases/download/v1.6.1/SayTheSpire2Installer.exe",
+        "tipo": "exe",
+        "sha256": "1b79c2544ebe4830df897c1bd95caca20966f187e4ba55709991cecabc92c1c9",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "SayTheSpire2Installer.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sf6access",
+      "nombre": "SF6 Access (Street Fighter 6)",
+      "juego": "street-fighter-6",
+      "version": "0.6.1",
+      "autor": "Ali-Bueno",
+      "descripcion": "Lector de pantalla para los menús de Street Fighter 6, entrenamiento y pruebas de combos; instrucciones en español.",
+      "descripcion_larga": "Trae REFramework. Necesita Microsoft .NET Desktop Runtime 10 x64. World Tour y Battle Hub todavía no son del todo accesibles. Menús con W A S D y F para confirmar.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/Ali-Bueno/sf6Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Ali-Bueno/sf6Access",
+        "patron_archivo": "SF6Access.zip",
+        "url": "https://github.com/Ali-Bueno/sf6Access/releases/download/v0.6.1/SF6Access.zip",
+        "tipo": "zip",
+        "sha256": "442c77d7eda93f5c2248f3d7075d77f2510ba338221febd00618c0f961c7f088",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Si no se oyen los menús, instala Microsoft .NET Desktop Runtime 10 (x64) desde la página de Microsoft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "shamblesaccess",
+      "nombre": "Shambles Access",
+      "juego": "shambles",
+      "version": "1.2.0",
+      "autor": "dianguangxiake",
+      "descripcion": "Lector de pantalla para Shambles: Sons of Apocalypse (juego chino, con textos del mod en inglés).",
+      "descripcion_larga": "Trae BepInEx 6 incluido. Hay que abrir el juego con el archivo .bat de lanzamiento que queda en la carpeta del juego (su nombre está en chino).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/dianguangxiake/ShamblesAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "dianguangxiake/ShamblesAccess",
+        "patron_archivo": "ShamblesAccess_Release.zip",
+        "url": "https://github.com/dianguangxiake/ShamblesAccess/releases/download/v1.2.0/ShamblesAccess_Release.zip",
+        "tipo": "zip",
+        "sha256": "bb4f9ae045132dbec3fab41c54df68851d7ec4e39ae3403d34687212ba043214",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sims4access",
+      "nombre": "TS4 Access (The Sims 4)",
+      "juego": "the-sims-4",
+      "version": "2026-11-25_214753",
+      "autor": "LeonianUniverse478",
+      "descripcion": "TS4 Access: lee menús, diálogos y avisos de The Sims 4, con escáner de Sims y objetos (versiones de prueba).",
+      "descripcion_larga": "Su actualizador instala el mod y el paquete de voz en Documentos\\Electronic Arts\\The Sims 4\\Mods, guarda copia y activa los mods de script. Cierra el juego antes.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/LeonianUniverse478/Sims4Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "LeonianUniverse478/Sims4Access",
+        "patron_archivo": "TS4_Access_Update.zip",
+        "url": "https://github.com/LeonianUniverse478/Sims4Access/releases/download/build-2026-11-25_214753/TS4_Access_Update.zip",
+        "tipo": "zip",
+        "sha256": "7687c9f5e1d578222e579a6d7a6a583fef08cd5e86276a8842f84eeb5a2a42b8",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "TS4AccessUpdater/TS4AccessUpdater.exe",
+            "vigilar": [
+              "{documentos}/Electronic Arts/The Sims 4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "six-ages-2-accessibility",
+      "nombre": "Six Ages 2 Accessibility",
+      "juego": "six-ages-2",
+      "version": "2026-05-25",
+      "autor": "HappyStarfish",
+      "descripcion": "Accesibilidad para Six Ages 2: Lights Going Out (beta estable, usada a diario por un jugador ciego).",
+      "descripcion_larga": "Trae BepInEx incluido. Shift+F1 en el juego da la lista de teclas.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/HappyStarfish/six-ages-2-accessibility",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "HappyStarfish/six-ages-2-accessibility",
+        "patron_archivo": "SixAges2-Accessibility_*.zip",
+        "url": "https://github.com/HappyStarfish/six-ages-2-accessibility/releases/download/v2026-05-25/SixAges2-Accessibility_2026-05-25.zip",
+        "tipo": "zip",
+        "sha256": "7b4872ef9d6180b6f62ab1230a620ffabb5621ffee992acfdde74aee7ad4d381",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "smac-access",
+      "nombre": "SmacAccess (Alpha Centauri)",
+      "juego": "alpha-centauri",
+      "version": "0.1.4-alpha",
+      "autor": "HappyStarfish",
+      "descripcion": "SmacAccess: Alpha Centauri con Alien Crossfire, jugable con lector de pantalla (alfa).",
+      "descripcion_larga": "Basado en Thinker Mod. Abre el juego con thinker.exe. El idioma de voz se elige en thinker.ini (el español existe pero casi no está probado).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/HappyStarfish/smac-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "HappyStarfish/smac-access",
+        "patron_archivo": "SmacAccess_v*.zip",
+        "url": "https://github.com/HappyStarfish/smac-access/releases/download/v0.1.4-alpha/SmacAccess_v0.1.4.zip",
+        "tipo": "zip",
+        "sha256": "ad24dfdc900302eebe24644626a8c091706f31be7c7ae5300cdf566e6c62ee00",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar con el mod, abre thinker.exe en la carpeta del juego."
+          }
+        ]
+      }
+    },
+    {
+      "id": "so2raccess",
+      "nombre": "SO2R Access (Star Ocean)",
+      "juego": "star-ocean-2r",
+      "version": "0.6.3",
+      "autor": "Yakku5226",
+      "descripcion": "Hace Star Ocean The Second Story R jugable a ciegas: menús, diálogos, sonidos y navegación guiada.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Funciona también con la demo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Yakku5226/SO2RAccess",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Yakku5226/SO2RAccess",
+        "patron_archivo": "SO2RAccess.zip",
+        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v0.6.3/SO2RAccess.zip",
+        "tipo": "zip",
+        "sha256": "20ef711dad5eb3abb29606cba553d0bd05eaa6bda831ae0812001c7a21c7711e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "SO2RAccess.dll",
+            "destino": "{juego}/Mods",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "Tolk.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvdaControllerClient64.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "soul-guide",
+      "nombre": "Soul Guide (Soulcalibur VI)",
+      "juego": "soulcalibur-6",
+      "version": "0.1.0",
+      "autor": "buu420",
+      "descripcion": "Soul Guide: voz y pitidos de distancia para Soulcalibur VI (beta).",
+      "descripcion_larga": "Necesita Microsoft .NET 9 Desktop Runtime x64 y el juego en inglés. Al abrir el juego debe oírse \"Soul Guide loaded\"; F8 repite lo que hay en pantalla. Choca con otros mods que usen dinput8.dll.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/buu420/soul-guide",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "buu420/soul-guide",
+        "patron_archivo": "SoulGuide-*-Windows.zip",
+        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.0/SoulGuide-0.1.0-Windows.zip",
+        "tipo": "zip",
+        "sha256": "8b4ee8b713d8f106c5c7c1019221774849f4c1f7c32a9eae1b437c79abe993db",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "SoulcaliburVI",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "SoulcaliburAccess",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Si el mod no arranca, instala Microsoft .NET 9 Desktop Runtime para Windows x64."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speechchem",
+      "nombre": "SpeechChem (SpaceChem)",
+      "juego": "spacechem",
+      "version": "0.1.5",
+      "autor": "amerikrainian",
+      "descripcion": "SpeechChem: lector de pantalla para SpaceChem (en desarrollo).",
+      "descripcion_larga": "Reemplaza SpaceChem.exe.config (el gestor guarda copia). La guía queda en SpeechChemDocs\\index.html. Las fases de defensa todavía están verdes.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/amerikrainian/speechchem",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "amerikrainian/speechchem",
+        "patron_archivo": "SpeechChem-v*.zip",
+        "url": "https://github.com/amerikrainian/speechchem/releases/download/v0.1.5/SpeechChem-v0.1.5.zip",
+        "tipo": "zip",
+        "sha256": "1c757d9b1df872d6f24ace055018f545866edab4d419f564928fca7eebf550e1",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "squadsight-xcom-accessibility-mod",
+      "nombre": "Squadsight (XCOM)",
+      "juego": "xcom-enemy-unknown",
+      "version": "0.17.0",
+      "autor": "Berenion",
+      "descripcion": "Squadsight: XCOM Enemy Unknown y Enemy Within con lector de pantalla, braille y sonidos; textos en español.",
+      "descripcion_larga": "Su instalador lo pone en AppData\\Local\\Programs\\Squadsight con un acceso directo en el escritorio, sin pedir administrador. Abre el juego desde ese acceso directo. Probado sobre todo con Enemy Within.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/Berenion/Squadsight-XCOM-Accessibility-Mod",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Berenion/Squadsight-XCOM-Accessibility-Mod",
+        "patron_archivo": "Squadsight-Setup.exe",
+        "url": "https://github.com/Berenion/Squadsight-XCOM-Accessibility-Mod/releases/download/v0.17.0/Squadsight-Setup.exe",
+        "tipo": "exe",
+        "sha256": "a10d3249709bcebb15a456b5a5e3c672e5a81e6e5c70dc8286ad5b48bb2268b4",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Squadsight-Setup.exe",
+            "vigilar": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "srwy-accessibility",
+      "nombre": "SRWY Access",
+      "juego": "super-robot-wars-y",
+      "version": "2.94",
+      "autor": "stephenso1120-cmyk",
+      "descripcion": "Lector de pantalla para Super Robot Wars Y: menús, diálogos y batallas.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo (el autor probó 0.7.1).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/stephenso1120-cmyk/SRWY-Accessibility",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "stephenso1120-cmyk/SRWY-Accessibility",
+        "patron_archivo": "SRWYAccess-v*.zip",
+        "url": "https://github.com/stephenso1120-cmyk/SRWY-Accessibility/releases/download/v2.94/SRWYAccess-v2.94.zip",
+        "tipo": "zip",
+        "sha256": "873395f4fc7a047368880a02b72561154a463d2983a557a8fc3541b596171517",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stickybusinessaccess",
+      "nombre": "Sticky Business Access",
+      "juego": "sticky-business",
+      "version": "0.8.3",
+      "autor": "MiloSummers",
+      "descripcion": "Sticky Business jugable con teclado y lector de pantalla (mod no oficial).",
+      "descripcion_larga": "Su instalador (Setup.bat) pone BepInEx 6 y el mod. La primera vez necesita internet y tarda en arrancar.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/MiloSummers/StickyBusinessAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "MiloSummers/StickyBusinessAccess",
+        "patron_archivo": "StickyBusinessAccess-*-player.zip",
+        "url": "https://github.com/MiloSummers/StickyBusinessAccess/releases/download/v0.8.3/StickyBusinessAccess-0.8.3-player.zip",
+        "tipo": "zip",
+        "sha256": "d18a2e676d234bdbcac9aa112e5ca90b74825cb636856308df1df8d3d2295b0a",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Setup.bat",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "street-fighter-v-access",
+      "nombre": "Street Fighter V Access",
+      "juego": "street-fighter-5",
+      "version": "2026-11-07-65bf4d1",
+      "autor": "Kongster90",
+      "descripcion": "Street Fighter V Access: lee menús, selección de personaje y más, con sonidos en las peleas (prueba).",
+      "descripcion_larga": "Es un programa aparte que se guarda en AppData\\Local\\GestorMods\\programas\\SFVAccess. Juego en inglés. Su instalador crea un acceso directo en el escritorio y puede cerrar y abrir Steam para ponerlo en las opciones de lanzamiento.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Kongster90/Street-Fighter-V-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Kongster90/Street-Fighter-V-Access",
+        "patron_archivo": "SFV-Access-*bf4d1.zip",
+        "url": "https://github.com/Kongster90/Street-Fighter-V-Access/releases/download/2026-11-07-65bf4d1/SFV-Access-2026-11-07-65bf4d1.zip",
+        "tipo": "zip",
+        "sha256": "25b798fd7b9c8532e69272bfb89524e9864418d8baf1cebd0013c8092323863e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}/GestorMods/programas/SFVAccess",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta un paso: abre la carpeta AppData\\Local\\GestorMods\\programas\\SFVAccess y ejecuta Install SFV Access.bat. Te preguntará si el mod debe arrancar con el juego."
+          }
+        ]
+      }
+    },
+    {
+      "id": "suzerain-access",
+      "nombre": "Suzerain Access",
+      "juego": "suzerain",
+      "version": "1.2.3",
+      "autor": "hasajaza",
+      "descripcion": "Hace Suzerain jugable solo con teclado y lector de pantalla.",
+      "descripcion_larga": "Su instalador (Install.cmd) copia BepInEx 6 y el mod en la carpeta del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/hasajaza/Suzerain-access-",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "hasajaza/Suzerain-access-",
+        "patron_archivo": "SuzerainAccess-*-complete.zip",
+        "url": "https://github.com/hasajaza/Suzerain-access-/releases/download/v1.2.3/SuzerainAccess-1.2.3-complete.zip",
+        "tipo": "zip",
+        "sha256": "512ea91c7f7c99c5c1d2dae755c303ea95f56608b776a550c3ef72dc7b2de00f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Install.cmd",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "tangledeep-access",
+      "nombre": "Tangledeep Access",
+      "juego": "tangledeep",
+      "version": "1.0",
+      "autor": "Destranis",
+      "descripcion": "Hace Tangledeep jugable con lector de pantalla: radar, caminar solo y más.",
+      "descripcion_larga": "Trae BepInEx incluido. Al abrir debe oírse \"TangledeepAccess loaded\"; Shift+F1 da ayuda.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Destranis/tangledeep_access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Destranis/tangledeep_access",
+        "patron_archivo": "TangledeepAccess.zip",
+        "url": "https://github.com/Destranis/tangledeep_access/releases/download/v1.0/TangledeepAccess.zip",
+        "tipo": "zip",
+        "sha256": "b1787dcdd476e2e4b755a1f074b26308cb3198a1e7ed92ed19917ab18805dcd9",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tcg-card-shop-simulator-prologue-access",
+      "nombre": "TCG Card Shop Simulator Prologue Access",
+      "juego": "tcg-card-shop-prologue",
+      "version": "1.0",
+      "autor": "RogueEugor",
+      "descripcion": "Accesibilidad para TCG Card Shop Simulator: Prologue con lector de pantalla.",
+      "descripcion_larga": "Trae BepInEx incluido.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/RogueEugor/TCG-Card-Shop-Simulator-Prologue-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "RogueEugor/TCG-Card-Shop-Simulator-Prologue-Access",
+        "patron_archivo": "Play.Test.TCG.Card.Shop.Simulator.Prologue.Access.v*.zip",
+        "url": "https://github.com/RogueEugor/TCG-Card-Shop-Simulator-Prologue-Access/releases/download/TCGCardShopPrologueAccess-V1.0/Play.Test.TCG.Card.Shop.Simulator.Prologue.Access.v1.0.zip",
+        "tipo": "zip",
+        "sha256": "08c5cc27dda9626c5fdc03e40752c9c633396e8c2b637bc7035e66c2d883e3db",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "tekken8access",
+      "nombre": "Tekken 8 Access",
+      "juego": "tekken-8",
+      "version": "1.0.2",
+      "autor": "BlindChallengerX",
+      "descripcion": "Lee los menús, la selección de personaje y los subtítulos de la historia de Tekken 8.",
+      "descripcion_larga": "Trae el cargador UE4SS 3.0.1 y se instala en Polaris\\Binaries\\Win64. Juego con partidas en línea: los mods pueden chocar con sus normas, úsalo con cuidado.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/BlindChallengerX/Tekken8Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BlindChallengerX/Tekken8Access",
+        "patron_archivo": "Tekken8Access-*.zip",
+        "url": "https://github.com/BlindChallengerX/Tekken8Access/releases/download/v1.0.2/Tekken8Access-1.0.2.zip",
+        "tipo": "zip",
+        "sha256": "c79637f4a48f58c91e340737a4f2dca63e933c7a5cbcf84835b78e3cd6a3402e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/Polaris/Binaries/Win64"
+          }
+        ]
+      }
+    },
+    {
+      "id": "terrariaaccess",
+      "nombre": "Terraria Access (tModLoader)",
+      "juego": "tmodloader",
+      "version": "1.0.0",
+      "autor": "ChipsAhoiMcCoy",
+      "descripcion": "Terraria Access: hace Terraria jugable a ciegas con voz y sonidos de posición, usando tModLoader.",
+      "descripcion_larga": "Necesitas Terraria y tModLoader (gratis en Steam). Su instalador encuentra tModLoader y pone todo en su sitio. Abre el lector de pantalla antes del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ChipsAhoiMcCoy/TerrariaAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ChipsAhoiMcCoy/TerrariaAccess",
+        "patron_archivo": "TerrariaAccessSetup.exe",
+        "url": "https://github.com/ChipsAhoiMcCoy/TerrariaAccess/releases/download/v1.0.0/TerrariaAccessSetup.exe",
+        "tipo": "exe",
+        "sha256": "3361c67180116636d96daad5fb3e61f4f41f49183b76396d1621f108618f2f4d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "TerrariaAccessSetup.exe",
+            "vigilar": [
+              "{juego}",
+              "{documentos}/My Games/Terraria"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-drifter-accessibility-mod",
+      "nombre": "The Drifter Accessibility",
+      "juego": "the-drifter",
+      "version": "1.0.2",
+      "autor": "Lirin111",
+      "descripcion": "Hace la aventura The Drifter jugable con NVDA.",
+      "descripcion_larga": "Trae MelonLoader incluido; no hace falta instalar nada más. Abre NVDA antes del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Lirin111/the-drifter-accessibility-mod",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Lirin111/the-drifter-accessibility-mod",
+        "patron_archivo": "TheDrifterAccessibility-v*.zip",
+        "url": "https://github.com/Lirin111/the-drifter-accessibility-mod/releases/download/1.0.2/TheDrifterAccessibility-v1.0.2.zip",
+        "tipo": "zip",
+        "sha256": "0340d9d25e1b0c866dd8ed6bad7e9b2ac427a8f3a9353320f9be53d3b537d1b0",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-longest-journey-access",
+      "nombre": "The Longest Journey Access",
+      "juego": "the-longest-journey",
+      "version": "1.2.2",
+      "autor": "Lirin111",
+      "descripcion": "The Longest Journey entero solo con teclado y lector de pantalla (ScummVM accesible); textos en español.",
+      "descripcion_larga": "Su instalador pide el idioma, la carpeta del juego (la que tiene x.xarc) y dónde instalar la versión accesible. La edición de Steam está solo en inglés; los textos de accesibilidad existen en español.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/Lirin111/The-Longest-Journey-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Lirin111/The-Longest-Journey-Access",
+        "patron_archivo": "TLJAccess-v*.zip",
+        "url": "https://github.com/Lirin111/The-Longest-Journey-Access/releases/download/v1.2.2/TLJAccess-v1.2.2.zip",
+        "tipo": "zip",
+        "sha256": "b6d5f285f68d99c4311742021163e55d2ae4acb1994c2f04de10b3881e965d80",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "TLJAccess-Setup.exe",
+            "vigilar": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "the-quarry-access",
+      "nombre": "The Quarry Access",
+      "juego": "the-quarry",
+      "version": "1.3.0",
+      "autor": "futyn-maker",
+      "descripcion": "Hace The Quarry jugable sin vista con lector de pantalla.",
+      "descripcion_larga": "Al cargar el juego, el mod avisa que cargó.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/futyn-maker/the_quarry_access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "futyn-maker/the_quarry_access",
+        "patron_archivo": "the-quarry-access-windows.zip",
+        "url": "https://github.com/Futyn-Maker/the_quarry_access/releases/download/v1.3.0/the-quarry-access-windows.zip",
+        "tipo": "zip",
+        "sha256": "2e766b72e57887f588baeaeee212cd170b96907cf83c0051d9f7b68b42e76d4b",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "SMG026",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "twdaccess",
+      "nombre": "TWD Access (The Walking Dead)",
+      "juego": "twd-definitive",
+      "version": "1.3.0",
+      "autor": "Kongster90",
+      "descripcion": "TWD Access: The Walking Dead Telltale Definitive Series con lector de pantalla, descripciones y balizas.",
+      "descripcion_larga": "Es un programa aparte que se guarda en AppData\\Local\\GestorMods\\programas\\TWDAccess. Para jugar, abre siempre TWDAccess.exe: pone el mod y abre el juego por Steam.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Kongster90/TWDAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Kongster90/TWDAccess",
+        "patron_archivo": "TWDAccess-*.zip",
+        "url": "https://github.com/Kongster90/TWDAccess/releases/download/v1.3.0/TWDAccess-1.3.0.zip",
+        "tipo": "zip",
+        "sha256": "7e0b3650c5fa5065310836ab899903e984b187d93931ee66fd177dd7fa5160f3",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}/GestorMods/programas/TWDAccess",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar: abre TWDAccess.exe en AppData\\Local\\GestorMods\\programas\\TWDAccess. No abras el juego sin él si ya tienes partidas guardadas con el mod."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vaudeville-access",
+      "nombre": "Vaudeville Access",
+      "juego": "vaudeville",
+      "version": "0.1.0",
+      "autor": "ObjectInSpace",
+      "descripcion": "Lector de pantalla para Vaudeville: menús, estudio, conversaciones, libreta y acusación (versión temprana).",
+      "descripcion_larga": "Trae MelonLoader incluido.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ObjectInSpace/vaudeville-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ObjectInSpace/vaudeville-access",
+        "patron_archivo": "VaudevilleAccess-*.zip",
+        "url": "https://github.com/ObjectInSpace/vaudeville-access/releases/download/v0.1.0/VaudevilleAccess-0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "ae33d0ef636e044e522753437ce465f4fe25e0dbef9002a281d6d061a77f56c4",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vcmiaccess",
+      "nombre": "VcmiAccess (Heroes 3)",
+      "juego": "heroes-3",
+      "version": "0.3.6",
+      "autor": "HappyStarfish",
+      "descripcion": "VCMI accesible: Heroes of Might and Magic 3 con lector de pantalla, hecho por jugadores ciegos.",
+      "descripcion_larga": "Es un programa aparte que se guarda en AppData\\Local\\GestorMods\\programas\\VcmiAccess. Necesitas los archivos del Heroes 3 original (o la demo gratis). Primero abre VCMI_launcher.exe, que te pide dónde están; luego juega con VCMI_client.exe.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/HappyStarfish/VcmiAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "HappyStarfish/VcmiAccess",
+        "patron_archivo": "VcmiAccess-v*.zip",
+        "url": "https://github.com/HappyStarfish/VcmiAccess/releases/download/v0.3.6/VcmiAccess-v0.3.6.zip",
+        "tipo": "zip",
+        "sha256": "1cbbb7fed21310722029f1f07cd1851234fb81b1779e3a1e55bfaf7f678a88b1",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "VcmiAccess-04-18",
+            "destino": "{appdata_local}/GestorMods/programas/VcmiAccess",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para empezar: abre VCMI_launcher.exe en AppData\\Local\\GestorMods\\programas\\VcmiAccess\\VcmiAccess-04-18 e indica dónde está tu Heroes 3. Después juega con VCMI_client.exe."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wasteland2-accessibility-mod",
+      "nombre": "Wasteland 2 Accessibility Mod",
+      "juego": "wasteland-2",
+      "version": "0.8.8",
+      "autor": "Berenion",
+      "descripcion": "Wasteland 2 Director's Cut con lector de pantalla y teclado completo: cursor por casillas, escáner y más (beta).",
+      "descripcion_larga": "Su instalador pide permiso de administrador y pone MelonLoader 0.5.7, el mod y la voz. También lo mantiene actualizado.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Berenion/wasteland2-accessibility-mod",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Berenion/wasteland2-accessibility-mod",
+        "patron_archivo": "Wasteland2AccessibilityMod-Installer.exe",
+        "url": "https://github.com/Berenion/wasteland2-accessibility-mod/releases/download/v0.8.8/Wasteland2AccessibilityMod-Installer.exe",
+        "tipo": "exe",
+        "sha256": "89fb2d58221c0ffbd3a71ddd51e155d9add61670c92537b8a1c7f2879fd7fc04",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Wasteland2AccessibilityMod-Installer.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "welcome-to-the-dark-place-accessibility-mods",
+      "nombre": "Dark Place Access y Journal",
+      "juego": "welcome-to-the-dark-place",
+      "version": "1.0",
+      "autor": "Jericho-Dread",
+      "descripcion": "Voz de NVDA y menús hablados para Welcome To The Dark Place, con un diario accesible.",
+      "descripcion_larga": "Trae BepInEx 5 incluido. Abre NVDA antes del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Jericho-Dread/welcome-to-the-dark-place-accessibility-mods",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Jericho-Dread/welcome-to-the-dark-place-accessibility-mods",
+        "patron_archivo": "Dark-Place_Access_and_Journal.zip",
+        "url": "https://github.com/Jericho-Dread/welcome-to-the-dark-place-accessibility-mods/releases/download/v1.0/Dark-Place_Access_and_Journal.zip",
+        "tipo": "zip",
+        "sha256": "e83b62622a1344521699224e237156267d349af4511f780a26254cee3154fc5f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "wendyquestaccess",
+      "nombre": "WendyQuest Access",
+      "juego": "wendyquest",
+      "version": "1.0.0",
+      "autor": "bladestorm360",
+      "descripcion": "Lector de pantalla para WendyQuest: menús, diálogos, batallas, rutas, caminar solo y sonidos.",
+      "descripcion_larga": "Necesita .NET Framework 4.8 y el juego en inglés. Su instalador busca el juego y avisa al terminar. Juega con NVDA en modo foco (NVDA+Espacio).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/bladestorm360/WendyQuestAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "bladestorm360/WendyQuestAccess",
+        "patron_archivo": "WendyQuestAccess-*-manual.zip",
+        "url": "https://github.com/bladestorm360/WendyQuestAccess/releases/download/v1.0.0/WendyQuestAccess-1.0.0-manual.zip",
+        "tipo": "zip",
+        "sha256": "682f64af2209b71937c297811bd873d8027c379870c6ad6274a9862d6f22249c",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Install.cmd",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "wingspan-access",
+      "nombre": "Wingspan Access",
+      "juego": "wingspan",
+      "version": "0.4.0",
+      "autor": "Timtam",
+      "descripcion": "Lee los menús de Wingspan y permite jugar con teclado (desarrollo temprano).",
+      "descripcion_larga": "Trae BepInEx 6 incluido. Por ahora son accesibles los menús, la preparación de partida y una partida básica contra la IA.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Timtam/wingspan-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Timtam/wingspan-access",
+        "patron_archivo": "WingspanAccess-*.zip",
+        "url": "https://github.com/Timtam/wingspan-access/releases/download/v0.4.0/WingspanAccess-0.4.0.zip",
+        "tipo": "zip",
+        "sha256": "667c0c1a5ca6cb646753df746165dad8829a6924323363f5e7636c09af24236f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wolfamongusaccess",
+      "nombre": "WolfAccess (The Wolf Among Us)",
+      "juego": "wolf-among-us-remastered",
+      "version": "1.3.1",
+      "autor": "jeremdo95",
+      "descripcion": "WolfAccess: The Wolf Among Us Remastered con lector de pantalla, escáner, peleas guiadas y audiodescripción en español.",
+      "descripcion_larga": "Lee menús, subtítulos y elecciones, te lleva a los objetos y describe las escenas. Las descripciones existen en español y otros idiomas.",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/jeremdo95/WolfAmongUsAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "jeremdo95/WolfAmongUsAccess",
+        "patron_archivo": "WolfAccess-*.zip",
+        "url": "https://github.com/jeremdo95/WolfAmongUsAccess/releases/download/v1.3.1/WolfAccess-1.3.1.zip",
+        "tipo": "zip",
+        "sha256": "477ca841512aaa08618a5b93cdc0745568a3884a444cf9dc5565d8d7a17dfbe1",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Archives",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "WolfAccess",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "worldboxaccess",
+      "nombre": "WorldBox Access",
+      "juego": "worldbox",
+      "version": "0.3",
+      "autor": "Makenann",
+      "descripcion": "Hace gran parte de WorldBox jugable sin vista: poderes, mapa, inspectores, eventos y editores (beta).",
+      "descripcion_larga": "Trae BepInEx incluido. Al abrir debe oírse \"WorldBoxAccess loaded\"; F1 da ayuda.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Makenann/WorldBoxAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Makenann/WorldBoxAccess",
+        "patron_archivo": "WorldBoxAccess-*.zip",
+        "url": "https://github.com/Makenann/WorldBoxAccess/releases/download/v0.3/WorldBoxAccess-0.3.zip",
+        "tipo": "zip",
+        "sha256": "eadc4d8f6f2862cc9c32f5da02a0dc513a999bf4016d74794437c0076376cd2b",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "gba-fire-embem-for-screen-readers",
+      "nombre": "GBA Fire Emblem for Screen Readers",
+      "juego": "fire-emblem-gba",
+      "version": "0.4.0",
+      "autor": "StanHash",
+      "descripcion": "Scripts para jugar Fire Emblem 8 (The Sacred Stones) de GBA con lector de pantalla; trae su propio emulador.",
+      "descripcion_larga": "Es un programa aparte (emulador VBA con los scripts) que se guarda en AppData\\Local\\GestorMods\\programas\\FireEmblemGBA. Necesitas tu propia ROM de Fire Emblem 8.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "StanHash/GBA-Fire-Embem-for-Screen-Readers",
+        "patron_archivo": "fire_emblem_screen_reader.zip",
+        "url": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers/releases/download/0.4.0/fire_emblem_screen_reader.zip",
+        "tipo": "zip",
+        "sha256": "e1484d24c9a8d9f8fcb937af77da68c9ce4693b50343c455102f33909cf79409",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}/GestorMods/programas/FireEmblemGBA"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar: abre vba.exe en AppData\\Local\\GestorMods\\programas\\FireEmblemGBA y carga tu ROM. La primera vez, quita la velocidad de la barra de título (Alt+O, H, S, Intro). Luego en Tools, Lua, New Lua script window, carga lua\\fire_emblem_gba.lua y pulsa Run; debe decir Ready."
+          }
+        ]
+      }
+    },
+    {
+      "id": "wowvision",
+      "nombre": "WowVision (World of Warcraft)",
+      "juego": "world-of-warcraft",
+      "version": "1.10",
+      "autor": "wow-vision",
+      "descripcion": "WowVision: addon que hace World of Warcraft jugable sin ver la pantalla, con voces del juego o de Windows.",
+      "descripcion_larga": "Su instalador (pide permiso de administrador) encuentra tus versiones de WoW, pone el addon en cada una, activa los scripts que necesita y puede instalar la herramienta de inicio de sesión accesible. Ejecútalo de nuevo para actualizar. El addon y el instalador están en inglés, alemán o francés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/wow-vision/WowVision",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "wow-vision/wowvision-installer",
+        "patron_archivo": "WowVisionInstaller.exe",
+        "url": "https://github.com/wow-vision/wowvision-installer/releases/download/v1.10/WowVisionInstaller.exe",
+        "tipo": "exe",
+        "sha256": "21464b40d6a7d61315852a49e0eaf90817b24edafae23d3f535deec9fcd8dc0c",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "WowVisionInstaller.exe",
+            "vigilar": []
           }
         ]
       }
