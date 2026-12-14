@@ -1,0 +1,583 @@
+{
+  "formato": 1,
+  "actualizado": "2026-12-13 13:57:26",
+  "programa": {
+    "version": "0.2.0",
+    "notas": "Vistas, búsqueda y filtro de español; actualizaciones de mods; catálogo firmado.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.2.0/GestorMods-0.2.0.zip",
+    "sha256": "cd82741f31ae6b49502e1d9845a5adcdc3edbae9ea9bba9f43082e83edd33cd3"
+  },
+  "juegos": {
+    "buckshot-roulette": {
+      "nombre": "Buckshot Roulette",
+      "deteccion": {
+        "steam_appid": "2835570",
+        "archivo_clave": "Buckshot Roulette_windows/Buckshot Roulette.exe"
+      }
+    },
+    "civilization-6": {
+      "nombre": "Sid Meier's Civilization VI",
+      "deteccion": {
+        "steam_appid": "289070",
+        "archivo_clave": "Base/Binaries/Win64Steam/CivilizationVI.exe"
+      }
+    },
+    "diablo": {
+      "nombre": "Diablo",
+      "deteccion": {
+        "gog_id": "1412601690",
+        "archivo_clave": "DIABDAT.MPQ"
+      }
+    },
+    "ftl": {
+      "nombre": "FTL: Faster Than Light",
+      "deteccion": {
+        "steam_appid": "212680",
+        "archivo_clave": "FTLGame.exe"
+      }
+    },
+    "hades": {
+      "nombre": "Hades",
+      "deteccion": {
+        "steam_appid": "1145360",
+        "archivo_clave": "x64/Hades.exe"
+      }
+    },
+    "hearthstone": {
+      "nombre": "Hearthstone",
+      "deteccion": {
+        "registro": [
+          {
+            "clave": "HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Hearthstone",
+            "valor": "InstallLocation"
+          }
+        ],
+        "archivo_clave": "Hearthstone.exe"
+      }
+    },
+    "injustice-2": {
+      "nombre": "Injustice 2",
+      "deteccion": {
+        "steam_appid": "627270"
+      }
+    },
+    "inscryption": {
+      "nombre": "Inscryption",
+      "deteccion": {
+        "steam_appid": "1092790",
+        "archivo_clave": "Inscryption.exe"
+      }
+    },
+    "kof-xiii": {
+      "nombre": "The King of Fighters XIII",
+      "deteccion": {
+        "steam_appid": "222940",
+        "archivo_clave": "kofxiii.exe"
+      }
+    },
+    "kotor": {
+      "nombre": "Star Wars: Knights of the Old Republic",
+      "deteccion": {
+        "steam_appid": "32370",
+        "archivo_clave": "swkotor.exe"
+      }
+    },
+    "mortal-kombat-11": {
+      "nombre": "Mortal Kombat 11",
+      "deteccion": {
+        "steam_appid": "976310"
+      }
+    },
+    "plants-vs-zombies": {
+      "nombre": "Plants vs. Zombies",
+      "deteccion": {
+        "steam_appid": "3590",
+        "archivo_clave": "PlantsVsZombies.exe"
+      }
+    },
+    "stardew-valley": {
+      "nombre": "Stardew Valley",
+      "deteccion": {
+        "steam_appid": "413150",
+        "archivo_clave": "Stardew Valley.exe"
+      }
+    },
+    "yugioh-legacy-of-the-duelist": {
+      "nombre": "Yu-Gi-Oh! Legacy of the Duelist",
+      "deteccion": {
+        "steam_appid": "480650",
+        "archivo_clave": "YuGiOh.exe"
+      }
+    }
+  },
+  "mods": [
+    {
+      "id": "bepinex-5-x64",
+      "categoria": "cargador",
+      "nombre": "BepInEx 5 (64 bits)",
+      "version": "5.4.23.6",
+      "autor": "Equipo BepInEx",
+      "descripcion": "Cargador de mods para juegos hechos con Unity, versión de 64 bits.",
+      "pagina": "https://github.com/BepInEx/BepInEx",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BepInEx/BepInEx",
+        "patron_archivo": "BepInEx_win_x64_5.*.zip",
+        "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip",
+        "tipo": "zip",
+        "sha256": "6c57a714a892efb4e9e1fef63d608a3391f30ec984031c465404e4ee381a0755"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "bepinex-5-x86",
+      "categoria": "cargador",
+      "nombre": "BepInEx 5 (32 bits)",
+      "version": "5.4.23.6",
+      "autor": "Equipo BepInEx",
+      "descripcion": "Cargador de mods para juegos hechos con Unity, versión de 32 bits.",
+      "pagina": "https://github.com/BepInEx/BepInEx",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BepInEx/BepInEx",
+        "patron_archivo": "BepInEx_win_x86_5.*.zip",
+        "url": "https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x86_5.4.23.6.zip",
+        "tipo": "zip",
+        "sha256": "a4024dafaca5d3784097e34b3c2921415030c0b461e52f30053ed8914be9622d"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "melonloader-x64",
+      "categoria": "cargador",
+      "nombre": "MelonLoader (64 bits)",
+      "version": "0.7.3",
+      "autor": "LavaGang",
+      "descripcion": "Cargador de mods para juegos hechos con Unity.",
+      "pagina": "https://github.com/LavaGang/MelonLoader",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "LavaGang/MelonLoader",
+        "patron_archivo": "MelonLoader.x64.zip",
+        "url": "https://github.com/LavaGang/MelonLoader/releases/download/v0.7.3/MelonLoader.x64.zip",
+        "tipo": "zip",
+        "sha256": "5b2b2f3d1cd42b59ec886c5bdc2663edae87a0097a4f4a8f58c0965a99dda416"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diablo-access",
+      "nombre": "Diablo Access",
+      "juego": "diablo",
+      "version": "1.4",
+      "autor": "mojsior",
+      "descripcion": "Hace Diablo jugable con lector de pantalla.",
+      "pagina": "https://github.com/mojsior/diablo-access",
+      "idiomas": [
+        "en"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "mojsior/diablo-access",
+        "patron_archivo": "diablo-access-*-windows-x86_64.zip",
+        "url": "https://github.com/mojsior/diablo-access/releases/download/1.4/diablo-access-1.4-windows-x86_64.zip",
+        "tipo": "zip",
+        "sha256": "f9137a39d9d1aa3cd71c9b2878248a4a90ee36e6976980eefd286a94f4933835"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      },
+      "idiomas_juego": [
+        "en",
+        "es"
+      ]
+    },
+    {
+      "id": "hades-accessibility",
+      "nombre": "Hades Accessibility Mods",
+      "juego": "hades",
+      "version": "36.1",
+      "autor": "MichaelJohann1",
+      "descripcion": "Mods de accesibilidad para Hades, en 11 idiomas incluido el español.",
+      "descripcion_larga": "Hace accesibles los menús, objetos, bendiciones y textos del juego. Habla en 10 idiomas además del inglés, incluido el español, y sigue el idioma elegido en el juego.",
+      "idiomas": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "idiomas_juego": [
+        "en",
+        "de",
+        "es",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "pagina": "https://github.com/MichaelJohann1/hades-accessibility-mods",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "MichaelJohann1/hades-accessibility-mods",
+        "patron_archivo": "HadesAccessibilityMods*.zip",
+        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v36.1/HadesAccessibilityModsV36.1.zip",
+        "tipo": "zip",
+        "sha256": "d80a45c1dadd0f3b1eda74d30dd5d78a065b025c56222bb07cd3cd62142dc2cc"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Content/*",
+            "destino": "{juego}/Content"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Listo. Abre el juego normalmente desde Steam."
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "ftl-access",
+      "nombre": "FTL Access",
+      "juego": "ftl",
+      "version": "1.2.0",
+      "autor": "Makenann",
+      "descripcion": "Accesibilidad para FTL con instalador propio.",
+      "descripcion_larga": "Lee mapas, eventos y tutorial. Solo está verificado con el juego en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "idiomas_juego": [
+        "en"
+      ],
+      "pagina": "https://github.com/Makenann/FtlAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Makenann/FtlAccess",
+        "patron_archivo": "FtlAccess-*.exe",
+        "url": "https://github.com/Makenann/FtlAccess/releases/download/v1.2.0/FtlAccess-1.2.0.exe",
+        "tipo": "exe",
+        "sha256": "b1f368c05ba1c8c7cf9f53d4312355afa44dc2547476b83edf06fd05a5fdb0d2"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "FtlAccess-*.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "inscryption-access",
+      "nombre": "Inscryption Access (IKMA)",
+      "juego": "inscryption",
+      "version": "0.5.0.024",
+      "autor": "Zamar21",
+      "descripcion": "Accesibilidad para Inscryption, en 12 idiomas incluido el español.",
+      "descripcion_larga": "Habla en los mismos 12 idiomas que el juego, incluido el español. Por defecto sigue el idioma del juego. Necesita BepInEx 5 de 64 bits, que el gestor instala solo.",
+      "idiomas": [
+        "en"
+      ],
+      "idiomas_juego": [
+        "en",
+        "fr",
+        "it",
+        "de",
+        "es",
+        "pt",
+        "tr",
+        "ru",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "pagina": "https://github.com/Zamar21/InscryptionAccess",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Zamar21/InscryptionAccess",
+        "patron_archivo": "IKMA-*-windows.zip",
+        "url": "https://github.com/Zamar21/InscryptionAccess/releases/download/v0.5.0.024/IKMA-v0.5.0.024-windows.zip",
+        "tipo": "zip",
+        "sha256": "1c756f55a51594bb645c2cf10de3b92a74add051e722d0786bfa43442980b9fb"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "injustice-2-accessibility",
+      "nombre": "Injustice 2 Accessibility",
+      "juego": "injustice-2",
+      "version": "0.7.0",
+      "autor": "Gigasound Project",
+      "descripcion": "Lee los menús con el lector de pantalla y agrega audiodescripción de escenas, finales y súper movimientos.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.gigasoundproject.com/mods/#injustice2",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "RealMaulpaul/gigasound-portfolio",
+        "patron_etiqueta": "ij2-v*",
+        "patron_archivo": "Injustice2-Accessibility-*.zip",
+        "url": "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.7.0/Injustice2-Accessibility-0.7.0.zip",
+        "tipo": "zip",
+        "sha256": "3a7f2005e865d81b3e2d415d4c9a21512093dad5ccc12462e3dc5e0dc981a152"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{documentos}/Injustice 2 Accessibility",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Este mod necesita .NET 9 Desktop Runtime de 64 bits."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk11-accessibility",
+      "nombre": "MK11 Accessibility",
+      "juego": "mortal-kombat-11",
+      "version": "0.7.0",
+      "autor": "Gigasound Project",
+      "descripcion": "Lee los menús con el lector de pantalla y agrega audiodescripción de escenas, golpes fatales y fatalities.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.gigasoundproject.com/mods/#mk11",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "RealMaulpaul/gigasound-portfolio",
+        "patron_etiqueta": "mk11-v*",
+        "patron_archivo": "MK11-Accessibility-*.zip",
+        "url": "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/mk11-v0.7.0/MK11-Accessibility-0.7.0.zip",
+        "tipo": "zip",
+        "sha256": "e89a9cbcad068d9b80f933dcf063e8514bf819419570e8815518b9370453ed9e"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{documentos}/MK11 Accessibility",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "Install.bat",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "ygol-access",
+      "nombre": "ygol-access",
+      "juego": "yugioh-legacy-of-the-duelist",
+      "version": "0.1.9",
+      "autor": "Leos-Khai",
+      "descripcion": "Lee con lector de pantalla los menús, la historia, el editor de mazos, la tienda y los duelos.",
+      "descripcion_larga": "Para Yu-Gi-Oh! Legacy of the Duelist: Link Evolution (versión de Steam, 64 bits). El mod habla en inglés. Al empezar el juego dice \"Yu-Gi-Oh accessibility mod loaded. Press F1 for hotkeys.\" F1 lista sus atajos.",
+      "pagina": "https://github.com/Leos-Khai/ygol-access",
+      "idiomas": [
+        "en"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Leos-Khai/ygol-access",
+        "patron_archivo": "ygol-access-*.zip",
+        "url": "https://github.com/Leos-Khai/ygol-access/releases/download/v0.1.9/ygol-access-0.1.9.zip",
+        "tipo": "zip",
+        "sha256": "e03fc86c1f075a3b56ae228bd0a766923cc3bb58b7f199076743c20c9abce137",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "xinput9_1_0.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "copiar",
+            "origen": "prism.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "kof13-accessibility-mod",
+      "nombre": "KOF XIII Accessibility Mod",
+      "juego": "kof-xiii",
+      "version": "1.1.0",
+      "autor": "Cyrax2001",
+      "descripcion": "Lee menús y modos de juego, y da señales sonoras estéreo en combate y audiodescripción. Habla en 9 idiomas, también español.",
+      "descripcion_larga": "Para The King of Fighters XIII Steam Edition. Durante el combate el lector calla y la información llega con sonidos estéreo. F1 lee los atajos del mod. Al primer arranque crea kof13_a11y.ini en la carpeta del juego.",
+      "pagina": "https://github.com/Cyrax2001/kof13-accessibility-mod",
+      "idiomas": [
+        "ja",
+        "en",
+        "de",
+        "it",
+        "es",
+        "fr",
+        "zh",
+        "ko"
+      ],
+      "idiomas_juego": [
+        "ja",
+        "en",
+        "de",
+        "it",
+        "es",
+        "fr",
+        "zh",
+        "ko"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Cyrax2001/kof13-accessibility-mod",
+        "patron_archivo": "KOF13_Accessibility_Mod_v*.zip",
+        "url": "https://github.com/Cyrax2001/kof13-accessibility-mod/releases/download/v1.1.0/KOF13_Accessibility_Mod_v1.1.0.zip",
+        "tipo": "zip",
+        "sha256": "19d77f91ea19f07daf8a908cc096c5e2685d9bc47a9101bbfb52a71c44b2c4ba",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "dinput8.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "copiar",
+            "origen": "Tolk.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "copiar",
+            "origen": "nvdaControllerClient32.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "copiar",
+            "origen": "SAAPI32.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "copiar",
+            "origen": "dolapi32.dll",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pvza11y",
+      "nombre": "PvZA11y",
+      "juego": "plants-vs-zombies",
+      "version": "1.17.2",
+      "autor": "CG8516",
+      "descripcion": "Programa aparte que hace Plants vs. Zombies jugable con lector de pantalla. Trae traducción al español.",
+      "descripcion_larga": "No se instala dentro del juego: va a su propia carpeta en AppData. Necesita el entorno de ejecución .NET 8 de Microsoft. Es una versión de prueba (beta). La huella del archivo se calculó localmente porque GitHub no la publica; el dueño del catálogo la aceptó.",
+      "pagina": "https://github.com/CG8516/PvZA11y",
+      "idiomas": [
+        "en",
+        "es",
+        "it",
+        "zh"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "CG8516/PvZA11y",
+        "patron_archivo": "PvZA11y_Beta*.zip",
+        "url": "https://github.com/CG8516/PvZA11y/releases/download/beta.1.17.2/PvZA11y_Beta1.17.2.zip",
+        "tipo": "zip",
+        "sha256": "61fab1b3df3fad138c0409a426321e7dc6fc513ed4f02a0a536ffdbab13f42ea",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}\\GestorMods\\programas\\PvZA11y"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "PvZA11y quedó en la carpeta AppData\\Local\\GestorMods\\programas\\PvZA11y. Es un programa aparte: ábrelo con PvZA11y.exe. Necesita .NET 8 de Microsoft; en esa carpeta está el enlace de descarga."
+          }
+        ]
+      }
+    }
+  ]
+}
