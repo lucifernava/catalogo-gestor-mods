@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-14 16:55:35",
+  "actualizado": "2026-12-14 17:34:43",
   "programa": {
-    "version": "0.2.0",
-    "notas": "Vistas, búsqueda y filtro de español; actualizaciones de mods; catálogo firmado.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.2.0/GestorMods-0.2.0.zip",
-    "sha256": "cd82741f31ae6b49502e1d9845a5adcdc3edbae9ea9bba9f43082e83edd33cd3"
+    "version": "0.3.0",
+    "notas": "Corrige las carpetas de juegos que no se encontraban (también al elegirlas a mano), instala BepInEx y MelonLoader de los bits correctos para cada juego y arregla Inscryption Access. Desde ahora el programa se actualiza con un botón.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.3.0/GestorMods-0.3.0.zip",
+    "sha256": "e938b631d91beff1e784b0bd7b8eb0b1d799e453746195dd05252f158891fe57"
   },
   "juegos": {
     "8-bit-adventures": {
@@ -1146,6 +1146,15 @@
     {
       "id": "bepinex-5-x64",
       "categoria": "cargador",
+      "familia": "bepinex-5",
+      "nombre_familia": "BepInEx 5",
+      "arquitectura": "x64",
+      "marcador": {
+        "existe": [
+          "BepInEx/core/BepInEx.dll"
+        ],
+        "proxy": "winhttp.dll"
+      },
       "nombre": "BepInEx 5 (64 bits)",
       "version": "5.4.23.6",
       "autor": "Equipo BepInEx",
@@ -1172,6 +1181,15 @@
     {
       "id": "bepinex-5-x86",
       "categoria": "cargador",
+      "familia": "bepinex-5",
+      "nombre_familia": "BepInEx 5",
+      "arquitectura": "x86",
+      "marcador": {
+        "existe": [
+          "BepInEx/core/BepInEx.dll"
+        ],
+        "proxy": "winhttp.dll"
+      },
       "nombre": "BepInEx 5 (32 bits)",
       "version": "5.4.23.6",
       "autor": "Equipo BepInEx",
@@ -1198,6 +1216,15 @@
     {
       "id": "melonloader-x64",
       "categoria": "cargador",
+      "familia": "melonloader",
+      "nombre_familia": "MelonLoader",
+      "arquitectura": "x64",
+      "marcador": {
+        "existe": [
+          "MelonLoader"
+        ],
+        "proxy": "version.dll"
+      },
       "nombre": "MelonLoader (64 bits)",
       "version": "0.7.3",
       "autor": "LavaGang",
@@ -1368,7 +1395,7 @@
       "version": "0.5.0.024",
       "autor": "Zamar21",
       "descripcion": "Accesibilidad para Inscryption, en 12 idiomas incluido el español.",
-      "descripcion_larga": "Habla en los mismos 12 idiomas que el juego, incluido el español. Por defecto sigue el idioma del juego. Necesita BepInEx 5 de 64 bits, que el gestor instala solo.",
+      "descripcion_larga": "Hace accesible el modo Kaycee's Mod de Inscryption (la historia principal todavía no). Habla en los mismos 12 idiomas que el juego, incluido el español; por defecto sigue el idioma del juego. Necesita BepInEx 5 de 32 bits (Inscryption es un juego de 32 bits), que el gestor instala solo. Si ya tienes BepInEx puesto por el instalador del autor (IKMA Manager), se deja como está. El mod trae su propio buscador de actualizaciones: si se actualiza solo, al desinstalarlo desde el gestor puede quedar su archivo nuevo.",
       "idiomas": [
         "en"
       ],
@@ -1387,7 +1414,7 @@
       ],
       "pagina": "https://github.com/Zamar21/InscryptionAccess",
       "requiere": [
-        "bepinex-5-x64"
+        "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
@@ -1402,7 +1429,7 @@
           {
             "accion": "extraer",
             "origen": "*",
-            "destino": "{juego}/BepInEx/plugins"
+            "destino": "{juego}"
           }
         ]
       }
@@ -1762,6 +1789,15 @@
     {
       "id": "melonloader-x86",
       "categoria": "cargador",
+      "familia": "melonloader",
+      "nombre_familia": "MelonLoader",
+      "arquitectura": "x86",
+      "marcador": {
+        "existe": [
+          "MelonLoader"
+        ],
+        "proxy": "version.dll"
+      },
       "nombre": "MelonLoader (32 bits)",
       "version": "0.7.3",
       "autor": "LavaGang",
