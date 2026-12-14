@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-14 15:48:33",
+  "actualizado": "2026-12-14 16:55:35",
   "programa": {
     "version": "0.2.0",
     "notas": "Vistas, búsqueda y filtro de español; actualizaciones de mods; catálogo firmado.",
@@ -8,6 +8,19 @@
     "sha256": "cd82741f31ae6b49502e1d9845a5adcdc3edbae9ea9bba9f43082e83edd33cd3"
   },
   "juegos": {
+    "8-bit-adventures": {
+      "nombre": "8-Bit Adventures 1: The Forgotten Journey Remastered",
+      "deteccion": {
+        "steam_appid": "370300"
+      }
+    },
+    "a-dance-of-fire-and-ice": {
+      "nombre": "A Dance of Fire and Ice",
+      "deteccion": {
+        "steam_appid": "977950",
+        "archivo_clave": "A Dance of Fire and Ice.exe"
+      }
+    },
     "a-monsters-expedition": {
       "nombre": "A Monster's Expedition",
       "deteccion": {
@@ -108,6 +121,12 @@
         "archivo_clave": "Buckshot Roulette_windows/Buckshot Roulette.exe"
       }
     },
+    "call-of-duty-4": {
+      "nombre": "Call of Duty 4: Modern Warfare (2007)",
+      "deteccion": {
+        "steam_appid": "7940"
+      }
+    },
     "capcom-fighting-collection-2": {
       "nombre": "Capcom Fighting Collection 2",
       "deteccion": {
@@ -205,6 +224,12 @@
         "steam_appid": "2201320"
       }
     },
+    "ddlc-plus": {
+      "nombre": "Doki Doki Literature Club Plus!",
+      "deteccion": {
+        "steam_appid": "1388880"
+      }
+    },
     "death-and-taxes": {
       "nombre": "Death and Taxes",
       "deteccion": {
@@ -260,6 +285,12 @@
       "nombre": "Dragon Ball Z: Kakarot",
       "deteccion": {
         "steam_appid": "851850"
+      }
+    },
+    "dragon-quest-11": {
+      "nombre": "Dragon Quest XI S: Definitive Edition",
+      "deteccion": {
+        "steam_appid": "1295510"
       }
     },
     "dressmaker": {
@@ -364,6 +395,9 @@
     "fire-emblem-gba": {
       "nombre": "Fire Emblem: The Sacred Stones (GBA, con tu ROM)"
     },
+    "fire-emblem-three-houses": {
+      "nombre": "Fire Emblem: Three Houses (emulador Eden)"
+    },
     "football-simulator": {
       "nombre": "Football Simulator",
       "deteccion": {
@@ -375,6 +409,12 @@
       "deteccion": {
         "steam_appid": "212680",
         "archivo_clave": "FTLGame.exe"
+      }
+    },
+    "geo-mythica": {
+      "nombre": "Geo Mythica",
+      "deteccion": {
+        "steam_appid": "1699030"
       }
     },
     "gladiator-manager": {
@@ -456,6 +496,12 @@
         "archivo_clave": "Hypnagogia Boundless Dreams.exe"
       }
     },
+    "in-stars-and-time": {
+      "nombre": "In Stars And Time",
+      "deteccion": {
+        "steam_appid": "1677310"
+      }
+    },
     "injustice-2": {
       "nombre": "Injustice 2",
       "deteccion": {
@@ -529,6 +575,13 @@
         "archivo_clave": "Life is Strange - Before the Storm.exe"
       }
     },
+    "lotr-lcg": {
+      "nombre": "The Lord of the Rings: Adventure Card Game - Definitive Edition",
+      "deteccion": {
+        "steam_appid": "509580",
+        "archivo_clave": "Lord of the Rings - LCG.exe"
+      }
+    },
     "marvel-vs-capcom-infinite": {
       "nombre": "Marvel vs. Capcom: Infinite",
       "deteccion": {
@@ -545,6 +598,13 @@
       "nombre": "Metaphor: ReFantazio",
       "deteccion": {
         "steam_appid": "2679460"
+      }
+    },
+    "mgs-delta": {
+      "nombre": "Metal Gear Solid Delta: Snake Eater",
+      "deteccion": {
+        "steam_appid": "2417610",
+        "archivo_clave": "MGSDelta/Binaries/Win64/MGSDelta-Win64-Shipping.exe"
       }
     },
     "mk-legacy-kollection": {
@@ -795,6 +855,12 @@
         "steam_appid": "1413480"
       }
     },
+    "songs-of-conquest": {
+      "nombre": "Songs of Conquest",
+      "deteccion": {
+        "steam_appid": "867210"
+      }
+    },
     "soulcalibur-6": {
       "nombre": "Soulcalibur VI",
       "deteccion": {
@@ -831,6 +897,12 @@
       "nombre": "Sticky Business",
       "deteccion": {
         "steam_appid": "2303350"
+      }
+    },
+    "stray-gods": {
+      "nombre": "Stray Gods: The Roleplaying Musical",
+      "deteccion": {
+        "steam_appid": "1920780"
       }
     },
     "street-fighter-5": {
@@ -1015,6 +1087,12 @@
         "steam_appid": "1054490"
       }
     },
+    "wizardry-five-ordeals": {
+      "nombre": "Wizardry: The Five Ordeals",
+      "deteccion": {
+        "steam_appid": "1308700"
+      }
+    },
     "wolf-among-us-remastered": {
       "nombre": "The Wolf Among Us Remastered",
       "deteccion": {
@@ -1028,6 +1106,13 @@
       "nombre": "WorldBox - God Simulator",
       "deteccion": {
         "steam_appid": "1206560"
+      }
+    },
+    "xcom-2": {
+      "nombre": "XCOM 2: War of the Chosen",
+      "deteccion": {
+        "steam_appid": "268500",
+        "archivo_clave": "XCom2-WarOfTheChosen/Binaries/Win64/XCom2.exe"
       }
     },
     "xcom-enemy-unknown": {
@@ -7295,6 +7380,551 @@
           }
         ]
       }
+    },
+    {
+      "id": "buckshot-access",
+      "nombre": "Buckshot Roulette Accessibility Mod",
+      "juego": "buckshot-roulette",
+      "version": "1.1",
+      "autor": "Lethal-Lawnmower",
+      "descripcion": "Voz y lector de pantalla para Buckshot Roulette (acceso anticipado; el multijugador no funciona).",
+      "descripcion_larga": "Su instalador parchea el juego y guarda una copia (Buckshot Roulette_BACKUP.exe). Busca el juego en C: y D:; si no lo encuentra, te pide escribir la ruta de Buckshot Roulette.exe. Para quitarlo, verifica los archivos en Steam. Antes, verifica la integridad del juego en Steam.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Lethal-Lawnmower/BuckshotRoulette-Accessibility-Mod",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Lethal-Lawnmower/BuckshotRoulette-Accessibility-Mod",
+        "patron_archivo": "BuckshotRoulette-Accessibility-Mod-v*.zip",
+        "url": "https://github.com/Lethal-Lawnmower/BuckshotRoulette-Accessibility-Mod/releases/download/v1.1.0/BuckshotRoulette-Accessibility-Mod-v1.1.zip",
+        "tipo": "zip",
+        "sha256": "511b0cf4cbc77c870d068e001f225acb94ed792928902e723f84aac1753695c7",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Install-Accessibility.bat",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "adofai-access",
+      "nombre": "ADOFAI Access",
+      "juego": "a-dance-of-fire-and-ice",
+      "version": "1.0",
+      "autor": "Molitvan",
+      "descripcion": "Accesibilidad con lector de pantalla para el juego de ritmo A Dance of Fire and Ice.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Molitvan/adofai-access",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Molitvan/adofai-access",
+        "patron_archivo": "ADOFAI.Access.v*.zip",
+        "url": "https://github.com/Molitvan/adofai-access/releases/download/1.0/ADOFAI.Access.v1.0.zip",
+        "tipo": "zip",
+        "sha256": "9c479bb65d61e971dbc8bd2a47627f76592adf745fe187aee7afd2dc7f76736a",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "ddlcplusaccess",
+      "nombre": "DDLC Plus Access",
+      "juego": "ddlc-plus",
+      "version": "2.0.0",
+      "autor": "AccessMods",
+      "descripcion": "Lector de pantalla para la novela visual Doki Doki Literature Club Plus (versión de Steam).",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Juego con temas de terror psicológico.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/AccessMods/DDLCPlusAccess",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "AccessMods/DDLCPlusAccess",
+        "patron_archivo": "DDLCPlusAccess-v*.zip",
+        "url": "https://github.com/AccessMods/DDLCPlusAccess/releases/download/v2.0.0/DDLCPlusAccess-v2.0.0.zip",
+        "tipo": "zip",
+        "sha256": "d71c88730a638b5c0f17cb1aeb3e3f7ef76577a2b8a06c34cbf36aab301ef222",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "DDLCPlusAccess.dll",
+            "destino": "{juego}/Mods",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "UnityAccessibilityLib.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "UniversalSpeech.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvdaControllerClient.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "soc-access",
+      "nombre": "Songs of Conquest Access",
+      "juego": "songs-of-conquest",
+      "version": "1.0.2",
+      "autor": "Neurrone",
+      "descripcion": "Hace Songs of Conquest jugable con lector de pantalla.",
+      "descripcion_larga": "Su instalador encuentra el juego y pone el mod. La guía completa está en la página del mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://neurrone.github.io/soc-access/intro.html",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Neurrone/soc-access",
+        "patron_archivo": "SongsOfConquestAccessInstaller.exe",
+        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.0.2/SongsOfConquestAccessInstaller.exe",
+        "tipo": "exe",
+        "sha256": "33bb4090f190fc2e1f0f744f98a3dbeedd9ec7371be62bfaf28d0b4dc858da1e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "SongsOfConquestAccessInstaller.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "8bitadventures-access",
+      "nombre": "8-Bit Adventures Access",
+      "juego": "8-bit-adventures",
+      "version": "0.3.2",
+      "autor": "Howling Wolf Game Works",
+      "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.howlingwolfgameworks.com/mods.html",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.2.exe",
+        "tipo": "exe",
+        "sha256": "e8eb8f72cb6799b8daef92398def0a3c8edd29510218fa88d1efce453f718f73",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.2.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "dq11-access",
+      "nombre": "DQ11 Access",
+      "juego": "dragon-quest-11",
+      "version": "1.0.57",
+      "autor": "Howling Wolf Game Works",
+      "descripcion": "Accesibilidad con lector de pantalla para Dragon Quest XI S: Definitive Edition.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.howlingwolfgameworks.com/mods.html",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.57.exe",
+        "tipo": "exe",
+        "sha256": "cf31fbcf95269bc0ae94c7faeafbd3d895a2b5545693be3bc2c2816dbfb8b0a6",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "DQ11Access_Setup_1.0.57.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "geomythica-access",
+      "nombre": "Geo Mythica Access",
+      "juego": "geo-mythica",
+      "version": "0.2.8",
+      "autor": "Howling Wolf Game Works",
+      "descripcion": "Accesibilidad con lector de pantalla para Geo Mythica.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.howlingwolfgameworks.com/mods.html",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.howlingwolfgameworks.com/downloads/GeoMythicaAccess_Setup_v0.2.8.exe",
+        "tipo": "exe",
+        "sha256": "25502fc4f44292a6b1a4b904dd2752f2805d2c5be0fa05063ef3b972e1551193",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "GeoMythicaAccess_Setup_v0.2.8.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "instars-access",
+      "nombre": "In Stars and Time Access",
+      "juego": "in-stars-and-time",
+      "version": "0.2.15",
+      "autor": "Howling Wolf Game Works",
+      "descripcion": "Accesibilidad con lector de pantalla para In Stars And Time.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.howlingwolfgameworks.com/mods.html",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.howlingwolfgameworks.com/downloads/InStarsAccess_Setup_0.2.15.exe",
+        "tipo": "exe",
+        "sha256": "df3644bca85d8fac301a16cbc5b75311ec14fb1dbbd04ee6d5abf3cd2fab43d4",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "InStarsAccess_Setup_0.2.15.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "stray-gods-access",
+      "nombre": "Stray Gods Access",
+      "juego": "stray-gods",
+      "version": "1.1.0",
+      "autor": "Howling Wolf Game Works",
+      "descripcion": "Accesibilidad con lector de pantalla para el musical Stray Gods.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.howlingwolfgameworks.com/mods.html",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.howlingwolfgameworks.com/downloads/Stray-Gods-Access-Setup-v1.1.0.exe",
+        "tipo": "exe",
+        "sha256": "29c0055c33c1a07b7558358c91930f6278639eac446a72321aca2c47e17b7736",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Stray-Gods-Access-Setup-v1.1.0.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "five-ordeals-access",
+      "nombre": "Five Ordeals Access",
+      "juego": "wizardry-five-ordeals",
+      "version": "0.5.3",
+      "autor": "Howling Wolf Game Works",
+      "descripcion": "Accesibilidad con lector de pantalla para Wizardry: The Five Ordeals.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://www.howlingwolfgameworks.com/mods.html",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.howlingwolfgameworks.com/downloads/FiveOrdealsAccess-0.5.3-Setup.exe",
+        "tipo": "exe",
+        "sha256": "1b8dc06c8f3eddd23e93a7c7f5f41377bc264b1cf0f351ff89544d2695f8c882",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "FiveOrdealsAccess-0.5.3-Setup.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "cod4-access",
+      "nombre": "CoD4 Access",
+      "juego": "call-of-duty-4",
+      "version": "1.0",
+      "autor": "MadnessInnsmouth",
+      "descripcion": "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare.",
+      "descripcion_larga": "Solo para la campaña de un jugador: no lo uses en el multijugador, que tiene antitrampas. Descarga directa de la página del autor; la huella la calculó el gestor y fue aprobada a mano.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://madnessinnsmouth.com/cod4-access/",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://madnessinnsmouth.com/cod4-access/CoD4AccessSetup.exe",
+        "tipo": "exe",
+        "sha256": "335edfb2fc7e81c639a24284f9fbe5fda034b0fb6cdcd4168beadc25d8137e2c",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "CoD4AccessSetup.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "mgs-delta-a11y",
+      "nombre": "MGS Delta A11y",
+      "juego": "mgs-delta",
+      "version": "1.0",
+      "autor": "MGSDeltaA11y",
+      "descripcion": "Lee menús, consejos y más de Metal Gear Solid Delta: Snake Eater con NVDA.",
+      "descripcion_larga": "Trae UE4SS y se instala en MGSDelta\\Binaries\\Win64. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "idiomas": [
+        "en",
+        "ja"
+      ],
+      "pagina": "https://www.dropbox.com/scl/fi/u4r0m8pndkmrhfpzb9t7x/MGSDeltaA11y.zip?rlkey=6soj7t433smeg4bpfbah15hfz&dl=0",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.dropbox.com/scl/fi/u4r0m8pndkmrhfpzb9t7x/MGSDeltaA11y.zip?rlkey=6soj7t433smeg4bpfbah15hfz&dl=1",
+        "tipo": "zip",
+        "sha256": "ce05698281e8491fc37e31dd9963e9a07bc50a9576f8f44117598988d32d3793",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "MGSDeltaA11y/Win64/*",
+            "destino": "{juego}/MGSDelta/Binaries/Win64"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "lotr-access",
+      "nombre": "LOTR Access",
+      "juego": "lotr-lcg",
+      "version": "1.3",
+      "autor": "LOTR Access",
+      "descripcion": "Juego de cartas de El Señor de los Anillos con NVDA y mando o teclado; en francés e inglés.",
+      "descripcion_larga": "Lee menús, cartas, mesa, relatos y objetivos. Trae BepInEx. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "idiomas": [
+        "fr",
+        "en"
+      ],
+      "pagina": "https://www.dropbox.com/scl/fi/2mj107lc9cv3xkf7fpzxs/LOTR-Access-1.0.zip?rlkey=b2q9uir6q16ynn3q4dddticxc&dl=0",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.dropbox.com/scl/fi/2mj107lc9cv3xkf7fpzxs/LOTR-Access-1.0.zip?rlkey=b2q9uir6q16ynn3q4dddticxc&dl=1",
+        "tipo": "zip",
+        "sha256": "16cfdaa4fa355089b077e8d1103c4c176db5334e44fb4ad38dffd2fc426578c8",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "ultimate-asi-loader-xcom2",
+      "categoria": "cargador",
+      "nombre": "Ultimate ASI Loader (XCOM 2)",
+      "juego": "xcom-2",
+      "version": "10.1.3",
+      "autor": "ThirteenAG",
+      "descripcion": "Cargador de complementos ASI (dinput8.dll) para XCOM 2: War of the Chosen.",
+      "descripcion_larga": "Pone dinput8.dll junto a XCom2.exe, en XCom2-WarOfTheChosen\\Binaries\\Win64. Lo necesita X2Access.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ThirteenAG/Ultimate-ASI-Loader",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ThirteenAG/Ultimate-ASI-Loader",
+        "patron_archivo": "Ultimate-ASI-Loader_x64.zip",
+        "patron_etiqueta": "v*",
+        "url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/download/v10.1.3/Ultimate-ASI-Loader_x64.zip",
+        "tipo": "zip",
+        "sha256": "704b1da89767cf5559778ae451516e334efc7512a0589a84b5f88dc712fa2718",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "dinput8.dll",
+            "destino": "{juego}/XCom2-WarOfTheChosen/Binaries/Win64"
+          }
+        ]
+      }
+    },
+    {
+      "id": "xcom2access",
+      "nombre": "X2Access",
+      "juego": "xcom-2",
+      "version": "dev-6048728",
+      "autor": "alex19EP",
+      "descripcion": "Hace XCOM 2: War of the Chosen jugable con lector de pantalla (Steam o GOG).",
+      "descripcion_larga": "Solo funciona con la expansión War of the Chosen. Además necesita el mod X2WOTC Community Highlander del Workshop de Steam (suscribirse y activarlo). Se baja del servidor propio del autor: cada versión nueva cambia el archivo, y el gestor no la instalará hasta revisar su huella de nuevo. La huella la calculó el gestor y fue aprobada a mano.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://git.alex19ep.me/alex19ep/xcom2access",
+      "requiere": [
+        "ultimate-asi-loader-xcom2"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://git.alex19ep.me/alex19EP/xcom2access/releases/download/dev/X2Access-dev-6048728.zip",
+        "tipo": "zip",
+        "sha256": "9f563dc7db89db4e070f253220094553d4c8f762b1e4cab98815dfafc2682937",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/XCom2-WarOfTheChosen"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta un paso que el gestor no puede hacer: suscríbete en el Workshop de Steam a X2WOTC Community Highlander. Después, con el juego cerrado, abre la carpeta XCom2-WarOfTheChosen del juego y ejecuta X2Access-Check.cmd: comprueba que todo está en su sitio y activa el mod en la configuración del juego."
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "fe3h-access",
+      "nombre": "FE3H Access",
+      "juego": "fire-emblem-three-houses",
+      "version": "0.2.5",
+      "autor": "Heavenay",
+      "descripcion": "Programa aparte que lee Fire Emblem: Three Houses con lector de pantalla mientras juegas en el emulador Eden.",
+      "descripcion_larga": "No cambia el juego: funciona al lado del emulador Eden (probado con Eden 0.2.1). Necesitas tu propia copia del juego, versión de EE. UU. con la actualización 1.2.0. Trae buscador de caminos, baliza y sonidos. Es una versión preliminar. Descarga directa de la página del autor; la huella la calculó el gestor y fue aprobada a mano. Como el juego no se detecta solo, elige a mano la carpeta del emulador Eden (pestaña Juegos, Control+O).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://heavenay.com/fe3h/",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://heavenay.com/fe3h/FE3H-Access-0.2.5.zip",
+        "tipo": "zip",
+        "sha256": "1f60a4b0bfaf50d443d00669ef3c70efa52e2f0b5ce9104a550077605908c53e",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}/GestorMods/programas/FE3H Access",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "FE3H Access quedó en la carpeta AppData\\Local\\GestorMods\\programas\\FE3H Access. Ábrelo desde ahí con FE3HAccess.exe cuando juegues en Eden. La primera vez, lee su README.txt: explica cómo preparar las llaves de Eden con Set up Eden keys.bat."
+          }
+        ]
+      },
+      "actualizar_desde_github": false
     }
   ]
 }
