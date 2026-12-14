@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-14 14:15:11",
+  "actualizado": "2026-12-14 14:53:32",
   "programa": {
     "version": "0.2.0",
     "notas": "Vistas, búsqueda y filtro de español; actualizaciones de mods; catálogo firmado.",
@@ -77,6 +77,9 @@
       "deteccion": {
         "steam_appid": "284160"
       }
+    },
+    "bizhawk": {
+      "nombre": "BizHawk (emulador)"
     },
     "bop-it": {
       "nombre": "Bop It! The Video Game",
@@ -271,10 +274,23 @@
         "steam_appid": "716490"
       }
     },
+    "fallout-2": {
+      "nombre": "Fallout 2",
+      "deteccion": {
+        "steam_appid": "38410",
+        "archivo_clave": "fallout2.exe"
+      }
+    },
     "fear-and-hunger": {
       "nombre": "Fear & Hunger",
       "deteccion": {
         "steam_appid": "1002300"
+      }
+    },
+    "fighting-fantasy-classics": {
+      "nombre": "Fighting Fantasy Classics",
+      "deteccion": {
+        "steam_appid": "856880"
       }
     },
     "final-fantasy-1": {
@@ -323,6 +339,13 @@
       "deteccion": {
         "steam_appid": "1173820",
         "archivo_clave": "FINAL FANTASY VI.exe"
+      }
+    },
+    "final-fantasy-resonance": {
+      "nombre": "Final Fantasy Resonance",
+      "deteccion": {
+        "steam_appid": "3259780",
+        "archivo_clave": "FFRS.exe"
       }
     },
     "ftl": {
@@ -443,6 +466,12 @@
       "nombre": "Mortal Kombat 11",
       "deteccion": {
         "steam_appid": "976310"
+      }
+    },
+    "mortal-kombat-x": {
+      "nombre": "Mortal Kombat X",
+      "deteccion": {
+        "steam_appid": "307780"
       }
     },
     "octopath-traveler": {
@@ -566,6 +595,13 @@
         "archivo_clave": "Game.exe"
       }
     },
+    "sunless-sea": {
+      "nombre": "Sunless Sea",
+      "deteccion": {
+        "steam_appid": "304650",
+        "archivo_clave": "Sunless Sea.exe"
+      }
+    },
     "super-auto-pets": {
       "nombre": "Super Auto Pets",
       "deteccion": {
@@ -623,6 +659,12 @@
       "deteccion": {
         "steam_appid": "480650",
         "archivo_clave": "YuGiOh.exe"
+      }
+    },
+    "zafehouse-diaries": {
+      "nombre": "Zafehouse: Diaries",
+      "deteccion": {
+        "steam_appid": "249360"
       }
     }
   },
@@ -4253,6 +4295,422 @@
           {
             "accion": "mensaje",
             "texto": "Falta un paso: abre la carpeta AppData\\Local\\GestorMods\\programas\\TheUnseenBanner y ejecuta install.bat (Windows pedirá permiso; responde Sí). Luego juega con play-unseen-banner.bat."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ffc-access",
+      "nombre": "FFC Access (Fighting Fantasy Classics)",
+      "juego": "fighting-fantasy-classics",
+      "version": "0.10.0",
+      "autor": "Shehryar157",
+      "descripcion": "Accesibilidad para Fighting Fantasy Classics: estantería, menús, leer secciones, dados y combates.",
+      "descripcion_larga": "Su instalador encuentra el juego en Steam e instala el mod (con BepInEx). Al abrir el juego debe oírse \"Fighting Fantasy Classics accessibility loaded\"; F1 da ayuda. Para actualizar, ejecuta otra vez el instalador.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Shehryar157/FFC-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Shehryar157/FFC-access",
+        "patron_archivo": "FFCAccess.Installer.exe",
+        "url": "https://github.com/Shehryar157/FFC-access/releases/download/v0.10.0/FFCAccess.Installer.exe",
+        "tipo": "exe",
+        "sha256": "590a4fc4faa09ff5f4fabfba5dd08dc593b1e8956f9a9a6619b68a0f02e42f1d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "FFCAccess.Installer.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "visions-of-grandshelt",
+      "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
+      "juego": "final-fantasy-resonance",
+      "version": "0.2.102",
+      "autor": "buu420",
+      "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
+      "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/buu420/visions-of-grandshelt",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "buu420/visions-of-grandshelt",
+        "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.102/Visions-of-Grandshelt-0.2.102-Windows.zip",
+        "tipo": "zip",
+        "sha256": "a6b93caade9e674414805b26ff1c81ec7e5652107c90a9903965c69bbc545c4e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "FFRS",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "ResonanceAccess",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Si el mod no arranca, instala Microsoft .NET 9 Desktop Runtime para Windows x64 desde la página de Microsoft."
+          }
+        ]
+      }
+    },
+    {
+      "id": "sunless-sea-access",
+      "nombre": "Sunless Sea Accessibility",
+      "juego": "sunless-sea",
+      "version": "0.2",
+      "autor": "alex19EP",
+      "descripcion": "Accesibilidad para Sunless Sea con lector de pantalla.",
+      "descripcion_larga": "Trae BepInEx 5 de 64 bits incluido. Publicado en el servidor del autor (no en GitHub). Si usaste una versión vieja, borra SRAL.dll de la carpeta del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://git.alex19ep.me/alex19EP/SunlessSeaAccess",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://git.alex19ep.me/alex19EP/SunlessSeaAccess/releases/download/v0.2/SunlessSeaAccessibility-v0.2.zip",
+        "tipo": "zip",
+        "sha256": "7d408f6cce8315c6480e7ce64b201dfb1642a1ef190d6e7fa83ee40280092883",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zafehouse-access",
+      "nombre": "Zafehouse Access",
+      "juego": "zafehouse-diaries",
+      "version": "1.2.2",
+      "autor": "Vicorin",
+      "descripcion": "Accesibilidad para Zafehouse: Diaries con lector de pantalla.",
+      "descripcion_larga": "Abre el juego una vez antes de instalar. Su instalador pide permisos, muestra la carpeta del juego (compruébala) e instala; debe oírse una confirmación. Al abrir el juego debe oírse \"Zafehouse Access Loaded\"; F1 da ayuda.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Vicorin/Zafehouse-Access",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://raw.githubusercontent.com/Vicorin/Zafehouse-Access/90fd4f849d960c3d8ce927a6663201cac4c7c4d1/ZafehouseAccess-v1.2.2.zip",
+        "tipo": "zip",
+        "sha256": "7d077bf41e79815c4f95215da7dccd60c21eba229aca3282a3b43997f659a08b",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "ZAInstaller.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "mkx-accessibility",
+      "nombre": "MKX Access",
+      "juego": "mortal-kombat-x",
+      "version": "1.1.2",
+      "autor": "ItsTBlaze",
+      "descripcion": "Lee los menús de Mortal Kombat X y añade sonidos en las peleas; trae instrucciones en español.",
+      "descripcion_larga": "Para la versión de Steam. Su instalador encuentra el juego solo y avisa al terminar. Unos 2 segundos después de abrir el juego debe oírse \"MKX Access\" y \"cargado\". Incluye guía en español (Como instalar.txt y LEEME.txt).",
+      "idiomas": [
+        "en",
+        "es"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es"
+      ],
+      "pagina": "https://github.com/ItsTBlaze/MKX-accessibility",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://raw.githubusercontent.com/ItsTBlaze/MKX-accessibility/255113fdd0a6569e53f56ba5f4a48e3fbc798564/download/MKXAccess.zip",
+        "tipo": "zip",
+        "sha256": "0693ee001afe6dfcb254c3b5cc05cadac9a381da9302427d4425acbd0db1404b",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "MKXAccess/Install.bat",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "dragon-warrior-access",
+      "nombre": "Dragon Warrior Access (NES, BizHawk)",
+      "juego": "bizhawk",
+      "version": "1.0",
+      "autor": "GADeuvall2000",
+      "descripcion": "Hace Dragon Warrior de NES jugable con lector de pantalla, con el emulador BizHawk.",
+      "descripcion_larga": "Se instala en la carpeta de BizHawk (elígela como carpeta del juego). Necesitas tu propia copia del juego. Después ejecuta speech_bridge.bat (en Lua\\DragonWarriorAccess), abre el juego en BizHawk y carga el script DragonWarriorAccess V1.0.lua desde la Consola Lua.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/GADeuvall2000/DragonWarriorAccess",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://raw.githubusercontent.com/GADeuvall2000/DragonWarriorAccess/cc3e173b159538c902ad503d7cb7a6b505f8f197/DragonWarriorAccess%20v1.0.zip",
+        "tipo": "zip",
+        "sha256": "f6e5a7cfef1bf0fbba49807c1a3a4f236937ace2ae042e27da08a4e16d984d46",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Tolk.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvdaControllerClient64.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "DragonWarriorAccess",
+            "destino": "{juego}/Lua"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta: ejecuta speech_bridge.bat en la carpeta Lua\\DragonWarriorAccess de BizHawk; luego abre Dragon Warrior y carga DragonWarriorAccess V1.0.lua desde la Consola Lua."
+          }
+        ]
+      }
+    },
+    {
+      "id": "zelda1access",
+      "nombre": "Zelda 1 Access (NES, BizHawk)",
+      "juego": "bizhawk",
+      "version": "1.0",
+      "autor": "GADeuvall2000",
+      "descripcion": "Hace The Legend of Zelda de NES jugable con lector de pantalla (primera misión completa), con BizHawk.",
+      "descripcion_larga": "Se instala en la carpeta de BizHawk (elígela como carpeta del juego). Necesitas tu propia copia del juego. Radar de enemigos, balizas, pasos y guía de caminos. Después ejecuta SoundBridge.bat (en Lua\\Zelda1 Access), abre el juego y carga Zelda1Access.lua desde la Consola Lua.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/gadeuvall2000/zelda1access",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://raw.githubusercontent.com/gadeuvall2000/zelda1access/51a64f453aff813b5a8c4453fb52278bbd4895a3/Zelda1Access%20v1.0.zip",
+        "tipo": "zip",
+        "sha256": "ef6bcb35be7a74670f9a9ce984cc99cbc256384d24ebc34640abad9e7a1ca81f",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Tolk.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvdaControllerClient64.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "Zelda1 Access",
+            "destino": "{juego}/Lua"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta: ejecuta SoundBridge.bat en la carpeta Lua\\Zelda1 Access de BizHawk; luego abre Zelda y carga Zelda1Access.lua desde la Consola Lua."
+          }
+        ]
+      }
+    },
+    {
+      "id": "kokoro",
+      "categoria": "requisito",
+      "nombre": "Kokoro (biblioteca de Shockah para Stardew Valley)",
+      "version": "3.0.0",
+      "autor": "Shockah",
+      "descripcion": "Biblioteca que necesita Project Fluent (y por tanto Stardew Access).",
+      "pagina": "https://github.com/Shockah/Stardew-Valley-Mods",
+      "requiere": [
+        "smapi"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://github.com/Shockah/Stardew-Valley-Mods/releases/download/release%2Fkokoro%2F3.0.0/Kokoro.3.0.0.zip",
+        "tipo": "zip",
+        "sha256": "5ef520d45358ccce8797c1da04a36e5d4738420a88e4d42eb4452559476b3cc7",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Kokoro",
+            "destino": "{juego}/Mods"
+          }
+        ]
+      }
+    },
+    {
+      "id": "project-fluent",
+      "categoria": "requisito",
+      "nombre": "Project Fluent (traducciones para mods de Stardew Valley)",
+      "version": "2.0.0",
+      "autor": "Shockah",
+      "descripcion": "Sistema de traducciones que necesita Stardew Access.",
+      "pagina": "https://github.com/Shockah/Stardew-Valley-Mods",
+      "requiere": [
+        "kokoro"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://github.com/Shockah/Stardew-Valley-Mods/releases/download/release%2Fproject-fluent%2F2.0.0/ProjectFluent.2.0.0.zip",
+        "tipo": "zip",
+        "sha256": "22102fe4f93e08076bf061a0b524f55e40490d422b324e278a39414e64c0263c",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "ProjectFluent",
+            "destino": "{juego}/Mods"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stardew-access",
+      "nombre": "Stardew Access",
+      "juego": "stardew-valley",
+      "version": "1.6.2",
+      "autor": "stardew-access",
+      "descripcion": "Hace Stardew Valley accesible con lector de pantalla.",
+      "descripcion_larga": "Narra el juego, los menús, los diálogos y mucho más. Necesita SMAPI, Kokoro y Project Fluent, que el gestor instala antes. Abre el juego con StardewModdingAPI.exe. El paquete trae sus textos solo en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/stardew-access/stardew-access",
+      "requiere": [
+        "smapi",
+        "project-fluent"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "stardew-access/stardew-access",
+        "patron_archivo": "stardew-access-*.zip",
+        "url": "https://github.com/stardew-access/stardew-access/releases/download/v1.6.2/stardew-access-1.6.2.zip",
+        "tipo": "zip",
+        "sha256": "2b75c3325d3f6eedff19ebbdc4dfd88f32133af1aae4a29dd3a9d52b75cd26c5",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "stardew-access",
+            "destino": "{juego}/Mods"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fallout2-rpu",
+      "categoria": "requisito",
+      "nombre": "Fallout 2 Restoration Project (RPU)",
+      "juego": "fallout-2",
+      "version": "2.4.34",
+      "autor": "BGforgeNet",
+      "descripcion": "Restoration Project para Fallout 2: restaura contenido y corrige errores. Lo necesita Access Never Changes.",
+      "descripcion_larga": "Pesa casi 1 GB. Debe instalarse sobre el juego sin otros mods y pide empezar partida nueva. Su instalador pide la carpeta de Fallout 2, el idioma y opciones.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/BGforgeNet/Fallout2_Restoration_Project",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BGforgeNet/Fallout2_Restoration_Project",
+        "patron_archivo": "rpu_v*.exe",
+        "url": "https://github.com/BGforgeNet/Fallout2_Restoration_Project/releases/download/v2.4.34/rpu_v2.4.34.exe",
+        "tipo": "exe",
+        "sha256": "226b2252840a9230bb4ced1550becb2bd69d3580c15ee5c2148d5dc0a750f898",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "rpu_v2.4.34.exe",
+            "vigilar": [
+              "{juego}"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "access-never-changes",
+      "nombre": "Access Never Changes (Fallout 2)",
+      "juego": "fallout-2",
+      "version": "1.0.2",
+      "autor": "DoctorBoomstick",
+      "descripcion": "Hace Fallout 2 jugable a ciegas: escáner, navegación, inventario, combate y Pip-Boy.",
+      "descripcion_larga": "Necesita el Restoration Project (RPU), que el gestor instala antes, y un teclado numérico físico. Su instalador pide la carpeta de Fallout 2. Abre siempre el juego con el acceso directo Fallout 2 (Access Never Changes), en la carpeta Lights Not Included del menú Inicio; debe oírse \"Fallout 2 accessibility connected\".",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/DoctorBoomstick/Access-Never-Changes",
+      "requiere": [
+        "fallout2-rpu"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "DoctorBoomstick/Access-Never-Changes",
+        "patron_archivo": "AccessNeverChanges-*-setup.exe",
+        "url": "https://github.com/DoctorBoomstick/Access-Never-Changes/releases/download/v1.0.2/AccessNeverChanges-1.0.2-setup.exe",
+        "tipo": "exe",
+        "sha256": "9ffb56518ffa53bd3910cc7d049d4ab8c334eedfbd4036ac9d4b58418ec9889c",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "AccessNeverChanges-1.0.2-setup.exe",
+            "vigilar": [
+              "{juego}"
+            ]
           }
         ]
       }
