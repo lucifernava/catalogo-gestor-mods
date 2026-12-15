@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-14 17:34:43",
+  "actualizado": "2026-12-15 12:21:31",
   "programa": {
     "version": "0.3.0",
     "notas": "Corrige las carpetas de juegos que no se encontraban (también al elegirlas a mano), instala BepInEx y MelonLoader de los bits correctos para cada juego y arregla Inscryption Access. Desde ahora el programa se actualiza con un botón.",
@@ -11,90 +11,142 @@
     "8-bit-adventures": {
       "nombre": "8-Bit Adventures 1: The Forgotten Journey Remastered",
       "deteccion": {
-        "steam_appid": "370300"
+        "steam_appid": "370300",
+        "archivo_clave": "Game.exe",
+        "ejecutables": [
+          "Game.exe"
+        ]
       }
     },
     "a-dance-of-fire-and-ice": {
       "nombre": "A Dance of Fire and Ice",
       "deteccion": {
         "steam_appid": "977950",
-        "archivo_clave": "A Dance of Fire and Ice.exe"
+        "archivo_clave": "A Dance of Fire and Ice.exe",
+        "ejecutables": [
+          "A Dance of Fire and Ice.exe"
+        ]
       }
     },
     "a-monsters-expedition": {
       "nombre": "A Monster's Expedition",
       "deteccion": {
-        "steam_appid": "1052990"
+        "steam_appid": "1052990",
+        "archivo_clave": "A Monster's Expedition.exe",
+        "ejecutables": [
+          "A Monster's Expedition.exe"
+        ]
       }
     },
     "a-space-for-the-unbound": {
       "nombre": "A Space for the Unbound",
       "deteccion": {
-        "steam_appid": "1201270"
+        "steam_appid": "1201270",
+        "archivo_clave": "A Space for the Unbound.exe",
+        "ejecutables": [
+          "A Space for the Unbound.exe"
+        ]
       }
     },
     "ace-attorney-investigations": {
       "nombre": "Ace Attorney Investigations Collection",
       "deteccion": {
-        "steam_appid": "2401970"
+        "steam_appid": "2401970",
+        "archivo_clave": "GK12.exe",
+        "ejecutables": [
+          "GK12.exe"
+        ]
       }
     },
     "against-the-storm": {
       "nombre": "Against the Storm",
       "deteccion": {
-        "steam_appid": "1336490"
+        "steam_appid": "1336490",
+        "archivo_clave": "Against the Storm.exe",
+        "ejecutables": [
+          "Against the Storm.exe"
+        ]
       }
     },
     "alpha-centauri": {
       "nombre": "Sid Meier's Alpha Centauri Planetary Pack",
       "deteccion": {
-        "steam_appid": "2204130"
+        "steam_appid": "2204130",
+        "archivo_clave": "terran.exe",
+        "ejecutables": [
+          "terran.exe",
+          "terranx.exe"
+        ]
       }
     },
     "bad-dream-coma": {
       "nombre": "Bad Dream: Coma",
       "deteccion": {
         "steam_appid": "538070",
-        "archivo_clave": "data.win"
+        "archivo_clave": "Bad Dream Coma.exe",
+        "ejecutables": [
+          "Bad Dream Coma.exe"
+        ]
       }
     },
     "balatro": {
       "nombre": "Balatro",
       "deteccion": {
         "steam_appid": "2379780",
-        "archivo_clave": "Balatro.exe"
+        "archivo_clave": "Balatro.exe",
+        "ejecutables": [
+          "Balatro.exe"
+        ]
       }
     },
     "baldurs-gate-3": {
       "nombre": "Baldur's Gate 3",
       "deteccion": {
-        "steam_appid": "1086940"
+        "steam_appid": "1086940",
+        "archivo_clave": "Launcher/LariLauncher.exe",
+        "ejecutables": [
+          "Launcher/LariLauncher.exe"
+        ]
       }
     },
     "ball-x-pit": {
       "nombre": "BALL x PIT",
       "deteccion": {
         "steam_appid": "2062430",
-        "archivo_clave": "Balls.exe"
+        "archivo_clave": "Balls.exe",
+        "ejecutables": [
+          "Balls.exe"
+        ]
       }
     },
     "battle-brothers": {
       "nombre": "Battle Brothers",
       "deteccion": {
-        "steam_appid": "365360"
+        "steam_appid": "365360",
+        "archivo_clave": "win32/BattleBrothers.exe",
+        "ejecutables": [
+          "win32/BattleBrothers.exe"
+        ]
       }
     },
     "beacon-pines": {
       "nombre": "Beacon Pines",
       "deteccion": {
         "steam_appid": "1269640",
-        "archivo_clave": "Beacon Pines/Beacon Pines.exe"
+        "archivo_clave": "Beacon Pines/Beacon Pines.exe",
+        "ejecutables": [
+          "Beacon Pines/Beacon Pines.exe"
+        ]
       }
     },
     "beamng-drive": {
       "nombre": "BeamNG.drive",
       "deteccion": {
-        "steam_appid": "284160"
+        "steam_appid": "284160",
+        "archivo_clave": "BeamNG.drive.exe",
+        "ejecutables": [
+          "BeamNG.drive.exe"
+        ]
       }
     },
     "bizhawk": {
@@ -104,33 +156,51 @@
       "nombre": "Bop It! The Video Game",
       "deteccion": {
         "steam_appid": "3214360",
-        "archivo_clave": "BopIt!.exe"
+        "archivo_clave": "BopIt!.exe",
+        "ejecutables": [
+          "BopIt!.exe"
+        ]
       }
     },
     "brilliant-shadows": {
       "nombre": "Brilliant Shadows - Part One of the Book of Gray Magic",
       "deteccion": {
         "steam_appid": "409920",
-        "archivo_clave": "Brilliant Shadows.exe"
+        "archivo_clave": "Brilliant Shadows.exe",
+        "ejecutables": [
+          "Brilliant Shadows.exe"
+        ]
       }
     },
     "buckshot-roulette": {
       "nombre": "Buckshot Roulette",
       "deteccion": {
         "steam_appid": "2835570",
-        "archivo_clave": "Buckshot Roulette_windows/Buckshot Roulette.exe"
+        "archivo_clave": "Buckshot Roulette_windows/Buckshot Roulette.exe",
+        "ejecutables": [
+          "Buckshot Roulette_windows/Buckshot Roulette.exe"
+        ]
       }
     },
     "call-of-duty-4": {
       "nombre": "Call of Duty 4: Modern Warfare (2007)",
       "deteccion": {
-        "steam_appid": "7940"
+        "steam_appid": "7940",
+        "archivo_clave": "iw3sp.exe",
+        "ejecutables": [
+          "iw3sp.exe",
+          "iw3mp.exe"
+        ]
       }
     },
     "capcom-fighting-collection-2": {
       "nombre": "Capcom Fighting Collection 2",
       "deteccion": {
-        "steam_appid": "2400430"
+        "steam_appid": "2400430",
+        "archivo_clave": "CapcomFightingCollection2.exe",
+        "ejecutables": [
+          "CapcomFightingCollection2.exe"
+        ]
       }
     },
     "castle-crashers": {
@@ -142,104 +212,164 @@
     "chicken-police": {
       "nombre": "Chicken Police - Paint it RED!",
       "deteccion": {
-        "steam_appid": "1084640"
+        "steam_appid": "1084640",
+        "archivo_clave": "chicken_police.exe",
+        "ejecutables": [
+          "chicken_police.exe"
+        ]
       }
     },
     "chrono-trigger": {
       "nombre": "Chrono Trigger",
       "deteccion": {
         "steam_appid": "613830",
-        "archivo_clave": "Chrono Trigger.exe"
+        "archivo_clave": "Chrono Trigger.exe",
+        "ejecutables": [
+          "Chrono Trigger.exe"
+        ]
       }
     },
     "citizen-sleeper": {
       "nombre": "Citizen Sleeper",
       "deteccion": {
         "steam_appid": "1578650",
-        "archivo_clave": "Citizen Sleeper.exe"
+        "archivo_clave": "Citizen Sleeper.exe",
+        "ejecutables": [
+          "Citizen Sleeper.exe"
+        ]
       }
     },
     "citizen-sleeper-2": {
       "nombre": "Citizen Sleeper 2: Starward Vector",
       "deteccion": {
         "steam_appid": "2442460",
-        "archivo_clave": "Citizen Sleeper 2.exe"
+        "archivo_clave": "Citizen Sleeper 2.exe",
+        "ejecutables": [
+          "Citizen Sleeper 2.exe"
+        ]
       }
     },
     "civilization-6": {
       "nombre": "Sid Meier's Civilization VI",
       "deteccion": {
         "steam_appid": "289070",
-        "archivo_clave": "Base/Binaries/Win64Steam/CivilizationVI.exe"
+        "archivo_clave": "Base/Binaries/Win64Steam/CivilizationVI.exe",
+        "ejecutables": [
+          "Base/Binaries/Win64Steam/CivilizationVI_DX12.exe",
+          "Base/Binaries/Win64Steam/CivilizationVI.exe"
+        ]
       }
     },
     "clicker-heroes": {
       "nombre": "Clicker Heroes",
       "deteccion": {
-        "steam_appid": "363970"
+        "steam_appid": "363970",
+        "archivo_clave": "Clicker Heroes.exe",
+        "ejecutables": [
+          "Clicker Heroes.exe"
+        ]
       }
     },
     "coffee-talk": {
       "nombre": "Coffee Talk",
       "deteccion": {
         "steam_appid": "914800",
-        "archivo_clave": "CoffeeTalk.exe"
+        "archivo_clave": "CoffeeTalk.exe",
+        "ejecutables": [
+          "CoffeeTalk.exe"
+        ]
       }
     },
     "cryptmaster": {
       "nombre": "Cryptmaster",
       "deteccion": {
-        "steam_appid": "1885110"
+        "steam_appid": "1885110",
+        "archivo_clave": "CryptMaster.exe",
+        "ejecutables": [
+          "CryptMaster.exe"
+        ]
       }
     },
     "cult-of-the-lamb": {
       "nombre": "Cult of the Lamb",
       "deteccion": {
-        "steam_appid": "1313140"
+        "steam_appid": "1313140",
+        "archivo_clave": "Cult Of The Lamb.exe",
+        "ejecutables": [
+          "Cult Of The Lamb.exe"
+        ]
       }
     },
     "cultist-simulator": {
       "nombre": "Cultist Simulator",
       "deteccion": {
         "steam_appid": "718670",
-        "archivo_clave": "cultistsimulator.exe"
+        "archivo_clave": "cultistsimulator.exe",
+        "ejecutables": [
+          "cultistsimulator.exe"
+        ]
       }
     },
     "darkest-dungeon": {
       "nombre": "Darkest Dungeon",
       "deteccion": {
         "steam_appid": "262060",
-        "archivo_clave": "_windows/win64/Darkest.exe"
+        "archivo_clave": "_windows/win64/Darkest.exe",
+        "ejecutables": [
+          "_windows/win64/Darkest.exe",
+          "DD1 Mod Manager.exe",
+          "_windows/win32/Darkest.exe"
+        ]
       }
     },
     "darkest-dungeon-2": {
       "nombre": "Darkest Dungeon II",
       "deteccion": {
-        "steam_appid": "1940340"
+        "steam_appid": "1940340",
+        "archivo_clave": "Darkest Dungeon II.exe",
+        "ejecutables": [
+          "Darkest Dungeon II.exe"
+        ]
       }
     },
     "date-everything": {
       "nombre": "Date Everything!",
       "deteccion": {
-        "steam_appid": "2201320"
+        "steam_appid": "2201320",
+        "archivo_clave": "Date Everything.exe",
+        "ejecutables": [
+          "Date Everything.exe"
+        ]
       }
     },
     "ddlc-plus": {
       "nombre": "Doki Doki Literature Club Plus!",
       "deteccion": {
-        "steam_appid": "1388880"
+        "steam_appid": "1388880",
+        "archivo_clave": "Doki Doki Literature Club Plus.exe",
+        "ejecutables": [
+          "Doki Doki Literature Club Plus.exe"
+        ]
       }
     },
     "death-and-taxes": {
       "nombre": "Death and Taxes",
       "deteccion": {
-        "steam_appid": "1166290"
+        "steam_appid": "1166290",
+        "archivo_clave": "Death and Taxes.exe",
+        "ejecutables": [
+          "Death and Taxes.exe"
+        ]
       }
     },
     "deep-rock-galactic-survivor": {
       "nombre": "Deep Rock Galactic: Survivor",
       "deteccion": {
-        "steam_appid": "2321470"
+        "steam_appid": "2321470",
+        "archivo_clave": "DRG Survivor.exe",
+        "ejecutables": [
+          "DRG Survivor.exe"
+        ]
       }
     },
     "diablo": {
@@ -253,81 +383,132 @@
       "nombre": "Diablo II: Resurrected",
       "deteccion": {
         "steam_appid": "2536520",
-        "archivo_clave": "D2R.exe"
+        "archivo_clave": "D2R.exe",
+        "ejecutables": [
+          "D2R.exe"
+        ]
       }
     },
     "dicey-dungeons": {
       "nombre": "Dicey Dungeons",
       "deteccion": {
-        "steam_appid": "861540"
+        "steam_appid": "861540",
+        "archivo_clave": "diceydungeons.exe",
+        "ejecutables": [
+          "diceydungeons.exe"
+        ]
       }
     },
     "digimon-world-next-order": {
       "nombre": "Digimon World: Next Order",
       "deteccion": {
-        "steam_appid": "1530160"
+        "steam_appid": "1530160",
+        "archivo_clave": "Digimon World Next Order.exe",
+        "ejecutables": [
+          "Digimon World Next Order.exe"
+        ]
       }
     },
     "disco-elysium": {
       "nombre": "Disco Elysium - The Final Cut",
       "deteccion": {
-        "steam_appid": "632470"
+        "steam_appid": "632470",
+        "archivo_clave": "disco.exe",
+        "ejecutables": [
+          "disco.exe"
+        ]
       }
     },
     "dissidia-nt": {
       "nombre": "Dissidia Final Fantasy NT Free Edition",
       "deteccion": {
         "steam_appid": "921590",
-        "archivo_clave": "dffnt.exe"
+        "archivo_clave": "dffnt.exe",
+        "ejecutables": [
+          "dffnt.exe"
+        ]
       }
     },
     "dragon-ball-z-kakarot": {
       "nombre": "Dragon Ball Z: Kakarot",
       "deteccion": {
-        "steam_appid": "851850"
+        "steam_appid": "851850",
+        "archivo_clave": "AT.exe",
+        "ejecutables": [
+          "AT.exe",
+          "dlc/Remaster/AT.exe",
+          "dlc/RemasterDebug/AT.exe"
+        ]
       }
     },
     "dragon-quest-11": {
       "nombre": "Dragon Quest XI S: Definitive Edition",
       "deteccion": {
-        "steam_appid": "1295510"
+        "steam_appid": "1295510",
+        "archivo_clave": "Game/Binaries/Win64/DRAGON QUEST XI S.exe",
+        "ejecutables": [
+          "Game/Binaries/Win64/DRAGON QUEST XI S.exe"
+        ]
       }
     },
     "dressmaker": {
       "nombre": "Dressmaker",
       "deteccion": {
-        "steam_appid": "4019220"
+        "steam_appid": "4019220",
+        "archivo_clave": "Dressmaker.exe",
+        "ejecutables": [
+          "Dressmaker.exe"
+        ]
       }
     },
     "eliza": {
       "nombre": "Eliza",
       "deteccion": {
-        "steam_appid": "716500"
+        "steam_appid": "716500",
+        "archivo_clave": "Eliza.exe",
+        "ejecutables": [
+          "Eliza.exe"
+        ]
       }
     },
     "exapunks": {
       "nombre": "EXAPUNKS",
       "deteccion": {
-        "steam_appid": "716490"
+        "steam_appid": "716490",
+        "archivo_clave": "EXAPUNKS.exe",
+        "ejecutables": [
+          "EXAPUNKS.exe"
+        ]
       }
     },
     "fallout-2": {
       "nombre": "Fallout 2",
       "deteccion": {
         "steam_appid": "38410",
-        "archivo_clave": "fallout2.exe"
+        "archivo_clave": "fallout2.exe",
+        "ejecutables": [
+          "fallout2launcher.exe"
+        ]
       }
     },
     "fear-and-hunger": {
       "nombre": "Fear & Hunger",
       "deteccion": {
-        "steam_appid": "1002300"
+        "steam_appid": "1002300",
+        "archivo_clave": "Game.exe",
+        "ejecutables": [
+          "Game.exe"
+        ]
       }
     },
     "fighting-fantasy-classics": {
       "nombre": "Fighting Fantasy Classics",
       "deteccion": {
-        "steam_appid": "856880"
+        "steam_appid": "856880",
+        "archivo_clave": "Fighting Fantasy Classics.exe",
+        "ejecutables": [
+          "Fighting Fantasy Classics.exe"
+        ]
       }
     },
     "final-fantasy-1": {
@@ -340,14 +521,22 @@
     "final-fantasy-10": {
       "nombre": "Final Fantasy X/X-2 HD Remaster",
       "deteccion": {
-        "steam_appid": "359870"
+        "steam_appid": "359870",
+        "archivo_clave": "FFX&X-2_LAUNCHER.exe",
+        "ejecutables": [
+          "FFX&X-2_LAUNCHER.exe"
+        ]
       }
     },
     "final-fantasy-12": {
       "nombre": "Final Fantasy XII: The Zodiac Age",
       "deteccion": {
         "steam_appid": "595520",
-        "archivo_clave": "x64/FFXII_TZA.exe"
+        "archivo_clave": "x64/FFXII_TZA.exe",
+        "ejecutables": [
+          "x64/FFXII_TZA.exe",
+          "x64/FFXII_TZA_GameSetting.exe"
+        ]
       }
     },
     "final-fantasy-2": {
@@ -382,14 +571,20 @@
       "nombre": "Final Fantasy VI (Pixel Remaster)",
       "deteccion": {
         "steam_appid": "1173820",
-        "archivo_clave": "FINAL FANTASY VI.exe"
+        "archivo_clave": "FINAL FANTASY VI.exe",
+        "ejecutables": [
+          "FINAL FANTASY VI.exe"
+        ]
       }
     },
     "final-fantasy-resonance": {
       "nombre": "Final Fantasy Resonance",
       "deteccion": {
         "steam_appid": "3259780",
-        "archivo_clave": "FFRS.exe"
+        "archivo_clave": "FFRS.exe",
+        "ejecutables": [
+          "FFRS.exe"
+        ]
       }
     },
     "fire-emblem-gba": {
@@ -401,45 +596,73 @@
     "football-simulator": {
       "nombre": "Football Simulator",
       "deteccion": {
-        "steam_appid": "1488560"
+        "steam_appid": "1488560",
+        "archivo_clave": "Football Simulator.exe",
+        "ejecutables": [
+          "Football Simulator.exe"
+        ]
       }
     },
     "ftl": {
       "nombre": "FTL: Faster Than Light",
       "deteccion": {
         "steam_appid": "212680",
-        "archivo_clave": "FTLGame.exe"
+        "archivo_clave": "FTLGame.exe",
+        "ejecutables": [
+          "FTLGame.exe"
+        ]
       }
     },
     "geo-mythica": {
       "nombre": "Geo Mythica",
       "deteccion": {
-        "steam_appid": "1699030"
+        "steam_appid": "1699030",
+        "archivo_clave": "Geo Mythica.exe",
+        "ejecutables": [
+          "Geo Mythica.exe"
+        ]
       }
     },
     "gladiator-manager": {
       "nombre": "Gladiator Manager",
       "deteccion": {
         "steam_appid": "1251970",
-        "archivo_clave": "GladiatorManager.exe"
+        "archivo_clave": "GladiatorManager.exe",
+        "ejecutables": [
+          "GladiatorManager.exe"
+        ]
       }
     },
     "graveyard-keeper": {
       "nombre": "Graveyard Keeper",
       "deteccion": {
-        "steam_appid": "599140"
+        "steam_appid": "599140",
+        "archivo_clave": "Graveyard Keeper.exe",
+        "ejecutables": [
+          "Graveyard Keeper.exe"
+        ]
       }
     },
     "graveyard-keeper-2": {
       "nombre": "Graveyard Keeper 2",
       "deteccion": {
-        "steam_appid": "4358690"
+        "steam_appid": "4358690",
+        "archivo_clave": "GraveyardKeeper2.exe",
+        "ejecutables": [
+          "GraveyardKeeper2.exe"
+        ]
       }
     },
     "grim-dawn": {
       "nombre": "Grim Dawn",
       "deteccion": {
-        "steam_appid": "219990"
+        "steam_appid": "219990",
+        "archivo_clave": "x64/grim dawn.exe",
+        "ejecutables": [
+          "x64/grim dawn.exe",
+          "compat/grim dawn.exe",
+          "grim dawn.exe"
+        ]
       }
     },
     "guildrun": {
@@ -452,13 +675,22 @@
       "nombre": "Hades",
       "deteccion": {
         "steam_appid": "1145360",
-        "archivo_clave": "x64/Hades.exe"
+        "archivo_clave": "x64/Hades.exe",
+        "ejecutables": [
+          "x64/Hades.exe",
+          "x64Vk/Hades.exe",
+          "x86/Hades.exe"
+        ]
       }
     },
     "hand-of-fate": {
       "nombre": "Hand of Fate",
       "deteccion": {
-        "steam_appid": "266510"
+        "steam_appid": "266510",
+        "archivo_clave": "Hand of Fate.exe",
+        "ejecutables": [
+          "Hand of Fate.exe"
+        ]
       }
     },
     "hearthstone": {
@@ -477,7 +709,10 @@
       "nombre": "Her Story",
       "deteccion": {
         "steam_appid": "368370",
-        "archivo_clave": "HerStory.exe"
+        "archivo_clave": "HerStory.exe",
+        "ejecutables": [
+          "HerStory.exe"
+        ]
       }
     },
     "heroes-3": {
@@ -486,246 +721,390 @@
     "house-party": {
       "nombre": "House Party",
       "deteccion": {
-        "steam_appid": "611790"
+        "steam_appid": "611790",
+        "archivo_clave": "HouseParty.exe",
+        "ejecutables": [
+          "HouseParty.exe"
+        ]
       }
     },
     "hypnagogia": {
       "nombre": "Hypnagogia: Boundless Dreams",
       "deteccion": {
         "steam_appid": "1665500",
-        "archivo_clave": "Hypnagogia Boundless Dreams.exe"
+        "archivo_clave": "Hypnagogia Boundless Dreams.exe",
+        "ejecutables": [
+          "Hypnagogia Boundless Dreams.exe"
+        ]
       }
     },
     "in-stars-and-time": {
       "nombre": "In Stars And Time",
       "deteccion": {
-        "steam_appid": "1677310"
+        "steam_appid": "1677310",
+        "archivo_clave": "Game.exe",
+        "ejecutables": [
+          "Game.exe"
+        ]
       }
     },
     "injustice-2": {
       "nombre": "Injustice 2",
       "deteccion": {
-        "steam_appid": "627270"
+        "steam_appid": "627270",
+        "archivo_clave": "Binaries/Retail/Injustice2.exe",
+        "ejecutables": [
+          "Binaries/Retail/Injustice2.exe"
+        ]
       }
     },
     "inscryption": {
       "nombre": "Inscryption",
       "deteccion": {
         "steam_appid": "1092790",
-        "archivo_clave": "Inscryption.exe"
+        "archivo_clave": "Inscryption.exe",
+        "ejecutables": [
+          "Inscryption.exe"
+        ]
       }
     },
     "iron-lung": {
       "nombre": "Iron Lung",
       "deteccion": {
-        "steam_appid": "1846170"
+        "steam_appid": "1846170",
+        "archivo_clave": "Iron Lung.exe",
+        "ejecutables": [
+          "Iron Lung.exe"
+        ]
       }
     },
     "killer-frequency": {
       "nombre": "Killer Frequency",
       "deteccion": {
-        "steam_appid": "1903620"
+        "steam_appid": "1903620",
+        "archivo_clave": "KillerFrequency.exe",
+        "ejecutables": [
+          "KillerFrequency.exe"
+        ]
       }
     },
     "killer-instinct": {
       "nombre": "Killer Instinct",
       "deteccion": {
         "steam_appid": "577940",
-        "archivo_clave": "KILLERINSTINCTX64_R.EXE"
+        "archivo_clave": "KILLERINSTINCTX64_R.EXE",
+        "ejecutables": [
+          "KillerInstinctX64_r.exe"
+        ]
       }
     },
     "king-oddball": {
       "nombre": "King Oddball",
       "deteccion": {
         "steam_appid": "525450",
-        "archivo_clave": "KingOddball.exe"
+        "archivo_clave": "KingOddball.exe",
+        "ejecutables": [
+          "KingOddball.exe"
+        ]
       }
     },
     "kingdoms-and-castles": {
       "nombre": "Kingdoms and Castles",
       "deteccion": {
-        "steam_appid": "569480"
+        "steam_appid": "569480",
+        "archivo_clave": "KingdomsAndCastles.exe",
+        "ejecutables": [
+          "KingdomsAndCastles.exe"
+        ]
       }
     },
     "kof-xiii": {
       "nombre": "The King of Fighters XIII",
       "deteccion": {
         "steam_appid": "222940",
-        "archivo_clave": "kofxiii.exe"
+        "archivo_clave": "kofxiii.exe",
+        "ejecutables": [
+          "kofxiii.exe"
+        ]
       }
     },
     "kof-xiv": {
       "nombre": "The King of Fighters XIV",
       "deteccion": {
         "steam_appid": "571260",
-        "archivo_clave": "kofxiv.exe"
+        "archivo_clave": "kofxiv.exe",
+        "ejecutables": [
+          "kofxiv.exe"
+        ]
       }
     },
     "kotor": {
       "nombre": "Star Wars: Knights of the Old Republic",
       "deteccion": {
         "steam_appid": "32370",
-        "archivo_clave": "swkotor.exe"
+        "archivo_clave": "swkotor.exe",
+        "ejecutables": [
+          "swkotor.exe"
+        ]
       }
     },
     "life-is-strange-before-the-storm": {
       "nombre": "Life is Strange: Before the Storm (original)",
       "deteccion": {
         "steam_appid": "554620",
-        "archivo_clave": "Life is Strange - Before the Storm.exe"
+        "archivo_clave": "Life is Strange - Before the Storm.exe",
+        "ejecutables": [
+          "Life is Strange - Before the Storm.exe"
+        ]
       }
     },
     "lotr-lcg": {
       "nombre": "The Lord of the Rings: Adventure Card Game - Definitive Edition",
       "deteccion": {
         "steam_appid": "509580",
-        "archivo_clave": "Lord of the Rings - LCG.exe"
+        "archivo_clave": "Lord of the Rings - LCG.exe",
+        "ejecutables": [
+          "Lord of the Rings - LCG.exe"
+        ]
       }
     },
     "marvel-vs-capcom-infinite": {
       "nombre": "Marvel vs. Capcom: Infinite",
       "deteccion": {
-        "steam_appid": "493840"
+        "steam_appid": "493840",
+        "archivo_clave": "MVCI.exe",
+        "ejecutables": [
+          "MVCI.exe"
+        ]
       }
     },
     "melatonin": {
       "nombre": "Melatonin",
       "deteccion": {
-        "steam_appid": "1585220"
+        "steam_appid": "1585220",
+        "archivo_clave": "Melatonin.exe",
+        "ejecutables": [
+          "Melatonin.exe"
+        ]
       }
     },
     "metaphor-refantazio": {
       "nombre": "Metaphor: ReFantazio",
       "deteccion": {
-        "steam_appid": "2679460"
+        "steam_appid": "2679460",
+        "archivo_clave": "METAPHOR.exe",
+        "ejecutables": [
+          "METAPHOR.exe",
+          "Artbook/book/metaphor_book.exe",
+          "Artbook/sound/metaphor_sound.exe",
+          "Artbook/book35th/metaphor_book35th.exe",
+          "Artbook/sound35th/metaphor_sound35th.exe",
+          "Artbook/guide/metaphor_guide.exe"
+        ]
       }
     },
     "mgs-delta": {
       "nombre": "Metal Gear Solid Delta: Snake Eater",
       "deteccion": {
         "steam_appid": "2417610",
-        "archivo_clave": "MGSDelta/Binaries/Win64/MGSDelta-Win64-Shipping.exe"
+        "archivo_clave": "MGSDelta/Binaries/Win64/MGSDelta-Win64-Shipping.exe",
+        "ejecutables": [
+          "MGSDelta.exe"
+        ]
       }
     },
     "mk-legacy-kollection": {
       "nombre": "Mortal Kombat: Legacy Kollection",
       "deteccion": {
-        "steam_appid": "3454980"
+        "steam_appid": "3454980",
+        "archivo_clave": "mk_legacy_kollection.exe",
+        "ejecutables": [
+          "mk_legacy_kollection.exe"
+        ]
       }
     },
     "monster-prom": {
       "nombre": "Monster Prom",
       "deteccion": {
         "steam_appid": "743450",
-        "archivo_clave": "MonsterProm.exe"
+        "archivo_clave": "MonsterProm.exe",
+        "ejecutables": [
+          "MonsterProm.exe"
+        ]
       }
     },
     "monster-train": {
       "nombre": "Monster Train",
       "deteccion": {
         "steam_appid": "1102190",
-        "archivo_clave": "MonsterTrain.exe"
+        "archivo_clave": "MonsterTrain.exe",
+        "ejecutables": [
+          "MonsterTrain.exe"
+        ]
       }
     },
     "monster-train-2": {
       "nombre": "Monster Train 2",
       "deteccion": {
-        "steam_appid": "2742830"
+        "steam_appid": "2742830",
+        "archivo_clave": "MonsterTrain2.exe",
+        "ejecutables": [
+          "MonsterTrain2.exe"
+        ]
       }
     },
     "morrowind": {
       "nombre": "The Elder Scrolls III: Morrowind",
       "deteccion": {
         "steam_appid": "22320",
-        "archivo_clave": "Morrowind.exe"
+        "archivo_clave": "Morrowind.exe",
+        "ejecutables": [
+          "Morrowind Launcher.exe"
+        ]
       }
     },
     "mortal-kombat-11": {
       "nombre": "Mortal Kombat 11",
       "deteccion": {
-        "steam_appid": "976310"
+        "steam_appid": "976310",
+        "archivo_clave": "Binaries/Retail/MK11.exe",
+        "ejecutables": [
+          "Binaries/Retail/MK11.exe",
+          "Binaries/Retail/MK11_DX12.exe"
+        ]
       }
     },
     "mortal-kombat-x": {
       "nombre": "Mortal Kombat X",
       "deteccion": {
-        "steam_appid": "307780"
+        "steam_appid": "307780",
+        "archivo_clave": "Binaries/retail/MK10.exe",
+        "ejecutables": [
+          "Binaries/retail/MK10.exe",
+          "Binaries/retail/MKXLauncher.exe"
+        ]
       }
     },
     "mtg-arena": {
       "nombre": "Magic: The Gathering Arena",
       "deteccion": {
-        "steam_appid": "2141910"
+        "steam_appid": "2141910",
+        "archivo_clave": "MTGA.exe",
+        "ejecutables": [
+          "MTGA.exe"
+        ]
       }
     },
     "no-im-not-a-human": {
       "nombre": "No, I'm not a Human",
       "deteccion": {
         "steam_appid": "3180070",
-        "archivo_clave": "NoImNotAHuman.exe"
+        "archivo_clave": "NoImNotAHuman.exe",
+        "ejecutables": [
+          "NoImNotAHuman.exe"
+        ]
       }
     },
     "octopath-traveler": {
       "nombre": "Octopath Traveler",
       "deteccion": {
-        "steam_appid": "921570"
+        "steam_appid": "921570",
+        "archivo_clave": "Octopath_Traveler.exe",
+        "ejecutables": [
+          "Octopath_Traveler.exe"
+        ]
       }
     },
     "oh-sir": {
       "nombre": "Oh...Sir!! The Insult Simulator",
       "deteccion": {
-        "steam_appid": "512250"
+        "steam_appid": "512250",
+        "archivo_clave": "ohsir.exe",
+        "ejecutables": [
+          "ohsir.exe"
+        ]
       }
     },
     "oxygen-not-included": {
       "nombre": "Oxygen Not Included",
       "deteccion": {
-        "steam_appid": "457140"
+        "steam_appid": "457140",
+        "archivo_clave": "OxygenNotIncluded.exe",
+        "ejecutables": [
+          "OxygenNotIncluded.exe"
+        ]
       }
     },
     "paralives": {
       "nombre": "Paralives",
       "deteccion": {
-        "steam_appid": "1118520"
+        "steam_appid": "1118520",
+        "archivo_clave": "Paralives.exe",
+        "ejecutables": [
+          "Paralives.exe"
+        ]
       }
     },
     "persona-3-reload": {
       "nombre": "Persona 3 Reload",
       "deteccion": {
         "steam_appid": "2161700",
-        "archivo_clave": "P3R/Binaries/Win64/P3R.exe"
+        "archivo_clave": "P3R/Binaries/Win64/P3R.exe",
+        "ejecutables": [
+          "P3R/Binaries/Win64/P3R.exe",
+          "Artbook/P3R_Artbook/Binaries/Win64/P3R_Artbook.exe",
+          "Soundtrack/P3R_Soundtrack/Binaries/Win64/P3R_Soundtrack.exe"
+        ]
       }
     },
     "persona-4-golden": {
       "nombre": "Persona 4 Golden",
       "deteccion": {
-        "steam_appid": "1113000"
+        "steam_appid": "1113000",
+        "archivo_clave": "P4G.exe",
+        "ejecutables": [
+          "P4G.exe"
+        ]
       }
     },
     "phoenix-wright-trilogy": {
       "nombre": "Phoenix Wright: Ace Attorney Trilogy",
       "deteccion": {
-        "steam_appid": "787480"
+        "steam_appid": "787480",
+        "archivo_clave": "PWAAT.exe",
+        "ejecutables": [
+          "PWAAT.exe"
+        ]
       }
     },
     "plague-inc-evolved": {
       "nombre": "Plague Inc: Evolved",
       "deteccion": {
         "steam_appid": "246620",
-        "archivo_clave": "PlagueIncEvolved.exe"
+        "archivo_clave": "PlagueIncEvolved.exe",
+        "ejecutables": [
+          "PlagueIncEvolved.exe"
+        ]
       }
     },
     "plants-vs-zombies": {
       "nombre": "Plants vs. Zombies",
       "deteccion": {
         "steam_appid": "3590",
-        "archivo_clave": "PlantsVsZombies.exe"
+        "archivo_clave": "PlantsVsZombies.exe",
+        "ejecutables": [
+          "PlantsVsZombies.exe"
+        ]
       }
     },
     "please-be-happy": {
       "nombre": "Please Be Happy",
       "deteccion": {
-        "steam_appid": "844670"
+        "steam_appid": "844670",
+        "archivo_clave": "PleaseBeHappy.exe",
+        "ejecutables": [
+          "PleaseBeHappy.exe"
+        ]
       }
     },
     "pokemon-essentials": {
@@ -734,257 +1113,413 @@
     "project-zomboid": {
       "nombre": "Project Zomboid",
       "deteccion": {
-        "steam_appid": "108600"
+        "steam_appid": "108600",
+        "archivo_clave": "ProjectZomboid64.exe",
+        "ejecutables": [
+          "ProjectZomboid64.exe"
+        ]
       }
     },
     "ravenfield": {
       "nombre": "Ravenfield",
       "deteccion": {
-        "steam_appid": "636480"
+        "steam_appid": "636480",
+        "archivo_clave": "ravenfield.exe",
+        "ejecutables": [
+          "ravenfield.exe"
+        ]
       }
     },
     "reigns": {
       "nombre": "Reigns",
       "deteccion": {
         "steam_appid": "474750",
-        "archivo_clave": "Reigns.exe"
+        "archivo_clave": "Reigns.exe",
+        "ejecutables": [
+          "Reigns.exe"
+        ]
       }
     },
     "resident-evil-hd": {
       "nombre": "Resident Evil HD Remaster",
       "deteccion": {
-        "steam_appid": "304240"
+        "steam_appid": "304240",
+        "archivo_clave": "bhd.exe",
+        "ejecutables": [
+          "bhd.exe"
+        ]
       }
     },
     "rift-wizard-2": {
       "nombre": "Rift Wizard 2",
       "deteccion": {
-        "steam_appid": "2058570"
+        "steam_appid": "2058570",
+        "archivo_clave": "RiftWizard2/RiftWizard2.exe",
+        "ejecutables": [
+          "RiftWizard2/RiftWizard2.exe"
+        ]
       }
     },
     "rift-wizard-3": {
       "nombre": "Rift Wizard 3",
       "deteccion": {
-        "steam_appid": "4366330"
+        "steam_appid": "4366330",
+        "archivo_clave": "RiftWizard3.exe",
+        "ejecutables": [
+          "RiftWizard3.exe"
+        ]
       }
     },
     "roadwarden": {
       "nombre": "Roadwarden",
       "deteccion": {
         "steam_appid": "1155970",
-        "archivo_clave": "Roadwarden.exe"
+        "archivo_clave": "Roadwarden.exe",
+        "ejecutables": [
+          "Roadwarden.exe",
+          "Roadwarden-32.exe"
+        ]
       }
     },
     "rollercoaster-tycoon-2": {
       "nombre": "RollerCoaster Tycoon 2: Triple Thrill Pack",
       "deteccion": {
-        "steam_appid": "285330"
+        "steam_appid": "285330",
+        "archivo_clave": "rct2.exe",
+        "ejecutables": [
+          "rct2.exe"
+        ]
       }
     },
     "sally-face": {
       "nombre": "Sally Face",
       "deteccion": {
-        "steam_appid": "541570"
+        "steam_appid": "541570",
+        "archivo_clave": "Sally Face.exe",
+        "ejecutables": [
+          "Sally Face.exe"
+        ]
       }
     },
     "samurai-shodown": {
       "nombre": "Samurai Shodown",
       "deteccion": {
-        "steam_appid": "1342260"
+        "steam_appid": "1342260",
+        "archivo_clave": "SamuraiShodown.exe",
+        "ejecutables": [
+          "SamuraiShodown.exe"
+        ]
       }
     },
     "shambles": {
       "nombre": "Shambles: Sons of Apocalypse",
       "deteccion": {
         "steam_appid": "2289630",
-        "archivo_clave": "Shambles.exe"
+        "archivo_clave": "Shambles.exe",
+        "ejecutables": [
+          "Shambles.exe"
+        ]
       }
     },
     "shank": {
       "nombre": "Shank",
       "deteccion": {
-        "steam_appid": "6120"
+        "steam_appid": "6120",
+        "archivo_clave": "bin/Shank.exe",
+        "ejecutables": [
+          "bin/Shank.exe"
+        ]
       }
     },
     "sir-brante": {
       "nombre": "The Life and Suffering of Sir Brante",
       "deteccion": {
-        "steam_appid": "1272160"
+        "steam_appid": "1272160",
+        "archivo_clave": "The Life and Suffering of Sir Brante.exe",
+        "ejecutables": [
+          "The Life and Suffering of Sir Brante.exe"
+        ]
       }
     },
     "six-ages": {
       "nombre": "Six Ages: Ride Like the Wind",
       "deteccion": {
-        "steam_appid": "881420"
+        "steam_appid": "881420",
+        "archivo_clave": "Ride Like the Wind.exe",
+        "ejecutables": [
+          "Ride Like the Wind.exe"
+        ]
       }
     },
     "six-ages-2": {
       "nombre": "Six Ages 2: Lights Going Out",
       "deteccion": {
-        "steam_appid": "2278010"
+        "steam_appid": "2278010",
+        "archivo_clave": "Lights Going Out.exe",
+        "ejecutables": [
+          "Lights Going Out.exe"
+        ]
       }
     },
     "skald": {
       "nombre": "SKALD: Against the Black Priory",
       "deteccion": {
         "steam_appid": "1069160",
-        "archivo_clave": "SKALD Against the Black Priory.exe"
+        "archivo_clave": "SKALD Against the Black Priory.exe",
+        "ejecutables": [
+          "SKALD Against the Black Priory.exe",
+          "Skald Tools/Skald Data Editor.exe"
+        ]
       }
     },
     "slay-the-spire-2": {
       "nombre": "Slay the Spire 2",
       "deteccion": {
-        "steam_appid": "2868840"
+        "steam_appid": "2868840",
+        "archivo_clave": "SlayTheSpire2.exe",
+        "ejecutables": [
+          "SlayTheSpire2.exe"
+        ]
       }
     },
     "slice-and-dice": {
       "nombre": "Slice & Dice",
       "deteccion": {
-        "steam_appid": "1775490"
+        "steam_appid": "1775490",
+        "archivo_clave": "SliceAndDice.exe",
+        "ejecutables": [
+          "SliceAndDice.exe"
+        ]
       }
     },
     "slots-and-daggers": {
       "nombre": "Slots & Daggers",
       "deteccion": {
-        "steam_appid": "3631290"
+        "steam_appid": "3631290",
+        "archivo_clave": "Slots and Daggers.exe",
+        "ejecutables": [
+          "Slots and Daggers.exe"
+        ]
       }
     },
     "smt-nocturne": {
       "nombre": "Shin Megami Tensei III Nocturne HD Remaster",
       "deteccion": {
-        "steam_appid": "1413480"
+        "steam_appid": "1413480",
+        "archivo_clave": "smt3hd.exe",
+        "ejecutables": [
+          "smt3hd.exe"
+        ]
       }
     },
     "songs-of-conquest": {
       "nombre": "Songs of Conquest",
       "deteccion": {
-        "steam_appid": "867210"
+        "steam_appid": "867210",
+        "archivo_clave": "SongsOfConquest.exe",
+        "ejecutables": [
+          "SongsOfConquest.exe"
+        ]
       }
     },
     "soulcalibur-6": {
       "nombre": "Soulcalibur VI",
       "deteccion": {
-        "steam_appid": "544750"
+        "steam_appid": "544750",
+        "archivo_clave": "SoulcaliburVI/Binaries/Win64/SoulcaliburVI.exe",
+        "ejecutables": [
+          "SoulcaliburVI/Binaries/Win64/SoulcaliburVI.exe"
+        ]
       }
     },
     "spacechem": {
       "nombre": "SpaceChem",
       "deteccion": {
-        "steam_appid": "92800"
+        "steam_appid": "92800",
+        "archivo_clave": "SpaceChem.exe",
+        "ejecutables": [
+          "SpaceChem.exe"
+        ]
       }
     },
     "star-ocean-2r": {
       "nombre": "Star Ocean The Second Story R",
       "deteccion": {
-        "steam_appid": "2238900"
+        "steam_appid": "2238900",
+        "archivo_clave": "SO2R.exe",
+        "ejecutables": [
+          "SO2R.exe"
+        ]
       }
     },
     "stardew-valley": {
       "nombre": "Stardew Valley",
       "deteccion": {
         "steam_appid": "413150",
-        "archivo_clave": "Stardew Valley.exe"
+        "archivo_clave": "Stardew Valley.exe",
+        "ejecutables": [
+          "Stardew Valley.exe"
+        ]
       }
     },
     "steins-gate": {
       "nombre": "STEINS;GATE",
       "deteccion": {
         "steam_appid": "412830",
-        "archivo_clave": "Game.exe"
+        "archivo_clave": "Game.exe",
+        "ejecutables": [
+          "Launcher.exe"
+        ]
       }
     },
     "sticky-business": {
       "nombre": "Sticky Business",
       "deteccion": {
-        "steam_appid": "2303350"
+        "steam_appid": "2303350",
+        "archivo_clave": "StickyBusiness.exe",
+        "ejecutables": [
+          "StickyBusiness.exe"
+        ]
       }
     },
     "stray-gods": {
       "nombre": "Stray Gods: The Roleplaying Musical",
       "deteccion": {
-        "steam_appid": "1920780"
+        "steam_appid": "1920780",
+        "archivo_clave": "StrayGods.exe",
+        "ejecutables": [
+          "StrayGods.exe"
+        ]
       }
     },
     "street-fighter-5": {
       "nombre": "Street Fighter V",
       "deteccion": {
-        "steam_appid": "310950"
+        "steam_appid": "310950",
+        "archivo_clave": "StreetFighterV.exe",
+        "ejecutables": [
+          "StreetFighterV.exe"
+        ]
       }
     },
     "street-fighter-6": {
       "nombre": "Street Fighter 6",
       "deteccion": {
-        "steam_appid": "1364780"
+        "steam_appid": "1364780",
+        "archivo_clave": "StreetFighter6.exe",
+        "ejecutables": [
+          "StreetFighter6.exe"
+        ]
       }
     },
     "sunless-sea": {
       "nombre": "Sunless Sea",
       "deteccion": {
         "steam_appid": "304650",
-        "archivo_clave": "Sunless Sea.exe"
+        "archivo_clave": "Sunless Sea.exe",
+        "ejecutables": [
+          "Sunless Sea.exe"
+        ]
       }
     },
     "super-auto-pets": {
       "nombre": "Super Auto Pets",
       "deteccion": {
         "steam_appid": "1714040",
-        "archivo_clave": "Super Auto Pets.exe"
+        "archivo_clave": "Super Auto Pets.exe",
+        "ejecutables": [
+          "Super Auto Pets.exe"
+        ]
       }
     },
     "super-robot-wars-y": {
       "nombre": "Super Robot Wars Y",
       "deteccion": {
-        "steam_appid": "1909950"
+        "steam_appid": "1909950",
+        "archivo_clave": "SUPER ROBOT WARS Y.exe",
+        "ejecutables": [
+          "SUPER ROBOT WARS Y.exe"
+        ]
       }
     },
     "suzerain": {
       "nombre": "Suzerain",
       "deteccion": {
-        "steam_appid": "1207650"
+        "steam_appid": "1207650",
+        "archivo_clave": "Suzerain.exe",
+        "ejecutables": [
+          "Suzerain.exe"
+        ]
       }
     },
     "tangledeep": {
       "nombre": "Tangledeep",
       "deteccion": {
-        "steam_appid": "628770"
+        "steam_appid": "628770",
+        "archivo_clave": "Tangledeep.exe",
+        "ejecutables": [
+          "Tangledeep.exe"
+        ]
       }
     },
     "tcg-card-shop-prologue": {
       "nombre": "TCG Card Shop Simulator: Prologue",
       "deteccion": {
-        "steam_appid": "3103840"
+        "steam_appid": "3103840",
+        "archivo_clave": "Card Shop Simulator Prologue.exe",
+        "ejecutables": [
+          "Card Shop Simulator Prologue.exe"
+        ]
       }
     },
     "tekken-8": {
       "nombre": "Tekken 8",
       "deteccion": {
         "steam_appid": "1778820",
-        "archivo_clave": "Polaris/Binaries/Win64/Polaris-Win64-Shipping.exe"
+        "archivo_clave": "Polaris/Binaries/Win64/Polaris-Win64-Shipping.exe",
+        "ejecutables": [
+          "TEKKEN 8.exe"
+        ]
       }
     },
     "the-bazaar": {
       "nombre": "The Bazaar",
       "deteccion": {
-        "steam_appid": "1617400"
+        "steam_appid": "1617400",
+        "archivo_clave": "TheBazaar.exe",
+        "ejecutables": [
+          "TheBazaar.exe"
+        ]
       }
     },
     "the-drifter": {
       "nombre": "The Drifter",
       "deteccion": {
-        "steam_appid": "1170570"
+        "steam_appid": "1170570",
+        "archivo_clave": "TheDrifter.exe",
+        "ejecutables": [
+          "TheDrifter.exe"
+        ]
       }
     },
     "the-longest-journey": {
       "nombre": "The Longest Journey",
       "deteccion": {
-        "steam_appid": "6310"
+        "steam_appid": "6310",
+        "archivo_clave": "game.exe",
+        "ejecutables": [
+          "game.exe"
+        ]
       }
     },
     "the-quarry": {
       "nombre": "The Quarry",
       "deteccion": {
         "steam_appid": "1577120",
-        "archivo_clave": "TheQuarry.exe"
+        "archivo_clave": "TheQuarry.exe",
+        "ejecutables": [
+          "TheQuarry.exe"
+        ]
       }
     },
     "the-sims-4": {
@@ -996,14 +1531,23 @@
     "the-witcher": {
       "nombre": "The Witcher: Enhanced Edition Director's Cut",
       "deteccion": {
-        "steam_appid": "20900"
+        "steam_appid": "20900",
+        "archivo_clave": "system/witcher.exe",
+        "ejecutables": [
+          "system/witcher.exe",
+          "system/djinni!.exe",
+          "Digital Comic/DigitalComic.exe"
+        ]
       }
     },
     "time-break-chronicles": {
       "nombre": "Time Break Chronicles",
       "deteccion": {
         "steam_appid": "1393500",
-        "archivo_clave": "TimeBreak.exe"
+        "archivo_clave": "TimeBreak.exe",
+        "ejecutables": [
+          "TimeBreak.exe"
+        ]
       }
     },
     "tmnt-shredders-revenge": {
@@ -1021,82 +1565,131 @@
     "twd-definitive": {
       "nombre": "The Walking Dead: The Telltale Definitive Series",
       "deteccion": {
-        "steam_appid": "1449690"
+        "steam_appid": "1449690",
+        "archivo_clave": "WDC.exe",
+        "ejecutables": [
+          "WDC.exe"
+        ]
       }
     },
     "ultra-street-fighter-4": {
       "nombre": "Ultra Street Fighter IV",
       "deteccion": {
-        "steam_appid": "45760"
+        "steam_appid": "45760",
+        "archivo_clave": "SSFIV.exe",
+        "ejecutables": [
+          "SSFIV.exe"
+        ]
       }
     },
     "undertale": {
       "nombre": "Undertale",
       "deteccion": {
         "steam_appid": "391540",
-        "archivo_clave": "data.win"
+        "archivo_clave": "UNDERTALE.exe",
+        "ejecutables": [
+          "UNDERTALE.exe"
+        ]
       }
     },
     "until-dawn": {
       "nombre": "Until Dawn (remake)",
       "deteccion": {
-        "steam_appid": "2172010"
+        "steam_appid": "2172010",
+        "archivo_clave": "Windows/Bates.exe",
+        "ejecutables": [
+          "Windows/Bates.exe"
+        ]
       }
     },
     "vampire-crawlers": {
       "nombre": "Vampire Crawlers",
       "deteccion": {
-        "steam_appid": "3265700"
+        "steam_appid": "3265700",
+        "archivo_clave": "Vampire Crawlers.exe",
+        "ejecutables": [
+          "Vampire Crawlers.exe"
+        ]
       }
     },
     "vaudeville": {
       "nombre": "Vaudeville",
       "deteccion": {
-        "steam_appid": "2240920"
+        "steam_appid": "2240920",
+        "archivo_clave": "Vaudeville.exe",
+        "ejecutables": [
+          "Vaudeville.exe"
+        ]
       }
     },
     "voice-of-cards": {
       "nombre": "Voice of Cards: The Isle Dragon Roars",
       "deteccion": {
         "steam_appid": "1113570",
-        "archivo_clave": "VoiceofCardsTheIsleDragonRoars.exe"
+        "archivo_clave": "VoiceofCardsTheIsleDragonRoars.exe",
+        "ejecutables": [
+          "VoiceofCardsTheIsleDragonRoars.exe"
+        ]
       }
     },
     "wasteland-2": {
       "nombre": "Wasteland 2: Director's Cut",
       "deteccion": {
-        "steam_appid": "240760"
+        "steam_appid": "240760",
+        "archivo_clave": "Build/WL2.exe",
+        "ejecutables": [
+          "Build/WL2.exe"
+        ]
       }
     },
     "welcome-to-the-dark-place": {
       "nombre": "Welcome To The Dark Place",
       "deteccion": {
-        "steam_appid": "1135700"
+        "steam_appid": "1135700",
+        "archivo_clave": "Welcome To The Dark Place.exe",
+        "ejecutables": [
+          "Welcome To The Dark Place.exe"
+        ]
       }
     },
     "wendyquest": {
       "nombre": "WendyQuest: Legend of the Four Corner Stones",
       "deteccion": {
         "steam_appid": "3339970",
-        "archivo_clave": "WendyQuest.exe"
+        "archivo_clave": "WendyQuest.exe",
+        "ejecutables": [
+          "WendyQuest.exe"
+        ]
       }
     },
     "wingspan": {
       "nombre": "Wingspan",
       "deteccion": {
-        "steam_appid": "1054490"
+        "steam_appid": "1054490",
+        "archivo_clave": "Wingspan.exe",
+        "ejecutables": [
+          "Wingspan.exe"
+        ]
       }
     },
     "wizardry-five-ordeals": {
       "nombre": "Wizardry: The Five Ordeals",
       "deteccion": {
-        "steam_appid": "1308700"
+        "steam_appid": "1308700",
+        "archivo_clave": "WizardryFoV2.exe",
+        "ejecutables": [
+          "WizardryFoV2.exe"
+        ]
       }
     },
     "wolf-among-us-remastered": {
       "nombre": "The Wolf Among Us Remastered",
       "deteccion": {
-        "steam_appid": "3884860"
+        "steam_appid": "3884860",
+        "archivo_clave": "TheWolfAmongUsRemastered.exe",
+        "ejecutables": [
+          "TheWolfAmongUsRemastered.exe"
+        ]
       }
     },
     "world-of-warcraft": {
@@ -1105,40 +1698,65 @@
     "worldbox": {
       "nombre": "WorldBox - God Simulator",
       "deteccion": {
-        "steam_appid": "1206560"
+        "steam_appid": "1206560",
+        "archivo_clave": "worldbox.exe",
+        "ejecutables": [
+          "worldbox.exe"
+        ]
       }
     },
     "xcom-2": {
       "nombre": "XCOM 2: War of the Chosen",
       "deteccion": {
         "steam_appid": "268500",
-        "archivo_clave": "XCom2-WarOfTheChosen/Binaries/Win64/XCom2.exe"
+        "archivo_clave": "XCom2-WarOfTheChosen/Binaries/Win64/XCom2.exe",
+        "ejecutables": [
+          "binaries/Win64/XCom2.exe",
+          "XCom2-WarOfTheChosen/Binaries/Win64/XCom2.exe",
+          "launcher/launcher.exe",
+          "binaries/Win64/launcher/ModLauncherWPF.exe"
+        ]
       }
     },
     "xcom-enemy-unknown": {
       "nombre": "XCOM: Enemy Unknown / Enemy Within",
       "deteccion": {
-        "steam_appid": "200510"
+        "steam_appid": "200510",
+        "archivo_clave": "Binaries/Win32/XComGame.exe",
+        "ejecutables": [
+          "Binaries/Win32/XComGame.exe"
+        ]
       }
     },
     "yugioh-duel-links": {
       "nombre": "Yu-Gi-Oh! Duel Links",
       "deteccion": {
         "steam_appid": "601510",
-        "archivo_clave": "dlpc.exe"
+        "archivo_clave": "dlpc.exe",
+        "ejecutables": [
+          "dlpc.exe"
+        ]
       }
     },
     "yugioh-legacy-of-the-duelist": {
       "nombre": "Yu-Gi-Oh! Legacy of the Duelist",
       "deteccion": {
         "steam_appid": "480650",
-        "archivo_clave": "YuGiOh.exe"
+        "archivo_clave": "YuGiOh.exe",
+        "ejecutables": [
+          "YuGiOh.exe"
+        ]
       }
     },
     "zafehouse-diaries": {
       "nombre": "Zafehouse: Diaries",
       "deteccion": {
-        "steam_appid": "249360"
+        "steam_appid": "249360",
+        "archivo_clave": "ZafehouseDiaries.exe",
+        "ejecutables": [
+          "ZafehouseDiaries.exe",
+          "ZafeDiag.exe"
+        ]
       }
     }
   },
