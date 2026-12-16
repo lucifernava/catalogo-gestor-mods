@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-16 14:16:56",
+  "actualizado": "2026-12-16 14:30:33",
   "programa": {
     "version": "0.5.0",
     "notas": "Vistas Solo beta y Sin beta, selector de idioma del mod con idioma principal, columna Tipo, otros mods del mismo juego en la ficha, y casilla para mostrar mods para mayores de 18 años (con confirmación al instalarlos).",
@@ -192,6 +192,9 @@
           "iw3mp.exe"
         ]
       }
+    },
+    "candy-crush-saga": {
+      "nombre": "Candy Crush Saga (Microsoft Store)"
     },
     "capcom-fighting-collection-2": {
       "nombre": "Capcom Fighting Collection 2",
@@ -603,6 +606,13 @@
         ]
       }
     },
+    "fortnite": {
+      "nombre": "Fortnite",
+      "deteccion": {
+        "epic_nombre": "Fortnite",
+        "archivo_clave": "FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe"
+      }
+    },
     "ftl": {
       "nombre": "FTL: Faster Than Light",
       "deteccion": {
@@ -663,6 +673,13 @@
           "compat/grim dawn.exe",
           "grim dawn.exe"
         ]
+      }
+    },
+    "gta-v-legacy": {
+      "nombre": "Grand Theft Auto V Legacy",
+      "deteccion": {
+        "steam_appid": "271590",
+        "archivo_clave": "GTA5.exe"
       }
     },
     "guildrun": {
@@ -846,6 +863,13 @@
         "ejecutables": [
           "swkotor.exe"
         ]
+      }
+    },
+    "lethal-company": {
+      "nombre": "Lethal Company",
+      "deteccion": {
+        "steam_appid": "1966720",
+        "archivo_clave": "Lethal Company.exe"
       }
     },
     "life-is-strange-before-the-storm": {
@@ -8975,6 +8999,358 @@
             "accion": "extraer",
             "origen": "files/*",
             "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hearthstone-access",
+      "nombre": "Hearthstone Access (versión de la comunidad)",
+      "juego": "hearthstone",
+      "version": "2.0",
+      "autor": "Comunidad de Hearthstone Access (parcheador de leibylucw)",
+      "descripcion": "Hace Hearthstone jugable con lector de pantalla. Se instala con su parcheador, que descarga el parche de la comunidad y lo pone en el juego.",
+      "descripcion_larga": "El gestor guarda el parcheador en su propia carpeta de AppData; ábrelo, elige la carpeta de Hearthstone y el canal \"stable\" y pulsa \"Patch Hearthstone\". Hay que volver a pasarlo después de cada actualización de Hearthstone; con las actualizaciones grandes hay que esperar a que la comunidad saque un parche nuevo. Para quitarlo, repara el juego desde Battle.net.",
+      "pagina": "https://hearthstoneaccess.com",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "leibylucw/hearthstone-access-patcher",
+        "patron_archivo": "HearthstoneAccessPatcher.exe",
+        "url": "https://github.com/leibylucw/hearthstone-access-patcher/releases/download/v2.0/HearthstoneAccessPatcher.exe",
+        "tipo": "exe",
+        "sha256": "43fd008faf9b9aa36a69add95654e4ee62d53d09f35d1f8ed710e7d49cad9000",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "HearthstoneAccessPatcher.exe",
+            "destino": "{appdata_local}\\GestorMods\\programas\\HearthstoneAccess"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "El parcheador quedó en AppData\\Local\\GestorMods\\programas\\HearthstoneAccess. Cierra Hearthstone, abre HearthstoneAccessPatcher.exe, elige la carpeta del juego y el canal stable y pulsa Patch Hearthstone. Si Windows avisa, elige Más información y Ejecutar de todas formas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "fa11y",
+      "nombre": "FA11y (Fortnite)",
+      "juego": "fortnite",
+      "version": "instalador 1.0.3",
+      "autor": "GreenBeanGravy",
+      "descripcion": "Programa aparte que hace Fortnite jugable sin ver: lee la pantalla, da sonidos de posición, mapa y lugares de interés, e instala y abre el juego.",
+      "descripcion_larga": "El gestor guarda el instalador (Updater.exe) en su propia carpeta de AppData; ábrelo y él descarga FA11y y lo mantiene al día. FA11y también puede instalar, actualizar y abrir Fortnite con tu cuenta de Epic. Lee la pantalla, así que el juego debe verse en el monitor principal. Versión de prueba según su autor.",
+      "pagina": "https://github.com/GreenBeanGravy/FA11y",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "beta": true,
+      "descarga": {
+        "origen": "github",
+        "repositorio": "GreenBeanGravy/FA11y",
+        "patron_archivo": "Updater.exe",
+        "url": "https://github.com/GreenBeanGravy/FA11y/releases/download/installer-v1.0.3/Updater.exe",
+        "tipo": "exe",
+        "sha256": "cde2a6c972269c64d0eefa71a7c3e29c738ceafe008694dc55ae6f2c4bb2a40a",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "Updater.exe",
+            "destino": "{appdata_local}\\GestorMods\\programas\\FA11y"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "El instalador de FA11y quedó en AppData\\Local\\GestorMods\\programas\\FA11y. Abre Updater.exe en esa carpeta: descarga FA11y y lo deja listo."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lethal-speech-output",
+      "categoria": "requisito",
+      "nombre": "Lethal Speech Output",
+      "juego": "lethal-company",
+      "version": "2.0.2",
+      "autor": "GreenBean",
+      "descripcion": "Biblioteca que hace hablar a los mods de Lethal Company por el lector de pantalla.",
+      "descripcion_larga": "Lo necesita LethalAccess. Se descarga de Thunderstore.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://thunderstore.io/c/lethal-company/p/GreenBean/LethalSpeechOutput/",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://thunderstore.io/package/download/GreenBean/LethalSpeechOutput/2.0.2/",
+        "tipo": "zip",
+        "sha256": "a8a87bfab0a47f9c4ef54444e0980045ac152537d896be3da7a1a341ba9142e4",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "BepInEx/*",
+            "destino": "{juego}/BepInEx"
+          }
+        ]
+      }
+    },
+    {
+      "id": "letmelookdown",
+      "categoria": "requisito",
+      "nombre": "LetMeLookDown",
+      "juego": "lethal-company",
+      "version": "1.0.2",
+      "autor": "FlipMods",
+      "descripcion": "Permite mirar más hacia abajo en Lethal Company.",
+      "descripcion_larga": "Lo necesita LethalAccess. Se descarga de Thunderstore.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://thunderstore.io/c/lethal-company/p/FlipMods/LetMeLookDown/",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://thunderstore.io/package/download/FlipMods/LetMeLookDown/1.0.2/",
+        "tipo": "zip",
+        "sha256": "91ceaede6f04bde825947fcb06ecca66616449eb8245b5b3eac9216b02e9d5f5",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "LetMeLookDown.dll",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "betterinventory-lc",
+      "categoria": "requisito",
+      "nombre": "BetterInventory (Lethal Company)",
+      "juego": "lethal-company",
+      "version": "0.2.3",
+      "autor": "Croquette",
+      "descripcion": "Mejora el manejo del inventario en Lethal Company.",
+      "descripcion_larga": "Lo necesita LethalAccess. Se descarga de Thunderstore.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://thunderstore.io/c/lethal-company/p/Croquette/BetterInventory/",
+      "requiere": [
+        "bepinex-5-x64",
+        "lethalcompany-inpututils"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://thunderstore.io/package/download/Croquette/BetterInventory/0.2.3/",
+        "tipo": "zip",
+        "sha256": "88054ed5c015d34af68a0936b7c1716a307b72bf954ca0b0f7976aa6a7da16f6",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "BetterInventory.dll",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lethalcompany-inpututils",
+      "categoria": "requisito",
+      "nombre": "LethalCompany InputUtils",
+      "juego": "lethal-company",
+      "version": "0.7.14",
+      "autor": "Rune580",
+      "descripcion": "Biblioteca de teclas configurables para mods de Lethal Company.",
+      "descripcion_larga": "Lo necesita LethalAccess. Se descarga de Thunderstore.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://thunderstore.io/c/lethal-company/p/Rune580/LethalCompany_InputUtils/",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://thunderstore.io/package/download/Rune580/LethalCompany_InputUtils/0.7.14/",
+        "tipo": "zip",
+        "sha256": "1bb056d06b07ebd5a3b108fc7b52197ab2ac404ff33578e998c56c9976ea95cc",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "plugins/*",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "introtweaks",
+      "categoria": "requisito",
+      "nombre": "IntroTweaks",
+      "juego": "lethal-company",
+      "version": "1.5.0",
+      "autor": "Owen3H",
+      "descripcion": "Salta las pantallas de introducción de Lethal Company.",
+      "descripcion_larga": "Lo necesita LethalAccess. Se descarga de Thunderstore.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://thunderstore.io/c/lethal-company/p/Owen3H/IntroTweaks/",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://thunderstore.io/package/download/Owen3H/IntroTweaks/1.5.0/",
+        "tipo": "zip",
+        "sha256": "ca7edb07b5883939fe805b6732e7541f315e7028634334eb827d958f93b9575d",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "IntroTweaks.dll",
+            "destino": "{juego}/BepInEx/plugins"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lethal-access",
+      "nombre": "LethalAccess (Lethal Company)",
+      "juego": "lethal-company",
+      "version": "1.0.5",
+      "autor": "GreenBean",
+      "descripcion": "Hace Lethal Company jugable sin ver: menú de navegación con objetos cercanos, ir hacia ellos solo, salud, cuota y hora por voz.",
+      "descripcion_larga": "Usa BepInEx 5 y cinco mods de ayuda de Thunderstore, que el gestor instala solos. Teclas: = y - cambian de categoría, [ y ] de objeto, P camina hacia el objeto elegido, H lee la salud, K la cuota y T la hora. Las instrucciones completas están en BepInEx\\plugins\\Lethal Access.",
+      "pagina": "https://thunderstore.io/c/lethal-company/p/GreenBean/LethalAccess/",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "requiere": [
+        "bepinex-5-x64",
+        "lethal-speech-output",
+        "letmelookdown",
+        "betterinventory-lc",
+        "lethalcompany-inpututils",
+        "introtweaks"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://thunderstore.io/package/download/GreenBean/LethalAccess/1.0.5/",
+        "tipo": "zip",
+        "sha256": "10082da5e2c85820ac92f04a087f78caf94a880b6cb96bc70fde84c095a35398",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "BepInEx/*",
+            "destino": "{juego}/BepInEx"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gta-access",
+      "nombre": "GTA Access (Grand Theft Auto V Legacy)",
+      "juego": "gta-v-legacy",
+      "version": "1.0.169",
+      "autor": "Madness Innsmouth",
+      "descripcion": "Lector de pantalla para GTA V Legacy en PC: hace el juego jugable sin ver. Se instala con su propio instalador.",
+      "descripcion_larga": "Solo para GTA V Legacy, no para la edición Enhanced; Steam o Rockstar (Epic sin probar). Antes hay que descargar Script Hook V de dev-c.com y dejar el zip en la carpeta Descargas, sin abrirlo. El instalador añade lo que falte; responde Sí a sus dos preguntas. Al abrir el juego se oye \"GTA Access ready\". Avisa cuando hay versión nueva y se actualiza con Mayúsculas+U. Versión de prueba.",
+      "pagina": "https://madnessinnsmouth.com/gta-access/",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "beta": true,
+      "descarga": {
+        "origen": "directo",
+        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.169.exe",
+        "tipo": "exe",
+        "sha256": "61c0f9a52be235e2bfa2e6395fc18a40ff8fac89b6e215db6c2e87e6876560b8",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "mensaje",
+            "texto": "Antes de seguir: descarga Script Hook V desde dev-c.com/gtav/scripthookv y deja el zip en tu carpeta Descargas, sin abrirlo. Cierra GTA V."
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "GTAAccessSetup-*.exe",
+            "vigilar": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "accessicrush",
+      "nombre": "AccessiCrush (Candy Crush Saga)",
+      "juego": "candy-crush-saga",
+      "version": "0.8.24 beta",
+      "autor": "Lillaire",
+      "descripcion": "Programa aparte que hace Candy Crush Saga (versión de Microsoft Store) jugable con lector de pantalla. No modifica el juego.",
+      "descripcion_larga": "Para la versión de Microsoft Store. Queda en Documentos\\AccessiCrush; al final abre Install.cmd en esa carpeta: comprueba la versión del juego, deja un vigilante que arranca con Windows y crea un acceso directo. No necesita permisos de administrador. Una actualización de la Tienda puede pedir una versión nueva del mod. Para quitarlo: Disable-AutoStart.cmd y borrar la carpeta.",
+      "pagina": "https://lillaire.net/accessicrush/",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "beta": true,
+      "descarga": {
+        "origen": "directo",
+        "url": "https://lillaire.net/accessicrush/AccessiCrush-0.8.24-beta.zip",
+        "tipo": "zip",
+        "sha256": "4aa6829f2d96eec09c1c8b82212d985660828399f84a0a81d48795f24125ebd3",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "AccessiCrush-Beta/*",
+            "destino": "{documentos}\\AccessiCrush"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "AccessiCrush quedó en Documentos\\AccessiCrush. Abre NVDA y después Install.cmd en esa carpeta para terminar."
           }
         ]
       }
