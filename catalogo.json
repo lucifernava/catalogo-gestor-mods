@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-16 11:22:38",
+  "actualizado": "2026-12-16 14:16:56",
   "programa": {
-    "version": "0.4.0",
-    "notas": "Abre tus juegos desde la pestaña Juegos (Control+J). La pestaña Juegos muestra solo tus juegos con sus mods instalados, y Alt+N añade los no encontrados para elegir su carpeta. Encuentra más juegos (GOG, Epic y Windows). Si una actualización del programa no arranca, vuelve sola a la versión anterior. Nuevo informe para reportar problemas, en el menú Ayuda.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.4.0/GestorMods-0.4.0.zip",
-    "sha256": "9188010ee77ee86396dc04dc9fb89e2788522f75ed6d0873f69f023007e317b8"
+    "version": "0.5.0",
+    "notas": "Vistas Solo beta y Sin beta, selector de idioma del mod con idioma principal, columna Tipo, otros mods del mismo juego en la ficha, y casilla para mostrar mods para mayores de 18 años (con confirmación al instalarlos).",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.5.0/GestorMods-0.5.0.zip",
+    "sha256": "db230c255f017d68c17dd29280adf7a15156416558175518d2f8693127bc33c7"
   },
   "juegos": {
     "8-bit-adventures": {
@@ -868,6 +868,12 @@
         ]
       }
     },
+    "marvel-snap": {
+      "nombre": "Marvel Snap",
+      "deteccion": {
+        "steam_appid": "1997040"
+      }
+    },
     "marvel-vs-capcom-infinite": {
       "nombre": "Marvel vs. Capcom: Infinite",
       "deteccion": {
@@ -1043,6 +1049,18 @@
         "ejecutables": [
           "Paralives.exe"
         ]
+      }
+    },
+    "path-of-exile": {
+      "nombre": "Path of Exile",
+      "deteccion": {
+        "steam_appid": "238960"
+      }
+    },
+    "path-of-exile-2": {
+      "nombre": "Path of Exile 2",
+      "deteccion": {
+        "steam_appid": "2694490"
       }
     },
     "persona-3-reload": {
@@ -1748,6 +1766,12 @@
         ]
       }
     },
+    "yugioh-master-duel": {
+      "nombre": "Yu-Gi-Oh! Master Duel",
+      "deteccion": {
+        "steam_appid": "1449850"
+      }
+    },
     "zafehouse-diaries": {
       "nombre": "Zafehouse: Diaries",
       "deteccion": {
@@ -1898,7 +1922,8 @@
       "idiomas_juego": [
         "en",
         "es"
-      ]
+      ],
+      "idioma_principal": "en"
     },
     {
       "id": "hades-accessibility",
@@ -1934,6 +1959,7 @@
         "ru",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/MichaelJohann1/hades-accessibility-mods",
       "descarga": {
         "origen": "github",
@@ -1985,6 +2011,7 @@
       "idiomas_juego": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Makenann/FtlAccess",
       "descarga": {
         "origen": "github",
@@ -2030,6 +2057,7 @@
         "ko",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Zamar21/InscryptionAccess",
       "requiere": [
         "bepinex-5-x86"
@@ -2062,6 +2090,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.gigasoundproject.com/mods/#injustice2",
       "descarga": {
         "origen": "github",
@@ -2097,6 +2126,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.gigasoundproject.com/mods/#mk11",
       "descarga": {
         "origen": "github",
@@ -2137,6 +2167,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "descarga": {
         "origen": "github",
         "repositorio": "Leos-Khai/ygol-access",
@@ -2192,6 +2223,7 @@
         "zh",
         "ko"
       ],
+      "idioma_principal": "es",
       "descarga": {
         "origen": "github",
         "repositorio": "Cyrax2001/kof13-accessibility-mod",
@@ -2246,6 +2278,8 @@
         "it",
         "zh"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "descarga": {
         "origen": "github",
         "repositorio": "CG8516/PvZA11y",
@@ -2291,6 +2325,7 @@
         "pl",
         "pt"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/flat-arther/Civ-VI-Accessibility-Integration",
       "descarga": {
         "origen": "github",
@@ -2344,6 +2379,7 @@
         "it",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/JeanStiletto/voice-of-the-old-republic",
       "descarga": {
         "origen": "github",
@@ -2451,6 +2487,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/A-Space-For-The-Unbound-accessibility",
       "requiere": [
         "melonloader-x64"
@@ -2485,6 +2522,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Beholder",
       "descarga": {
         "origen": "github",
@@ -2516,6 +2554,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Citizen-Speaker",
       "requiere": [
         "bepinex-5-x64"
@@ -2560,6 +2599,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/objectinspace/coffee-talk-access",
       "requiere": [
         "melonloader-x86"
@@ -2599,6 +2639,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/zersiax/CryptmasterAccess",
       "requiere": [
         "melonloader-x64"
@@ -2670,6 +2711,7 @@
         "tr",
         "ar"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/zersiax/cultaccess",
       "descarga": {
         "origen": "github",
@@ -2728,6 +2770,7 @@
         "ru",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Ali-Bueno/drg-access",
       "descarga": {
         "origen": "github",
@@ -2764,6 +2807,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/aefren/fear-and-hunger-accessibility",
       "descarga": {
         "origen": "github",
@@ -2797,6 +2841,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/druidah/Gladiator-Manager-Access",
       "requiere": [
         "melonloader-x64"
@@ -2841,6 +2886,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/president-lion/bdc_access",
       "descarga": {
         "origen": "github",
@@ -2874,6 +2920,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/liliancoghlan1-tech/dressmaker-access",
       "descarga": {
         "origen": "github",
@@ -2907,6 +2955,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/svenja001/graveyard-keeper-accessibility-mod",
       "requiere": [
         "bepinex-5-x64"
@@ -2968,6 +3017,7 @@
         "uk",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/harkest-dungeon",
       "descarga": {
         "origen": "github",
@@ -2999,6 +3049,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/swarup-developer/house-access",
       "descarga": {
         "origen": "github",
@@ -3031,6 +3082,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Jericho-Dread/HypnagogiaAccess",
       "descarga": {
         "origen": "github",
@@ -3067,6 +3119,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ogomez92/monster_tra11y",
       "descarga": {
         "origen": "github",
@@ -3098,6 +3151,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/LordLuceus/project-hortator",
       "descarga": {
         "origen": "github",
@@ -3134,6 +3189,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/blindpro/ravenField-access",
       "requiere": [
         "bepinex-5-x64"
@@ -3172,6 +3229,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/BlindChallengerX/CastleCrashers-Access",
       "descarga": {
         "origen": "github",
@@ -3205,6 +3263,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/buu420/foresight",
       "descarga": {
         "origen": "github",
@@ -3236,6 +3296,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/skluttrell/killer-instinct-accessibility-mod",
       "descarga": {
         "origen": "github",
@@ -3272,6 +3334,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/musicman1300/KingOddball-AccessMod",
       "descarga": {
         "origen": "github",
@@ -3316,6 +3379,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/musicman1300/OhSirAccess",
       "descarga": {
         "origen": "github",
@@ -3349,6 +3413,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/KarlBelanger/shank_access",
       "descarga": {
         "origen": "github",
@@ -3382,6 +3448,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/HappyStarfish/six-ages-1-accessibility",
       "descarga": {
         "origen": "github",
@@ -3413,6 +3481,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Sleeptalker",
       "descarga": {
         "origen": "github",
@@ -3469,6 +3538,7 @@
         "ko",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/gomods1/BallPitAccess",
       "descarga": {
         "origen": "github",
@@ -3521,6 +3591,7 @@
         "ru",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bradjrenshaw/Blindfold",
       "descarga": {
         "origen": "github",
@@ -3559,6 +3630,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Ali-Bueno/d2r-access",
       "descarga": {
         "origen": "github",
@@ -3595,6 +3667,8 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/buu420/fighting-chance",
       "descarga": {
         "origen": "github",
@@ -3656,6 +3730,8 @@
         "zh",
         "ja"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/ChipsAhoiMcCoy/persona-3-access",
       "descarga": {
         "origen": "github",
@@ -3692,6 +3768,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/RetroSanity/Resident-Access-HD",
       "descarga": {
         "origen": "github",
@@ -3728,6 +3805,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/Slots-and-daggers-access",
       "requiere": [
         "melonloader-x64"
@@ -3772,6 +3850,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/snd-access",
       "descarga": {
         "origen": "github",
@@ -3805,6 +3884,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Chronophone",
       "descarga": {
         "origen": "github",
@@ -3836,6 +3916,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Timtam/op1-access",
       "descarga": {
         "origen": "github",
@@ -3872,6 +3953,7 @@
         "es",
         "en"
       ],
+      "idioma_principal": "es",
       "pagina": "https://github.com/Cyrax2001/PlagueIncAccess",
       "descarga": {
         "origen": "github",
@@ -3903,6 +3985,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/gomods1/steingate",
       "descarga": {
         "origen": "github",
@@ -3938,6 +4021,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/GreenBeanGravy/SuperAutoAccessibility",
       "descarga": {
         "origen": "github",
@@ -3971,6 +4055,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/tmnt-shredders-revenge-accessibility",
       "descarga": {
         "origen": "github",
@@ -4004,6 +4089,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/liliancoghlan1-tech/undertale-nvda-access",
       "descarga": {
         "origen": "github",
@@ -4041,6 +4127,7 @@
       "idiomas_juego": [
         "es"
       ],
+      "idioma_principal": "es",
       "pagina": "https://github.com/liliancoghlan1-tech/undertale-nvda-access",
       "descarga": {
         "origen": "github",
@@ -4095,6 +4182,7 @@
         "ko",
         "zh"
       ],
+      "idioma_principal": "es",
       "pagina": "https://github.com/BrunoBroiero/kof-xiv-reader",
       "descarga": {
         "origen": "github",
@@ -4145,6 +4233,7 @@
         "ko",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/BrunoBroiero/samsho-reader",
       "descarga": {
         "origen": "github",
@@ -4176,6 +4265,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/VampireCrawlersAccessibility",
       "descarga": {
         "origen": "github",
@@ -4222,6 +4312,7 @@
         "ru",
         "zh"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ogomez92/verbally_blind_cultist",
       "descarga": {
         "origen": "github",
@@ -4253,6 +4344,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Vigil",
       "descarga": {
         "origen": "github",
@@ -4284,6 +4376,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/jeremdo95/VoiceOfCardsAccess",
       "descarga": {
         "origen": "github",
@@ -4320,6 +4413,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/WitcherAccess",
       "descarga": {
         "origen": "github",
@@ -4353,6 +4447,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Words-of-Power",
       "descarga": {
         "origen": "github",
@@ -4388,6 +4483,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/EarthboundPromoter/Words-of-Power-II",
       "descarga": {
         "origen": "github",
@@ -4423,6 +4519,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4455,6 +4552,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4487,6 +4585,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4519,6 +4618,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4551,6 +4651,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4583,6 +4684,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4615,6 +4717,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFX-X2-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -4648,6 +4751,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/liliancoghlan1-tech/zomboid-access",
       "descarga": {
         "origen": "github",
@@ -4682,6 +4786,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Hattans-mods/AIA-Access",
       "descarga": {
         "origen": "github",
@@ -4713,6 +4818,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/hasajaza/AMonstersExpedition-access",
       "descarga": {
         "origen": "github",
@@ -4744,6 +4850,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/ats-accessibility-mod",
       "descarga": {
         "origen": "github",
@@ -4775,6 +4882,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/beacon-pines-access",
       "descarga": {
         "origen": "github",
@@ -4806,6 +4914,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ironcross32/BeamNG-Accessibility-Mod",
       "descarga": {
         "origen": "github",
@@ -4842,6 +4951,7 @@
         "en",
         "ru"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/blindadventurer/BG3Access",
       "descarga": {
         "origen": "github",
@@ -4875,6 +4985,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/VIPPotato/blind-it",
       "requiere": [
         "melonloader-x64"
@@ -4909,6 +5020,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Vicorin/Blindest-Dungeon",
       "descarga": {
         "origen": "github",
@@ -4941,6 +5053,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ogomez92/blindey_dungeons",
       "descarga": {
         "origen": "github",
@@ -4974,6 +5087,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/buu420/braverys-vision",
       "descarga": {
         "origen": "github",
@@ -5010,6 +5125,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/shaysters/brilliant-shadows-accessibility-mod",
       "descarga": {
         "origen": "github",
@@ -5051,6 +5167,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/cfc2-access",
       "descarga": {
         "origen": "github",
@@ -5089,6 +5206,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/shotgunspoon/ch_patcher",
       "descarga": {
         "origen": "github",
@@ -5122,6 +5240,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Berenion/Chicken-Police-Accessibility-Mod",
       "requiere": [
         "melonloader-x64"
@@ -5171,6 +5290,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/date-everything-access",
       "descarga": {
         "origen": "github",
@@ -5202,6 +5322,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/Death-and-access",
       "requiere": [
         "melonloader-x64"
@@ -5246,6 +5367,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/RealAmethyst/DigimonNOAccess",
       "requiere": [
         "melonloader-x64"
@@ -5284,6 +5406,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/NonVisualCalculus",
       "descarga": {
         "origen": "github",
@@ -5320,6 +5443,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Ali-Bueno/dbz-kakarot-access",
       "descarga": {
         "origen": "github",
@@ -5353,6 +5477,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/echopunks",
       "descarga": {
         "origen": "github",
@@ -5384,6 +5509,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/shaysters/eliza-access",
       "descarga": {
         "origen": "github",
@@ -5415,6 +5541,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/aefren/the-unseen-banner",
       "descarga": {
         "origen": "github",
@@ -5451,6 +5578,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Shehryar157/FFC-access",
       "descarga": {
         "origen": "github",
@@ -5484,6 +5612,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/buu420/visions-of-grandshelt",
       "descarga": {
         "origen": "github",
@@ -5524,6 +5654,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://git.alex19ep.me/alex19EP/SunlessSeaAccess",
       "descarga": {
         "origen": "directo",
@@ -5553,6 +5684,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Vicorin/Zafehouse-Access",
       "descarga": {
         "origen": "directo",
@@ -5589,6 +5721,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ItsTBlaze/MKX-accessibility",
       "descarga": {
         "origen": "directo",
@@ -5620,6 +5753,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/GADeuvall2000/DragonWarriorAccess",
       "descarga": {
         "origen": "directo",
@@ -5663,6 +5797,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/gadeuvall2000/zelda1access",
       "descarga": {
         "origen": "directo",
@@ -5762,6 +5897,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/stardew-access/stardew-access",
       "requiere": [
         "smapi",
@@ -5831,6 +5967,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/DoctorBoomstick/Access-Never-Changes",
       "requiere": [
         "fallout2-rpu"
@@ -5872,6 +6009,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/JeanStiletto/AccessibleArena",
       "descarga": {
         "origen": "github",
@@ -5906,6 +6044,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Ali-Bueno/bazaar-access",
       "descarga": {
         "origen": "github",
@@ -5937,6 +6076,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/BeforeTheStormAccess",
       "descarga": {
         "origen": "github",
@@ -5968,6 +6108,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/brante-access",
       "descarga": {
         "origen": "github",
@@ -5999,6 +6140,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Futyn-Maker/dawn_access",
       "descarga": {
         "origen": "github",
@@ -6030,6 +6172,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/zersiax/DuelLinksAccess",
       "requiere": [
         "melonloader-x64"
@@ -6064,6 +6207,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/buu420/echo-stone",
       "descarga": {
         "origen": "github",
@@ -6097,6 +6242,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFXII-Screen-Reader",
       "descarga": {
         "origen": "github",
@@ -6128,6 +6274,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/PawsTogetherGaming/FootballSimulatorAccessMod",
       "requiere": [
         "bepinex-5-x64"
@@ -6162,6 +6309,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Svenja001/Graveyard-Keeper-II-Access",
       "descarga": {
         "origen": "github",
@@ -6193,6 +6341,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ahicks92/grimdark",
       "descarga": {
         "origen": "github",
@@ -6226,6 +6375,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/guildrun-access",
       "descarga": {
         "origen": "github",
@@ -6257,6 +6407,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/hand-of-fate-access",
       "descarga": {
         "origen": "github",
@@ -6288,6 +6439,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/hear-her-story",
       "descarga": {
         "origen": "github",
@@ -6319,6 +6471,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/im-a-blind-human",
       "requiere": [
         "melonloader-x64"
@@ -6354,6 +6507,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/liliancoghlan1-tech/iron-lung-accessibility",
       "descarga": {
         "origen": "github",
@@ -6387,6 +6541,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/chripa85/kc-accessibility",
       "descarga": {
         "origen": "github",
@@ -6418,6 +6573,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/objectinspace/killer-frequency-access",
       "requiere": [
         "melonloader-x64"
@@ -6453,6 +6609,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/VIPPotato/melatonin-access",
       "requiere": [
         "melonloader-x86"
@@ -6487,6 +6644,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Sour-Dev-Home/metaphor-accessibility",
       "descarga": {
         "origen": "github",
@@ -6520,6 +6678,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Zatoichi420/mk-legacy-kollection-accessibility-mod",
       "descarga": {
         "origen": "github",
@@ -6551,6 +6710,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/shaysters/MonsterProm-Accessibility-Mod",
       "requiere": [
         "bepinex-5-x86"
@@ -6585,6 +6745,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/mt2-access",
       "descarga": {
         "origen": "github",
@@ -6616,6 +6777,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Artemis626/nocturne-access",
       "descarga": {
         "origen": "github",
@@ -6652,6 +6814,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/OniAccess",
       "descarga": {
         "origen": "github",
@@ -6687,6 +6850,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/RossMinor/OpenRCT2-Access",
       "descarga": {
         "origen": "github",
@@ -6722,6 +6886,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/zersiax/paralivesAccess",
       "descarga": {
         "origen": "github",
@@ -6757,6 +6922,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/AquaRose7/Persona-4-Golden-Access",
       "descarga": {
         "origen": "github",
@@ -6790,6 +6956,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/LordLuceus/PhoenixWrightTrilogy",
       "requiere": [
         "melonloader-x86"
@@ -6825,6 +6992,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/shaysters/please-be-happy-access",
       "requiere": [
         "bepinex-5-x64"
@@ -6860,6 +7028,7 @@
         "es",
         "en"
       ],
+      "idioma_principal": "es",
       "pagina": "https://github.com/tiflojuegos-com/PokeEssentialsAccess",
       "descarga": {
         "origen": "github",
@@ -6902,6 +7071,7 @@
         "es",
         "pt"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/leoguimaoficial/Reigns-Access",
       "descarga": {
         "origen": "github",
@@ -6933,6 +7103,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/president-lion/sally_face_access",
       "descarga": {
         "origen": "github",
@@ -6964,6 +7135,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bradjrenshaw/say-the-spire2",
       "descarga": {
         "origen": "github",
@@ -6998,6 +7170,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Ali-Bueno/sf6Access",
       "descarga": {
         "origen": "github",
@@ -7033,6 +7206,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/dianguangxiake/ShamblesAccess",
       "descarga": {
         "origen": "github",
@@ -7064,6 +7238,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/LeonianUniverse478/Sims4Access",
       "descarga": {
         "origen": "github",
@@ -7097,6 +7272,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/HappyStarfish/six-ages-2-accessibility",
       "descarga": {
         "origen": "github",
@@ -7128,6 +7304,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/HappyStarfish/smac-access",
       "descarga": {
         "origen": "github",
@@ -7163,6 +7341,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Yakku5226/SO2RAccess",
       "requiere": [
         "melonloader-x64"
@@ -7210,6 +7389,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/buu420/soul-guide",
       "descarga": {
         "origen": "github",
@@ -7250,6 +7431,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/speechchem",
       "descarga": {
         "origen": "github",
@@ -7286,6 +7468,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Berenion/Squadsight-XCOM-Accessibility-Mod",
       "descarga": {
         "origen": "github",
@@ -7317,6 +7500,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/stephenso1120-cmyk/SRWY-Accessibility",
       "requiere": [
         "melonloader-x64"
@@ -7351,6 +7535,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/MiloSummers/StickyBusinessAccess",
       "descarga": {
         "origen": "github",
@@ -7384,6 +7569,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Kongster90/Street-Fighter-V-Access",
       "descarga": {
         "origen": "github",
@@ -7420,6 +7606,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/hasajaza/Suzerain-access-",
       "descarga": {
         "origen": "github",
@@ -7453,6 +7640,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Destranis/tangledeep_access",
       "descarga": {
         "origen": "github",
@@ -7484,6 +7672,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/RogueEugor/TCG-Card-Shop-Simulator-Prologue-Access",
       "descarga": {
         "origen": "github",
@@ -7516,6 +7705,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/BlindChallengerX/Tekken8Access",
       "descarga": {
         "origen": "github",
@@ -7547,6 +7737,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ChipsAhoiMcCoy/TerrariaAccess",
       "descarga": {
         "origen": "github",
@@ -7581,6 +7772,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/the-drifter-accessibility-mod",
       "descarga": {
         "origen": "github",
@@ -7613,6 +7805,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lirin111/The-Longest-Journey-Access",
       "descarga": {
         "origen": "github",
@@ -7644,6 +7837,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/futyn-maker/the_quarry_access",
       "descarga": {
         "origen": "github",
@@ -7675,6 +7869,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Kongster90/TWDAccess",
       "descarga": {
         "origen": "github",
@@ -7711,6 +7906,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/vaudeville-access",
       "descarga": {
         "origen": "github",
@@ -7742,6 +7938,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/HappyStarfish/VcmiAccess",
       "descarga": {
         "origen": "github",
@@ -7778,6 +7975,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://github.com/Berenion/wasteland2-accessibility-mod",
       "descarga": {
         "origen": "github",
@@ -7811,6 +8010,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Jericho-Dread/welcome-to-the-dark-place-accessibility-mods",
       "descarga": {
         "origen": "github",
@@ -7843,6 +8043,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/WendyQuestAccess",
       "descarga": {
         "origen": "github",
@@ -7876,6 +8077,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Timtam/wingspan-access",
       "descarga": {
         "origen": "github",
@@ -7912,6 +8114,7 @@
         "en",
         "es"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/jeremdo95/WolfAmongUsAccess",
       "descarga": {
         "origen": "github",
@@ -7948,6 +8151,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Makenann/WorldBoxAccess",
       "descarga": {
         "origen": "github",
@@ -7980,6 +8184,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/StanHash/GBA-Fire-Embem-for-Screen-Readers",
       "descarga": {
         "origen": "github",
@@ -8015,6 +8220,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/wow-vision/WowVision",
       "descarga": {
         "origen": "github",
@@ -8046,6 +8252,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Lethal-Lawnmower/BuckshotRoulette-Accessibility-Mod",
       "descarga": {
         "origen": "github",
@@ -8079,6 +8286,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/Molitvan/adofai-access",
       "requiere": [
         "melonloader-x64"
@@ -8114,6 +8322,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://github.com/AccessMods/DDLCPlusAccess",
       "requiere": [
         "melonloader-x64"
@@ -8167,6 +8376,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://neurrone.github.io/soc-access/intro.html",
       "descarga": {
         "origen": "github",
@@ -8200,6 +8410,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
@@ -8232,6 +8443,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
@@ -8264,6 +8476,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
@@ -8296,6 +8509,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
@@ -8328,6 +8542,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
@@ -8360,6 +8575,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
@@ -8392,6 +8608,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://madnessinnsmouth.com/cod4-access/",
       "descarga": {
         "origen": "directo",
@@ -8425,6 +8642,7 @@
         "en",
         "ja"
       ],
+      "idioma_principal": "en",
       "pagina": "https://www.dropbox.com/scl/fi/u4r0m8pndkmrhfpzb9t7x/MGSDeltaA11y.zip?rlkey=6soj7t433smeg4bpfbah15hfz&dl=0",
       "descarga": {
         "origen": "directo",
@@ -8456,6 +8674,7 @@
         "fr",
         "en"
       ],
+      "idioma_principal": "fr",
       "pagina": "https://www.dropbox.com/scl/fi/2mj107lc9cv3xkf7fpzxs/LOTR-Access-1.0.zip?rlkey=b2q9uir6q16ynn3q4dddticxc&dl=0",
       "descarga": {
         "origen": "directo",
@@ -8519,6 +8738,8 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
+      "beta": true,
       "pagina": "https://git.alex19ep.me/alex19ep/xcom2access",
       "requiere": [
         "ultimate-asi-loader-xcom2"
@@ -8556,6 +8777,7 @@
       "idiomas": [
         "en"
       ],
+      "idioma_principal": "en",
       "pagina": "https://heavenay.com/fe3h/",
       "descarga": {
         "origen": "directo",
@@ -8579,6 +8801,183 @@
         ]
       },
       "actualizar_desde_github": false
+    },
+    {
+      "id": "poe1access",
+      "nombre": "PoE1Access (Path of Exile)",
+      "juego": "path-of-exile",
+      "version": "0.7.0",
+      "autor": "Random4358",
+      "descripcion": "Programa aparte que hace Path of Exile jugable sin ver la pantalla: menús, objetos, radar de paredes y sonidos; habla en español.",
+      "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con PoE1Access.exe. Necesita el entorno .NET 10 Desktop Runtime de Microsoft (el programa avisa si falta) y Visual C++. La primera vez pide descargar Exile API, el programa que lee el juego, y aparta sus complementos que pulsan teclas. El juego debe estar en ventana o ventana a pantalla completa; se recomienda mando.",
+      "pagina": "https://github.com/Random4358/PoE1Access",
+      "idiomas": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "ru",
+        "th",
+        "ja"
+      ],
+      "idioma_principal": "es",
+      "beta": true,
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Random4358/PoE1Access",
+        "patron_archivo": "PoE1Access.zip",
+        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.7.0/PoE1Access.zip",
+        "tipo": "zip",
+        "sha256": "4b5490eef1115a79f0dd4cce81fc98066d84b63baaf6d711b2403be36af0dbaa",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "PoE1Access/*",
+            "destino": "{appdata_local}\\GestorMods\\programas\\PoE1Access"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "PoE1Access quedó en la carpeta AppData\\Local\\GestorMods\\programas\\PoE1Access. Es un programa aparte: ábrelo con PoE1Access.exe. Necesita .NET 10 Desktop Runtime de Microsoft; si falta, el programa te lleva a la página de descarga. Su guía completa está en README.txt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "poe2-access",
+      "nombre": "Poe2Access (Path of Exile 2)",
+      "juego": "path-of-exile-2",
+      "version": "2026.12.16-4",
+      "autor": "Ali-Bueno",
+      "descripcion": "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.",
+      "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
+      "pagina": "https://github.com/Ali-Bueno/poe2-access",
+      "idiomas": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "ru",
+        "th",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "idioma_principal": "es",
+      "beta": true,
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Ali-Bueno/poe2-access",
+        "patron_archivo": "Poe2Access.zip",
+        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.16-4/Poe2Access.zip",
+        "tipo": "zip",
+        "sha256": "85c0c4991cddfc0b0c75dabaab659a628c674b6b2795988d9b7031d3823c34f4",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Poe2Access/*",
+            "destino": "{appdata_local}\\GestorMods\\programas\\Poe2Access"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Poe2Access quedó en la carpeta AppData\\Local\\GestorMods\\programas\\Poe2Access. Es un programa aparte: abre Steam y después Poe2Access.exe, que abre el juego y el mod. Para detenerlo usa Stop the mod.bat. Su guía está en README.txt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "snapaccess",
+      "nombre": "SnapAccess (Marvel Snap)",
+      "juego": "marvel-snap",
+      "version": "0.6",
+      "autor": "Destranis",
+      "descripcion": "Hace Marvel Snap accesible con lector de pantalla: mano, ubicaciones, cartas, menús y avisos de turno, con teclado o mando.",
+      "descripcion_larga": "Para la versión de Steam. Necesita MelonLoader de 64 bits, que el gestor instala solo. Pone SnapAccess.dll en la carpeta Mods y SDL3.dll, Tolk.dll y nvdaControllerClient64.dll junto al juego. Al abrir el juego sale una consola; cuando carga el menú se oye \"Mod Loaded\". Basado en el trabajo de Amethyst. Habla inglés y alemán.",
+      "pagina": "https://github.com/Destranis/snapaccess",
+      "idiomas": [
+        "en",
+        "de"
+      ],
+      "idioma_principal": "en",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Destranis/snapaccess",
+        "patron_archivo": "snapaccess.zip",
+        "url": "https://github.com/Destranis/snapaccess/releases/download/v0.6/snapaccess.zip",
+        "tipo": "zip",
+        "sha256": "dc01bef98843821a2c1332dde66ce9dee452529f3faecd7461beece4256078c8",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "SnapAccess.dll",
+            "destino": "{juego}/Mods"
+          },
+          {
+            "accion": "extraer",
+            "origen": "SDL3.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "Tolk.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvdaControllerClient64.dll",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "millennium-eye",
+      "nombre": "Millennium Eye (Yu-Gi-Oh! Master Duel)",
+      "juego": "yugioh-master-duel",
+      "version": "0.1.3",
+      "autor": "buu420",
+      "descripcion": "Hace Yu-Gi-Oh! Master Duel accesible con lector de pantalla: menús, cartas, ataques y datos públicos del duelo. Sigue a BlindDuel.",
+      "descripcion_larga": "Continuación comunitaria de BlindDuel, de Amethyst. Para la versión de Steam. Necesita MelonLoader 0.7.3 de 64 bits, que el gestor instala solo, y el entorno .NET 6 Desktop Runtime de Microsoft. Está probado con la versión 2.9.0 del juego: si el juego se actualiza, puede dejar de funcionar hasta que salga una versión nueva del mod. El primer arranque tarda más. Habla en inglés.",
+      "pagina": "https://github.com/buu420/MillenniumEye",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "beta": true,
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "buu420/MillenniumEye",
+        "patron_archivo": "MillenniumEye-v*-beta-win-x64.zip",
+        "url": "https://github.com/buu420/MillenniumEye/releases/download/v0.1.3/MillenniumEye-v0.1.3-beta-win-x64.zip",
+        "tipo": "zip",
+        "sha256": "a29dbf87b2253183e5f204b522cc263023ea48c38577dbbc010521b13b4e03e7",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "files/*",
+            "destino": "{juego}"
+          }
+        ]
+      }
     }
   ]
 }
