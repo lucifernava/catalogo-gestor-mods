@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-16 14:30:33",
+  "actualizado": "2026-12-16 16:52:11",
   "programa": {
-    "version": "0.5.0",
-    "notas": "Vistas Solo beta y Sin beta, selector de idioma del mod con idioma principal, columna Tipo, otros mods del mismo juego en la ficha, y casilla para mostrar mods para mayores de 18 años (con confirmación al instalarlos).",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.5.0/GestorMods-0.5.0.zip",
-    "sha256": "db230c255f017d68c17dd29280adf7a15156416558175518d2f8693127bc33c7"
+    "version": "0.6.0",
+    "notas": "Juegos que son una imagen de disco: Mario Kart Wii, Super Smash Bros. Melee, Tenkaichi 3 y Mortal Kombat 9. En la pestaña Juegos eliges tu imagen con Control+O y el programa comprueba que sea la región y la revisión correctas, sin cambiarla. Además, si instalas un mod sin haber elegido la carpeta o la imagen de su juego, el programa te ofrece elegirla en vez de mostrar un error. El aviso de imagen equivocada tiene el botón Aceptar en español.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.6.0/GestorMods-0.6.0.zip",
+    "sha256": "8799adbf93d3ceebda349b32005fe7454d1650c2a60b713344c113506edb379b"
   },
   "juegos": {
     "8-bit-adventures": {
@@ -9351,6 +9351,220 @@
           {
             "accion": "mensaje",
             "texto": "AccessiCrush quedó en Documentos\\AccessiCrush. Abre NVDA y después Install.cmd en esa carpeta para terminar."
+          }
+        ]
+      }
+    }
+  ],
+  "juegos_imagen": {
+    "budokai-tenkaichi-3": {
+      "nombre": "Dragon Ball Z: Budokai Tenkaichi 3 (imagen de PS2)",
+      "deteccion": {
+        "imagen": {
+          "plataforma": "ps2",
+          "codigos": [
+            "SLUS-21678"
+          ]
+        }
+      }
+    },
+    "mario-kart-wii": {
+      "nombre": "Mario Kart Wii (imagen de disco)",
+      "deteccion": {
+        "imagen": {
+          "plataforma": "wii",
+          "codigos": [
+            "RMCP01"
+          ]
+        }
+      }
+    },
+    "mortal-kombat-9-xbox360": {
+      "nombre": "Mortal Kombat Komplete Edition (imagen de Xbox 360)",
+      "deteccion": {
+        "imagen": {
+          "plataforma": "xbox360"
+        }
+      }
+    },
+    "smash-bros-melee": {
+      "nombre": "Super Smash Bros. Melee (imagen de GameCube)",
+      "deteccion": {
+        "imagen": {
+          "plataforma": "gamecube",
+          "codigos": [
+            "GALE01"
+          ],
+          "revision": 2
+        }
+      }
+    }
+  },
+  "mods_imagen": [
+    {
+      "id": "tenkaichi3decomp-a11y",
+      "nombre": "Tenkaichi 3 accesible (Tenkaichi3Decomp)",
+      "juego": "budokai-tenkaichi-3",
+      "version": "0.1.39.6-a11y.2",
+      "autor": "piapenia (port de z3xox)",
+      "descripcion": "Port para PC de Budokai Tenkaichi 3 con lector de pantalla: menús, vida, ki y blast por voz, y sonidos para transformarse. Habla español.",
+      "descripcion_larga": "Necesita tu imagen de PlayStation 2 de Estados Unidos (SLUS-21678) en .iso; el gestor la comprueba. Se instala en AppData\\Local\\GestorMods\\programas\\Tenkaichi3Decomp: el gestor copia el programa y ejecuta su instalador sin ventana, que lee los datos del juego de tu imagen (unos 4 GB, dos o tres minutos). La imagen no se cambia. Se juega con Tenkaichi3Decomp.exe. No es una versión oficial del port original: si el juego ofrece actualizarse, no lo hagas, porque perderías la accesibilidad. Probado con NVDA.",
+      "pagina": "https://github.com/piapenia/Tenkaichi3Decompa11y",
+      "idiomas": [
+        "es",
+        "en"
+      ],
+      "idioma_principal": "es",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "piapenia/Tenkaichi3Decompa11y",
+        "patron_archivo": "Tenkaichi3Decomp-a11y-*-windows-x64.zip",
+        "url": "https://github.com/piapenia/Tenkaichi3Decompa11y/releases/download/v0.1.39.6-a11y.2/Tenkaichi3Decomp-a11y-v0.1.39.6-a11y.2-windows-x64.zip",
+        "tipo": "zip",
+        "sha256": "74d40c0bbe7f4ce1341a570f0e8670bee9a4f1047bf8dd5a7b65e86b0bcdc003",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Tenkaichi3Decomp/*",
+            "destino": "{appdata_local}\\GestorMods\\programas\\Tenkaichi3Decomp"
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "{appdata_local}\\GestorMods\\programas\\Tenkaichi3Decomp\\Tenkaichi3Decomp-setup.exe",
+            "argumentos_silenciosos": [
+              "--install",
+              "{imagen}"
+            ],
+            "vigilar": [
+              "{appdata_local}\\GestorMods\\programas\\Tenkaichi3Decomp"
+            ]
+          },
+          {
+            "accion": "mensaje",
+            "texto": "El juego quedó en AppData\\Local\\GestorMods\\programas\\Tenkaichi3Decomp, preparado con tu imagen {imagen}. Ábrelo con Tenkaichi3Decomp.exe. Las instrucciones en español están en LEEME.txt."
+          }
+        ]
+      }
+    },
+    {
+      "id": "mkwii-accessibility",
+      "nombre": "Mario Kart Wii Accessibility (Wiicompiled)",
+      "juego": "mario-kart-wii",
+      "version": "0.1.12",
+      "autor": "Ali-Bueno (port de patchzyy)",
+      "descripcion": "Port para PC de Mario Kart Wii con menús narrados y guía de conducción por sonido: curvas, bordes, cajas de objetos. Habla español.",
+      "descripcion_larga": "Necesita tu imagen europea limpia (RMCP01); el gestor la comprueba. El gestor descarga y abre el instalador del mod, que es accesible: pide la carpeta (deja C:\\MKWiiAccess), tu imagen, el idioma y si quieres Retro Rewind. Compila el juego en tu equipo: de 20 minutos a más de una hora y unos 21 GB libres mientras trabaja. Hace falta un mando. Crea accesos directos en el Escritorio. Se actualiza solo. Para quitarlo, borra la carpeta donde lo instalaste.",
+      "pagina": "https://github.com/Ali-Bueno/Wiicompiled",
+      "idiomas": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "it"
+      ],
+      "idioma_principal": "es",
+      "beta": true,
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Ali-Bueno/Wiicompiled",
+        "patron_archivo": "MKWiiAccessibilityInstaller.exe",
+        "url": "https://github.com/Ali-Bueno/Wiicompiled/releases/download/v0.1.12/MKWiiAccessibilityInstaller.exe",
+        "tipo": "exe",
+        "sha256": "0e6e5fa0aab41fc090609694994f8724e7d0f9e134ae31033685025d897914d1",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "mensaje",
+            "texto": "Cuando se abra el instalador, elige como imagen de disco: {imagen}"
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "MKWiiAccessibilityInstaller.exe",
+            "vigilar": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "non-visual-melee",
+      "nombre": "Non-Visual Melee",
+      "juego": "smash-bros-melee",
+      "version": "a11y 0.3.0",
+      "autor": "ohylli (port melee-pc de 999sian)",
+      "descripcion": "Port para PC de Super Smash Bros. Melee jugable sin ver: menús con lector de pantalla y sonidos en los combates.",
+      "descripcion_larga": "Necesita tu imagen de Estados Unidos, revisión 2 (NTSC-U 1.02, GALE01); el gestor la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\NonVisualMelee. La primera vez, al abrir melee.exe, pulsa Choose Disc y elige tu imagen. Necesita una tarjeta gráfica con Direct3D 12 u 11 y voces OneCore de Windows para los anuncios del combate. Mando o teclado. Versión de prueba.",
+      "pagina": "https://github.com/ohylli/non-visual-melee",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "beta": true,
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ohylli/non-visual-melee",
+        "patron_archivo": "NonVisualMelee-Windows-x86_64.zip",
+        "patron_etiqueta": "a11y-v*",
+        "url": "https://github.com/ohylli/non-visual-melee/releases/download/a11y-v0.3.0/NonVisualMelee-Windows-x86_64.zip",
+        "tipo": "zip",
+        "sha256": "6582a4fda85067e166f484e9785252370c4d2c0101812f5fd025e1d6edadcedc",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "melee-windows-x86_64/*",
+            "destino": "{appdata_local}\\GestorMods\\programas\\NonVisualMelee"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Non-Visual Melee quedó en AppData\\Local\\GestorMods\\programas\\NonVisualMelee. Abre melee.exe; la primera vez pulsa Choose Disc y elige tu imagen: {imagen}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mk9access",
+      "nombre": "MK9 Access",
+      "juego": "mortal-kombat-9-xbox360",
+      "version": "1.0.29",
+      "autor": "BlindChallengerX",
+      "descripcion": "Lector de pantalla y sonidos para Mortal Kombat Komplete Edition en PC, con el port MK9 by Lauta. Habla español.",
+      "descripcion_larga": "Necesita tu imagen de Xbox 360 de Mortal Kombat Komplete Edition, versión europea, en .iso. Queda en AppData\\Local\\GestorMods\\programas\\MK9. Ábrelo con MK9 Access launch.cmd: la primera vez descarga el port MK9 by Lauta (unos 75 MB), te pide la imagen en la consola (pega la ruta) y copia unos 7 GB. Siempre se juega desde ese archivo. Con Control+F12 cambias el idioma; en español, el mod también habla español. Se actualiza solo.",
+      "pagina": "https://github.com/BlindChallengerX/MK9Access",
+      "idiomas": [
+        "en",
+        "es",
+        "pt",
+        "fr",
+        "de",
+        "it"
+      ],
+      "idioma_principal": "es",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BlindChallengerX/MK9Access",
+        "patron_archivo": "MK9Access-*.zip",
+        "url": "https://github.com/BlindChallengerX/MK9Access/releases/download/v1.0.29/MK9Access-1.0.29.zip",
+        "tipo": "zip",
+        "sha256": "39673b07cbfedb8573c30623b8361fb3be8e146cc4456d11c47a518be7f62689",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{appdata_local}\\GestorMods\\programas\\MK9"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "MK9 Access quedó en AppData\\Local\\GestorMods\\programas\\MK9. Abre MK9 Access launch.cmd en esa carpeta. Cuando la consola pida la imagen, pega esta ruta y pulsa Intro: {imagen}"
           }
         ]
       }
