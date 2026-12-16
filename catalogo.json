@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-15 12:21:31",
+  "actualizado": "2026-12-16 11:22:38",
   "programa": {
-    "version": "0.3.0",
-    "notas": "Corrige las carpetas de juegos que no se encontraban (también al elegirlas a mano), instala BepInEx y MelonLoader de los bits correctos para cada juego y arregla Inscryption Access. Desde ahora el programa se actualiza con un botón.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.3.0/GestorMods-0.3.0.zip",
-    "sha256": "e938b631d91beff1e784b0bd7b8eb0b1d799e453746195dd05252f158891fe57"
+    "version": "0.4.0",
+    "notas": "Abre tus juegos desde la pestaña Juegos (Control+J). La pestaña Juegos muestra solo tus juegos con sus mods instalados, y Alt+N añade los no encontrados para elegir su carpeta. Encuentra más juegos (GOG, Epic y Windows). Si una actualización del programa no arranca, vuelve sola a la versión anterior. Nuevo informe para reportar problemas, en el menú Ayuda.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.4.0/GestorMods-0.4.0.zip",
+    "sha256": "9188010ee77ee86396dc04dc9fb89e2788522f75ed6d0873f69f023007e317b8"
   },
   "juegos": {
     "8-bit-adventures": {
