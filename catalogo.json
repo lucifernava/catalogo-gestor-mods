@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-19 15:25:40",
+  "actualizado": "2026-12-20 12:48:28",
   "programa": {
-    "version": "0.7.1",
-    "notas": "Al instalar mods ya no se abren ventanas de consola ni hay que ejecutar archivos .bat: el gestor hace esos pasos. Reconoce muchos mods que ya tenías puestos a mano y puede hacerse cargo de ellos. Puedes elegir en qué disco se instalan los programas aparte y moverlos a otro disco con sus mods. Detecta GTA 2 y fangames de Pokémon. Mortal Kombat 9 se prepara solo y se abre directamente. Al desinstalar, se usa el desinstalador propio del mod cuando lo tiene. Y hay muchos mods nuevos en el catálogo.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.1/GestorMods-0.7.1.zip",
-    "sha256": "3b4dcbb928bf82bce5840f2ec5810dc8f60e994af5839eb96319bbee29e0db42"
+    "version": "0.7.2",
+    "notas": "Desinstalar un mod ahora quita todos sus archivos y devuelve los originales, aunque hayan cambiado. Las descargas que ya no hacen falta y las copias viejas de las actualizaciones del programa se borran solas. Al actualizar un mod se elige siempre el archivo de Windows. Y 37 mods tienen versión nueva en el catálogo, entre ellos Civilization VI y Against the Storm, que ahora habla español.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.2/GestorMods-0.7.2.zip",
+    "sha256": "235e1eceaeed669fd8caf6e648e0d22807febc3a2d9bfabef651508dc1784762"
   },
   "juegos": {
     "5omeday": {
@@ -3423,7 +3423,7 @@
       "id": "ygol-access",
       "nombre": "ygol-access",
       "juego": "yugioh-legacy-of-the-duelist",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "autor": "Leos-Khai",
       "descripcion": "Lee con lector de pantalla los menús, la historia, el editor de mazos, la tienda y los duelos.",
       "descripcion_larga": "Para Yu-Gi-Oh! Legacy of the Duelist: Link Evolution (versión de Steam, 64 bits). El mod habla en inglés. Al empezar el juego dice \"Yu-Gi-Oh accessibility mod loaded. Press F1 for hotkeys.\" F1 lista sus atajos.",
@@ -3436,9 +3436,9 @@
         "origen": "github",
         "repositorio": "Leos-Khai/ygol-access",
         "patron_archivo": "ygol-access-*.zip",
-        "url": "https://github.com/Leos-Khai/ygol-access/releases/download/v0.1.9/ygol-access-0.1.9.zip",
+        "url": "https://github.com/Leos-Khai/ygol-access/releases/download/v0.1.10/ygol-access-0.1.10.zip",
         "tipo": "zip",
-        "sha256": "e03fc86c1f075a3b56ae228bd0a766923cc3bb58b7f199076743c20c9abce137",
+        "sha256": "882193543a07c0137454a0ba0fbbaf7f2f3f7dca7e32cb3ecaf9096a6a6ea4ad",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -3464,7 +3464,7 @@
         ],
         "huella": {
           "ruta": "{juego}/xinput9_1_0.dll",
-          "sha256": "8f5c4fe0ee6a472970d4486aa3a77da39e6afd9490c8cb838ad54729a96378e0"
+          "sha256": "464af19a580f6f3368233c2a4c41aa088f535d9ebbbc050b5f9ec17fae58eb94"
         }
       }
     },
@@ -3599,7 +3599,7 @@
       "id": "civ-vi-accessibility-integration",
       "nombre": "Civ VI Accessibility Integration",
       "juego": "civilization-6",
-      "version": "1.6.0",
+      "version": "2.0.1",
       "autor": "flat-arther",
       "descripcion": "Hace Civilization VI jugable con lector de pantalla; habla en español.",
       "descripcion_larga": "Añade voz y navegación con teclado a menús, diálogos y pantallas del juego. Funciona con el juego base, Rise and Fall y Gathering Storm. Traducido por completo al español, francés, polaco y portugués. Copia una carpeta en la del juego y el mod en Documentos\\My Games\\Sid Meier's Civilization VI\\Mods; se activa solo.",
@@ -3622,10 +3622,10 @@
       "descarga": {
         "origen": "github",
         "repositorio": "flat-arther/Civ-VI-Accessibility-Integration",
-        "patron_archivo": "Civ-VI-Accessibility-Integration-*.zip",
-        "url": "https://github.com/flat-arther/Civ-VI-Accessibility-Integration/releases/download/v1.6.0/Civ-VI-Accessibility-Integration-1.6.0.zip",
+        "patron_archivo": "Civ-VI-Accessibility-Integration-*[0-9].zip",
+        "url": "https://github.com/flat-arther/Civ-VI-Accessibility-Integration/releases/download/v2.0.1/Civ-VI-Accessibility-Integration-2.0.1.zip",
         "tipo": "zip",
-        "sha256": "4b44ef7d1c40670827318c48a88abefaf51e71d67e375cd559747ef68e836bb1",
+        "sha256": "ee885bb6e22fe931ac30f6723bf06906b80a6ac5323850f9778d09a95d63b1e0",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -3637,7 +3637,7 @@
           },
           {
             "accion": "extraer",
-            "origen": "CivVi-Accessibility-Integration/*",
+            "origen": "Mods/CivVi-Accessibility-Integration/*",
             "destino": "{documentos}/My Games/Sid Meier's Civilization VI/Mods/CivVi-Accessibility-Integration"
           },
           {
@@ -3652,7 +3652,7 @@
         ],
         "huella": {
           "ruta": "{documentos}/My Games/Sid Meier's Civilization VI/Mods/CivVi-Accessibility-Integration/CivViAccess.modinfo",
-          "sha256": "b22652a4ccfed62c401a2846ef3e46167986a6fee25e1aaaa4ff79cf09449ad3"
+          "sha256": "e42fbff16196846f8b388b482727f449d9bcff942af19336f1ce6cb85f291f2c"
         }
       }
     },
@@ -4041,7 +4041,7 @@
       "id": "cultaccess",
       "nombre": "CultAccess (Cult of the Lamb)",
       "juego": "cult-of-the-lamb",
-      "version": "0.2.2",
+      "version": "0.3.2",
       "autor": "zersiax",
       "descripcion": "Accesibilidad para Cult of the Lamb, con voz en español.",
       "descripcion_larga": "Lee menús, diálogos, el culto, construcción y combate, con sonidos de apoyo. Versión de prueba. Se instala sin abrir ventanas; hace falta internet, porque descarga BepInEx de Thunderstore. Habla en 15 idiomas, incluido el español.",
@@ -4081,9 +4081,9 @@
         "origen": "github",
         "repositorio": "zersiax/cultaccess",
         "patron_archivo": "CultAccess-tester-*.zip",
-        "url": "https://github.com/zersiax/cultaccess/releases/download/v0.2.2/CultAccess-tester-0.2.2.zip",
+        "url": "https://github.com/zersiax/cultaccess/releases/download/v0.3.2/CultAccess-tester-0.3.2.zip",
         "tipo": "zip",
-        "sha256": "32323bfe7b91124a00d7a9ed706763cfc0e32f2f795c182dcec7bff5450e7739",
+        "sha256": "1792f257fa577b702fdb664b436a70925ddc3403a86b7a751d244ff36cc6e76e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -4777,7 +4777,7 @@
       "id": "foresight",
       "nombre": "Foresight (Chrono Trigger)",
       "juego": "chrono-trigger",
-      "version": "0.3.89",
+      "version": "0.3.90",
       "autor": "buu420",
       "descripcion": "Accesibilidad para Chrono Trigger de Steam: menús, diálogos, combate y guía de rutas.",
       "descripcion_larga": "Versión beta. Trae su propio cargador (Reloaded-II) y .NET de 32 bits. Usa la interfaz clásica del juego. Si otro mod usa winmm.dll habrá conflicto. Abre tu lector de pantalla antes del juego.",
@@ -4791,9 +4791,9 @@
         "origen": "github",
         "repositorio": "buu420/foresight",
         "patron_archivo": "Foresight-v*-beta-win-x86.zip",
-        "url": "https://github.com/buu420/foresight/releases/download/v0.3.89/Foresight-v0.3.89-beta-win-x86.zip",
+        "url": "https://github.com/buu420/foresight/releases/download/v0.3.90/Foresight-v0.3.90-beta-win-x86.zip",
         "tipo": "zip",
-        "sha256": "65c832ad8e458c35c87e8f0469f5b377007fd0de818ab48402e9266b7f16ca51",
+        "sha256": "dd274cf0fadb154c550f3ae85269a218d422077b6ed1aa91a821d9337d4c32f7",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5251,7 +5251,7 @@
       "id": "d2r-access",
       "nombre": "D2R Access (Diablo II: Resurrected)",
       "juego": "diablo-2-resurrected",
-      "version": "1.0.37",
+      "version": "1.0.42",
       "autor": "Ali-Bueno",
       "descripcion": "Hace Diablo II: Resurrected jugable a ciegas, con voz en español y sonidos espaciales.",
       "descripcion_larga": "Paquete completo: el mod, D2RLoader y Visual C++. Para Steam o Battle.net (versión 3.3 o 3.4). Cierra el juego antes. El manual está en README.html dentro de la carpeta del juego.",
@@ -5269,9 +5269,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/d2r-access",
         "patron_archivo": "D2RAccess.zip",
-        "url": "https://github.com/Ali-Bueno/d2r-access/releases/download/1.0.37/D2RAccess.zip",
+        "url": "https://github.com/Ali-Bueno/d2r-access/releases/download/1.0.42/D2RAccess.zip",
         "tipo": "zip",
-        "sha256": "7bf9ec3720c1d524c6a606e5b7030174682ecb2dd6200a19e4038037d58b0d43",
+        "sha256": "1d1c00e5ecb664b005dd595ad74283808d624a1ad45a964a293be5ff833a74b6",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5289,7 +5289,7 @@
         ],
         "huella": {
           "ruta": "{juego}/d2rloader/plugins/d2rl-d2r-access.dll",
-          "sha256": "f586ac03cb56b31aa1ea26c392f70b3e401df65e1c0fb7e4f020b4184421a55f"
+          "sha256": "0a8ab4df0d90cfec2924abfdcf30d9e7c6cd0f7a39b5d993ab04edbd939c79b5"
         }
       }
     },
@@ -5570,7 +5570,7 @@
       "id": "chronophone",
       "nombre": "Chronophone (Time Break Chronicles)",
       "juego": "time-break-chronicles",
-      "version": "0.9.81",
+      "version": "0.9.83",
       "autor": "EarthboundPromoter",
       "descripcion": "Accesibilidad para Time Break Chronicles: menús, diálogos, escenas, mapa y batallas.",
       "descripcion_larga": "Mod en beta. No necesita cargador ni cambia archivos del juego: añade lime.dll, prism.dll, un archivo de descripciones y la carpeta Chronophone.",
@@ -5583,9 +5583,9 @@
         "origen": "github",
         "repositorio": "EarthboundPromoter/Chronophone",
         "patron_archivo": "Chronophone-*.zip",
-        "url": "https://github.com/EarthboundPromoter/Chronophone/releases/download/v0.9.81/Chronophone-0.9.81.zip",
+        "url": "https://github.com/EarthboundPromoter/Chronophone/releases/download/v0.9.83/Chronophone-0.9.83.zip",
         "tipo": "zip",
-        "sha256": "d30711ccba944444f74fcd5a3d1df00f52f7e8e139e7dad42f3156f94d327457",
+        "sha256": "32bf29f746483ae63b7ea16aaf7ac8f2ea7739ed2a91ebaace2e30b5a7e09407",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5603,7 +5603,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Chronophone/OPTIONS.md",
-          "sha256": "4aed743a3be3b77f6dcb65d43330dbaeedcd2a093d463eecd5fc438760f59788"
+          "sha256": "c4488e505249ad56e5bb8f2997973d5eaec9400adf8da742e0bba22bffb6a5a6"
         }
       }
     },
@@ -6835,22 +6835,37 @@
       "id": "ats-accessibility-mod",
       "nombre": "Stormwatcher (Against the Storm)",
       "juego": "against-the-storm",
-      "version": "1.8.0",
+      "version": "2.0.0",
       "autor": "rashadnaqeeb",
-      "descripcion": "Stormwatcher: Against the Storm completo, con sus DLC, con teclado y lector de pantalla.",
-      "descripcion_larga": "Trae BepInEx incluido. Si es tu primera vez, empieza por tutorial.html, que queda en la carpeta del juego.",
+      "descripcion": "Stormwatcher: Against the Storm completo, con sus DLC, con teclado y lector de pantalla; habla en español.",
+      "descripcion_larga": "Trae BepInEx incluido. La versión 2 se hizo de nuevo y cambió casi todas las teclas: el signo de interrogación dice las que sirven en cada momento, y Control+M abre el menú del mod, donde está la ayuda.",
       "idiomas": [
-        "en"
+        "en",
+        "es",
+        "cs",
+        "de",
+        "fr",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "th",
+        "tr",
+        "uk",
+        "zh"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/ats-accessibility-mod",
       "descarga": {
         "origen": "github",
         "repositorio": "rashadnaqeeb/ats-accessibility-mod",
-        "patron_archivo": "ATSAccessibility-v*-with-BepInEx.zip",
-        "url": "https://github.com/rashadnaqeeb/stormwatcher/releases/download/v1.8.0/ATSAccessibility-v1.8.0-with-BepInEx.zip",
+        "patron_archivo": "Stormwatcher-v*-with-BepInEx.zip",
+        "url": "https://github.com/rashadnaqeeb/stormwatcher/releases/download/v2.0.0/Stormwatcher-v2.0.0-with-BepInEx.zip",
         "tipo": "zip",
-        "sha256": "1b693fd7d4928ac85ec08bf786c74d243fa24c7febd80e559851f624192e3167",
+        "sha256": "64baeba8d6986a103181fe5a935638fc953f46a328983ec61079b3faaad2dcda",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -6867,8 +6882,8 @@
           "{juego}/BepInEx/plugins/ATSAccessibility/ATSAccessibility.dll"
         ],
         "huella": {
-          "ruta": "{juego}/BepInEx/plugins/ATSAccessibility/ATSAccessibility.dll",
-          "sha256": "382a5d6320613ba012e6d0297cc1a69f0bb756705bf2815043ca9288af91d061"
+          "ruta": "{juego}/BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll",
+          "sha256": "ba1588c0b270e8178ca13cc015e1b152242f72fece7accc04feeedd47c9cd788"
         }
       }
     },
@@ -7110,7 +7125,7 @@
       "id": "braverys-vision",
       "nombre": "Bravery's Vision (Dissidia NT)",
       "juego": "dissidia-nt",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "autor": "buu420",
       "descripcion": "Voz y sonidos de combate para Dissidia Final Fantasy NT Free Edition (beta).",
       "descripcion_larga": "Versión beta para la edición gratuita de Steam, build 4740933, con el juego en inglés. Si ya tienes otro dinput8.dll en la carpeta del juego, choca con él. F11 repite; Ctrl+F11 da ayuda.",
@@ -7124,9 +7139,9 @@
         "origen": "github",
         "repositorio": "buu420/braverys-vision",
         "patron_archivo": "BraverysVision-*-Windows.zip",
-        "url": "https://github.com/buu420/braverys-vision/releases/download/v0.1.0/BraverysVision-0.1.0-Windows.zip",
+        "url": "https://github.com/buu420/braverys-vision/releases/download/v0.1.1/BraverysVision-0.1.1-Windows.zip",
         "tipo": "zip",
-        "sha256": "1d54fa6f32d888785503e088dddd1d0ee266c8dde995032c6969abc415f0005c",
+        "sha256": "fc2bc108510a0b612024f854a13d5436f21b56c181fac719f325ac2f51d8650b",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7149,7 +7164,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Accessibility/Tools/Test-BraverysVisionInstall.ps1",
-          "sha256": "899dcaeb1c393f0aa6c18fc3a53e14328bd28a1b74efba5119d5a6fdb10d901e"
+          "sha256": "93368adf1080e6e1163d2cb955ccc786d002b2f2e42657d643f2e34d10b3a486"
         }
       }
     },
@@ -7655,7 +7670,7 @@
       "id": "the-unseen-banner",
       "nombre": "The Unseen Banner (Battle Brothers)",
       "juego": "battle-brothers",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "autor": "aefren",
       "descripcion": "The Unseen Banner: Battle Brothers para jugadores ciegos, con su app de voz acompañante.",
       "descripcion_larga": "El juego debe estar en inglés. Se juega con el acceso directo \"Battle Brothers accesible\" del Escritorio, que abre la voz y después el juego por Steam. Queda en AppData\\Local\\GestorMods\\programas\\TheUnseenBanner.",
@@ -7668,9 +7683,9 @@
         "origen": "github",
         "repositorio": "aefren/the-unseen-banner",
         "patron_archivo": "TheUnseenBanner-*.zip",
-        "url": "https://github.com/aefren/the-unseen-banner/releases/download/v1.6.0/TheUnseenBanner-1.6.0.zip",
+        "url": "https://github.com/aefren/the-unseen-banner/releases/download/v1.7.0/TheUnseenBanner-1.7.0.zip",
         "tipo": "zip",
-        "sha256": "e7ac78b4c1b3c854a488ab63d7230a0f2e5577d265666424073deedf73baff39",
+        "sha256": "3b42c8f2d14593442ecef304cc144109d81d86977460ab81d5f19e261b634780",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7756,7 +7771,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.102",
+      "version": "0.2.114",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -7770,9 +7785,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.102/Visions-of-Grandshelt-0.2.102-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.114/Visions-of-Grandshelt-0.2.114-Windows.zip",
         "tipo": "zip",
-        "sha256": "a6b93caade9e674414805b26ff1c81ec7e5652107c90a9903965c69bbc545c4e",
+        "sha256": "c4cbdb3103aa409ec48955abbc60adf9b61397887175744089a50a90d3414e0e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7799,7 +7814,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "b36650b4fbd7fbd5222f08c3448dea1ccf7d225702902e13eb7cd6c0d3d6ee34"
+          "sha256": "9d5cb966309c7e8d221127265aae837e382052c86de53ee0dbfe11ffbef7838d"
         }
       }
     },
@@ -8150,7 +8165,7 @@
       "descarga": {
         "origen": "github",
         "repositorio": "stardew-access/stardew-access",
-        "patron_archivo": "stardew-access-*.zip",
+        "patron_archivo": "stardew-access-*[0-9].zip",
         "url": "https://github.com/stardew-access/stardew-access/releases/download/v1.6.2/stardew-access-1.6.2.zip",
         "tipo": "zip",
         "sha256": "2b75c3325d3f6eedff19ebbdc4dfd88f32133af1aae4a29dd3a9d52b75cd26c5",
@@ -8255,7 +8270,7 @@
       "id": "accessiblearena",
       "nombre": "Accessible Arena (MTG Arena)",
       "juego": "mtg-arena",
-      "version": "1.7",
+      "version": "1.7.1",
       "autor": "JeanStiletto",
       "descripcion": "Accessible Arena: Magic The Gathering Arena con lector de pantalla y teclado; funciona en español.",
       "descripcion_larga": "Su instalador pone MelonLoader y el mod. Habla en todos los idiomas del juego, también en español; F2 abre los ajustes del mod.",
@@ -8273,9 +8288,9 @@
         "origen": "github",
         "repositorio": "JeanStiletto/AccessibleArena",
         "patron_archivo": "AccessibleArenaInstaller.exe",
-        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7/AccessibleArenaInstaller.exe",
+        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7.1/AccessibleArenaInstaller.exe",
         "tipo": "exe",
-        "sha256": "47c701b14acb04408cf8e3297e11920c90e518bda603e8bf6691e7b36548aa3d",
+        "sha256": "a7007707aa5bca6fb6024dc3b98d74dea73079f8913a642d4b9ed2d7104baef5",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8503,7 +8518,7 @@
       "id": "echo-stone",
       "nombre": "Echo Stone (Marvel vs. Capcom: Infinite)",
       "juego": "marvel-vs-capcom-infinite",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "autor": "buu420",
       "descripcion": "Echo Stone: lector de pantalla, sonidos de combate y descripciones de la historia para Marvel vs. Capcom Infinite (beta).",
       "descripcion_larga": "El gestor comprueba que el juego sea la versión de Steam que pide el mod y guarda copias. Cierra el juego antes.",
@@ -8517,9 +8532,9 @@
         "origen": "github",
         "repositorio": "buu420/echo-stone",
         "patron_archivo": "EchoStone-*-Windows.zip",
-        "url": "https://github.com/buu420/echo-stone/releases/download/v0.1.1/EchoStone-0.1.1-Windows.zip",
+        "url": "https://github.com/buu420/echo-stone/releases/download/v0.1.2/EchoStone-0.1.2-Windows.zip",
         "tipo": "zip",
-        "sha256": "7cc7b9afd59e90433cd8bb5c0a205518643c4a62aed221d79dc618d282b72f52",
+        "sha256": "1dc5cf96ca367bb0e5d88f9f26e14a6597f22d73f37c9d067080efb5f7dca213",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8543,7 +8558,7 @@
         ],
         "huella": {
           "ruta": "{juego}/MVCI/Binaries/Win64/scripts/MVCIAccess.asi",
-          "sha256": "1258175691898debf6bc63c97f94e396ce0dc5095a1f95366c99aedd5f30552a"
+          "sha256": "9429528f51633beb70ed05f2a1b9bba65e253d18b33d57617900c4f0ae5e7bcc"
         }
       }
     },
@@ -8633,7 +8648,7 @@
       "id": "graveyard-keeper-ii-access",
       "nombre": "Graveyard Keeper II Access",
       "juego": "graveyard-keeper-2",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "autor": "Svenja001",
       "descripcion": "Hace Graveyard Keeper 2 jugable a ciegas: menús, diálogos, mundo, fabricar, construir y caminar a objetos.",
       "descripcion_larga": "Versión temprana, con BepInEx incluido. Las teclas están en Accessibility-Mod-KEYBINDINGS.md, en la carpeta del juego.",
@@ -8646,9 +8661,9 @@
         "origen": "github",
         "repositorio": "Svenja001/Graveyard-Keeper-II-Access",
         "patron_archivo": "GraveyardKeeper2Accessibility_v*_WithBepInEx.zip",
-        "url": "https://github.com/Svenja001/Graveyard-Keeper-II-Access/releases/download/v0.2.5/GraveyardKeeper2Accessibility_v0.2.5_WithBepInEx.zip",
+        "url": "https://github.com/Svenja001/Graveyard-Keeper-II-Access/releases/download/v0.2.6/GraveyardKeeper2Accessibility_v0.2.6_WithBepInEx.zip",
         "tipo": "zip",
-        "sha256": "e9964f9bd288522b1b23d8e8f16ce3769499426fb905aa1d8c50859af1a0048d",
+        "sha256": "92b5011a4a3bf38670fddd979e232a9159114c5cb5dde5bd702095895223091e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8666,7 +8681,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/GraveyardKeeper2Accessibility/GraveyardKeeper2Accessibility.dll",
-          "sha256": "41c37280285b4aabcb2cbb7b27ef3532b87ea812c6db56ce9c6b4786bad87d24"
+          "sha256": "a04abaaa18a8113ad011fb40978770937df1860baf0630b5aa22a5316a68da10"
         }
       }
     },
@@ -9015,7 +9030,7 @@
       "descarga": {
         "origen": "github",
         "repositorio": "VIPPotato/melatonin-access",
-        "patron_archivo": "MelatoninAccess-v*.zip",
+        "patron_archivo": "MelatoninAccess-v*[0-9].zip",
         "url": "https://github.com/VIPPotato/melatonin-access/releases/download/v1.4/MelatoninAccess-v1.4.zip",
         "tipo": "zip",
         "sha256": "b088af9155d24f5305186de6aada920f988b57889ffce0f8a5fe67b5f1941caa",
@@ -9044,7 +9059,7 @@
       "id": "metaphor-accessibility",
       "nombre": "Metaphor Accessibility",
       "juego": "metaphor-refantazio",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "autor": "Sour-Dev-Home",
       "descripcion": "Lee los diálogos de Metaphor ReFantazio en voz alta, con sonidos para moverte y pelear (solo capítulo 1 por ahora).",
       "descripcion_larga": "Versión temprana: la mayoría de los menús todavía no se leen. El gestor pone Reloaded II y el mod sin abrir ventanas; hace falta internet y el juego instalado con Steam. Se juega con el acceso directo \"Metaphor ReFantazio with accessibility\" del Escritorio.",
@@ -9057,9 +9072,9 @@
         "origen": "github",
         "repositorio": "Sour-Dev-Home/metaphor-accessibility",
         "patron_archivo": "metaphor-accessibility-v*.zip",
-        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.1.0/metaphor-accessibility-v0.1.0.zip",
+        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.1.1/metaphor-accessibility-v0.1.1.zip",
         "tipo": "zip",
-        "sha256": "5856691516b9e7c3ff3a04c37a90960c35a17890aff36c345e4ffdd7b7dd5509",
+        "sha256": "72e7298e5f4b184fff8ffe8a15f35cc43b92011026e6b3d4b871fc4e4c627e03",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9223,7 +9238,7 @@
       "id": "nocturne-access",
       "nombre": "Nocturne Access",
       "juego": "smt-nocturne",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "autor": "Artemis626",
       "descripcion": "Hace Shin Megami Tensei III Nocturne HD Remaster jugable de principio a fin con NVDA.",
       "descripcion_larga": "Paquete completo con MelonLoader 0.6.1 incluido. Se recomienda el DLC gratuito Chronicle Pack. La guía y las teclas quedan en la carpeta Nocturne Access del juego.",
@@ -9236,9 +9251,9 @@
         "origen": "github",
         "repositorio": "Artemis626/nocturne-access",
         "patron_archivo": "NocturneAccess-*-full.zip",
-        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.2/NocturneAccess-1.0.2-full.zip",
+        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.3/NocturneAccess-1.0.3-full.zip",
         "tipo": "zip",
-        "sha256": "b8db3757c2137260b995d9e0a134c4cc0a6c42368fa9992915bd6775ed92c1b4",
+        "sha256": "fab888138a7cf02b60784edc35418a11efd443c69b55ccfaa5c26339be736d00",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9256,7 +9271,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/NocturneAccess.dll",
-          "sha256": "271d8e20762b50d41b5dc5dbddf4ce9bdf85ee66e062275a1b0c11f2250155be"
+          "sha256": "01f19e351bbabbac4f761bab31b4bee53a57b5ec80773c86d73d589092ca8e45"
         }
       }
     },
@@ -9576,7 +9591,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "0.10.1",
+      "version": "0.10.3",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -9590,9 +9605,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v0.10.1/PokeEssentialsAccess_v0.10.1.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v0.10.3/PokeEssentialsAccess_v0.10.3.zip",
         "tipo": "zip",
-        "sha256": "28f11927c32d6a71b79fd05e5f1021f4cdf96cc3e4ae94bd1bfa2cbb5b684b54",
+        "sha256": "a04db7d961fe4c76eb6e291dcbc5150b700edd805c7bbe5351b31918486010a4",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9716,7 +9731,7 @@
       "id": "say-the-spire2",
       "nombre": "Say the Spire 2",
       "juego": "slay-the-spire-2",
-      "version": "1.6.1",
+      "version": "1.6.2",
       "autor": "bradjrenshaw",
       "descripcion": "Say the Spire 2: lector de pantalla para Slay the Spire 2.",
       "descripcion_larga": "Abre el juego una vez antes de instalar. Su instalador encuentra el juego, copia el mod y activa los mods en los ajustes. Para usar mando, desactiva Steam Input para este juego.",
@@ -9729,7 +9744,7 @@
         "origen": "github",
         "repositorio": "bradjrenshaw/say-the-spire2",
         "patron_archivo": "SayTheSpire2Installer.exe",
-        "url": "https://github.com/bradjrenshaw/say-the-spire2/releases/download/v1.6.1/SayTheSpire2Installer.exe",
+        "url": "https://github.com/bradjrenshaw/say-the-spire2/releases/download/v1.6.2/SayTheSpire2Installer.exe",
         "tipo": "exe",
         "sha256": "1b79c2544ebe4830df897c1bd95caca20966f187e4ba55709991cecabc92c1c9",
         "huella_origen": "publicada por GitHub"
@@ -9980,7 +9995,7 @@
       "id": "so2raccess",
       "nombre": "SO2R Access (Star Ocean)",
       "juego": "star-ocean-2r",
-      "version": "0.6.3",
+      "version": "0.7.0",
       "autor": "Yakku5226",
       "descripcion": "Hace Star Ocean The Second Story R jugable a ciegas: menús, diálogos, sonidos y navegación guiada.",
       "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Funciona también con la demo.",
@@ -9996,9 +10011,9 @@
         "origen": "github",
         "repositorio": "Yakku5226/SO2RAccess",
         "patron_archivo": "SO2RAccess.zip",
-        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v0.6.3/SO2RAccess.zip",
+        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v0.7.0/SO2RAccess.zip",
         "tipo": "zip",
-        "sha256": "20ef711dad5eb3abb29606cba553d0bd05eaa6bda831ae0812001c7a21c7711e",
+        "sha256": "2c5bc724337b7b105e284a59339f4a702544601a02d69d56bc78ca8b9b617d7c",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10029,7 +10044,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/SO2RAccess.dll",
-          "sha256": "5a62bbd7b822aa966adf97ef7e06d8520dd9eccfe64a0279e34dea356efb07fb"
+          "sha256": "f118ae3b128aa1f36e8d0586c0761fa787b1cdfe54f1187b5fd2eecc5e85e620"
         }
       }
     },
@@ -10380,7 +10395,7 @@
       "id": "tekken8access",
       "nombre": "Tekken 8 Access",
       "juego": "tekken-8",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "autor": "BlindChallengerX",
       "descripcion": "Lee los menús, la selección de personaje y los subtítulos de la historia de Tekken 8.",
       "descripcion_larga": "Trae el cargador UE4SS 3.0.1 y se instala en Polaris\\Binaries\\Win64. Juego con partidas en línea: los mods pueden chocar con sus normas, úsalo con cuidado.",
@@ -10393,9 +10408,9 @@
         "origen": "github",
         "repositorio": "BlindChallengerX/Tekken8Access",
         "patron_archivo": "Tekken8Access-*.zip",
-        "url": "https://github.com/BlindChallengerX/Tekken8Access/releases/download/v1.0.2/Tekken8Access-1.0.2.zip",
+        "url": "https://github.com/BlindChallengerX/Tekken8Access/releases/download/v1.0.3/Tekken8Access-1.0.3.zip",
         "tipo": "zip",
-        "sha256": "c79637f4a48f58c91e340737a4f2dca63e933c7a5cbcf84835b78e3cd6a3402e",
+        "sha256": "8b0b7dc45ca2b04194702dc6215092ef08949512fd655a3852f34445eefa5d56",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10413,7 +10428,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Polaris/Binaries/Win64/Mods/TekkenA11y/speaker/TekkenA11yHelper.exe",
-          "sha256": "e66765dcb2d8053eacbc87cab4adb77272c2e3a7419acdd98e1d5b5f81a68f9b"
+          "sha256": "716062d1df8f219709df9b4522058daebdb0b8302c330c960c97681b6d867128"
         }
       }
     },
@@ -10510,7 +10525,7 @@
       "descarga": {
         "origen": "github",
         "repositorio": "Lirin111/The-Longest-Journey-Access",
-        "patron_archivo": "TLJAccess-v*.zip",
+        "patron_archivo": "TLJAccess-v*[0-9].zip",
         "url": "https://github.com/Lirin111/The-Longest-Journey-Access/releases/download/v1.2.2/TLJAccess-v1.2.2.zip",
         "tipo": "zip",
         "sha256": "b6d5f285f68d99c4311742021163e55d2ae4acb1994c2f04de10b3881e965d80",
@@ -10793,7 +10808,7 @@
       "id": "wendyquestaccess",
       "nombre": "WendyQuest Access",
       "juego": "wendyquest",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla para WendyQuest: menús, diálogos, batallas, rutas, caminar solo y sonidos.",
       "descripcion_larga": "Necesita .NET Framework 4.8 y el juego en inglés. Juega con NVDA en modo foco (NVDA+Espacio).",
@@ -10806,9 +10821,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/WendyQuestAccess",
         "patron_archivo": "WendyQuestAccess-*-manual.zip",
-        "url": "https://github.com/bladestorm360/WendyQuestAccess/releases/download/v1.0.0/WendyQuestAccess-1.0.0-manual.zip",
+        "url": "https://github.com/bladestorm360/WendyQuestAccess/releases/download/v1.0.1/WendyQuestAccess-1.0.1-manual.zip",
         "tipo": "zip",
-        "sha256": "682f64af2209b71937c297811bd873d8027c379870c6ad6274a9862d6f22249c",
+        "sha256": "8e19d4aa13b8447c036bb23a520593b9dbf7f8fa8b56e7ca6a21e8a56a78aa2f",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11215,7 +11230,7 @@
       "id": "soc-access",
       "nombre": "Songs of Conquest Access",
       "juego": "songs-of-conquest",
-      "version": "1.0.2",
+      "version": "1.1.2",
       "autor": "Neurrone",
       "descripcion": "Hace Songs of Conquest jugable con lector de pantalla.",
       "descripcion_larga": "Su instalador encuentra el juego y pone el mod. La guía completa está en la página del mod.",
@@ -11228,9 +11243,9 @@
         "origen": "github",
         "repositorio": "Neurrone/soc-access",
         "patron_archivo": "SongsOfConquestAccessInstaller.exe",
-        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.0.2/SongsOfConquestAccessInstaller.exe",
+        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.1.2/SongsOfConquestAccessInstaller.exe",
         "tipo": "exe",
-        "sha256": "33bb4090f190fc2e1f0f744f98a3dbeedd9ec7371be62bfaf28d0b4dc858da1e",
+        "sha256": "0900b0b7bebd97cd29d044516ee4bbaad9e5d87bd33b1a0dbbb2c57a6cfeff63",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11563,7 +11578,7 @@
       "categoria": "cargador",
       "nombre": "Ultimate ASI Loader (XCOM 2)",
       "juego": "xcom-2",
-      "version": "10.1.3",
+      "version": "10.1.4",
       "autor": "ThirteenAG",
       "descripcion": "Cargador de complementos ASI (dinput8.dll) para XCOM 2: War of the Chosen.",
       "descripcion_larga": "Pone dinput8.dll junto a XCom2.exe, en XCom2-WarOfTheChosen\\Binaries\\Win64. Lo necesita X2Access.",
@@ -11576,9 +11591,9 @@
         "repositorio": "ThirteenAG/Ultimate-ASI-Loader",
         "patron_archivo": "Ultimate-ASI-Loader_x64.zip",
         "patron_etiqueta": "v*",
-        "url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/download/v10.1.3/Ultimate-ASI-Loader_x64.zip",
+        "url": "https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases/download/v10.1.4/Ultimate-ASI-Loader_x64.zip",
         "tipo": "zip",
-        "sha256": "704b1da89767cf5559778ae451516e334efc7512a0589a84b5f88dc712fa2718",
+        "sha256": "67f8e8e775b8144301e69c38139ac231bf496a4dcc766c12e48d864eda8608d3",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11708,7 +11723,7 @@
       "id": "poe1access",
       "nombre": "PoE1Access (Path of Exile)",
       "juego": "path-of-exile",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "autor": "Random4358",
       "descripcion": "Programa aparte que hace Path of Exile jugable sin ver la pantalla: menús, objetos, radar de paredes y sonidos; habla en español.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con PoE1Access.exe. Necesita el entorno .NET 10 Desktop Runtime de Microsoft (el programa avisa si falta) y Visual C++. La primera vez pide descargar Exile API, el programa que lee el juego, y aparta sus complementos que pulsan teclas. El juego debe estar en ventana o ventana a pantalla completa; se recomienda mando.",
@@ -11729,9 +11744,9 @@
         "origen": "github",
         "repositorio": "Random4358/PoE1Access",
         "patron_archivo": "PoE1Access.zip",
-        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.7.0/PoE1Access.zip",
+        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.8.0/PoE1Access.zip",
         "tipo": "zip",
-        "sha256": "4b5490eef1115a79f0dd4cce81fc98066d84b63baaf6d711b2403be36af0dbaa",
+        "sha256": "334c3b024ac9c3555fbd78c9381f02da29cd0bcdbfb9e3f993633eb01a6b6a8b",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11760,7 +11775,7 @@
       "id": "poe2-access",
       "nombre": "Poe2Access (Path of Exile 2)",
       "juego": "path-of-exile-2",
-      "version": "2026.12.16-4",
+      "version": "2026.12.20",
       "autor": "Ali-Bueno",
       "descripcion": "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
@@ -11783,9 +11798,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/poe2-access",
         "patron_archivo": "Poe2Access.zip",
-        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.16-4/Poe2Access.zip",
+        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.20/Poe2Access.zip",
         "tipo": "zip",
-        "sha256": "85c0c4991cddfc0b0c75dabaab659a628c674b6b2795988d9b7031d3823c34f4",
+        "sha256": "3ab04831f0944c2d98bad5d67b31d749c418db49b60be907de056e31437ab070",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12338,7 +12353,7 @@
       "id": "probably-accessible",
       "nombre": "Probably Accessible",
       "juego": "probably-stolen",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "autor": "gomods1",
       "descripcion": "Lee todo Probably Stolen con tu lector de pantalla y da teclado a cada pantalla.",
       "descripcion_larga": "Para la versión de Steam (probada con la 1.0.1.5). Trae BepInEx incluido. Al abrir el juego debe oírse \"Probably Accessible loaded\"; F1 en cualquier pantalla dice sus teclas.",
@@ -12350,9 +12365,9 @@
         "origen": "github",
         "repositorio": "gomods1/probably_accessible",
         "patron_archivo": "ProbablyAccessible-v*.zip",
-        "url": "https://github.com/gomods1/probably_accessible/releases/download/v0.2.0/ProbablyAccessible-v0.2.0.zip",
+        "url": "https://github.com/gomods1/probably_accessible/releases/download/v0.2.1/ProbablyAccessible-v0.2.1.zip",
         "tipo": "zip",
-        "sha256": "2f641382667e7e4cf13a0acaba17f292e7d59617fe708dfba5a8fc34fc73888c",
+        "sha256": "9f81cd144264ee4a32a38ab8069c30d41c54eaeabaee32e8b0a29d03e3ad7b1c",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12371,7 +12386,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/ProbablyAccessible/ProbablyAccessible.dll",
-          "sha256": "f7cd5a5dec601eeb73c29ddc9249ac983ecdebb1329daa1add598d6fc7d3bf67"
+          "sha256": "f2a258ee1d32f5f27c720dbb8047b6686ddbf91558031764c6a702152da8b456"
         }
       }
     },
@@ -12517,7 +12532,7 @@
       "id": "rift-access",
       "nombre": "Rift Access",
       "juego": "rift-of-the-necrodancer",
-      "version": "0.3.0",
+      "version": "0.3.1",
       "autor": "gomods1",
       "descripcion": "Rift of the NecroDancer con lector de pantalla y sonidos que avisan cuándo y en qué carril golpear.",
       "descripcion_larga": "Trae BepInEx 5. Los menús y diálogos se leen en el idioma del juego (también español). Cada monstruo suena en su carril antes de llegar; F1 tiene una guía de sonidos.",
@@ -12533,9 +12548,9 @@
         "origen": "github",
         "repositorio": "gomods1/RiftAccess",
         "patron_archivo": "RiftAccess-v*.zip",
-        "url": "https://github.com/gomods1/RiftAccess/releases/download/v0.3.0/RiftAccess-v0.3.0.zip",
+        "url": "https://github.com/gomods1/RiftAccess/releases/download/v0.3.1/RiftAccess-v0.3.1.zip",
         "tipo": "zip",
-        "sha256": "3a3b2c34ae8d9ca0d9f8746775aea811445df1404162380bed05053db6165e59",
+        "sha256": "c34110a17ed4e5316303fa9713458f160b83cb006f0449efcf0a2a8eb04316fe",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12554,7 +12569,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/RiftAccess/RiftAccess.dll",
-          "sha256": "72a29de22fdbe9861e5df3350a7a5bf50f468ca25a6598428c7beadfcfcaf5f4"
+          "sha256": "6245c7683e8683066b0de5780a15e6719a7a140244a9ea7ea4ea22fd3dd060fa"
         }
       }
     },
@@ -13360,7 +13375,7 @@
       "id": "injustice-2-access",
       "nombre": "Injustice 2 Access",
       "juego": "injustice-2",
-      "version": "0.1.9",
+      "version": "0.1.11",
       "autor": "Lethal-Lawnmower",
       "descripcion": "Otro mod para Injustice 2 (Steam): menús y combates con lector de pantalla.",
       "descripcion_larga": "Versión temprana. Es distinto del mod de Gigasound: no uses los dos a la vez (trae Remove Other Mod.exe para quitar el otro). Va en Binaries\\Retail, junto a Injustice2.exe.",
@@ -13372,9 +13387,9 @@
         "origen": "github",
         "repositorio": "Lethal-Lawnmower/injustice-access",
         "patron_archivo": "InjusticeAccess2-*.zip",
-        "url": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.9/InjusticeAccess2-0.1.9.zip",
+        "url": "https://github.com/Lethal-Lawnmower/injustice-access/releases/download/injustice2-v0.1.11/InjusticeAccess2-0.1.11.zip",
         "tipo": "zip",
-        "sha256": "ac026a7e1636d3a503977e32592ea11f6bb1c97420da3aeedf8f0829e4621f80",
+        "sha256": "8d82f967158c01e5abdb45d4849ecc3c03591872cb3a8c885343b98096dab8c2",
         "patron_etiqueta": "injustice2-v*",
         "huella_origen": "publicada por GitHub"
       },
@@ -13747,7 +13762,7 @@
       "id": "voyageraccess",
       "nombre": "Voyager Access",
       "juego": "star-trek-voyager-across-the-unknown",
-      "version": "0.4.29",
+      "version": "0.4.31",
       "autor": "csm120",
       "descripcion": "Star Trek: Voyager - Across the Unknown con lector de pantalla (también la demo gratis de Steam).",
       "descripcion_larga": "Se instala con el instalador del autor (firmado): el gestor lo descarga y lo abre. Funciona con el juego completo o con la demo gratuita. Hecho por un jugador ciego.",
@@ -13759,9 +13774,9 @@
         "origen": "github",
         "repositorio": "csm120/VoyagerAccess",
         "patron_archivo": "VoyagerAccessSetup.exe",
-        "url": "https://github.com/csm120/VoyagerAccess/releases/download/v0.4.29/VoyagerAccessSetup.exe",
+        "url": "https://github.com/csm120/VoyagerAccess/releases/download/v0.4.31/VoyagerAccessSetup.exe",
         "tipo": "exe",
-        "sha256": "4f8634b9fdb6ad04643d6fee9aba2b79863c0b17964d4f635cce4175bec7c926",
+        "sha256": "56ea4efc2e149dae2746c02bb6cee1a69bfd78e08c409baadb48b0702025cbbd",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -15007,7 +15022,7 @@
       "id": "rtcw-accessibility",
       "nombre": "Return to Castle Wolfenstein accesible",
       "juego": "rtcw",
-      "version": "rtcw-test-400",
+      "version": "rtcw-test-404",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
       "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el gestor los copia solo. Versión de prueba que cambia casi a diario.",
@@ -15019,9 +15034,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/RTCW-accessibility-mode",
         "patron_archivo": "rtcw-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-400/rtcw-accessibility-rtcw-test-400-windows.zip",
+        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-404/rtcw-accessibility-rtcw-test-404-windows.zip",
         "tipo": "zip",
-        "sha256": "708e0f532fe831386de4a2a2a10cd16771d7574ef036c03a3c7ba893da330b27",
+        "sha256": "69607fa25ea3ef3f801cfb005c49bf4f34354746282818ccd735c11bb6c099a2",
         "patron_etiqueta": "rtcw-test-*",
         "huella_origen": "publicada por GitHub"
       },
@@ -15386,7 +15401,7 @@
       "id": "dragon-age-origins-access",
       "nombre": "Dragon Age: Origins Access",
       "juego": "dragon-age-origins",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "autor": "blindadventurer",
       "descripcion": "Dragon Age: Origins con lector de pantalla. Atención: los avisos del mod están en ruso.",
       "descripcion_larga": "Los mensajes propios del mod solo están en ruso; los textos del juego se leen en el idioma del juego. Lee menús, diálogos, inventario y combate, y camina solo hasta lo que elijas. El mismo instalador sirve para Origins y para Dragon Age II: elige Dragon Age: Origins. Pide permiso de administrador e internet.",
@@ -15402,9 +15417,9 @@
         "origen": "github",
         "repositorio": "blindadventurer/DragonAgeAccess",
         "patron_archivo": "DragonAgeAccess-Setup.exe",
-        "url": "https://github.com/blindadventurer/DragonAgeAccess/releases/download/v0.6.0/DragonAgeAccess-Setup.exe",
+        "url": "https://github.com/blindadventurer/DragonAgeAccess/releases/download/v0.6.1/DragonAgeAccess-Setup.exe",
         "tipo": "exe",
-        "sha256": "32b748d1cd7873f2cd0d6553ed536063a8e66e0a5eecddd1c78e6865c8efc15f",
+        "sha256": "5feb4111291b24cc29d7e03b365f2a2f296a28c81527cf12852c5d20d5737427",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -15426,7 +15441,7 @@
       "id": "dragon-age-2-access",
       "nombre": "Dragon Age II Access",
       "juego": "dragon-age-2",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "autor": "blindadventurer",
       "descripcion": "Dragon Age II con lector de pantalla. Atención: los avisos del mod están en ruso.",
       "descripcion_larga": "Los mensajes propios del mod solo están en ruso; los textos del juego se leen en el idioma del juego. Lee menús, diálogos, inventario y combate, y camina solo hasta lo que elijas. El mismo instalador sirve para Origins y para Dragon Age II: elige Dragon Age II. Pide permiso de administrador e internet.",
@@ -15442,9 +15457,9 @@
         "origen": "github",
         "repositorio": "blindadventurer/DragonAgeAccess",
         "patron_archivo": "DragonAgeAccess-Setup.exe",
-        "url": "https://github.com/blindadventurer/DragonAgeAccess/releases/download/v0.6.0/DragonAgeAccess-Setup.exe",
+        "url": "https://github.com/blindadventurer/DragonAgeAccess/releases/download/v0.6.1/DragonAgeAccess-Setup.exe",
         "tipo": "exe",
-        "sha256": "32b748d1cd7873f2cd0d6553ed536063a8e66e0a5eecddd1c78e6865c8efc15f",
+        "sha256": "5feb4111291b24cc29d7e03b365f2a2f296a28c81527cf12852c5d20d5737427",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -15750,7 +15765,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.226",
+      "version": "0.1.228",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -15775,9 +15790,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.226/WhispersOfBalamb-v0.1.226-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.228/WhispersOfBalamb-v0.1.228-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "4736825697cfd9cdf255863285cf44a3555ea80906a83f7bc0cd2acbb205764a",
+        "sha256": "0624a9fdc1d245a7e644f75e452d8bd62fa9bd11b860a759e174ba6d47a1d1f7",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -16228,7 +16243,7 @@
       "id": "fm27-access",
       "nombre": "Football Manager 27 Access",
       "juego": "football-manager-27",
-      "version": "0.8.1",
+      "version": "0.9.0",
       "autor": "leoguimaoficial",
       "descripcion": "Football Manager 27 con lector de pantalla. El instalador y la guía están en varios idiomas.",
       "descripcion_larga": "Su instalador busca el juego y baja el mod (unos 115 MB): elige el idioma y la instalación del juego. Necesita el juego completo actualizado.",
@@ -16240,7 +16255,7 @@
         "origen": "github",
         "repositorio": "leoguimaoficial/Football-Manager-2027-Access",
         "patron_archivo": "FM27Access-Installer.exe",
-        "url": "https://github.com/leoguimaoficial/Football-Manager-2027-Access/releases/download/v0.8.1/FM27Access-Installer.exe",
+        "url": "https://github.com/leoguimaoficial/Football-Manager-2027-Access/releases/download/v0.9.0/FM27Access-Installer.exe",
         "tipo": "exe",
         "sha256": "5d877685a7a035e6fb3d578327201f76f0cc0c367c8e3c85c17628e8ac4fc5e1",
         "huella_origen": "publicada por GitHub"
@@ -16796,7 +16811,7 @@
       "id": "re4access-gvendony",
       "nombre": "RE4Access (gvendony)",
       "juego": "resident-evil-4",
-      "version": "0.1.7",
+      "version": "0.1.9",
       "autor": "gvendony",
       "descripcion": "Resident Evil 4 Remake con lector de pantalla.",
       "descripcion_larga": "Trae REFramework incluido. La guía queda en RE4Access\\USER_GUIDE.html. No lo instales junto con el otro mod de este juego.",
@@ -16809,9 +16824,9 @@
         "origen": "github",
         "repositorio": "gvendony/resident-evil-4-remake-access",
         "patron_archivo": "RE4Access-[0-9]*.zip",
-        "url": "https://github.com/gvendony/resident-evil-4-remake-access/releases/download/v0.1.7/RE4Access-0.1.7.zip",
+        "url": "https://github.com/gvendony/resident-evil-4-remake-access/releases/download/v0.1.9/RE4Access-0.1.9.zip",
         "tipo": "zip",
-        "sha256": "8fb5b89991f98da5a207adfa3d89b1d00b87e33c928586a09b1dd697c7419c96",
+        "sha256": "f14e631b8f93349849ddf6dc95d1631d9049750ccff00014d76ff210f03c8e3a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -16830,7 +16845,7 @@
         ],
         "huella": {
           "ruta": "{juego}/reframework/plugins/re4access_speech.dll",
-          "sha256": "91fd1d4707b0918c96f1bcaa5dc545c81fe73d0c7c09920ef159dee9c8d4d303"
+          "sha256": "da88046164f29255bf18a0396879c4e4c2fc984079b7ce44320c5ba590fdad28"
         }
       }
     },
@@ -18914,7 +18929,7 @@
       "id": "elite-dangerous-access",
       "nombre": "Elite Dangerous Access",
       "juego": "elite-dangerous-access",
-      "version": "1.0.0-beta.3",
+      "version": "1.0.0-beta.4",
       "autor": "sheldon-im",
       "descripcion": "Elite Dangerous con NVDA, braille y sonido 3D: menús, vuelo, comercio, atraque y combate.",
       "descripcion_larga": "Es un programa aparte que se usa junto con el juego, con teclado. Si tienes Odyssey, elige \"Elite Dangerous: Horizons\" en la pestaña Elite Launcher antes de pulsar Play. Todavía no cubre caminar a pie, la minería ni el tutorial del juego; empieza en Solo Play con la guía tutorial.md.",
@@ -18927,9 +18942,9 @@
         "origen": "github",
         "repositorio": "sheldon-im/elite-dangerous-access",
         "patron_archivo": "EliteDangerousAccess-v*-win64-portable.zip",
-        "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-beta.3/EliteDangerousAccess-v1.0.0-beta.3-win64-portable.zip",
+        "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-beta.4/EliteDangerousAccess-v1.0.0-beta.4-win64-portable.zip",
         "tipo": "zip",
-        "sha256": "c8fb9b559528c96878a9cbfd669c23adb8bbc531cfb62576f549607de30c5e5f",
+        "sha256": "5da3edc6d8aeba70a0445196c31c44b5a2c1b49b3bcf60d2c892ae31613c18bd",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19086,7 +19101,7 @@
       "id": "d4-assist",
       "nombre": "Diablo 4 Assist (Diablo IV)",
       "juego": "diablo-4-assist",
-      "version": "0.1.49",
+      "version": "0.1.50",
       "autor": "Ali-Bueno",
       "descripcion": "Diablo IV en español con NVDA: guía por mazmorras, misiones, objetos, personajes y jefes con sonidos.",
       "descripcion_larga": "Programa aparte que se abre junto con el juego. Habla en el idioma del juego; el español lo escribió el propio autor. Al abrirlo dice que está activo y queda junto al reloj. Las direcciones son las de la palanca del mando. Cruceta izquierda, o Control+Alt+Mayúsculas+G, activa la guía.",
@@ -19099,9 +19114,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/d4-assist",
         "patron_archivo": "D4Assist.zip",
-        "url": "https://github.com/Ali-Bueno/d4-assist/releases/download/v0.1.49/D4Assist.zip",
+        "url": "https://github.com/Ali-Bueno/d4-assist/releases/download/v0.1.50/D4Assist.zip",
         "tipo": "zip",
-        "sha256": "8e284cb74a9d1a8de1f5211bcbfb06e01849057569dbe43e9392057e84cc0b22",
+        "sha256": "e155b94f492f9861eb62cb1d598e744ffe99fc2083dc664b1ddf25cc257d86fa",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19124,7 +19139,7 @@
         ],
         "huella": {
           "ruta": "{juego}/D4Assist.exe",
-          "sha256": "d0a77c3894ee69a0ccfa3f2786170b3460855df904f2fe0bda25e1a83239dc51"
+          "sha256": "ae0f9c8c564de4f810926b044af1630aa5cb1f1ea52d7bf1ae1c19799c31b8dd"
         }
       }
     },
@@ -19425,7 +19440,7 @@
       "id": "non-visual-melee",
       "nombre": "Non-Visual Melee",
       "juego": "smash-bros-melee",
-      "version": "a11y 0.3.0",
+      "version": "a11y 0.4.0",
       "autor": "ohylli (port melee-pc de 999sian)",
       "descripcion": "Port para PC de Super Smash Bros. Melee jugable sin ver: menús con lector de pantalla y sonidos en los combates.",
       "descripcion_larga": "Necesita tu imagen de Estados Unidos, revisión 2 (NTSC-U 1.02, GALE01); el gestor la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\NonVisualMelee. La primera vez, al abrir melee.exe, pulsa Choose Disc y elige tu imagen. Necesita una tarjeta gráfica con Direct3D 12 u 11 y voces OneCore de Windows para los anuncios del combate. Mando o teclado. Versión de prueba. Con el gestor 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
@@ -19440,9 +19455,9 @@
         "repositorio": "ohylli/non-visual-melee",
         "patron_archivo": "NonVisualMelee-Windows-x86_64.zip",
         "patron_etiqueta": "a11y-v*",
-        "url": "https://github.com/ohylli/non-visual-melee/releases/download/a11y-v0.3.0/NonVisualMelee-Windows-x86_64.zip",
+        "url": "https://github.com/ohylli/non-visual-melee/releases/download/a11y-v0.4.0/NonVisualMelee-Windows-x86_64.zip",
         "tipo": "zip",
-        "sha256": "6582a4fda85067e166f484e9785252370c4d2c0101812f5fd025e1d6edadcedc",
+        "sha256": "8c462cb86323bceea6275d5c3c52a86af05975ea1a29217541e760e330a98711",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
