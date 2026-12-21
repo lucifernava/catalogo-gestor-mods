@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-21 15:43:43",
+  "actualizado": "2026-12-21 16:21:42",
   "programa": {
     "version": "0.7.4",
     "notas": "Los instaladores de los mods se borran al terminar de instalar, para ahorrar espacio (solo se guardan los de mods que se descargan a mano). Dos mods nuevos: Grey Hack y Scam With Your Friends.",
@@ -215,6 +215,24 @@
         ]
       }
     },
+    "baloncesto-accesible": {
+      "nombre": "Baloncesto Accesible",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "BaloncestoAccesible.exe"
+        ]
+      }
+    },
+    "basquetbol-accesible": {
+      "nombre": "Juego de Baloncesto Accesible (OL Producciones)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "BasquetbolAccesible.exe"
+        ]
+      }
+    },
     "battle-brothers": {
       "nombre": "Battle Brothers",
       "deteccion": {
@@ -362,6 +380,13 @@
         "ejecutables": [
           "CapcomFightingCollection2.exe"
         ]
+      }
+    },
+    "cassette-beasts": {
+      "nombre": "Cassette Beasts",
+      "deteccion": {
+        "steam_appid": "1321440",
+        "archivo_clave": "CassetteBeasts.exe"
       }
     },
     "castle-crashers": {
@@ -1123,6 +1148,12 @@
         "ejecutables": [
           "Geo Mythica.exe"
         ]
+      }
+    },
+    "gibbous": {
+      "nombre": "Gibbous - A Cthulhu Adventure",
+      "deteccion": {
+        "steam_appid": "914020"
       }
     },
     "gladiator-manager": {
@@ -9208,46 +9239,37 @@
     },
     {
       "id": "monsterprom-accessibility-mod",
-      "nombre": "Monster Prom Accessibility",
+      "nombre": "Monster Prom Hub (Monster Prom)",
       "juego": "monster-prom",
-      "version": "1.1.4",
+      "version": "2.3.0",
       "autor": "shaysters",
-      "descripcion": "Hace Monster Prom jugable con lector de pantalla: menús, eventos, elecciones, tiendas y exámenes sorpresa.",
-      "descripcion_larga": "Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom accessibility loaded\".",
+      "descripcion": "Monster Prom con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
       "idioma_principal": "en",
-      "pagina": "https://github.com/shaysters/MonsterProm-Accessibility-Mod",
+      "pagina": "https://github.com/shaysters/monster-prom-hub",
       "requiere": [
         "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/MonsterProm-Accessibility-Mod",
-        "patron_archivo": "MonsterPromAccessibility.zip",
-        "url": "https://github.com/shaysters/MonsterProm-Accessibility-Mod/releases/download/v1.1.4/MonsterPromAccessibility.zip",
+        "repositorio": "shaysters/monster-prom-hub",
+        "patron_archivo": "MonsterPromHub.zip",
+        "url": "https://github.com/shaysters/monster-prom-hub/releases/download/v2.3.0/MonsterPromHub.zip",
         "tipo": "zip",
-        "sha256": "e5116b3f108ea0594fe0dcfdd889a04dd47a58fdb7690537ad7ba9c53e19c2af",
+        "sha256": "bf9ec1e8ca3fdd5af55bb74641026e38dcbb656ccd0314da413b0c9d0a7c7291",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "*",
+            "origen": "MonsterPromHub",
             "destino": "{juego}/BepInEx/plugins"
           }
         ]
-      },
-      "reconocer": {
-        "archivos": [
-          "{juego}/BepInEx/plugins/MonsterPromAccessibility.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/BepInEx/plugins/MonsterPromAccessibility.dll",
-          "sha256": "8a33f9bc2ad97b844f24157078f759b80d420d247fdfbd954e016391b0ca84fd"
-        }
       }
     },
     {
@@ -13571,135 +13593,108 @@
     },
     {
       "id": "monster-con-accessibility",
-      "nombre": "Monster Con Accessibility",
+      "nombre": "Monster Prom Hub (Monster Prom 4: Monster Con)",
       "juego": "monster-prom-4",
-      "version": "1.1.4",
+      "version": "2.3.0",
       "autor": "shaysters",
-      "descripcion": "Monster Prom 4 con lector de pantalla o voz de Windows.",
-      "descripcion_larga": "Del mismo autor que el mod de Monster Prom. Usa BepInEx de 32 bits, que el gestor instala antes.",
+      "descripcion": "Monster Prom 4: Monster Con con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://github.com/shaysters/Monster-Con-Accessibility",
+      "pagina": "https://github.com/shaysters/monster-prom-hub",
       "requiere": [
         "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/Monster-Con-Accessibility",
-        "patron_archivo": "MonsterConAccessibility.zip",
-        "url": "https://github.com/shaysters/Monster-Con-Accessibility/releases/download/v1.1.4/MonsterConAccessibility.zip",
+        "repositorio": "shaysters/monster-prom-hub",
+        "patron_archivo": "MonsterPromHub.zip",
+        "url": "https://github.com/shaysters/monster-prom-hub/releases/download/v2.3.0/MonsterPromHub.zip",
         "tipo": "zip",
-        "sha256": "49488f85dee6c9861cdafedb542cc50dbc564dcd050226f7531b5f9ef77419fb",
+        "sha256": "bf9ec1e8ca3fdd5af55bb74641026e38dcbb656ccd0314da413b0c9d0a7c7291",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "*",
+            "origen": "MonsterPromHub",
             "destino": "{juego}/BepInEx/plugins"
           }
         ]
       },
-      "idioma_principal": "en",
-      "reconocer": {
-        "archivos": [
-          "{juego}/BepInEx/plugins/MonsterConAccessibilityMod.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/BepInEx/plugins/MonsterConAccessibilityMod.dll",
-          "sha256": "87880c7d4d04f47e94feb1a13fe98a6bd8dc4772ca6c5ffcbc1851e82408e48e"
-        }
-      }
+      "idioma_principal": "en"
     },
     {
       "id": "monster-roadtrip-accessibility",
-      "nombre": "Monster Roadtrip Accessibility",
+      "nombre": "Monster Prom Hub (Monster Prom 3: Monster Roadtrip)",
       "juego": "monster-prom-3",
-      "version": "1.0.2",
+      "version": "2.3.0",
       "autor": "shaysters",
-      "descripcion": "Monster Prom 3 con lector de pantalla o voz de Windows.",
-      "descripcion_larga": "Del mismo autor que el mod de Monster Prom. Usa BepInEx de 32 bits, que el gestor instala antes.",
+      "descripcion": "Monster Prom 3: Monster Roadtrip con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://github.com/shaysters/monster-roadtrip-accessibility-mod",
+      "pagina": "https://github.com/shaysters/monster-prom-hub",
       "requiere": [
         "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/monster-roadtrip-accessibility-mod",
-        "patron_archivo": "MonsterRoadtripAccessibility.zip",
-        "url": "https://github.com/shaysters/monster-roadtrip-accessibility-mod/releases/download/v1.0.2/MonsterRoadtripAccessibility.zip",
+        "repositorio": "shaysters/monster-prom-hub",
+        "patron_archivo": "MonsterPromHub.zip",
+        "url": "https://github.com/shaysters/monster-prom-hub/releases/download/v2.3.0/MonsterPromHub.zip",
         "tipo": "zip",
-        "sha256": "3a246955cce3aabcfec74286679fc9da42dcddc2ead0c9dbcbe0dbcdfd36104b",
+        "sha256": "bf9ec1e8ca3fdd5af55bb74641026e38dcbb656ccd0314da413b0c9d0a7c7291",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "*",
+            "origen": "MonsterPromHub",
             "destino": "{juego}/BepInEx/plugins"
           }
         ]
       },
-      "idioma_principal": "en",
-      "reconocer": {
-        "archivos": [
-          "{juego}/BepInEx/plugins/RoadtripAccessibilityMod.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/BepInEx/plugins/RoadtripAccessibilityMod.dll",
-          "sha256": "c8628d242637cea0b555762248e398d4ac9fb10bffed525d429cb87949e74ee4"
-        }
-      }
+      "idioma_principal": "en"
     },
     {
       "id": "monster-camp-accessibility",
-      "nombre": "Monster Camp Accessibility",
+      "nombre": "Monster Prom Hub (Monster Prom 2: Monster Camp)",
       "juego": "monster-prom-2",
-      "version": "1.0.1",
+      "version": "2.3.0",
       "autor": "shaysters",
-      "descripcion": "Monster Prom 2: Monster Camp con lector de pantalla o voz de Windows.",
-      "descripcion_larga": "Usa MelonLoader de 32 bits, que el gestor instala antes.",
+      "descripcion": "Monster Prom 2: Monster Camp con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://github.com/shaysters/monster-camp-accessibility-mod",
+      "pagina": "https://github.com/shaysters/monster-prom-hub",
       "requiere": [
-        "melonloader-x86"
+        "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/monster-camp-accessibility-mod",
-        "patron_archivo": "MonsterCampAccessibility.zip",
-        "url": "https://github.com/shaysters/monster-camp-accessibility-mod/releases/download/v1.0.1/MonsterCampAccessibility.zip",
+        "repositorio": "shaysters/monster-prom-hub",
+        "patron_archivo": "MonsterPromHub.zip",
+        "url": "https://github.com/shaysters/monster-prom-hub/releases/download/v2.3.0/MonsterPromHub.zip",
         "tipo": "zip",
-        "sha256": "50c0cd15a195ccbb335fd47763a14bdfc5b051ef855cb53dc33fd8f1e114f8cd",
+        "sha256": "bf9ec1e8ca3fdd5af55bb74641026e38dcbb656ccd0314da413b0c9d0a7c7291",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}/Mods"
+            "origen": "MonsterPromHub",
+            "destino": "{juego}/BepInEx/plugins"
           }
         ]
       },
-      "idioma_principal": "en",
-      "reconocer": {
-        "archivos": [
-          "{juego}/Mods/GameMod.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/Mods/GameMod.dll",
-          "sha256": "2a7ce75ae4e60c95d366edcf25f2b09446bebcfa83a5f0e466b89597a7816696"
-        }
-      }
+      "idioma_principal": "en"
     },
     {
       "id": "itb-access",
@@ -19571,6 +19566,175 @@
         ]
       },
       "idioma_principal": "en"
+    },
+    {
+      "id": "gibbous-access",
+      "nombre": "Gibbous Access",
+      "juego": "gibbous",
+      "version": "1.0.2",
+      "autor": "Lirin111",
+      "descripcion": "La aventura Gibbous completa con lector de pantalla: diálogos, objetos, inventario, puzles y descripciones de los videos. Habla español.",
+      "descripcion_larga": "Habla en el idioma del juego, español incluido. Se abre su instalador, que también habla español: elige Instalar y ciérralo al terminar. Al abrir el juego dice \"Gibbous accessibility loaded\" en tu idioma. Las flechas izquierda y derecha recorren lo que hay en el lugar, arriba y abajo eligen la acción e Intro la hace. El manual con todas las teclas viene en la descarga.",
+      "idiomas": [
+        "es",
+        "en",
+        "fr",
+        "it",
+        "de",
+        "zh",
+        "ja",
+        "ko",
+        "ru",
+        "ro",
+        "hu",
+        "ar",
+        "pl",
+        "pt"
+      ],
+      "pagina": "https://github.com/Lirin111/GibbousAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Lirin111/GibbousAccess",
+        "patron_archivo": "GibbousAccess-*.zip",
+        "url": "https://github.com/Lirin111/GibbousAccess/releases/download/v1.0.2/GibbousAccess-1.0.2.zip",
+        "tipo": "zip",
+        "sha256": "5d548f5ec57581232383cd9948611e8240b7b9d819a5ceee9afbe72e5a4bb433",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "GibbousAccessSetup.exe",
+            "vigilar": [
+              "{juego}/version.dll",
+              "{juego}/A11y"
+            ]
+          }
+        ]
+      },
+      "idioma_principal": "es"
+    },
+    {
+      "id": "cassette-beasts-access-enhanced",
+      "nombre": "Cassette Beasts Blind Accessibility Mod Enhanced",
+      "juego": "cassette-beasts",
+      "version": "0.8.0",
+      "autor": "DanialDGaming",
+      "descripcion": "Cassette Beasts de principio a fin con lector de pantalla: menús, combates, caminos guiados y habilidades para moverse.",
+      "descripcion_larga": "Habla en inglés con NVDA, JAWS o la voz de Windows. El juego debe abrirse con mods: usa el acceso directo \"Cassette Beasts con mods\" del Escritorio. La primera vez pregunta si activar los mods: pulsa Intro. Después, en Settings, la pestaña Accessibility Mod tiene dos ajustes recomendados.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release",
+        "patron_archivo": "cassette_beasts_blind_accessibility_mod_enhanced.pck",
+        "url": "https://github.com/DanialDGaming/Cassette-Beasts-Blind-Accessibility-Mod-Enhanced-Release/releases/download/v0.8.0/cassette_beasts_blind_accessibility_mod_enhanced.pck",
+        "tipo": "archivo",
+        "sha256": "bfa9b6247156f8ea28acb8e34f3445de892df3e78e12515fa2331cdca2b12949",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "cassette_beasts_blind_accessibility_mod_enhanced.pck",
+            "destino": "{juego}/mods"
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Cassette Beasts con mods",
+            "programa": "{juego}/CassetteBeasts.exe",
+            "argumentos": [
+              "-load-mods"
+            ]
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar con el mod usa el acceso directo \"Cassette Beasts con mods\" del Escritorio. Desde Steam se abre sin mods, salvo que pongas -load-mods en sus opciones de lanzamiento. La primera vez pregunta si activar los mods: pulsa Intro."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true
+    },
+    {
+      "id": "baloncesto-accesible",
+      "nombre": "Baloncesto Accesible",
+      "juego": "baloncesto-accesible",
+      "version": "0.86.0",
+      "autor": "claudiaalonso",
+      "descripcion": "Juego de baloncesto con reglas FIBA, sonido 3D y narración en castellano, para jugar con teclado y lector de pantalla.",
+      "descripcion_larga": "Es un juego completo y gratis, no un mod. Mejor con auriculares. La primera vez propone \"Aprende a jugar\", una lección corta. F1 da las teclas durante un partido.",
+      "idiomas": [
+        "es"
+      ],
+      "pagina": "https://github.com/claudiaalonso/baloncesto-accesible",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "claudiaalonso/baloncesto-accesible",
+        "patron_archivo": "BaloncestoAccesible.zip",
+        "url": "https://github.com/claudiaalonso/baloncesto-accesible/releases/download/v0.86.0/BaloncestoAccesible.zip",
+        "tipo": "zip",
+        "sha256": "503aa4a4da49be37b71ae7aae0ca08e480ba1e83238f4108b9f591e31795e7a2",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Baloncesto Accesible y pulsa Control+J."
+          }
+        ]
+      },
+      "idioma_principal": "es",
+      "beta": true
+    },
+    {
+      "id": "basquetbol-accesible",
+      "nombre": "Juego de Baloncesto Accesible (OL Producciones)",
+      "juego": "basquetbol-accesible",
+      "version": "0.8.7",
+      "autor": "OLProducciones",
+      "descripcion": "Juego de baloncesto para jugar de oído, con voz grabada en español: partido completo, marcador, reloj y relato de jugadas.",
+      "descripcion_larga": "Es un juego completo y gratis, no un mod. Se maneja con flechas e Intro. Trae partido de cuatro cuartos o una prueba corta.",
+      "idiomas": [
+        "es"
+      ],
+      "pagina": "https://github.com/OLProducciones/basquetbol-accesible-windows",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "OLProducciones/basquetbol-accesible-windows",
+        "patron_archivo": "BasquetbolAccesible-Windows-*.exe",
+        "url": "https://github.com/OLProducciones/basquetbol-accesible-windows/releases/download/v0.8.7/BasquetbolAccesible-Windows-0.8.7-d93cb40d.exe",
+        "tipo": "archivo",
+        "sha256": "9031a0ef439a0ac75dba0727facb11a7faba3221aa5135c26a18f2b19788122c",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "BasquetbolAccesible-Windows-*.exe",
+            "destino": "{juego}",
+            "nombre": "BasquetbolAccesible.exe"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Juego de Baloncesto Accesible (OL Producciones) y pulsa Control+J."
+          }
+        ]
+      },
+      "idioma_principal": "es",
+      "beta": true
     }
   ],
   "juegos_imagen": {
