@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-21 14:27:50",
+  "actualizado": "2026-12-21 15:43:43",
   "programa": {
-    "version": "0.7.3",
-    "notas": "Instalación más rápida, mensajes de error más claros (por ejemplo en Witcher Access) y todo en una sola carpeta. Cuatro mods nuevos y catorce actualizados.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.3/GestorMods-0.7.3.zip",
-    "sha256": "93e11f540a4a297a863416c1c35d5bcdc4cb8105bdd62414f86e49b2aa2d9622"
+    "version": "0.7.4",
+    "notas": "Los instaladores de los mods se borran al terminar de instalar, para ahorrar espacio (solo se guardan los de mods que se descargan a mano). Dos mods nuevos: Grey Hack y Scam With Your Friends.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.4/GestorMods-0.7.4.zip",
+    "sha256": "2fcc7f54e0ca8ecd8991733132ef54f13be7954636e874b319f77a8777d2fece"
   },
   "juegos": {
     "5omeday": {
@@ -1155,6 +1155,13 @@
         ]
       }
     },
+    "grey-hack": {
+      "nombre": "Grey Hack",
+      "deteccion": {
+        "steam_appid": "605230",
+        "archivo_clave": "Grey Hack.exe"
+      }
+    },
     "grim-dawn": {
       "nombre": "Grim Dawn",
       "deteccion": {
@@ -2261,6 +2268,13 @@
         "ejecutables": [
           "SSVS.exe"
         ]
+      }
+    },
+    "scam-with-your-friends": {
+      "nombre": "Scam With Your Friends",
+      "deteccion": {
+        "steam_appid": "4954910",
+        "archivo_clave": "Scam With Your Friends.exe"
       }
     },
     "scp-access": {
@@ -19473,6 +19487,90 @@
       "reconocer": {
         "buscar": "ORAS Access.exe"
       }
+    },
+    {
+      "id": "greyhaccess",
+      "nombre": "GreyHaccess",
+      "juego": "grey-hack",
+      "version": "1.3.3",
+      "autor": "zersiax",
+      "descripcion": "Grey Hack con lector de pantalla y braille: escritorio, ventanas, terminal, correo, navegador, mapas y tutorial.",
+      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Habla en inglés. Abre NVDA antes del juego; al empezar dice \"GreyHaccess loaded. F1 for help.\" La primera vez tarda un poco más. F1 da los atajos del escritorio y Mayúsculas+F1 la ayuda de la ventana en la que estás. Está en fase beta.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/zersiax/GreyHaccess",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/GreyHaccess",
+        "patron_archivo": "GreyHaccess-v*.zip",
+        "url": "https://github.com/zersiax/GreyHaccess/releases/download/v1.3.3/GreyHaccess-v1.3.3.zip",
+        "tipo": "zip",
+        "sha256": "58f31f643538cd44fcb649b31ee445c3f1b8a047e738e3da3e0bc5f229ff974f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Mods",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "prism.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "GreyHaccess",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true
+    },
+    {
+      "id": "hustle-by-ear",
+      "nombre": "Hustle by Ear",
+      "juego": "scam-with-your-friends",
+      "version": "3.3.0",
+      "autor": "demon of fire",
+      "descripcion": "Scam With Your Friends con NVDA: menús, llamadas, apps de estafa, caminar por la oficina, objetos y armas.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en inglés. Abre NVDA y después el juego desde Steam. F1 dice las teclas del lugar donde estás y F5 abre la guía completa. El mod se actualiza solo al abrir el juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/demon-of-fire/hustle-by-ear",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "demon-of-fire/hustle-by-ear",
+        "patron_archivo": "Hustle.by.Ear.exe",
+        "url": "https://github.com/demon-of-fire/hustle-by-ear/releases/download/v3.3.0/Hustle.by.Ear.exe",
+        "tipo": "exe",
+        "sha256": "91baed3e4a07fa85040d5392d3dc9ed77e6138bf75aec22ac167b062f0773580",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Hustle.by.Ear.exe",
+            "vigilar": [
+              "{juego}"
+            ],
+            "argumentos_silenciosos": [
+              "/silent",
+              "{juego}"
+            ]
+          }
+        ]
+      },
+      "idioma_principal": "en"
     }
   ],
   "juegos_imagen": {
