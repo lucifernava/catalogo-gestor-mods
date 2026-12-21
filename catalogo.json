@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-21 16:21:42",
+  "actualizado": "2026-12-21 17:26:17",
   "programa": {
     "version": "0.7.4",
     "notas": "Los instaladores de los mods se borran al terminar de instalar, para ahorrar espacio (solo se guardan los de mods que se descargan a mano). Dos mods nuevos: Grey Hack y Scam With Your Friends.",
@@ -8,6 +8,12 @@
     "sha256": "2fcc7f54e0ca8ecd8991733132ef54f13be7954636e874b319f77a8777d2fece"
   },
   "juegos": {
+    "112-operator": {
+      "nombre": "112 Operator",
+      "deteccion": {
+        "steam_appid": "793460"
+      }
+    },
     "5omeday": {
       "nombre": "5omeday",
       "deteccion": {
@@ -26,6 +32,12 @@
         "ejecutables": [
           "Game.exe"
         ]
+      }
+    },
+    "911-operator": {
+      "nombre": "911 Operator",
+      "deteccion": {
+        "steam_appid": "503560"
       }
     },
     "a-dance-of-fire-and-ice": {
@@ -163,6 +175,12 @@
         "ejecutables": [
           "apidya.exe"
         ]
+      }
+    },
+    "are-you-smarter-5th-grader": {
+      "nombre": "Are You Smarter Than A 5th Grader",
+      "deteccion": {
+        "steam_appid": "1521160"
       }
     },
     "baba-is-you": {
@@ -1482,6 +1500,12 @@
         ]
       }
     },
+    "king-of-dragon-pass": {
+      "nombre": "King of Dragon Pass",
+      "deteccion": {
+        "steam_appid": "352220"
+      }
+    },
     "kingdoms-and-castles": {
       "nombre": "Kingdoms and Castles",
       "deteccion": {
@@ -2640,6 +2664,12 @@
         ]
       }
     },
+    "sunless-skies": {
+      "nombre": "Sunless Skies",
+      "deteccion": {
+        "steam_appid": "596970"
+      }
+    },
     "super-auto-pets": {
       "nombre": "Super Auto Pets",
       "deteccion": {
@@ -2892,6 +2922,12 @@
         "archivo_clave": "Undisputed.exe"
       }
     },
+    "unfair-flips": {
+      "nombre": "Unfair Flips",
+      "deteccion": {
+        "steam_appid": "3925760"
+      }
+    },
     "until-dawn": {
       "nombre": "Until Dawn (remake)",
       "deteccion": {
@@ -2932,6 +2968,15 @@
         ]
       }
     },
+    "voice-of-the-frontiers": {
+      "nombre": "Voice of the Frontiers (Star Traders: Frontiers)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "VoiceOfTheFrontiers.exe"
+        ]
+      }
+    },
     "warcraft-3-reforged": {
       "nombre": "Warcraft III: Reforged",
       "deteccion": {
@@ -2966,6 +3011,12 @@
         "ejecutables": [
           "WendyQuest.exe"
         ]
+      }
+    },
+    "who-wants-to-be-a-millionaire": {
+      "nombre": "Who Wants To Be A Millionaire",
+      "deteccion": {
+        "steam_appid": "1356240"
       }
     },
     "wildfrost": {
@@ -19735,6 +19786,321 @@
       },
       "idioma_principal": "es",
       "beta": true
+    },
+    {
+      "id": "accessible-operator",
+      "nombre": "Accessible Operator",
+      "juego": "911-operator",
+      "version": "2026.12.21",
+      "autor": "Arctic Labs",
+      "descripcion": "911 Operator con lector de pantalla: llamadas de emergencia, mapa de la ciudad y envío de unidades.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en inglés. Antes de jugar, en Steam abre las propiedades del juego y desactiva \"Activar la interfaz de Steam\" (Steam overlay).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/accessible-operator",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/accessible-operator/download/9.zip",
+        "tipo": "zip",
+        "sha256": "dd6a0b42629fe358e4b7736580fcce30d52b6e3fb1d4214a89efeed5d003fe4f",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Antes de jugar, en Steam abre las propiedades del juego y desactiva \"Activar la interfaz de Steam\" (Steam overlay)."
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "accessible-operator-ii",
+      "nombre": "Accessible Operator II",
+      "juego": "112-operator",
+      "version": "2026.12.21",
+      "autor": "Arctic Labs",
+      "descripcion": "112 Operator con lector de pantalla: llamadas con voz, incidentes, unidades y el modo carrera.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en inglés. Antes de jugar, en Steam abre las propiedades del juego y desactiva \"Activar la interfaz de Steam\" (Steam overlay).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/accessible-operator-ii",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/accessible-operator-ii/download/13.zip",
+        "tipo": "zip",
+        "sha256": "de2633b2c238bbcd3ea95b5ffecca22da4a0ae38e3a32288dd6471d412fae247",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Antes de jugar, en Steam abre las propiedades del juego y desactiva \"Activar la interfaz de Steam\" (Steam overlay)."
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "darkest-skies",
+      "nombre": "Darkest Skies",
+      "juego": "sunless-skies",
+      "version": "2026.12.21",
+      "autor": "Arctic Labs",
+      "descripcion": "Sunless Skies con lector de pantalla: menús, historias, comercio y viaje por el espacio.",
+      "descripcion_larga": "Habla en inglés. La primera vez que abres el juego, el mod baja lo que necesita de internet y avisa cuando termina; después el menú empieza a hablar. Trae una lista de teclas en la carpeta del juego (Darkest Skies keys.html).",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/darkest-skies",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/darkest-skies/download/14.zip",
+        "tipo": "zip",
+        "sha256": "e1d337f52e3c6d98748a5b10824f9518e6eb312d9821c8ad1551966e62abec78",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "voice-of-the-frontiers",
+      "nombre": "Voice of the Frontiers (Star Traders: Frontiers)",
+      "juego": "voice-of-the-frontiers",
+      "version": "2026.12.21",
+      "autor": "Arctic Labs",
+      "descripcion": "Programa que hace hablar a Star Traders: Frontiers con tu lector de pantalla, sin cambiar los archivos del juego.",
+      "descripcion_larga": "Es un programa aparte: ábrelo antes del juego. Dice \"Voice of the Frontiers starting. Waiting for the game\" y se queda abierto en segundo plano, aunque cierres el juego. Para cerrarlo, usa el Administrador de tareas o reinicia el equipo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/voice-of-the-frontiers",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/voice-of-the-frontiers/download/10.zip",
+        "tipo": "zip",
+        "sha256": "60663a22bbe52fe95e3c203f40e0a5617efd6b1aaef72ed5aa919da565c261d8",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para usarlo, ve a la pestaña Juegos, elige Voice of the Frontiers y pulsa Control+J. Después abre Star Traders: Frontiers."
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "trivia-tvi",
+      "nombre": "Trivia TVI",
+      "juego": "are-you-smarter-5th-grader",
+      "version": "2026.12.21",
+      "autor": "Arctic Labs",
+      "descripcion": "Are You Smarter Than A 5th Grader con lector de pantalla: preguntas, respuestas y menús.",
+      "descripcion_larga": "Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/trivia-tvi",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/trivia-tvi/download/11.zip",
+        "tipo": "zip",
+        "sha256": "dbab364d532181bf352b24fdf4439963b89bcf0d6aee559934bdcb555cf6e0ea",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "access-dragon-pass",
+      "nombre": "Access Dragon Pass",
+      "juego": "king-of-dragon-pass",
+      "version": "0.2.0",
+      "autor": "Arctic Labs",
+      "descripcion": "King of Dragon Pass con lector de pantalla: el clan, los consejeros, las decisiones y la historia.",
+      "descripcion_larga": "Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/access-dragon-pass",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/access-dragon-pass/download/5.zip",
+        "tipo": "zip",
+        "sha256": "1ee0927ef1cc7e8cedc7821bd522ba556e10b1179629ad6f9b37dae90b728a9a",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "vi-millionaire",
+      "nombre": "VI Millionaire",
+      "juego": "who-wants-to-be-a-millionaire",
+      "version": "2026.12.21",
+      "autor": "Arctic Labs",
+      "descripcion": "Who Wants To Be A Millionaire con lector de pantalla: preguntas, respuestas y comodines.",
+      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/vi-millionaire",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/vi-millionaire/download/6.zip",
+        "tipo": "zip",
+        "sha256": "12ca70b3c08ece8475f099584e15d44ccb70c575f2e7b786f1cbee4fda605034",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "unseen-flips",
+      "nombre": "Unseen Flips",
+      "juego": "unfair-flips",
+      "version": "0.3.0",
+      "autor": "Arctic Labs",
+      "descripcion": "Unfair Flips con lector de pantalla: lanzar la moneda, mejoras y estado del juego.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en inglés. Al abrir el juego dice \"Unfair Flips access 0.3.0 loaded\". Espacio lanza la moneda, las flechas leen el juego y H dice todas las teclas.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/unseen-flips",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/unseen-flips/download/4.zip",
+        "tipo": "zip",
+        "sha256": "3812ea3f28e252d39902d5934ae51d38d0f9c9d4b1db7796db676a2c6a39bad1",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "pie-access",
+      "nombre": "PIE Access (Arctic Labs)",
+      "juego": "plague-inc-evolved",
+      "version": "1.9.68",
+      "autor": "Arctic Labs",
+      "descripcion": "Otro mod de Plague Inc: Evolved con NVDA, de Arctic Labs: menús, mapa del mundo y evolución de la enfermedad.",
+      "descripcion_larga": "Habla en inglés. Reemplaza un archivo del juego (Assembly-CSharp.dll); el gestor guarda el original y lo devuelve al desinstalar. Al abrir el juego dice \"Loading PIE access, please wait\" y después \"PIE access loaded with NVDA\".",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/pie-access",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/pie-access/download/2.zip",
+        "tipo": "zip",
+        "sha256": "0e5f977a37b60f10bbe55fae859d4ab2c31f0c379b4deca051b235ecd3c80e83",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "PlagueIncEvolved_Data",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "cookie-clicker-access-arctic",
+      "nombre": "Cookie Clicker Access (Arctic Labs)",
+      "juego": "cookie-clicker",
+      "version": "17",
+      "autor": "Arctic Labs",
+      "descripcion": "Otro mod de Cookie Clicker para NVDA, de Arctic Labs: se juega con las teclas de navegación de NVDA.",
+      "descripcion_larga": "Habla en inglés. Al abrir el juego, NVDA dice \"NVDA accessibility mod loaded successfully\". Se juega con las teclas de NVDA, sobre todo las flechas, H y K. No lo instales junto con el otro Cookie Clicker Access.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/cookie-clicker-access",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/cookie-clicker-access/download/1.zip",
+        "tipo": "zip",
+        "sha256": "dfb261945f16748839e9bfd6716402620fc600ed943782b136bcad64b45c04ca",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Cookie-ClickerV17",
+            "destino": "{juego}/resources/app/mods/local"
+          }
+        ]
+      },
+      "idioma_principal": "en"
     }
   ],
   "juegos_imagen": {
