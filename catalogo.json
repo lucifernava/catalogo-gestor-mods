@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-20 12:48:28",
+  "actualizado": "2026-12-21 14:27:50",
   "programa": {
-    "version": "0.7.2",
-    "notas": "Desinstalar un mod ahora quita todos sus archivos y devuelve los originales, aunque hayan cambiado. Las descargas que ya no hacen falta y las copias viejas de las actualizaciones del programa se borran solas. Al actualizar un mod se elige siempre el archivo de Windows. Y 37 mods tienen versión nueva en el catálogo, entre ellos Civilization VI y Against the Storm, que ahora habla español.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.2/GestorMods-0.7.2.zip",
-    "sha256": "235e1eceaeed669fd8caf6e648e0d22807febc3a2d9bfabef651508dc1784762"
+    "version": "0.7.3",
+    "notas": "Instalación más rápida, mensajes de error más claros (por ejemplo en Witcher Access) y todo en una sola carpeta. Cuatro mods nuevos y catorce actualizados.",
+    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.3/GestorMods-0.7.3.zip",
+    "sha256": "93e11f540a4a297a863416c1c35d5bcdc4cb8105bdd62414f86e49b2aa2d9622"
   },
   "juegos": {
     "5omeday": {
@@ -45,6 +45,16 @@
         "archivo_clave": "A Monster's Expedition.exe",
         "ejecutables": [
           "A Monster's Expedition.exe"
+        ]
+      }
+    },
+    "a-normal-lost-phone": {
+      "nombre": "A Normal Lost Phone",
+      "deteccion": {
+        "steam_appid": "523210",
+        "archivo_clave": "anlp.exe",
+        "ejecutables": [
+          "anlp.exe"
         ]
       }
     },
@@ -112,6 +122,16 @@
         "archivo_clave": "Among Us.exe",
         "ejecutables": [
           "Among Us.exe"
+        ]
+      }
+    },
+    "another-lost-phone": {
+      "nombre": "Another Lost Phone: Laura's Story",
+      "deteccion": {
+        "steam_appid": "689910",
+        "archivo_clave": "alp.exe",
+        "ejecutables": [
+          "alp.exe"
         ]
       }
     },
@@ -1067,6 +1087,15 @@
         "archivo_clave": "FortniteGame/Binaries/Win64/FortniteClient-Win64-Shipping.exe"
       }
     },
+    "forza-companion": {
+      "nombre": "ART Forza Companion (Forza Motorsport)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "ART Forza Companion.exe"
+        ]
+      }
+    },
     "friday-night-funkin-accesible": {
       "nombre": "Friday Night Funkin' accesible (versión web)",
       "deteccion": {
@@ -1826,6 +1855,15 @@
         "archivo_clave": "Lightning.exe",
         "ejecutables": [
           "Lightning.exe"
+        ]
+      }
+    },
+    "oras-access": {
+      "nombre": "ORAS Access (Pokémon Rubí Omega y Zafiro Alfa)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "ORAS Access.exe"
         ]
       }
     },
@@ -3337,7 +3375,7 @@
       "id": "injustice-2-accessibility",
       "nombre": "Injustice 2 Accessibility",
       "juego": "injustice-2",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "autor": "Gigasound Project",
       "descripcion": "Lee los menús con el lector de pantalla y agrega audiodescripción de escenas, finales y súper movimientos.",
       "idiomas": [
@@ -3350,9 +3388,9 @@
         "repositorio": "RealMaulpaul/gigasound-portfolio",
         "patron_etiqueta": "ij2-v*",
         "patron_archivo": "Injustice2-Accessibility-*.zip",
-        "url": "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.7.0/Injustice2-Accessibility-0.7.0.zip",
+        "url": "https://github.com/RealMaulpaul/gigasound-portfolio/releases/download/ij2-v0.8.0/Injustice2-Accessibility-0.8.0.zip",
         "tipo": "zip",
-        "sha256": "3a7f2005e865d81b3e2d415d4c9a21512093dad5ccc12462e3dc5e0dc981a152"
+        "sha256": "441a6c2b2bc85dff0d1653fa1b00e216ba39b20d839c81745755afdecd9f857f"
       },
       "manifiesto": {
         "instalar": [
@@ -3364,8 +3402,13 @@
           },
           {
             "accion": "mensaje",
-            "texto": "Este mod necesita .NET 9 Desktop Runtime de 64 bits."
+            "texto": "Este mod necesita .NET 9 Desktop Runtime de 64 bits. Para jugar, ve a la pestaña Juegos y pulsa Control+J: se abre Injustice2Access, que pone el mod en el juego, busca actualizaciones y abre el juego."
           }
+        ]
+      },
+      "abrir": {
+        "archivos": [
+          "{documentos}/Injustice 2 Accessibility/Injustice2Access.exe"
         ]
       }
     },
@@ -3472,7 +3515,7 @@
       "id": "kof13-accessibility-mod",
       "nombre": "KOF XIII Accessibility Mod",
       "juego": "kof-xiii",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "autor": "Cyrax2001",
       "descripcion": "Lee menús y modos de juego, y da señales sonoras estéreo en combate y audiodescripción. Habla en 9 idiomas, también español.",
       "descripcion_larga": "Para The King of Fighters XIII Steam Edition. Durante el combate el lector calla y la información llega con sonidos estéreo. F1 lee los atajos del mod. Al primer arranque crea kof13_a11y.ini en la carpeta del juego.",
@@ -3502,9 +3545,9 @@
         "origen": "github",
         "repositorio": "Cyrax2001/kof13-accessibility-mod",
         "patron_archivo": "KOF13_Accessibility_Mod_v*.zip",
-        "url": "https://github.com/Cyrax2001/kof13-accessibility-mod/releases/download/v1.1.0/KOF13_Accessibility_Mod_v1.1.0.zip",
+        "url": "https://github.com/Cyrax2001/kof13-accessibility-mod/releases/download/v1.2.0/KOF13_Accessibility_Mod_v1.2.0.zip",
         "tipo": "zip",
-        "sha256": "19d77f91ea19f07daf8a908cc096c5e2685d9bc47a9101bbfb52a71c44b2c4ba",
+        "sha256": "8ee2ab54e41ed91bd3dbe60046ea0627d69d2f44e26ed3fbeaf8a3e49e0b0061",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -3543,7 +3586,7 @@
         ],
         "huella": {
           "ruta": "{juego}/dinput8.dll",
-          "sha256": "ef2896bbb8ce188065d9a9529f9b15aa55c947d45b0d73fefbbfdce24b09689a"
+          "sha256": "e85db70b9f0408b7c0966e678f0ae4d021479cd04364154353a6c7d35acb499c"
         }
       }
     },
@@ -5611,7 +5654,7 @@
       "id": "op1-access",
       "nombre": "OP1 Access (Octopath Traveler)",
       "juego": "octopath-traveler",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "autor": "Timtam",
       "descripcion": "Hace Octopath Traveler jugable con lector de pantalla: menús, diálogos, batallas y radar 3D.",
       "descripcion_larga": "Trae UE4SS incluido. Usa auriculares para el radar. Necesita Visual C++ de 64 bits (Steam lo instala con el juego). Nota: también trae los mods propios de UE4SS; el instalador oficial los desactiva.",
@@ -5624,9 +5667,9 @@
         "origen": "github",
         "repositorio": "Timtam/op1-access",
         "patron_archivo": "OP1Access-*.zip",
-        "url": "https://github.com/Timtam/op1-access/releases/download/v0.2.1/OP1Access-0.2.1.zip",
+        "url": "https://github.com/Timtam/op1-access/releases/download/v0.3.0/OP1Access-0.3.0.zip",
         "tipo": "zip",
-        "sha256": "370a48f3299a73be8b6d4864c92c4f25ac53ea611f8ab5515a2c3592a5f6069f",
+        "sha256": "e1d71cf0474c88d437524623fe9384f55cda325db1412ce6bfbd29af914d9637",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5644,7 +5687,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Octopath_Traveler/Binaries/Win64/ue4ss/Mods/OP1Access/Scripts/OP1AccessShim.dll",
-          "sha256": "fb338d2ce5e726eed97244046fba761e358360ba6a7ede43c13b5f3561b272f5"
+          "sha256": "de0b388a4aebdfa8d009d21925a574f5d3857ae0893e20956b50791e219cf508"
         }
       }
     },
@@ -5734,6 +5777,12 @@
           }
         ]
       },
+      "abrir": {
+        "archivos": [
+          "{escritorio}/Steins Gate accesible.lnk",
+          "{juego}/SteinsGateAccess/SGALaunch.exe"
+        ]
+      },
       "reconocer": {
         "archivos": [
           "{juego}/SteinsGateAccess/SGALaunch.exe"
@@ -5742,12 +5791,6 @@
           "ruta": "{juego}/SteinsGateAccess/SGALaunch.exe",
           "sha256": "52d28867de100cc1cf5dc230c25f79f3b4129003f877c36f26e5d61907d0cdbe"
         }
-      },
-      "abrir": {
-        "archivos": [
-          "{escritorio}/Steins Gate accesible.lnk",
-          "{juego}/SteinsGateAccess/SGALaunch.exe"
-        ]
       }
     },
     {
@@ -7771,7 +7814,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.114",
+      "version": "0.2.115",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -7785,9 +7828,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.114/Visions-of-Grandshelt-0.2.114-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.115/Visions-of-Grandshelt-0.2.115-Windows.zip",
         "tipo": "zip",
-        "sha256": "c4cbdb3103aa409ec48955abbc60adf9b61397887175744089a50a90d3414e0e",
+        "sha256": "e945a81c70fbca1bb0f5a366c31cdfe02e547d15527b1bcf5986a20943b60470",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7814,7 +7857,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "9d5cb966309c7e8d221127265aae837e382052c86de53ee0dbfe11ffbef7838d"
+          "sha256": "4cf4b2715f500feb5b3f8953729c19b9e4a60c249d21f31709e711fc417229ed"
         }
       }
     },
@@ -8180,6 +8223,11 @@
           }
         ]
       },
+      "abrir": {
+        "archivos": [
+          "{juego}/StardewModdingAPI.exe"
+        ]
+      },
       "reconocer": {
         "archivos": [
           "{juego}/Mods/stardew-access/stardew-access.dll"
@@ -8188,11 +8236,6 @@
           "ruta": "{juego}/Mods/stardew-access/stardew-access.dll",
           "sha256": "4dbc376467f6faeae83082bd4e930f7e24c620b24b1e533359eea3c7301c5886"
         }
-      },
-      "abrir": {
-        "archivos": [
-          "{juego}/StardewModdingAPI.exe"
-        ]
       }
     },
     {
@@ -9238,7 +9281,7 @@
       "id": "nocturne-access",
       "nombre": "Nocturne Access",
       "juego": "smt-nocturne",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "autor": "Artemis626",
       "descripcion": "Hace Shin Megami Tensei III Nocturne HD Remaster jugable de principio a fin con NVDA.",
       "descripcion_larga": "Paquete completo con MelonLoader 0.6.1 incluido. Se recomienda el DLC gratuito Chronicle Pack. La guía y las teclas quedan en la carpeta Nocturne Access del juego.",
@@ -9251,9 +9294,9 @@
         "origen": "github",
         "repositorio": "Artemis626/nocturne-access",
         "patron_archivo": "NocturneAccess-*-full.zip",
-        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.3/NocturneAccess-1.0.3-full.zip",
+        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.4/NocturneAccess-1.0.4-full.zip",
         "tipo": "zip",
-        "sha256": "fab888138a7cf02b60784edc35418a11efd443c69b55ccfaa5c26339be736d00",
+        "sha256": "2f91c8dc5becdf8e7fd36cc46450b0096635a3826b22d72505b83c0398386245",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9271,7 +9314,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/NocturneAccess.dll",
-          "sha256": "01f19e351bbabbac4f761bab31b4bee53a57b5ec80773c86d73d589092ca8e45"
+          "sha256": "ad7582392cada6a87fe8eb020d93ab98142fe5d33bda99f3832e91878abc9663"
         }
       }
     },
@@ -9591,7 +9634,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "0.10.3",
+      "version": "0.10.4",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -9605,9 +9648,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v0.10.3/PokeEssentialsAccess_v0.10.3.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v0.10.4/PokeEssentialsAccess_v0.10.4.zip",
         "tipo": "zip",
-        "sha256": "a04db7d961fe4c76eb6e291dcbc5150b700edd805c7bbe5351b31918486010a4",
+        "sha256": "4799af23a839be61712ae658583b6c222ce4500624c0d8d77ef756b8e2801e8e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9847,6 +9890,11 @@
           }
         ]
       },
+      "abrir": {
+        "archivos": [
+          "{escritorio}/Shambles accesible.lnk"
+        ]
+      },
       "reconocer": {
         "archivos": [
           "{juego}/ShamblesAccess/Module/ShamblesAccess.Module.dll"
@@ -9855,11 +9903,6 @@
           "ruta": "{juego}/ShamblesAccess/Module/ShamblesAccess.Module.dll",
           "sha256": "e8d3a25e025ae11fc1f10eb0455ea80d8b169bbab10498bf09579462e23fa32e"
         }
-      },
-      "abrir": {
-        "archivos": [
-          "{escritorio}/Shambles accesible.lnk"
-        ]
       }
     },
     {
@@ -9978,17 +10021,17 @@
           }
         ]
       },
-      "reconocer": {
-        "huella": {
-          "ruta": "{juego}/thinker.dll",
-          "sha256": "62214229c05f220b3ce97d1538e7e10f5669ea1485d0ca83950cab1eb7d49cbf"
-        }
-      },
       "abrir": {
         "archivos": [
           "{escritorio}/Alpha Centauri accesible.lnk",
           "{juego}/thinker.exe"
         ]
+      },
+      "reconocer": {
+        "huella": {
+          "ruta": "{juego}/thinker.dll",
+          "sha256": "62214229c05f220b3ce97d1538e7e10f5669ea1485d0ca83950cab1eb7d49cbf"
+        }
       }
     },
     {
@@ -10623,14 +10666,14 @@
           }
         ]
       },
-      "reconocer": {
-        "buscar": "TWDAccess.exe"
-      },
       "abrir": {
         "archivos": [
           "{escritorio}/TWD Access.lnk",
           "{appdata_local}/GestorMods/programas/TWDAccess/TWDAccess.exe"
         ]
+      },
+      "reconocer": {
+        "buscar": "TWDAccess.exe"
       }
     },
     {
@@ -11297,7 +11340,7 @@
       "id": "dq11-access",
       "nombre": "DQ11 Access",
       "juego": "dragon-quest-11",
-      "version": "1.0.57",
+      "version": "1.0.58",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para Dragon Quest XI S: Definitive Edition.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11308,16 +11351,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.57.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.58.exe",
         "tipo": "exe",
-        "sha256": "cf31fbcf95269bc0ae94c7faeafbd3d895a2b5545693be3bc2c2816dbfb8b0a6",
+        "sha256": "5bb9d066b28fdf0d3e28ba8bf7bc10b4e4e35d8c5acfdd8bbad33256a5d644be",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "DQ11Access_Setup_1.0.57.exe",
+            "archivo": "DQ11Access_Setup_1.0.58.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -11821,14 +11864,14 @@
           }
         ]
       },
-      "reconocer": {
-        "buscar": "Poe2Access.exe"
-      },
       "abrir": {
         "archivos": [
           "{escritorio}/Path of Exile 2 accesible.lnk",
           "{appdata_local}/GestorMods/programas/Poe2Access/Poe2Access.exe"
         ]
+      },
+      "reconocer": {
+        "buscar": "Poe2Access.exe"
       }
     },
     {
@@ -12784,6 +12827,12 @@
         ]
       },
       "idioma_principal": "en",
+      "abrir": {
+        "archivos": [
+          "{escritorio}/Wildfrost accesible.lnk",
+          "{juego}/Modded/Wildfrost.exe"
+        ]
+      },
       "reconocer": {
         "archivos": [
           "{juego}/Modded/Wildfrost_Data/StreamingAssets/Mods/WildfrostAccessibility/WildfrostAccessibility.dll"
@@ -12792,12 +12841,6 @@
           "ruta": "{juego}/Modded/Wildfrost_Data/StreamingAssets/Mods/WildfrostAccessibility/WildfrostAccessibility.dll",
           "sha256": "b86bb52f4b54193eaf9614f28ac396d0e8b9c6c9cd297871ae31ec081ffbc0ed"
         }
-      },
-      "abrir": {
-        "archivos": [
-          "{escritorio}/Wildfrost accesible.lnk",
-          "{juego}/Modded/Wildfrost.exe"
-        ]
       }
     },
     {
@@ -14322,6 +14365,11 @@
       "manifiesto": {
         "instalar": [
           {
+            "accion": "comprobar",
+            "ruta": "{documentos}/The Witcher 3/input.settings",
+            "mensaje": "The Witcher 3 todavía no creó su archivo de teclas. Abre el juego una vez, espera la pantalla del principio, ciérralo con Alt+F4 y vuelve a instalar el mod. No se cambió nada."
+          },
+          {
             "accion": "ejecutar",
             "archivo": "Install Witcher Access.exe",
             "argumentos_silenciosos": [
@@ -15022,7 +15070,7 @@
       "id": "rtcw-accessibility",
       "nombre": "Return to Castle Wolfenstein accesible",
       "juego": "rtcw",
-      "version": "rtcw-test-404",
+      "version": "rtcw-test-405",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
       "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el gestor los copia solo. Versión de prueba que cambia casi a diario.",
@@ -15034,9 +15082,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/RTCW-accessibility-mode",
         "patron_archivo": "rtcw-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-404/rtcw-accessibility-rtcw-test-404-windows.zip",
+        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-405/rtcw-accessibility-rtcw-test-405-windows.zip",
         "tipo": "zip",
-        "sha256": "69607fa25ea3ef3f801cfb005c49bf4f34354746282818ccd735c11bb6c099a2",
+        "sha256": "8cfd0a5c6fdb9c6f3e18b8f364a9fdf2ba3a2cea1f3e40b1ac8d79489ae22103",
         "patron_etiqueta": "rtcw-test-*",
         "huella_origen": "publicada por GitHub"
       },
@@ -15765,7 +15813,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.228",
+      "version": "0.1.231",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -15790,9 +15838,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.228/WhispersOfBalamb-v0.1.228-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.231/WhispersOfBalamb-v0.1.231-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "0624a9fdc1d245a7e644f75e452d8bd62fa9bd11b860a759e174ba6d47a1d1f7",
+        "sha256": "6275c90ebc2a1f46839244abddfeb8378a5646c1ea6cf80aae386d0bf8aacbea",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17505,6 +17553,11 @@
         ]
       },
       "idioma_principal": "en",
+      "abrir": {
+        "archivos": [
+          "{escritorio}/Pokémon Insurgence accesible.lnk"
+        ]
+      },
       "reconocer": {
         "archivos": [
           "{juego}/accessibility/game/insurgence.rb"
@@ -17513,11 +17566,6 @@
           "ruta": "{juego}/accessibility/game/insurgence.rb",
           "sha256": "0a8c5c73ed6ee3747d078261b61fd6f0d2ae336aeb48308cb9ee2100f01698e8"
         }
-      },
-      "abrir": {
-        "archivos": [
-          "{escritorio}/Pokémon Insurgence accesible.lnk"
-        ]
       }
     },
     {
@@ -17562,6 +17610,12 @@
       },
       "idioma_principal": "en",
       "beta": true,
+      "abrir": {
+        "archivos": [
+          "{escritorio}/Diablo II accesible.lnk",
+          "{juego}/D2AccessLauncher.exe"
+        ]
+      },
       "reconocer": {
         "archivos": [
           "{juego}/D2AccessHook.dll"
@@ -17570,12 +17624,6 @@
           "ruta": "{juego}/D2AccessHook.dll",
           "sha256": "5eccb015d761d7512206780036ee7bc0693934c140566b15f8cc577bd24ddc3f"
         }
-      },
-      "abrir": {
-        "archivos": [
-          "{escritorio}/Diablo II accesible.lnk",
-          "{juego}/D2AccessLauncher.exe"
-        ]
       }
     },
     {
@@ -18106,7 +18154,7 @@
       "id": "wc3-access",
       "nombre": "WC3 Access (Warcraft III: Reforged)",
       "juego": "warcraft-3-reforged",
-      "version": "0.3",
+      "version": "0.6",
       "autor": "seanslayer7811",
       "descripcion": "Warcraft III: Reforged con lector de pantalla: menús, partidas contra la máquina y campaña.",
       "descripcion_larga": "El juego debe estar en inglés y en su versión 3.0.1.24371. WC3 Access es un programa aparte: ábrelo con su acceso directo del Escritorio antes que el juego.",
@@ -18118,9 +18166,9 @@
         "origen": "github",
         "repositorio": "seanslayer7811/wc3-access",
         "patron_archivo": "WC3.Access.Setup.exe",
-        "url": "https://github.com/seanslayer7811/wc3-access/releases/download/v0.3/WC3.Access.Setup.exe",
+        "url": "https://github.com/seanslayer7811/wc3-access/releases/download/v0.6/WC3.Access.Setup.exe",
         "tipo": "exe",
-        "sha256": "1dec4272787c38926a29f077d4f21f4e5275af343c7529595c8a12351a93164c",
+        "sha256": "f36370ffc40beca86fd5b7adabec888534747d7a844ff0498bec6f1944a743fb",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -18544,7 +18592,7 @@
       "id": "hometown-store-access",
       "nombre": "Hometown Store Access",
       "juego": "hometown-store",
-      "version": "1.5.4",
+      "version": "1.5.6",
       "autor": "wightfall",
       "descripcion": "El juego de atender una tienda Hometown Store con voz, teclado y mando.",
       "descripcion_larga": "Trae BepInEx incluido.",
@@ -18560,9 +18608,9 @@
         "origen": "github",
         "repositorio": "wightfall/HometownStoreAccess",
         "patron_archivo": "HometownStoreAccess-*.zip",
-        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.4/HometownStoreAccess-1.5.4.zip",
+        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.6/HometownStoreAccess-1.5.6.zip",
         "tipo": "zip",
-        "sha256": "0b232839d9324deea0eddae88747a0f9c34ad04957eedfbe04c0d0333220eaf4",
+        "sha256": "9b519222f8f9bf095505ba84b4ea7d2013a579ab7041456d808420db2c8340c1",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -18581,7 +18629,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/HometownStoreAccess/HometownStoreAccess.Core.dll",
-          "sha256": "540e18859a2930d92cdf8d288b59f9424e33293cc5af3bf0cd18e8b0553b0c91"
+          "sha256": "7a3a9c8898953d875606801b26bc2da925018567b3c4d98f13b1f56a3903c69b"
         }
       }
     },
@@ -18929,7 +18977,7 @@
       "id": "elite-dangerous-access",
       "nombre": "Elite Dangerous Access",
       "juego": "elite-dangerous-access",
-      "version": "1.0.0-beta.4",
+      "version": "1.0.0-beta.5",
       "autor": "sheldon-im",
       "descripcion": "Elite Dangerous con NVDA, braille y sonido 3D: menús, vuelo, comercio, atraque y combate.",
       "descripcion_larga": "Es un programa aparte que se usa junto con el juego, con teclado. Si tienes Odyssey, elige \"Elite Dangerous: Horizons\" en la pestaña Elite Launcher antes de pulsar Play. Todavía no cubre caminar a pie, la minería ni el tutorial del juego; empieza en Solo Play con la guía tutorial.md.",
@@ -18942,9 +18990,9 @@
         "origen": "github",
         "repositorio": "sheldon-im/elite-dangerous-access",
         "patron_archivo": "EliteDangerousAccess-v*-win64-portable.zip",
-        "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-beta.4/EliteDangerousAccess-v1.0.0-beta.4-win64-portable.zip",
+        "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-beta.5/EliteDangerousAccess-v1.0.0-beta.5-win64-portable.zip",
         "tipo": "zip",
-        "sha256": "5da3edc6d8aeba70a0445196c31c44b5a2c1b49b3bcf60d2c892ae31613c18bd",
+        "sha256": "04baae8275a10a83f94fac4ff9444083515c3b9f45e4161214067a561ec31f89",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19101,7 +19149,7 @@
       "id": "d4-assist",
       "nombre": "Diablo 4 Assist (Diablo IV)",
       "juego": "diablo-4-assist",
-      "version": "0.1.50",
+      "version": "0.1.51",
       "autor": "Ali-Bueno",
       "descripcion": "Diablo IV en español con NVDA: guía por mazmorras, misiones, objetos, personajes y jefes con sonidos.",
       "descripcion_larga": "Programa aparte que se abre junto con el juego. Habla en el idioma del juego; el español lo escribió el propio autor. Al abrirlo dice que está activo y queda junto al reloj. Las direcciones son las de la palanca del mando. Cruceta izquierda, o Control+Alt+Mayúsculas+G, activa la guía.",
@@ -19114,9 +19162,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/d4-assist",
         "patron_archivo": "D4Assist.zip",
-        "url": "https://github.com/Ali-Bueno/d4-assist/releases/download/v0.1.50/D4Assist.zip",
+        "url": "https://github.com/Ali-Bueno/d4-assist/releases/download/v0.1.51/D4Assist.zip",
         "tipo": "zip",
-        "sha256": "e155b94f492f9861eb62cb1d598e744ffe99fc2083dc664b1ddf25cc257d86fa",
+        "sha256": "949cec9f9f73212a1ab40eb40aea643480bf9cb0199c0c8ccd009f80afae4a1e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19139,7 +19187,7 @@
         ],
         "huella": {
           "ruta": "{juego}/D4Assist.exe",
-          "sha256": "ae0f9c8c564de4f810926b044af1630aa5cb1f1ea52d7bf1ae1c19799c31b8dd"
+          "sha256": "7511d29e81def3b215cdcad23397e28c08e1028b29875365f7b3395beff5adc8"
         }
       }
     },
@@ -19251,6 +19299,179 @@
           "ruta": "{juego}/Reloaded-II/Mods/DSTS.Accessibility/DSTS.Accessibility.dll",
           "sha256": "3ce18c97733082e947401cf582fc25206659c74cbfbfb51dff2a6ed28aba6c7a"
         }
+      }
+    },
+    {
+      "id": "anlpaccess",
+      "nombre": "ANLPAccess",
+      "juego": "a-normal-lost-phone",
+      "version": "0.1.0",
+      "autor": "desconocido (foro de audiogames)",
+      "descripcion": "Hace A Normal Lost Phone jugable con NVDA: cada pantalla del teléfono se recorre con el teclado y se lee, con descripciones de las fotos.",
+      "descripcion_larga": "Trae BepInEx y su ajuste para que el juego no se quede en negro. Al abrir el juego, NVDA dice \"A Normal Lost Phone accessibility mod loaded\". La tecla H dice la ayuda. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://www.dropbox.com/scl/fi/6z3au4a0xarhnvyauy9ya/ANLPAccess-0.1.0.zip?rlkey=vlai0b43ko5ml2wfc9nupnez1&st=0atvpu53&dl=0",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.dropbox.com/scl/fi/6z3au4a0xarhnvyauy9ya/ANLPAccess-0.1.0.zip?rlkey=vlai0b43ko5ml2wfc9nupnez1&st=0atvpu53&dl=1",
+        "tipo": "zip",
+        "sha256": "334eb3e117108e58673056314b6dd26087f572cc8101be209a0a22108c98901e",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false,
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/ANLPAccess/ANLPAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/ANLPAccess/ANLPAccess.dll",
+          "sha256": "44725087be0ddc0e4a818df404160fc1474c08222669e4e0bc0cd74de098f9c0"
+        }
+      }
+    },
+    {
+      "id": "alpaccess",
+      "nombre": "ALPAccess",
+      "juego": "another-lost-phone",
+      "version": "0.1.0",
+      "autor": "desconocido (foro de audiogames)",
+      "descripcion": "Hace Another Lost Phone: Laura's Story jugable con NVDA: cada pantalla del teléfono se recorre con el teclado y se lee, con descripciones de las fotos.",
+      "descripcion_larga": "Trae BepInEx. Al abrir el juego puede salir primero una ventanita de configuración: pulsa Intro para jugar. La tecla H dice la ayuda. El juego ya no se vende en Steam, pero funciona si ya lo tienes. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://www.dropbox.com/scl/fi/4q5qyw9jbmpkuo81t9onv/ALPAccess-0.1.0.zip?rlkey=qrck92n1po1vpfhijrcx5ozm6&st=8vgbzbid&dl=0",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.dropbox.com/scl/fi/4q5qyw9jbmpkuo81t9onv/ALPAccess-0.1.0.zip?rlkey=qrck92n1po1vpfhijrcx5ozm6&st=8vgbzbid&dl=1",
+        "tipo": "zip",
+        "sha256": "cf67b224cb086ed89fb40d2b819790d19419216a8eb9ee8f3af8ead4e97c9aaf",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false,
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/ALPAccess/ALPAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/ALPAccess/ALPAccess.dll",
+          "sha256": "6420290fd59bb1d7961cf4922c28f170f7b809153313684e1a5142b62eb153bd"
+        }
+      }
+    },
+    {
+      "id": "forza-companion",
+      "nombre": "ART Forza Companion",
+      "juego": "forza-companion",
+      "version": "1.5",
+      "autor": "RogueEugor",
+      "descripcion": "Programa que acompaña a Forza Motorsport: brújula, velocidad, marchas, altura, neumáticos y suspensión con voz y sonidos.",
+      "descripcion_larga": "Es un programa aparte que se usa junto con el juego (de PC o de Xbox). En Forza Motorsport, en la pestaña de juego y HUD, activa Data Out con la dirección 127.0.0.1 en PC, el puerto 5300 y el formato Car Dash. Si Windows pregunta por la red, permítelo. Habla solo en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "pagina": "https://github.com/RogueEugor/Accessible_Real_Time_Forza_Companion",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "RogueEugor/Accessible_Real_Time_Forza_Companion",
+        "patron_archivo": "ART*.zip",
+        "url": "https://github.com/RogueEugor/Accessible_Real_Time_Forza_Companion/releases/download/v.15/ART.FC.v.1.5.zip",
+        "tipo": "zip",
+        "sha256": "0763c54fe5cfc5f38237ccefcf7a4da9f63122c8fcac7c9e8d7a934fce62f416",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "dist/*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige ART Forza Companion y pulsa Control+J. Antes activa Data Out en Forza Motorsport (puerto 5300, formato Car Dash)."
+          }
+        ]
+      },
+      "reconocer": {
+        "buscar": "ART Forza Companion.exe"
+      }
+    },
+    {
+      "id": "oras-access",
+      "nombre": "ORAS Access",
+      "juego": "oras-access",
+      "version": "2026-10",
+      "autor": "desconocido (foro de audiogames)",
+      "descripcion": "Lee Pokémon Rubí Omega y Zafiro Alfa en el emulador Azahar: menús, diálogos, combates, mapa y vuelo, con guía de caminos.",
+      "descripcion_larga": "Es un programa aparte que lee el juego mientras corre en Azahar (versión 2126 o más nueva), sin cambiar el juego ni la partida. Necesitas tu propia copia del juego en Azahar. Una sola vez, en Azahar: Emulación, Configurar, pestaña Depuración, marca Activar servidor RPC, pon el filtro de registro *:Info RPC_Server:Warning y reinicia Azahar. Después abre el juego, abre ORAS Access con Control+J y pulsa Start reading. Habla en el idioma de tu partida, también en español, con NVDA o la voz de Windows. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko"
+      ],
+      "idiomas_juego": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko"
+      ],
+      "idioma_principal": "es",
+      "pagina": "https://www.dropbox.com/scl/fi/34kyin9j3wozgg2c59c6q/ORAS-Access.zip?rlkey=vrkbvnptsgw9h1mngcbypbmy3&st=wxvwb949&dl=0",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://www.dropbox.com/scl/fi/34kyin9j3wozgg2c59c6q/ORAS-Access.zip?rlkey=vrkbvnptsgw9h1mngcbypbmy3&st=wxvwb949&dl=1",
+        "tipo": "zip",
+        "sha256": "686b1527cc402193a7e18d64f34156502840bde6034e72ae3320b633b828694d",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Antes de usarlo, en Azahar activa el servidor RPC (Emulación, Configurar, Depuración) y reinicia Azahar. Para abrirlo, ve a la pestaña Juegos, elige ORAS Access y pulsa Control+J."
+          }
+        ]
+      },
+      "actualizar_desde_github": false,
+      "reconocer": {
+        "buscar": "ORAS Access.exe"
       }
     }
   ],
@@ -19389,7 +19610,7 @@
       "version": "0.1.12",
       "autor": "Ali-Bueno (port de patchzyy)",
       "descripcion": "Port para PC de Mario Kart Wii con menús narrados y guía de conducción por sonido: curvas, bordes, cajas de objetos. Habla español.",
-      "descripcion_larga": "Necesita tu imagen europea limpia (RMCP01); el gestor la comprueba. El gestor descarga y abre el instalador del mod, que es accesible: pide la carpeta (deja C:\\MKWiiAccess), tu imagen, el idioma y si quieres Retro Rewind. Compila el juego en tu equipo: de 20 minutos a más de una hora y unos 21 GB libres mientras trabaja. Hace falta un mando. Crea accesos directos en el Escritorio. Se actualiza solo. Para quitarlo, borra la carpeta donde lo instalaste. Con el gestor 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
+      "descripcion_larga": "Necesita tu imagen europea limpia (RMCP01); el gestor la comprueba. Con el gestor 0.7.3 o posterior todo es automático: el gestor ejecuta el instalador del mod sin ventana, que compila el juego en tu equipo con tu imagen. Tarda de 20 minutos a más de una hora y necesita unos 21 GB libres mientras trabaja; no cierres el gestor. Queda en AppData\\Local\\GestorMods\\programas\\MKWiiAccess, con el acceso directo wiicompiled (base) (beta). Hace falta un mando. El idioma se elige en el juego. Se quita con Desinstalar, como cualquier mod. Ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
       "pagina": "https://github.com/Ali-Bueno/Wiicompiled",
       "idiomas": [
         "en",
@@ -19412,24 +19633,49 @@
       "manifiesto": {
         "instalar": [
           {
-            "accion": "mensaje",
-            "texto": "Cuando se abra el instalador, elige como imagen de disco: {imagen}"
-          },
-          {
             "accion": "ejecutar",
             "archivo": "MKWiiAccessibilityInstaller.exe",
-            "vigilar": []
+            "argumentos_silenciosos": [
+              "--silent",
+              "--game",
+              "{imagen}",
+              "--install-dir",
+              "{appdata_local}\\GestorMods\\programas\\MKWiiAccess"
+            ],
+            "vigilar": [
+              "{appdata_local}\\GestorMods\\programas\\MKWiiAccess"
+            ],
+            "minutos_maximos": 240
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Mario Kart Wii Accessibility quedó en AppData\\Local\\GestorMods\\programas\\MKWiiAccess, con el acceso directo wiicompiled (base) (beta) en el Escritorio y en el menú Inicio. Ábrelo desde la pestaña Juegos con Control+J. Hace falta un mando."
+          }
+        ],
+        "desinstalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "{appdata_local}\\GestorMods\\programas\\MKWiiAccess\\WiiCompiled-Setup.exe",
+            "argumentos_silenciosos": [
+              "--silent-uninstall",
+              "--install-dir",
+              "{appdata_local}\\GestorMods\\programas\\MKWiiAccess"
+            ],
+            "registro": {
+              "clave": "HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\WiiCompiled",
+              "valor": "DisplayName"
+            }
           }
         ]
       },
       "abrir": {
         "archivos": [
+          "{escritorio}\\wiicompiled*.lnk",
+          "{menu_inicio}\\wiicompiled*.lnk",
           "{escritorio}\\*Mario Kart Wii*.lnk",
           "{escritorio}\\*MKWii*.lnk",
-          "{escritorio}\\wiicompiled*.lnk",
           "{menu_inicio}\\*Mario Kart Wii*.lnk",
-          "{menu_inicio}\\*MKWii*.lnk",
-          "{menu_inicio}\\wiicompiled*.lnk"
+          "{menu_inicio}\\*MKWii*.lnk"
         ]
       },
       "reconocer": {
@@ -19485,7 +19731,7 @@
       "id": "mk9access",
       "nombre": "MK9 Access",
       "juego": "mortal-kombat-9-xbox360",
-      "version": "1.0.29",
+      "version": "1.0.30",
       "autor": "BlindChallengerX",
       "descripcion": "Lector de pantalla y sonidos para Mortal Kombat Komplete Edition en PC, con el port MK9 by Lauta. Habla español.",
       "descripcion_larga": "Necesita tu imagen de Xbox 360 de Mortal Kombat Komplete Edition, versión europea, en .iso, y unos 8 GB libres en el disco de Windows. Con el gestor 0.7.1 o posterior todo es automático: al instalar descarga el port MK9 by Lauta, copia el juego desde tu imagen y crea el acceso directo Mortal Kombat 9 en el escritorio y en el menú Inicio; también se abre desde la pestaña Juegos con Abrir el juego (Control+J). Queda en AppData\\Local\\GestorMods\\programas\\MK9. Con Control+F12 cambias el idioma; en español, el mod también habla español. Se actualiza solo. Con un gestor anterior se abre con MK9 Access launch.cmd, que pide la imagen en una consola.",
@@ -19503,9 +19749,9 @@
         "origen": "github",
         "repositorio": "BlindChallengerX/MK9Access",
         "patron_archivo": "MK9Access-*.zip",
-        "url": "https://github.com/BlindChallengerX/MK9Access/releases/download/v1.0.29/MK9Access-1.0.29.zip",
+        "url": "https://github.com/BlindChallengerX/MK9Access/releases/download/v1.0.30/MK9Access-1.0.30.zip",
         "tipo": "zip",
-        "sha256": "39673b07cbfedb8573c30623b8361fb3be8e146cc4456d11c47a518be7f62689",
+        "sha256": "3f8252da9b28cb7681546023d8bfccfe70107bf182ec328894ce22d6bf778b46",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
