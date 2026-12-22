@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-21 17:26:17",
+  "actualizado": "2026-12-22 05:49:10",
   "programa": {
     "version": "0.7.4",
     "notas": "Los instaladores de los mods se borran al terminar de instalar, para ahorrar espacio (solo se guardan los de mods que se descargan a mano). Dos mods nuevos: Grey Hack y Scam With Your Friends.",
@@ -2863,6 +2863,15 @@
       "nombre": "tModLoader (Terraria)",
       "deteccion": {
         "steam_appid": "1281930"
+      }
+    },
+    "toby-accessibility-mod": {
+      "nombre": "Toby Accessibility Mod (Doom, Heretic y Hexen)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "gzdoom.exe"
+        ]
       }
     },
     "transparent-her": {
@@ -20097,6 +20106,185 @@
             "accion": "extraer",
             "origen": "Cookie-ClickerV17",
             "destino": "{juego}/resources/app/mods/local"
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "toby-accessibility-mod",
+      "nombre": "Toby Accessibility Mod",
+      "juego": "toby-accessibility-mod",
+      "version": "9.0",
+      "autor": "Team Toby",
+      "descripcion": "Doom, Heretic y Hexen jugables a ciegas: sonidos para guiarte, narrador, más de 60 niveles pensados para jugar sin ver y combates contra bots.",
+      "descripcion_larga": "Trae el programa GZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La página del autor está marcada para mayores de 18 por la violencia del juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://alando1.itch.io/toby-accessibility-mod-v10-rc1",
+      "descarga": {
+        "origen": "manual",
+        "tipo": "zip",
+        "pagina_descarga": "https://alando1.itch.io/toby-accessibility-mod-v10-rc1",
+        "instrucciones": "En la página, confirma que tienes 18 años o más y baja \"Toby Accessibility Mod V 9.0 - Official Release\" (TobyAccessibilityMod_V9-0.zip, 162 MB). No hace falta cuenta. Después elige ese archivo.",
+        "sha256": "b951b83c60f463cd083555ec5cca5c6dfcd1a7d7198fa73dc4a1d1d965053fda",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Toby Doom",
+            "programa": "{juego}/gzdoom.exe",
+            "argumentos": [
+              "-config",
+              "TobyConfig.ini",
+              "-file",
+              "TobyAccMod_V9-0.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV9_Guns.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV7_Monsters.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV8_Pickups.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV8_Decorations.pk3",
+              "-file",
+              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "-file",
+              "./Addons/MENU/TobySoundDirectory_DOOM.pk3",
+              "-file",
+              "./Addons/MAPS/TobyDoomLevels.pk3"
+            ]
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Toby Doom - juegos clásicos",
+            "programa": "{juego}/gzdoom.exe",
+            "argumentos": [
+              "-config",
+              "TobyConfig.ini",
+              "-file",
+              "TobyAccMod_V9-0.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV9_Guns.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV7_Monsters.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV8_Pickups.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV8_Decorations.pk3",
+              "-file",
+              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "-file",
+              "./Addons/MENU/TobySoundDirectory_DOOM.pk3"
+            ]
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Toby Heretic",
+            "programa": "{juego}/gzdoom.exe",
+            "argumentos": [
+              "-config",
+              "TobyConfig.ini",
+              "-file",
+              "TobyAccMod_V9-0.pk3",
+              "-file",
+              "./Addons/HERETIC/TobyHereticWeaponsV9.pk3",
+              "-file",
+              "./Addons/HERETIC/TobyHereticMonsters.pk3",
+              "-file",
+              "./Addons/HERETIC/TobyHereticItemsV8.pk3",
+              "-file",
+              "./Addons/HERETIC/TobyHereticDecorations.pk3",
+              "-file",
+              "./Addons/HERETIC/TobyHereticMenu.wad",
+              "-file",
+              "./Addons/HERETIC/TobyHereticBeacons.pk3",
+              "-file",
+              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "-file",
+              "./Addons/MENU/TobySoundDirectory_Heretic.pk3",
+              "-file",
+              "./Addons/MAPS/TobyHereticLevels.pk3"
+            ]
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Toby Hexen",
+            "programa": "{juego}/gzdoom.exe",
+            "argumentos": [
+              "-config",
+              "TobyConfig.ini",
+              "-file",
+              "TobyAccMod_V9-0.pk3",
+              "-file",
+              "./Addons/HEXEN/TobyHexenWeaponsV9.pk3",
+              "-file",
+              "./Addons/HEXEN/TobyHexenMonsters.pk3",
+              "-file",
+              "./Addons/HEXEN/TobyHexenItems.pk3",
+              "-file",
+              "./Addons/HEXEN/TobyHexenDecorations.pk3",
+              "-file",
+              "./Addons/HEXEN/TobyHexenMenu.wad",
+              "-file",
+              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "-file",
+              "./Addons/MENU/TobySoundDirectory_Hexen.pk3",
+              "-file",
+              "./Addons/MAPS/TobyHexen.pk3"
+            ]
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Toby Death Arena",
+            "programa": "{juego}/gzdoom.exe",
+            "argumentos": [
+              "-config",
+              "TobyConfig.ini",
+              "-file",
+              "TobyAccMod_V9-0.pk3",
+              "-altdeath",
+              "+fraglimit",
+              "20",
+              "+map",
+              "lobby",
+              "+dmflags",
+              "16384",
+              "+dmflags",
+              "128",
+              "+dmflags",
+              "4096",
+              "+dmflags2",
+              "1024",
+              "-file",
+              "./Addons/DOOM/TobyV9_Guns.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV7_Monsters.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV8_Pickups.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV8_Decorations.pk3",
+              "-file",
+              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "-file",
+              "./Addons/MENU/TobySoundDirectory_DOOM.pk3",
+              "-file",
+              "./Addons/MENU/TobyBotSpawnerMenu.pk3",
+              "-file",
+              "./Addons/MAPS/TobyDeathArena_V2-0.wad"
+            ]
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Se juega con los accesos directos del Escritorio que empiezan con \"Toby\". Necesitas The Ultimate Doom y Doom II (por ejemplo de Steam) o el Freedoom gratis; para Heretic y Hexen, esos juegos. El manual está en la carpeta \"Documents, Info, Help\" del mod."
           }
         ]
       },
