@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 07:12:24",
+  "actualizado": "2026-12-22 10:06:56",
   "programa": {
     "version": "0.8.0",
     "notas": "El Gestor de mods accesible ahora se llama Necronomicón Launcher. Es el mismo programa, y tus mods y opciones se conservan. Los accesos directos que ya tienes siguen funcionando.",
@@ -901,6 +901,13 @@
         "archivo_clave": "EmilyIsAwayToo.exe"
       }
     },
+    "endless-sky": {
+      "nombre": "Endless Sky",
+      "deteccion": {
+        "steam_appid": "404410",
+        "archivo_clave": "Endless Sky.exe"
+      }
+    },
     "endless-space-2": {
       "nombre": "Endless Space 2",
       "deteccion": {
@@ -1266,6 +1273,13 @@
         "steam_appid": "3669200"
       }
     },
+    "hacknet": {
+      "nombre": "Hacknet",
+      "deteccion": {
+        "steam_appid": "365450",
+        "archivo_clave": "Hacknet.exe"
+      }
+    },
     "hades": {
       "nombre": "Hades",
       "deteccion": {
@@ -1315,6 +1329,12 @@
           }
         ],
         "archivo_clave": "Hearthstone.exe"
+      }
+    },
+    "heaven-studio": {
+      "nombre": "Heaven Studio",
+      "deteccion": {
+        "archivo_clave": "Heaven Studio.exe"
       }
     },
     "her-story": {
@@ -1514,6 +1534,13 @@
       "nombre": "King of Dragon Pass",
       "deteccion": {
         "steam_appid": "352220"
+      }
+    },
+    "kingdom-two-crowns": {
+      "nombre": "Kingdom Two Crowns",
+      "deteccion": {
+        "steam_appid": "701160",
+        "archivo_clave": "KingdomTwoCrowns.exe"
       }
     },
     "kingdoms-and-castles": {
@@ -1991,6 +2018,13 @@
         ]
       }
     },
+    "pastel-parade": {
+      "nombre": "Pastel Parade",
+      "deteccion": {
+        "steam_appid": "2685840",
+        "archivo_clave": "PastelParade.exe"
+      }
+    },
     "path-of-exile": {
       "nombre": "Path of Exile",
       "deteccion": {
@@ -2253,6 +2287,13 @@
         ]
       }
     },
+    "rhythm-animal-cafe": {
+      "nombre": "Rhythm Animal Café",
+      "deteccion": {
+        "steam_appid": "3859210",
+        "archivo_clave": "GameLobby.exe"
+      }
+    },
     "rhythm-doctor": {
       "nombre": "Rhythm Doctor",
       "deteccion": {
@@ -2406,6 +2447,13 @@
         "ejecutables": [
           "Shroom and Gloom.exe"
         ]
+      }
+    },
+    "silence": {
+      "nombre": "Silence",
+      "deteccion": {
+        "steam_appid": "314790",
+        "archivo_clave": "Silence.exe"
       }
     },
     "silksong": {
@@ -2783,6 +2831,15 @@
         "archivo_clave": "Polaris/Binaries/Win64/Polaris-Win64-Shipping.exe",
         "ejecutables": [
           "TEKKEN 8.exe"
+        ]
+      }
+    },
+    "tetris-gameboy": {
+      "nombre": "Tetris de Game Boy",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "vba.exe"
         ]
       }
     },
@@ -20767,6 +20824,557 @@
         "huella": {
           "ruta": "{juego}/Mods/BlippoAccess.dll",
           "sha256": "118f4741c199784fbf2c2b99027dafe3c8985786d1ed0c92cdf43055a8f641cb"
+        }
+      }
+    },
+    {
+      "id": "heaven-studio-a11y",
+      "nombre": "Heaven Studio: mod de accesibilidad",
+      "juego": "heaven-studio",
+      "version": "2026.1",
+      "autor": "chikutaku_luyi",
+      "descripcion": "Heaven Studio, el juego de ritmo hecho por fans, con los textos leídos por tu lector de pantalla.",
+      "descripcion_larga": "Necesitas tener ya Heaven Studio, que es gratis. Trae MelonLoader incluido. Lee en el idioma del juego con NVDA u otro lector, o con la voz de Windows. La tecla barra invertida activa o quita la lectura de algunos subtítulos, como las letras de las canciones.",
+      "idiomas": [
+        "en",
+        "zh"
+      ],
+      "pagina": "https://chikutaku-luyi.itch.io/rhsamod",
+      "descarga": {
+        "origen": "manual",
+        "tipo": "zip",
+        "pagina_descarga": "https://chikutaku-luyi.itch.io/rhsamod",
+        "instrucciones": "En la página baja Heaven Studio-A11Y-mod.zip (18 MB). Es gratis y no hace falta cuenta. Hay otro archivo de nombre parecido, con guiones bajos: ese no. Después elige ese archivo.",
+        "sha256": "39e205414ab6e7dc1f4e2434de1ab0a15c83647f0fdf8f0e29c3e467c132ad40",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/mods/HeavenStudioScreenReader.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/mods/HeavenStudioScreenReader.dll",
+          "sha256": "1bb364ff6fb53fd4ca672882acdb3b2aec35d59de62976e2934a6d88e97acfef"
+        }
+      }
+    },
+    {
+      "id": "pastel-parade-a11y",
+      "nombre": "Pastel Parade: mod de accesibilidad",
+      "juego": "pastel-parade",
+      "version": "2026.1",
+      "autor": "chikutaku_luyi",
+      "descripcion": "El juego de ritmo Pastel Parade con lector de pantalla: menús, mapa y tutoriales.",
+      "descripcion_larga": "Trae MelonLoader incluido. En el mapa, las teclas de corchete izquierdo y derecho recorren los lugares e Intro entra; si no responde, pulsa una vez flecha arriba. Tab salta el tutorial y Escape abre la pausa. La pantalla de calibración todavía no se lee.",
+      "idiomas": [
+        "en",
+        "zh"
+      ],
+      "pagina": "https://chikutaku-luyi.itch.io/ppa11y",
+      "descarga": {
+        "origen": "manual",
+        "tipo": "zip",
+        "pagina_descarga": "https://chikutaku-luyi.itch.io/ppa11y",
+        "instrucciones": "En la página baja Pastel_Parade_accessibility_mod.zip (18 MB). Es gratis y no hace falta cuenta. Después elige ese archivo.",
+        "sha256": "e5964d5f41b83141b52a91a36a3d5e6cadf46068a1e9b0f92233fd72f8c449bd",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/tolk/BoyCtrl-x64.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/tolk/BoyCtrl-x64.dll",
+          "sha256": "b33402a41c2b7af7f31d8e627c278a13b4eb6d23b40dd2a7719fb8fa7c155acb"
+        }
+      }
+    },
+    {
+      "id": "rhythm-animal-cafe-a11y",
+      "nombre": "Rhythm Animal Café: mod de accesibilidad",
+      "juego": "rhythm-animal-cafe",
+      "version": "2026.10",
+      "autor": "chikutaku_luyi",
+      "descripcion": "Los minijuegos de ritmo de Rhythm Animal Café con lector de pantalla.",
+      "descripcion_larga": "Trae BepInEx incluido. Conviene tener NVDA abierto: con la voz de Windows va lento.",
+      "idiomas": [
+        "en",
+        "zh"
+      ],
+      "pagina": "https://chikutaku-luyi.itch.io/raca",
+      "descarga": {
+        "origen": "manual",
+        "tipo": "rar",
+        "pagina_descarga": "https://chikutaku-luyi.itch.io/raca",
+        "instrucciones": "En la página baja RythmAnimalCafe-a11y.rar (2,3 MB). Es gratis y no hace falta cuenta. Después elige ese archivo.",
+        "sha256": "2a0ce0021a59b4ce56aca30c86c351f60b91e3eed01fc8b92891d890f9abda8b",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/RhythmAnimalCafeAccess/RhythmAnimalCafeAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/RhythmAnimalCafeAccess/RhythmAnimalCafeAccess.dll",
+          "sha256": "ce2a58d26f81515599dd28ab87ff4a8c9aed3ab1ac738ea89fd3e824dad2b4f3"
+        }
+      }
+    },
+    {
+      "id": "melonloader-054-x86",
+      "categoria": "requisito",
+      "nombre": "MelonLoader 0.5.4 (32 bits)",
+      "version": "0.5.4",
+      "autor": "LavaGang",
+      "descripcion": "Versión antigua de MelonLoader que piden algunos mods. El launcher la instala solo.",
+      "pagina": "https://github.com/LavaGang/MelonLoader",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "LavaGang/MelonLoader",
+        "patron_archivo": "MelonLoader.x86.zip",
+        "url": "https://github.com/LavaGang/MelonLoader/releases/download/v0.5.4/MelonLoader.x86.zip",
+        "tipo": "zip",
+        "sha256": "115ab0e5be5914f08dc42d345e2385b2f2d545c772dee312b06bdfdd1eb65884",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false,
+      "marcador": {
+        "existe": [
+          "MelonLoader/MelonLoader.dll"
+        ],
+        "proxy": "version.dll"
+      }
+    },
+    {
+      "id": "silence-access",
+      "nombre": "Silence: mod de accesibilidad",
+      "juego": "silence",
+      "version": "1.1",
+      "autor": "Lirin111",
+      "descripcion": "La aventura Silence completa sin ver: textos leídos, avisos de sonido y ayuda en los puzles visuales.",
+      "descripcion_larga": "Habla en inglés. Necesita MelonLoader 0.5.4, que el launcher instala solo. F2 activa o quita la lectura de subtítulos, F8 da pistas y F9 ayuda en el puzle del dragón.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Lirin111/Silence---Access",
+      "requiere": [
+        "melonloader-054-x86"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Lirin111/Silence---Access",
+        "patron_archivo": "SilenceAccessibilityMod_v*.zip",
+        "url": "https://github.com/Lirin111/Silence---Access/releases/download/1.1/SilenceAccessibilityMod_v1.1.zip",
+        "tipo": "zip",
+        "sha256": "7e63aa20feed2c8d76106107e77ac087d19707c9edb7e1572f98412415406d34",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/Mods/SilenceAccessibilityMod.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/Mods/SilenceAccessibilityMod.dll",
+          "sha256": "77e1bb9b16165f50593808eb724f754c91e375033d863e424ae774a2b578890b"
+        }
+      }
+    },
+    {
+      "id": "hacknet-pathfinder",
+      "categoria": "requisito",
+      "nombre": "Pathfinder (cargador de mods de Hacknet)",
+      "version": "5.3.4",
+      "autor": "Arkhist",
+      "descripcion": "Lo necesita HacknetAccess. El launcher lo instala solo.",
+      "pagina": "https://github.com/Arkhist/Hacknet-Pathfinder",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Arkhist/Hacknet-Pathfinder",
+        "patron_archivo": "Pathfinder.Release.zip",
+        "url": "https://github.com/Arkhist/Hacknet-Pathfinder/releases/download/v5.3.4/Pathfinder.Release.zip",
+        "tipo": "zip",
+        "sha256": "245b3ff727ccb1a97c3857106310316e84e973bb9d9b154f3e834a5ca05aaf71",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "hacknetaccess",
+      "nombre": "HacknetAccess",
+      "juego": "hacknet",
+      "version": "0.2.1",
+      "autor": "zersiax",
+      "descripcion": "Hacknet entero con teclado y lector de pantalla: terminal, menús, correos y bases de datos.",
+      "descripcion_larga": "Habla en inglés. Necesita Pathfinder, que el launcher instala solo. Se abre desde Steam como siempre y al empezar dice \"HacknetAccess loaded\". El launcher guarda el Hacknet original y lo devuelve al desinstalar. El autor avisa que es una versión de prueba.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/zersiax/HacknetAccess",
+      "requiere": [
+        "hacknet-pathfinder"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/HacknetAccess",
+        "patron_archivo": "HacknetAccess-v*.zip",
+        "url": "https://github.com/zersiax/HacknetAccess/releases/download/v0.2.1-alpha/HacknetAccess-v0.2.1-alpha.zip",
+        "tipo": "zip",
+        "sha256": "e6da6ed6eb8d68bc43529a1be2978077e545b719933e516171fed070de47e487",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "{juego}/Hacknet.exe",
+            "destino": "{juego}",
+            "nombre": "HacknetOld.exe"
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "{juego}/PathfinderPatcher.exe",
+            "argumentos_silenciosos": [
+              "HacknetOld.exe"
+            ],
+            "carpeta_trabajo": "{juego}",
+            "vigilar": [
+              "{juego}/HacknetPathfinder.exe"
+            ]
+          },
+          {
+            "accion": "copiar",
+            "origen": "{juego}/HacknetPathfinder.exe",
+            "destino": "{juego}",
+            "nombre": "Hacknet.exe"
+          },
+          {
+            "accion": "copiar",
+            "origen": "HacknetPathfinder.exe.config",
+            "destino": "{juego}",
+            "nombre": "Hacknet.exe.config"
+          },
+          {
+            "accion": "copiar",
+            "origen": "HacknetAccess.dll",
+            "destino": "{juego}/BepInEx/plugins"
+          },
+          {
+            "accion": "copiar",
+            "origen": "Tolk.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "copiar",
+            "origen": "nvdaControllerClient32.dll",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false,
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/HacknetAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/HacknetAccess.dll",
+          "sha256": "198dff47b3f898fb1e3e7536fc4ee914f0803e576cc560ce4252f132890846f0"
+        }
+      }
+    },
+    {
+      "id": "bepinex-6-il2cpp-753",
+      "categoria": "requisito",
+      "nombre": "BepInEx 6 para Kingdom Two Crowns",
+      "version": "6.0.0-be.753",
+      "autor": "Equipo BepInEx",
+      "descripcion": "Cargador de mods que necesita Kingdom Access. El launcher lo instala solo.",
+      "pagina": "https://builds.bepinex.dev/projects/bepinex_be",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://builds.bepinex.dev/projects/bepinex_be/753/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.753%2B0d275a4.zip",
+        "tipo": "zip",
+        "sha256": "4f9e9ac2049d009e8f2a5c246cca1db24b7cd9b315768fea86bd0eb59d78583b",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      }
+    },
+    {
+      "id": "kingdom-cpp2il",
+      "categoria": "requisito",
+      "nombre": "Parche Cpp2IL para Kingdom",
+      "version": "2.4.0",
+      "autor": "abevol",
+      "descripcion": "Lo necesita Kingdom Access. El launcher lo instala solo.",
+      "pagina": "https://github.com/abevol/KingdomMod",
+      "requiere": [
+        "bepinex-6-il2cpp-753"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "abevol/KingdomMod",
+        "patron_archivo": "Cpp2IL.Patch.zip",
+        "url": "https://github.com/abevol/KingdomMod/releases/download/2.4.0/Cpp2IL.Patch.zip",
+        "tipo": "zip",
+        "sha256": "a803c738c5bfa5b4829b8ea47f235f1633482b7a0c7eb235f9bfb659cf8a78a8",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "kingdom-il2cppinterop",
+      "categoria": "requisito",
+      "nombre": "Parche Il2CppInterop para Kingdom",
+      "version": "2.4.3",
+      "autor": "abevol",
+      "descripcion": "Lo necesita Kingdom Access. El launcher lo instala solo.",
+      "pagina": "https://github.com/abevol/KingdomMod",
+      "requiere": [
+        "bepinex-6-il2cpp-753"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "abevol/KingdomMod",
+        "patron_archivo": "Il2CppInterop.Patch.zip",
+        "url": "https://github.com/abevol/KingdomMod/releases/download/2.4.3/Il2CppInterop.Patch.zip",
+        "tipo": "zip",
+        "sha256": "19667644a7f925ec445a398ab284f364ae249ff287b18678bbc20f022b1cf32f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "kingdom-access",
+      "nombre": "Kingdom Access",
+      "juego": "kingdom-two-crowns",
+      "version": "0.12.0",
+      "autor": "kaminosekai54",
+      "descripcion": "Kingdom Two Crowns con lector de pantalla: menús, lo que hay alrededor, caminar a cada lugar y avisos de peligro. En español.",
+      "descripcion_larga": "Habla español y otros idiomas. Necesita BepInEx 6 y dos parches, que el launcher instala solos. La primera vez el juego tarda más en abrir. El autor recomienda, en las opciones de Teclado de NVDA, desmarcar que las teclas interrumpan la voz, en un perfil solo para el juego.",
+      "idiomas": [
+        "es",
+        "en",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "pagina": "https://github.com/kaminosekai54/kingdom-access",
+      "requiere": [
+        "bepinex-6-il2cpp-753",
+        "kingdom-cpp2il",
+        "kingdom-il2cppinterop"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "kaminosekai54/kingdom-access",
+        "patron_archivo": "KingdomAccess-*.zip",
+        "url": "https://github.com/kaminosekai54/kingdom-access/releases/download/v0.12.0/KingdomAccess-0.12.0.zip",
+        "tipo": "zip",
+        "sha256": "7b6a4999e0740e146919b923d5c35ff636d289ba3426bab69eabff2dc9a5d66e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "es",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/KingdomAccess/KingdomAccess.Core.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/KingdomAccess/KingdomAccess.Core.dll",
+          "sha256": "4617da4fa8753fb1f9129da5cedc44b6e2b3fc61843839617f5b15f15dec78b7"
+        }
+      }
+    },
+    {
+      "id": "endless-sky-access",
+      "nombre": "Endless Sky Accessible",
+      "juego": "endless-sky",
+      "version": "1.0.39",
+      "autor": "Hassan (hasajaza)",
+      "descripcion": "Endless Sky, juego gratis de naves y comercio espacial, entero con teclado y lector de pantalla.",
+      "descripcion_larga": "Necesitas Endless Sky 0.11.4, gratis en Steam. El mod va en su propia carpeta, no cambia el juego y comparte tus partidas. Ábrelo con el acceso directo \"Endless Sky accesible\" del Escritorio, no desde Steam. Habla en inglés. F2 describe la pantalla y sus teclas; Control+R repite.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/hasajaza/endless-sky/tree/downloads",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://raw.githubusercontent.com/hasajaza/endless-sky/ed1679d2a333d069f9b73189ef4756f8a8f16c4e/EndlessSky_Access_1.0.39.zip",
+        "tipo": "zip",
+        "sha256": "56332b66fd6cc5d35e6510eb6d694164d27b7c7b5daba00361b48746dab16aee",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "EndlessSky_Access_1.0.39/game/*",
+            "destino": "{appdata_local}/GestorMods/programas/EndlessSkyAccesible"
+          },
+          {
+            "accion": "extraer",
+            "origen": "EndlessSky_Access_1.0.39/docs",
+            "destino": "{appdata_local}/GestorMods/programas/EndlessSkyAccesible"
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Endless Sky accesible",
+            "programa": "{appdata_local}/GestorMods/programas/EndlessSkyAccesible/Endless Sky.exe",
+            "argumentos": [
+              "--resources",
+              "{juego}"
+            ]
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar usa el acceso directo \"Endless Sky accesible\" del Escritorio, no el de Steam."
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "tetris-gameboy-a11y",
+      "nombre": "Tetris Gameboy a11y",
+      "juego": "tetris-gameboy",
+      "version": "1.2",
+      "autor": "slaye",
+      "descripcion": "El Tetris de Game Boy jugable de oído: dice cada pieza, la altura de las columnas y dónde conviene ponerla.",
+      "descripcion_larga": "Trae el emulador. Necesitas tu propia ROM de Tetris (World) (Rev 1). Cada vez que juegues: abre la ROM, ve a Tools, Lua Scripting, New Lua Script Window, elige tetris_a11y.lua de la carpeta lua y pulsa Run; dirá \"Tetris ready\". K dice la pieza y la siguiente, H las alturas y S dónde ponerla. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://drive.google.com/file/d/1QhjhBh8nfkdzw1Iurl067TgDLQZ2KF36/view",
+      "descarga": {
+        "origen": "manual",
+        "tipo": "zip",
+        "pagina_descarga": "https://drive.google.com/file/d/1QhjhBh8nfkdzw1Iurl067TgDLQZ2KF36/view",
+        "instrucciones": "En la página de Google Drive pulsa Descargar. Baja Tetris Gameboy a11y 1.2.zip (3 MB). Después elige ese archivo.",
+        "sha256": "31ae283bd86026d1b38f50a21c2b463891aacd7fd388d62a0152d6c47c69f1a6",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "comprimido": "Tetris Gameboy a11y 1.2/Tetris access vba 1.2.zip",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Ábrelo desde la pestaña Juegos con Control+J. Carga tu ROM y después, en Tools, Lua Scripting, New Lua Script Window, abre tetris_a11y.lua y pulsa Run."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/lua/tetris_a11y.lua"
+        ],
+        "huella": {
+          "ruta": "{juego}/lua/tetris_a11y.lua",
+          "sha256": "7556589828b9b5f18fa5eca7f871d7e4be41c9af03f2550577da5b4637677439"
         }
       }
     }
