@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 06:42:12",
+  "actualizado": "2026-12-22 07:12:24",
   "programa": {
     "version": "0.8.0",
     "notas": "El Gestor de mods accesible ahora se llama Necronomicón Launcher. Es el mismo programa, y tus mods y opciones se conservan. Los accesos directos que ya tienes siguen funcionando.",
@@ -317,6 +317,16 @@
     },
     "bizhawk": {
       "nombre": "BizHawk (emulador)"
+    },
+    "blippo-plus": {
+      "nombre": "Blippo+",
+      "deteccion": {
+        "steam_appid": "3323850",
+        "archivo_clave": "Blippo+.exe",
+        "ejecutables": [
+          "Blippo+.exe"
+        ]
+      }
     },
     "book-of-hours": {
       "nombre": "Book of Hours",
@@ -2085,6 +2095,15 @@
         ]
       }
     },
+    "pocket-accessibility": {
+      "nombre": "Pocket Accessibility (Pokémon de Game Boy)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "PocketLauncher.exe"
+        ]
+      }
+    },
     "pokemon-desolation": {
       "nombre": "Pokémon Desolation",
       "deteccion": {
@@ -2159,6 +2178,15 @@
         ]
       }
     },
+    "rashads-access-mods": {
+      "nombre": "Civilization V accesible (Rashad's Access Mods)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "RashadsAccessMods.exe"
+        ]
+      }
+    },
     "ravenfield": {
       "nombre": "Ravenfield",
       "deteccion": {
@@ -2186,6 +2214,15 @@
         "archivo_clave": "Reigns.exe",
         "ejecutables": [
           "Reigns.exe"
+        ]
+      }
+    },
+    "remnants-accessible": {
+      "nombre": "Remnants of the Precursors accesible",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "Remnants Accessible.bat"
         ]
       }
     },
@@ -2680,6 +2717,15 @@
         ]
       }
     },
+    "super-blind-kart": {
+      "nombre": "Super Blind Kart (Mario Kart 64)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "Spaghettify.exe"
+        ]
+      }
+    },
     "super-robot-wars-y": {
       "nombre": "Super Robot Wars Y",
       "deteccion": {
@@ -2777,6 +2823,15 @@
         "archivo_clave": "The Letter.exe",
         "ejecutables": [
           "The Letter.exe"
+        ]
+      }
+    },
+    "the-long-count": {
+      "nombre": "The Long Count (boxeo)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "TheLongCount.exe"
         ]
       }
     },
@@ -3077,6 +3132,9 @@
     },
     "world-of-warcraft": {
       "nombre": "World of Warcraft"
+    },
+    "world-of-warcraft-classic": {
+      "nombre": "World of Warcraft Classic (TBC Anniversary)"
     },
     "worldbox": {
       "nombre": "WorldBox - God Simulator",
@@ -20289,6 +20347,428 @@
         ]
       },
       "idioma_principal": "en"
+    },
+    {
+      "id": "the-long-count",
+      "nombre": "The Long Count",
+      "juego": "the-long-count",
+      "version": "0.1.16",
+      "autor": "BlindChallengerX",
+      "descripcion": "Simulador de boxeo para jugar de oído: entrena en un gimnasio pequeño y pelea hasta el título mundial.",
+      "descripcion_larga": "Es un juego completo y gratis, no un mod. Habla en inglés con tu lector de pantalla o la voz de Windows. Se juega con mando o teclado y conviene usar auriculares. Para empezar, elige \"Learn to box\" en el menú. El autor avisa que todavía es una versión de prueba.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/BlindChallengerX/TheLongCount",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BlindChallengerX/TheLongCount",
+        "patron_archivo": "TheLongCount.zip",
+        "url": "https://github.com/BlindChallengerX/TheLongCount/releases/download/v0.1.16/TheLongCount.zip",
+        "tipo": "zip",
+        "sha256": "c4cd394308f48a61b410950ae6c8fc82261bc3ee0d18c87f3f46f794179c14aa",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige The Long Count y pulsa Control+J."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/TheLongCount.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/TheLongCount.exe",
+          "sha256": "675c70849c4a0d8e5f30d9107008ca8793fa6ae7e5851a779719fd968efa6adc"
+        }
+      }
+    },
+    {
+      "id": "remnants-accessible",
+      "nombre": "Remnants of the Precursors accesible",
+      "juego": "remnants-accessible",
+      "version": "1.0.6",
+      "autor": "hasajaza",
+      "descripcion": "Juego de estrategia espacial por turnos, versión moderna de Master of Orion, jugable entero con teclado y lector de pantalla.",
+      "descripcion_larga": "Es el juego completo y gratis, con la accesibilidad ya puesta: no hace falta nada más. La descarga pesa 1 GB y ocupa unos 2,5 GB. Habla en inglés con NVDA, JAWS o la voz de Windows. Al abrir tarda unos segundos en hablar; si no oyes nada, pulsa Alt+Tab hasta la ventana del juego. F1 dice las teclas de cada pantalla y N termina el turno.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/hasajaza/RemnantsOfThePrecursorsAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "hasajaza/RemnantsOfThePrecursorsAccess",
+        "patron_archivo": "RemnantsAccessible-*-win64.zip",
+        "url": "https://github.com/hasajaza/RemnantsOfThePrecursorsAccess/releases/download/accessibility-v1.0.6/RemnantsAccessible-1.0.6-win64.zip",
+        "tipo": "zip",
+        "sha256": "4104c8bea4236d5419cdd5f225ac4414335f796f10070bf91d5c0556461e7acc",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Remnants of the Precursors accesible",
+            "programa": "{juego}/Remnants Accessible.bat"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Se abre con el acceso directo \"Remnants of the Precursors accesible\" del Escritorio. Tarda unos segundos en empezar a hablar."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/Remnants.jar"
+        ],
+        "huella": {
+          "ruta": "{juego}/Remnants.jar",
+          "sha256": "4cefdc2d0a87aa4756beb1bbfe9ed157cb5d1451360ca9df90909e8a6d025fe5"
+        }
+      }
+    },
+    {
+      "id": "super-blind-kart",
+      "nombre": "Super Blind Kart (Mario Kart 64)",
+      "juego": "super-blind-kart",
+      "version": "0.4.0",
+      "autor": "Ali-Bueno",
+      "descripcion": "Mario Kart 64 en PC con lector de pantalla y sonidos que te guían por la pista, avisan las curvas y los objetos.",
+      "descripcion_larga": "Necesitas tu propia ROM de Mario Kart 64, la versión de Estados Unidos en formato .z64; la europea no sirve. La primera vez pregunta \"No O2R files found. Generate one now?\": responde que sí, elige tu ROM y espera unos minutos. Habla en inglés. Usa auriculares: si el motor suena en el centro, vas bien. Mayúsculas izquierda acelera, las flechas giran y los ajustes están en Options, Accessibility.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Ali-Bueno/SpaghettiKart",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Ali-Bueno/SpaghettiKart",
+        "patron_archivo": "SpaghettiKart-win64.zip",
+        "url": "https://github.com/Ali-Bueno/SpaghettiKart/releases/download/a11y-0.4.0/SpaghettiKart-win64.zip",
+        "tipo": "zip",
+        "sha256": "3a6aa70f923bffbed0599ed4fcd0eab9f7a850669f2a23e4cdf830a9c2086424",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Necesitas tu ROM de Mario Kart 64 de Estados Unidos (.z64). Para abrirlo, ve a la pestaña Juegos, elige Super Blind Kart y pulsa Control+J. La primera vez, responde que sí y elige la ROM."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "huella": {
+          "ruta": "{juego}/Spaghettify.exe",
+          "sha256": "fe44abcc91b95f3557ea2bdcfc1fa107f1df0e36bcee7ad180c84ed0e0e50a11"
+        }
+      }
+    },
+    {
+      "id": "pocket-accessibility",
+      "nombre": "Pocket Accessibility (Pokémon)",
+      "juego": "pocket-accessibility",
+      "version": "0.0.4",
+      "autor": "Lethal-Lawnmower",
+      "descripcion": "Juegos de Pokémon de Game Boy en PC con lector de pantalla, sin emulador: Rojo, Azul, Amarillo, Oro, Plata y Cristal, entre otros.",
+      "descripcion_larga": "Necesitas tus propias ROM, que deben ser copias exactas de los cartuchos originales: no acepta juegos modificados. En su ventana elige Import ROM, busca la tuya y luego Play. Habla en inglés. Con Alt se abre el menú Tools, que busca actualizaciones y baja los sonidos de Pokémon Access. El autor avisa que está empezando y puede tener fallos, y que algunos juegos tienen destellos.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Lethal-Lawnmower/pocket-accessibility",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Lethal-Lawnmower/pocket-accessibility",
+        "patron_archivo": "PocketAccessibility-*-windows-x64.zip",
+        "url": "https://github.com/Lethal-Lawnmower/pocket-accessibility/releases/download/v0.0.4/PocketAccessibility-0.0.4-windows-x64.zip",
+        "tipo": "zip",
+        "sha256": "7cc132d8882c40afc80263897f3c9a72b8500ce713580b642fa86348521815b9",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Pocket Accessibility y pulsa Control+J. Después elige Import ROM y busca tu ROM."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/game/launcher/mods/crystal_randomizer/modules/pokemon.lua"
+        ],
+        "huella": {
+          "ruta": "{juego}/game/launcher/mods/crystal_randomizer/modules/pokemon.lua",
+          "sha256": "aba1a2b01366cc3baf5715b7efa6aec463c336c4edd5561e7319249014ddc1df"
+        }
+      }
+    },
+    {
+      "id": "rashads-access-mods",
+      "nombre": "Civ V Access (Rashad's Access Mods)",
+      "juego": "rashads-access-mods",
+      "version": "0.2.0",
+      "autor": "Rashad Naqeeb",
+      "descripcion": "Hace Civilization V jugable entero con lector de pantalla. Se pone con el programa accesible de su autor.",
+      "descripcion_larga": "Civ V Access está en español y otros idiomas, pero solo se instala con el programa de su autor, Rashad's Access Mods. El launcher te lo pone; dentro, elige Civ V Access en la lista, pulsa Install y contesta quién va a jugar y qué versión del juego tienes. Con ese mismo programa se actualiza y se quita: quítalo ahí antes de desinstalarlo del launcher. Windows puede avisar que no tiene firma digital. En el juego, Mayúsculas+/ dice las teclas.",
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "cs",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "pagina": "https://github.com/rashadnaqeeb/Civ-V-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "rashadnaqeeb/loadstone-registry",
+        "patron_archivo": "RashadsAccessMods.exe",
+        "url": "https://github.com/rashadnaqeeb/loadstone-registry/releases/download/v0.2.0/RashadsAccessMods.exe",
+        "tipo": "exe",
+        "sha256": "d1db38fade13eadcc154548f01c0db60cbb55341ae98e20f91af781efdaffd94",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "RashadsAccessMods.exe",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Civilization V accesible y pulsa Control+J. Ahí elige Civ V Access y pulsa Install."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/RashadsAccessMods.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/RashadsAccessMods.exe",
+          "sha256": "d1db38fade13eadcc154548f01c0db60cbb55341ae98e20f91af781efdaffd94"
+        }
+      }
+    },
+    {
+      "id": "sku-wow",
+      "nombre": "Sku (World of Warcraft Classic)",
+      "juego": "world-of-warcraft-classic",
+      "version": "43.10",
+      "autor": "Sku75 y colaboradores",
+      "descripcion": "Interfaz con voz para jugar World of Warcraft Classic sin ver: menús, combate, misiones y navegación por balizas de sonido.",
+      "descripcion_larga": "Es para el servidor The Burning Crusade Classic Anniversary. Se abre el instalador de sus autores, accesible y en inglés, alemán o francés: busca tu carpeta de WoW y baja Sku con todo lo que necesita. Windows pide permiso de administrador. Para actualizar o quitar Sku usa ese mismo instalador. La primera vez que entras al juego hace falta ayuda de alguien que vea para la pantalla de Battle.net y la licencia. La guía completa está en la página del mod.",
+      "idiomas": [
+        "en",
+        "de",
+        "fr"
+      ],
+      "pagina": "https://sku75.github.io/Sku-WoW-Addon-TBC/",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Sku75/Sku-WoW-Addon-TBC",
+        "patron_archivo": "SkuInstaller.exe",
+        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.10/SkuInstaller.exe",
+        "tipo": "exe",
+        "sha256": "f3c0e26038e90435c94e3d18fd006cfa53ba46fa0305683f2c55f34219fc4685",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "SkuInstaller.exe",
+            "vigilar": []
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "scam-access",
+      "nombre": "Scam Access (Scam With Your Friends)",
+      "juego": "scam-with-your-friends",
+      "version": "1.1.1",
+      "autor": "Yuki-Starno-stack",
+      "descripcion": "Otro mod de Scam With Your Friends para NVDA: menús, computadora, llamadas, caminar por la oficina y la pelea final.",
+      "descripcion_larga": "Habla en inglés. Se abre su instalador: busca el juego solo y pregunta antes de instalar. No lo pongas junto con Hustle by Ear: elige uno de los dos. En el juego, F9 lee la pantalla, F1 dice las teclas de la computadora, M te lleva a un puesto de trabajo y N a la puerta que empieza el día.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Yuki-Starno-stack/scam-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Yuki-Starno-stack/scam-access",
+        "patron_archivo": "Scam.Access.exe",
+        "url": "https://github.com/Yuki-Starno-stack/scam-access/releases/download/v1.1.1/Scam.Access.exe",
+        "tipo": "exe",
+        "sha256": "a81616ac1c0f33ced5fb954d84bafe6fc8ac711d4a7efbb0f73c274feabef7e5",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "mensaje",
+            "texto": "Cierra el juego. Si tienes puesto Hustle by Ear, quítalo antes: los dos mods no van juntos."
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "Scam.Access.exe",
+            "vigilar": [
+              "{juego}/BepInEx",
+              "{juego}/winhttp.dll",
+              "{juego}/doorstop_config.ini",
+              "{juego}/.doorstop_version"
+            ]
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "blippo-nvda",
+      "categoria": "requisito",
+      "nombre": "Biblioteca de NVDA para Blippo+",
+      "version": "1.0.0",
+      "autor": "NV Access",
+      "descripcion": "La necesita BlippoAccess para hablar con NVDA. El launcher la instala solo.",
+      "pagina": "https://github.com/zersiax/BlippoAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/BlippoAccess",
+        "patron_archivo": "nvdaControllerClient64.dll",
+        "url": "https://github.com/zersiax/BlippoAccess/releases/download/v1.0.0/nvdaControllerClient64.dll",
+        "tipo": "archivo",
+        "sha256": "41c1f5df5997e798fcfbf7c8f2589de811e768b069a60710600cf57cb23a0b09",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "nvdaControllerClient64.dll",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "blippo-tolk",
+      "categoria": "requisito",
+      "nombre": "Tolk para Blippo+",
+      "version": "1.0.0",
+      "autor": "Davy Kager",
+      "descripcion": "La necesita BlippoAccess para hablar con el lector de pantalla. El launcher la instala solo.",
+      "pagina": "https://github.com/zersiax/BlippoAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/BlippoAccess",
+        "patron_archivo": "Tolk.dll",
+        "url": "https://github.com/zersiax/BlippoAccess/releases/download/v1.0.0/Tolk.dll",
+        "tipo": "archivo",
+        "sha256": "c4fb11d3ed236f27532c7ab8370ebde75133f322a069450f17e38d7548197225",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "Tolk.dll",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false
+    },
+    {
+      "id": "blippoaccess",
+      "nombre": "BlippoAccess",
+      "juego": "blippo-plus",
+      "version": "1.1.0",
+      "autor": "zersiax",
+      "descripcion": "Blippo+ con lector de pantalla: menús, guía de programas, canales y mensajes.",
+      "descripcion_larga": "Habla en inglés. Necesita MelonLoader y dos bibliotecas de voz, que el launcher instala solo. F1 dice la ayuda, F2 dónde estás y F5 repite lo último.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/zersiax/BlippoAccess",
+      "requiere": [
+        "melonloader-x64",
+        "blippo-nvda",
+        "blippo-tolk"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/BlippoAccess",
+        "patron_archivo": "BlippoAccess-v*.zip",
+        "url": "https://github.com/zersiax/BlippoAccess/releases/download/v1.1.0/BlippoAccess-v1.1.0.zip",
+        "tipo": "zip",
+        "sha256": "4758fe39e4ad0a47945dd772e273ae7c18631c7dfe9c0391817d74661e5ac322",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/Mods"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/Mods/BlippoAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/Mods/BlippoAccess.dll",
+          "sha256": "118f4741c199784fbf2c2b99027dafe3c8985786d1ed0c92cdf43055a8f641cb"
+        }
+      }
     }
   ],
   "juegos_imagen": {
