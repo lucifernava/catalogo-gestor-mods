@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 11:20:25",
+  "actualizado": "2026-12-22 12:02:01",
   "programa": {
     "version": "0.8.0",
     "notas": "El Gestor de mods accesible ahora se llama Necronomicón Launcher. Es el mismo programa, y tus mods y opciones se conservan. Los accesos directos que ya tienes siguen funcionando.",
@@ -14201,7 +14201,7 @@
       "id": "jvpagames",
       "nombre": "JVPAGames",
       "juego": "jvpagames",
-      "version": "2026.12.18.1",
+      "version": "2026.12.22.2",
       "autor": "Asociación JVPA (Jeux Vidéo Pour Aveugles)",
       "descripcion": "Programa de la asociación JVPA que instala juegos de consola accesibles con su emulador: Fire Emblem, Street Fighter II, Pokémon, Final Fantasy y más.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego (desde la versión 0.7.0 del launcher). Está en español y en otros idiomas. La primera vez pide dónde instalar los juegos (C:\\JVPAGames si no eliges otra; evita Archivos de programa). Baja cada juego y su emulador, comprueba los archivos y se actualiza solo. Las ROM de los juegos no vienen incluidas: pon la tuya. También ofrece complementos de NVDA (PokerStars, LocalTranslate, Audio Preview) y el cliente de MUD NTLyntin. Ábrelo con Control+J en la pestaña Juegos. Quitarlo del launcher no borra los juegos que bajó.",
@@ -14219,7 +14219,7 @@
         "origen": "directo",
         "tipo": "exe",
         "url": "https://jeuxvideopouraveugles.fr/partage/JVPAGames/JVPAGames.exe",
-        "sha256": "de4c0dfc3fd82b9e82c926a65cf6928c853d8426782e8b297806983bcbee69a8",
+        "sha256": "0b43c9b38aa14c1f886c8a74aa2011362614b4040391609f35852540890485f6",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -14241,7 +14241,7 @@
         ],
         "huella": {
           "ruta": "{juego}/JVPAGames.exe",
-          "sha256": "de4c0dfc3fd82b9e82c926a65cf6928c853d8426782e8b297806983bcbee69a8"
+          "sha256": "0b43c9b38aa14c1f886c8a74aa2011362614b4040391609f35852540890485f6"
         }
       }
     },
