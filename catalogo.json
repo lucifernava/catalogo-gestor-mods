@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 12:02:01",
+  "actualizado": "2026-12-22 13:20:38",
   "programa": {
     "version": "0.8.0",
     "notas": "El Gestor de mods accesible ahora se llama Necronomicón Launcher. Es el mismo programa, y tus mods y opciones se conservan. Los accesos directos que ya tienes siguen funcionando.",
@@ -432,6 +432,13 @@
         "steam_appid": "204360"
       }
     },
+    "chainsaw-warrior": {
+      "nombre": "Chainsaw Warrior",
+      "deteccion": {
+        "steam_appid": "251710",
+        "archivo_clave": "CWSteamPC.exe"
+      }
+    },
     "chicken-police": {
       "nombre": "Chicken Police - Paint it RED!",
       "deteccion": {
@@ -676,6 +683,15 @@
         "archivo_clave": "Date Everything.exe",
         "ejecutables": [
           "Date Everything.exe"
+        ]
+      }
+    },
+    "dbz-stories-untold": {
+      "nombre": "DBZ: Stories Untold (audiojuego)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "DBZStoriesUntold.exe"
         ]
       }
     },
@@ -1328,6 +1344,13 @@
         "archivo_clave": "Hand of Fate 2.exe"
       }
     },
+    "hatred": {
+      "nombre": "Hatred",
+      "deteccion": {
+        "steam_appid": "341940",
+        "archivo_clave": "Hatred/Binaries/Win64/Hatred-Win64-Shipping.exe"
+      }
+    },
     "hearthstone": {
       "nombre": "Hearthstone",
       "deteccion": {
@@ -1367,6 +1390,13 @@
         "ejecutables": [
           "HogwartsLegacy.exe"
         ]
+      }
+    },
+    "home-safety-hotline": {
+      "nombre": "Home Safety Hotline",
+      "deteccion": {
+        "steam_appid": "2357910",
+        "archivo_clave": "Home Safety Hotline.exe"
       }
     },
     "hometown-store": {
@@ -2027,6 +2057,15 @@
         ]
       }
     },
+    "parcheesi-access": {
+      "nombre": "Parcheesi Access (parchís)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "Parcheesi-Access.exe"
+        ]
+      }
+    },
     "pastel-parade": {
       "nombre": "Pastel Parade",
       "deteccion": {
@@ -2239,6 +2278,12 @@
         ]
       }
     },
+    "pvz-replanted": {
+      "nombre": "Plants vs. Zombies: Replanted",
+      "deteccion": {
+        "steam_appid": "3654560"
+      }
+    },
     "rashads-access-mods": {
       "nombre": "Civilization V accesible (Rashad's Access Mods)",
       "deteccion": {
@@ -2418,6 +2463,12 @@
         "ejecutables": [
           "SamuraiShodown.exe"
         ]
+      }
+    },
+    "samurai-shodown-4": {
+      "nombre": "Samurai Shodown IV (GOG)",
+      "deteccion": {
+        "archivo_clave": "NeoGeo.exe"
       }
     },
     "samurai-shodown-5-special": {
@@ -3032,6 +3083,15 @@
         ]
       }
     },
+    "treasure-hunt": {
+      "nombre": "Treasure Hunt (audiojuego)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "main.exe"
+        ]
+      }
+    },
     "twd-definitive": {
       "nombre": "The Walking Dead: The Telltale Definitive Series",
       "deteccion": {
@@ -3176,6 +3236,13 @@
         "steam_appid": "1356240"
       }
     },
+    "wide-ocean-big-jacket": {
+      "nombre": "Wide Ocean Big Jacket",
+      "deteccion": {
+        "steam_appid": "1198040",
+        "archivo_clave": "Wide Ocean Big Jacket.exe"
+      }
+    },
     "wildfrost": {
       "nombre": "Wildfrost",
       "deteccion": {
@@ -3213,6 +3280,21 @@
         ]
       }
     },
+    "wolfenstein-et": {
+      "nombre": "Wolfenstein: Enemy Territory (ET: Legacy)",
+      "deteccion": {
+        "archivo_clave": "etl.exe",
+        "ejecutables": [
+          "etl.exe"
+        ],
+        "registro": [
+          {
+            "clave": "HKLM\\SOFTWARE\\ETLegacy",
+            "valor": "InstallPath"
+          }
+        ]
+      }
+    },
     "word-play": {
       "nombre": "Word Play",
       "deteccion": {
@@ -3238,6 +3320,9 @@
           "worldbox.exe"
         ]
       }
+    },
+    "wow-forever": {
+      "nombre": "World of Warcraft: Forever"
     },
     "wyrmspan-playtest": {
       "nombre": "Wyrmspan Playtest",
@@ -3269,6 +3354,15 @@
         "archivo_clave": "Binaries/Win32/XComGame.exe",
         "ejecutables": [
           "Binaries/Win32/XComGame.exe"
+        ]
+      }
+    },
+    "yarg": {
+      "nombre": "YARG (juego de ritmo) accesible",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "YargAccessLauncher.exe"
         ]
       }
     },
@@ -11457,62 +11551,48 @@
       "id": "ddlcplusaccess",
       "nombre": "DDLC Plus Access",
       "juego": "ddlc-plus",
-      "version": "2.0.0",
-      "autor": "AccessMods",
-      "descripcion": "Lector de pantalla para la novela visual Doki Doki Literature Club Plus (versión de Steam).",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Juego con temas de terror psicológico.",
+      "version": "2.3.2",
+      "autor": "AccessMods y gomods1",
+      "descripcion": "Lector de pantalla para la novela visual Doki Doki Literature Club Plus (versión de Steam), con escenas e imágenes descritas.",
+      "descripcion_larga": "Es la continuación del mod de AccessMods. Necesita MelonLoader de 64 bits, que el launcher instala solo. Describe lo que pasa en pantalla, los poemas y la galería. Juego con temas de terror psicológico.",
       "idiomas": [
         "en"
       ],
-      "idioma_principal": "en",
-      "pagina": "https://github.com/AccessMods/DDLCPlusAccess",
+      "pagina": "https://github.com/gomods1/ddlcplus",
       "requiere": [
         "melonloader-x64"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "AccessMods/DDLCPlusAccess",
+        "repositorio": "gomods1/ddlcplus",
         "patron_archivo": "DDLCPlusAccess-v*.zip",
-        "url": "https://github.com/AccessMods/DDLCPlusAccess/releases/download/v2.0.0/DDLCPlusAccess-v2.0.0.zip",
+        "url": "https://github.com/gomods1/ddlcplus/releases/download/v2.3.2/DDLCPlusAccess-v2.3.2.zip",
         "tipo": "zip",
-        "sha256": "d71c88730a638b5c0f17cb1aeb3e3f7ef76577a2b8a06c34cbf36aab301ef222",
+        "sha256": "a2ad73984d72f04652cfb2a52de185333678901cdaa44a8843b963d3c8769d44",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "DDLCPlusAccess.dll",
-            "destino": "{juego}/Mods",
-            "quitar_carpeta_raiz": true
+            "origen": "Mods",
+            "destino": "{juego}"
           },
           {
             "accion": "extraer",
             "origen": "UnityAccessibilityLib.dll",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "extraer",
-            "origen": "UniversalSpeech.dll",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "extraer",
-            "origen": "nvdaControllerClient.dll",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
+            "destino": "{juego}"
           }
         ]
       },
+      "idioma_principal": "en",
       "reconocer": {
         "archivos": [
           "{juego}/Mods/DDLCPlusAccess.dll"
         ],
         "huella": {
           "ruta": "{juego}/Mods/DDLCPlusAccess.dll",
-          "sha256": "906911683fedcaf7853c3559d12d1c1979c949c1fc56d2c2e9e68fc7c05ad28b"
+          "sha256": "5481725b59b9d6965aa2768aa1b8b208c92308cc5b74dcf96ccc2420388b350a"
         }
       }
     },
@@ -13280,26 +13360,26 @@
     },
     {
       "id": "emily-is-away-access",
-      "nombre": "Emily is Away Access",
+      "nombre": "Emily is Away Hub (Emily is Away)",
       "juego": "emily-is-away",
-      "version": "1.0.2",
+      "version": "2.0.0",
       "autor": "shaysters",
-      "descripcion": "Emily is Away con lector de pantalla: lee el chat, las respuestas y los menús.",
-      "descripcion_larga": "Usa BepInEx, que el launcher instala antes. El juego es gratis en Steam. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!.",
+      "descripcion": "Emily is Away con lector de pantalla y braille: chats, respuestas, menús e imágenes descritas.",
+      "descripcion_larga": "Habla en inglés. Es un solo mod para los tres Emily is Away. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Reemplaza al mod suelto del mismo autor y conserva tus ajustes. Si el juego dice que el mod viejo sigue instalado, desinstálalo o bórralo. El juego es gratis en Steam. Al abrirlo sale primero una ventanita de configuración de Windows: pulsa Play!.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://github.com/shaysters/emily-is-away-access",
+      "pagina": "https://github.com/shaysters/emily-is-away-hub",
       "requiere": [
         "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/emily-is-away-access",
-        "patron_archivo": "EmilyIsAwayAccess.zip",
-        "url": "https://github.com/shaysters/emily-is-away-access/releases/download/v1.0.2/EmilyIsAwayAccess.zip",
+        "repositorio": "shaysters/emily-is-away-hub",
+        "patron_archivo": "EmilyIsAwayHub.zip",
+        "url": "https://github.com/shaysters/emily-is-away-hub/releases/download/v2.0.0/EmilyIsAwayHub.zip",
         "tipo": "zip",
-        "sha256": "d02742bc8ca44db2ee5d84550c1bd2fafa71793fe995b632e2bfd530742e0658",
+        "sha256": "a7fb9d07f9d881a9f11350da27c96a12c70cf3a6175b8e982a2905c7fba0923a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13308,42 +13388,47 @@
             "accion": "extraer",
             "origen": "BepInEx",
             "destino": "{juego}"
+          },
+          {
+            "accion": "copiar",
+            "origen": "For Emily is Away only/BepInEx/config/BepInEx.cfg",
+            "destino": "{juego}/BepInEx/config"
           }
         ]
       },
       "idioma_principal": "en",
       "reconocer": {
         "archivos": [
-          "{juego}/BepInEx/plugins/EmilyIsAwayAccess/EmilyIsAwayAccess.dll"
+          "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll"
         ],
         "huella": {
-          "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayAccess/EmilyIsAwayAccess.dll",
-          "sha256": "441599108027fe206e5ad181b2c4ec5394ed3a8602074fc4fe17e1ee8b298e72"
+          "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
+          "sha256": "f3892378f853caea7e877277c24fddbffd7b5ecd923ae2b00c15d6fee443fbbc"
         }
       }
     },
     {
       "id": "emily-is-away-too-access",
-      "nombre": "Emily is Away Too Access",
+      "nombre": "Emily is Away Hub (Emily is Away Too)",
       "juego": "emily-is-away-too",
-      "version": "1.0.4",
+      "version": "2.0.0",
       "autor": "shaysters",
-      "descripcion": "Emily is Away Too con lector de pantalla y braille: chats, respuestas y menús.",
-      "descripcion_larga": "Usa BepInEx, que el launcher instala antes. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!. (El zip trae también la versión para Emily Online, que el launcher no instala.)",
+      "descripcion": "Emily is Away Too con lector de pantalla y braille: chats, respuestas, menús e imágenes descritas.",
+      "descripcion_larga": "Habla en inglés. Es un solo mod para los tres Emily is Away. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Reemplaza al mod suelto del mismo autor y conserva tus ajustes. Si el juego dice que el mod viejo sigue instalado, desinstálalo o bórralo. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!. El launcher no instala la parte de Emily Online.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://github.com/shaysters/emily-is-away-too-access",
+      "pagina": "https://github.com/shaysters/emily-is-away-hub",
       "requiere": [
         "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/emily-is-away-too-access",
-        "patron_archivo": "EmilyIsAwayTooAccess.zip",
-        "url": "https://github.com/shaysters/emily-is-away-too-access/releases/download/v1.0.4/EmilyIsAwayTooAccess.zip",
+        "repositorio": "shaysters/emily-is-away-hub",
+        "patron_archivo": "EmilyIsAwayHub.zip",
+        "url": "https://github.com/shaysters/emily-is-away-hub/releases/download/v2.0.0/EmilyIsAwayHub.zip",
         "tipo": "zip",
-        "sha256": "09b46038911083981476de42115076c8857e88c1f61b1d34dfcffda706775421",
+        "sha256": "a7fb9d07f9d881a9f11350da27c96a12c70cf3a6175b8e982a2905c7fba0923a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13358,36 +13443,36 @@
       "idioma_principal": "en",
       "reconocer": {
         "archivos": [
-          "{juego}/BepInEx/plugins/EmilyIsAwayTooAccess/EmilyIsAwayTooAccess.dll"
+          "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll"
         ],
         "huella": {
-          "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayTooAccess/EmilyIsAwayTooAccess.dll",
-          "sha256": "70b3d3ef0c725150466c7aba8a0ed98932b27f8f5932ea0e735e1d9e537e017d"
+          "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
+          "sha256": "f3892378f853caea7e877277c24fddbffd7b5ecd923ae2b00c15d6fee443fbbc"
         }
       }
     },
     {
       "id": "emily-is-away-3-access",
-      "nombre": "Emily is Away <3 Access",
+      "nombre": "Emily is Away Hub (Emily is Away <3)",
       "juego": "emily-is-away-3",
-      "version": "1.0.1",
+      "version": "2.0.0",
       "autor": "shaysters",
-      "descripcion": "Emily is Away <3 con lector de pantalla y braille: chats, respuestas y menús.",
-      "descripcion_larga": "Usa BepInEx, que el launcher instala antes.",
+      "descripcion": "Emily is Away <3 con lector de pantalla y braille: chats, respuestas, menús e imágenes descritas.",
+      "descripcion_larga": "Habla en inglés. Es un solo mod para los tres Emily is Away. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Reemplaza al mod suelto del mismo autor y conserva tus ajustes. Si el juego dice que el mod viejo sigue instalado, desinstálalo o bórralo.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://github.com/shaysters/emily-is-away-3-access",
+      "pagina": "https://github.com/shaysters/emily-is-away-hub",
       "requiere": [
         "bepinex-5-x86"
       ],
       "descarga": {
         "origen": "github",
-        "repositorio": "shaysters/emily-is-away-3-access",
-        "patron_archivo": "EmilyIsAway3Access.zip",
-        "url": "https://github.com/shaysters/emily-is-away-3-access/releases/download/v1.0.1/EmilyIsAway3Access.zip",
+        "repositorio": "shaysters/emily-is-away-hub",
+        "patron_archivo": "EmilyIsAwayHub.zip",
+        "url": "https://github.com/shaysters/emily-is-away-hub/releases/download/v2.0.0/EmilyIsAwayHub.zip",
         "tipo": "zip",
-        "sha256": "303646c0052929393b0a2cce31505f6824e080f917827a1beaeafe81fea2d6f8",
+        "sha256": "a7fb9d07f9d881a9f11350da27c96a12c70cf3a6175b8e982a2905c7fba0923a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13402,11 +13487,11 @@
       "idioma_principal": "en",
       "reconocer": {
         "archivos": [
-          "{juego}/BepInEx/plugins/EmilyIsAway3Access/EmilyIsAway3Access.dll"
+          "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll"
         ],
         "huella": {
-          "ruta": "{juego}/BepInEx/plugins/EmilyIsAway3Access/EmilyIsAway3Access.dll",
-          "sha256": "7d9c77d629b25f69d5a647e3832ca025c06eae71b52346cd6ea1c09e4081eafe"
+          "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
+          "sha256": "f3892378f853caea7e877277c24fddbffd7b5ecd923ae2b00c15d6fee443fbbc"
         }
       }
     },
@@ -21658,6 +21743,590 @@
         "huella": {
           "ruta": "{juego}/PokemonStadiumAccess.exe",
           "sha256": "a7d79789a1af0884928df23a269c4b86ef3e09d50ef502a78e47455e408cca2d"
+        }
+      }
+    },
+    {
+      "id": "home-safety-hotline-access",
+      "nombre": "Home Safety Hotline Accessibility",
+      "juego": "home-safety-hotline",
+      "version": "0.4.1",
+      "autor": "Jericho-Dread",
+      "descripcion": "Atiende la línea de plagas y peligros del hogar con teclado y NVDA: escritorio, catálogo, llamadas e imágenes descritas.",
+      "descripcion_larga": "Habla en inglés y solo con NVDA. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Sirve con o sin el DLC Seasonal Worker. Describe las imágenes, los vídeos y los finales. En el escritorio del juego, F1 da ayuda y F2 repite dónde estás. Es un juego de terror suave.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Jericho-Dread/HomeSafetyHotlineAccess",
+      "requiere": [
+        "bepinex-5-x86"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Jericho-Dread/HomeSafetyHotlineAccess",
+        "patron_archivo": "HSH_Access.zip",
+        "url": "https://github.com/Jericho-Dread/HomeSafetyHotlineAccess/releases/download/v0.4.1/HSH_Access.zip",
+        "tipo": "zip",
+        "sha256": "fd513c66f3333a1c4fe9a77e1a62eae2ce52a295f0903349ed83da52cf5a400e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "BepInEx/plugins",
+            "destino": "{juego}/BepInEx"
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvdaControllerClient32.dll",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/HomeSafetyHotline.Accessibility.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/HomeSafetyHotline.Accessibility.dll",
+          "sha256": "083436d06e5f51755d64bbee0edd4bf6aba0a749ef46939ee4b45acd6a554ae6"
+        }
+      }
+    },
+    {
+      "id": "wide-ocean-access",
+      "nombre": "Wide Ocean Big Jacket Access",
+      "juego": "wide-ocean-big-jacket",
+      "version": "1.1.2",
+      "autor": "shaysters",
+      "descripcion": "La historia de campamento Wide Ocean Big Jacket sin ver: diálogos, lugares descritos y una guía de sonido para caminar.",
+      "descripcion_larga": "Habla en inglés con tu lector de pantalla o la voz de Windows, y también en braille. Necesita BepInEx 5, que el launcher instala solo. Avanzar página y Retroceder página recorren lo que hay alrededor, G te guía con sonidos y Mayúsculas+G camina solo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/shaysters/wide-ocean-access",
+      "requiere": [
+        "bepinex-5-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "shaysters/wide-ocean-access",
+        "patron_archivo": "WideOceanBigJacketAccess.zip",
+        "url": "https://github.com/shaysters/wide-ocean-access/releases/download/v1.1.2/WideOceanBigJacketAccess.zip",
+        "tipo": "zip",
+        "sha256": "d7e2484da2dbc60e596cf5e24054919dc5692ce880f11197a41ee5b2f13f2237",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "BepInEx",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/WideOceanBigJacketAccess/WideOceanBigJacketAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/WideOceanBigJacketAccess/WideOceanBigJacketAccess.dll",
+          "sha256": "5bb01251701db8f22424f76ea3973e2ff157f5471e74acd943d879d5941c86ff"
+        }
+      }
+    },
+    {
+      "id": "chainsaw-warrior-access",
+      "nombre": "Chainsaw Warrior Access",
+      "juego": "chainsaw-warrior",
+      "version": "0.3.11",
+      "autor": "wightfall",
+      "descripcion": "El juego de cartas y dados Chainsaw Warrior entero con teclado y lector de pantalla.",
+      "descripcion_larga": "Habla en inglés con NVDA, JAWS o la voz de Windows. Al abrir el juego sale primero una ventanita de configuración: pulsa Intro. F1 dice las teclas de cada pantalla. Si Steam actualiza el juego, vuelve a instalar el mod.",
+      "idiomas": [
+        "en",
+        "th"
+      ],
+      "pagina": "https://github.com/wightfall/ChainsawWarriorAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "wightfall/ChainsawWarriorAccess",
+        "patron_archivo": "ChainsawWarriorAccess-v*.zip",
+        "url": "https://github.com/wightfall/ChainsawWarriorAccess/releases/download/v0.3.11/ChainsawWarriorAccess-v0.3.11.zip",
+        "tipo": "zip",
+        "sha256": "4501d0f923e7609413652ea1682ba9d7e9bd44c572bcc5192310396aedb7dcee",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "CWAccess",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "CWAccess-Setup.exe",
+            "argumentos_silenciosos": [
+              "--quiet",
+              "--game",
+              "{juego}"
+            ],
+            "vigilar": [
+              "{juego}"
+            ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/CWSteamPC_Data/Managed/Assembly-CSharp.dll.cwaccess-original",
+            "mensaje": "El instalador del mod no pudo preparar el juego. Puede que sea de otra versión"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Al abrir el juego sale una ventanita de configuración: pulsa Intro. Después debe oírse \"Chainsaw Warrior Access loaded\"."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/CWAccess/CWAccess.Boot.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/CWAccess/CWAccess.Boot.dll",
+          "sha256": "14e1dba0fc51443789e3cd7b6434cd3841ff08522765f9ef70aac5c11bb09d91"
+        }
+      }
+    },
+    {
+      "id": "samurai-shodown-iv-narrator",
+      "nombre": "Samurai Shodown IV: narrador",
+      "juego": "samurai-shodown-4",
+      "version": "1.0.0",
+      "autor": "ohackercego",
+      "descripcion": "Narrador para Samurai Shodown IV de GOG: menús, opciones, controles y selección de personaje.",
+      "descripcion_larga": "Solo para la versión de GOG. Es un programa que se abre junto con el juego y no lo cambia. Habla en el idioma del juego, también en español. La primera vez puede pedirte dónde está NeoGeo.exe. F7 dice los controles, F8 repite, F10 lo calla y F11 lo cierra.",
+      "idiomas": [
+        "en",
+        "es",
+        "pt",
+        "ja"
+      ],
+      "pagina": "https://github.com/ohackercego/samurai-shodown-iv-narrator",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ohackercego/samurai-shodown-iv-narrator",
+        "patron_archivo": "SamuraiShodownIV-Narrator-v*.zip",
+        "url": "https://github.com/ohackercego/samurai-shodown-iv-narrator/releases/download/v1.0.0/SamuraiShodownIV-Narrator-v1.0.0.zip",
+        "tipo": "zip",
+        "sha256": "9b435fd7bd5d9e26bbb86536dfe0982b180327578876c32d8b70d14bb055a3a7",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}/mod"
+          },
+          {
+            "accion": "borrar",
+            "ruta": "{juego}/mod/ssvs_path.cfg"
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Samurai Shodown IV narrador",
+            "programa": "{juego}/mod/Ss4Narrator.exe"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre primero el acceso directo \"Samurai Shodown IV narrador\" del Escritorio y después el juego."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/mod/Ss4Narrator.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/mod/Ss4Narrator.exe",
+          "sha256": "b1c33127f424243e680822e0ec272dac695621500a8c15446acf6d332ae9e0d7"
+        }
+      }
+    },
+    {
+      "id": "pvz-replanted-a11y",
+      "nombre": "PvZ Replanted Accessibility",
+      "juego": "pvz-replanted",
+      "version": "1.1.0",
+      "autor": "Elitarnyles",
+      "descripcion": "Plants vs. Zombies: Replanted con teclado y lector de pantalla: menús, jardín, zombis, tienda y almanaque.",
+      "descripcion_larga": "Habla en inglés. Necesita MelonLoader, que el launcher instala solo. Abre NVDA antes que el juego. La primera vez el juego tarda más en abrir. F1 a F4 dan casi toda la información. El modo aventura se terminó entero con él; el Árbol de la sabiduría y el cooperativo no están. Quita antes otro mod de accesibilidad de este juego.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Elitarnyles/PvZR-A11y",
+      "requiere": [
+        "melonloader-x64"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Elitarnyles/PvZR-A11y",
+        "patron_archivo": "PvZRA11y-*.zip",
+        "url": "https://github.com/Elitarnyles/PvZR-A11y/releases/download/v1.1.0/PvZRA11y-1.1.0.zip",
+        "tipo": "zip",
+        "sha256": "32c7369f1a7c4183e9fb01c43b09f69f0e205b49ef3179137976104f44b625f6",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "PvZRA11y.dll",
+            "destino": "{juego}/Mods"
+          },
+          {
+            "accion": "copiar",
+            "origen": "lib/Tolk.dll",
+            "destino": "{juego}/UserLibs"
+          },
+          {
+            "accion": "copiar",
+            "origen": "lib/nvdaControllerClient64.dll",
+            "destino": "{juego}/UserLibs"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/Mods/PvZRA11y.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/Mods/PvZRA11y.dll",
+          "sha256": "169de2d7fa759d7d44fdee1b6ac2626ccc164e954e2d0966c47c5139d9958043"
+        }
+      }
+    },
+    {
+      "id": "yarg-access-launcher",
+      "nombre": "YARG Access",
+      "juego": "yarg",
+      "version": "0.1.13",
+      "autor": "MichaelJohann1",
+      "descripcion": "YARG, juego de ritmo gratis de guitarra, bajo, batería y voz, para tocar de oído con lector de pantalla.",
+      "descripcion_larga": "Es un programa aparte, en inglés: él mismo baja YARG y el mod, los actualiza y descarga canciones. En la pestaña Game elige instalar YARG y el mod, y después Play YARG. Usa la versión Stable. Quitarlo del launcher no borra el YARG que bajó.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/MichaelJohann1/YargAccessLauncher",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "MichaelJohann1/YargAccessLauncher",
+        "patron_archivo": "YargAccessLauncher-*.zip",
+        "url": "https://github.com/MichaelJohann1/YargAccessLauncher/releases/download/v0.1.13/YargAccessLauncher-0.1.13.zip",
+        "tipo": "zip",
+        "sha256": "b4908cc8fe1711c3c9a317c674a44d5d6e3dd9be2a9071de038a18f5c5f4fd43",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige YARG y pulsa Control+J. En su pestaña Game, instala YARG con el mod."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/YargAccessLauncher.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/YargAccessLauncher.exe",
+          "sha256": "988efeb086c673c6266c58a5b283137cbef521d6626f7c1944f68faa7f37e8c6"
+        }
+      }
+    },
+    {
+      "id": "parcheesi-access",
+      "nombre": "Parcheesi Access",
+      "juego": "parcheesi-access",
+      "version": "1.3.0",
+      "autor": "PlatinumTsuki",
+      "descripcion": "Parchís accesible para jugar con teclado contra la computadora o con otras personas en el mismo equipo.",
+      "descripcion_larga": "En español, inglés y francés. Es un juego completo y gratis, no un mod. Tiene tutorial hablado, tres niveles de dificultad y guarda la partida sola. Todavía no tiene juego por internet. F2 pone la pausa.",
+      "idiomas": [
+        "es",
+        "en",
+        "fr"
+      ],
+      "pagina": "https://github.com/PlatinumTsuki/Parcheesi-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "PlatinumTsuki/Parcheesi-Access",
+        "patron_archivo": "Parcheesi-Access-v*.zip",
+        "url": "https://github.com/PlatinumTsuki/Parcheesi-Access/releases/download/v1.3.0/Parcheesi-Access-v1.3.0.zip",
+        "tipo": "zip",
+        "sha256": "f4c1282632b2c736e0a8fcc7ad7340d23af806a505202c3c884f8c145a5032f8",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Parcheesi Access y pulsa Control+J."
+          }
+        ]
+      },
+      "idioma_principal": "es",
+      "reconocer": {
+        "archivos": [
+          "{juego}/Parcheesi-Access.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/Parcheesi-Access.dll",
+          "sha256": "87339dc775f8528e5adb1ae32ba6ace304a72c6c2ac43802dd6d5f50c1b1f00b"
+        }
+      }
+    },
+    {
+      "id": "dbz-stories-untold",
+      "nombre": "DBZ: Stories Untold",
+      "juego": "dbz-stories-untold",
+      "version": "0.9.6",
+      "autor": "BlindChallengerX",
+      "descripcion": "Audiojuego de peleas y aventura de Dragon Ball Z hecho por fans, para jugar todo de oído.",
+      "descripcion_larga": "Es un juego completo y gratis, del autor de The Long Count. Habla en inglés con tu lector de pantalla o la voz de Windows. Se juega con teclado o mando de Xbox. Por ahora tiene los tres primeros capítulos y se actualiza solo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/BlindChallengerX/DBZ-Stories-Untold",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BlindChallengerX/DBZ-Stories-Untold",
+        "patron_archivo": "DBZ-Stories-Untold.zip",
+        "url": "https://github.com/BlindChallengerX/DBZ-Stories-Untold/releases/download/v0.9.6/DBZ-Stories-Untold.zip",
+        "tipo": "zip",
+        "sha256": "01888369c44823b94f7e45f7101e5dd49b225ba5da7ff66d9e40ddb3baaf6d4d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige DBZ: Stories Untold y pulsa Control+J."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/DBZStoriesUntold.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/DBZStoriesUntold.exe",
+          "sha256": "816498e566885c882706267a994fd4a631994efef39134a8bd5c4ef4603eada0"
+        }
+      }
+    },
+    {
+      "id": "treasure-hunt-nvgt",
+      "nombre": "Treasure Hunt",
+      "juego": "treasure-hunt",
+      "version": "1.0",
+      "autor": "boz700908",
+      "descripcion": "El audiojuego de disparos Treasure Hunt, de 2004, rehecho para que hable con tu lector de pantalla.",
+      "descripcion_larga": "Es un juego completo y gratis, no un mod. Está en inglés y chino; el idioma se cambia en el menú principal. Conserva las voces grabadas del original.",
+      "idiomas": [
+        "en",
+        "zh"
+      ],
+      "pagina": "https://github.com/boz700908/treasure-hunt-nvgt",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "boz700908/treasure-hunt-nvgt",
+        "patron_archivo": "treasure-hunt-nvgt-windows.zip",
+        "url": "https://github.com/boz700908/treasure-hunt-nvgt/releases/download/v1.0/treasure-hunt-nvgt-windows.zip",
+        "tipo": "zip",
+        "sha256": "67d58ff120c950103b98be8e18e511bf27ca6ac42a7de083c46071345212d0ee",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Treasure Hunt y pulsa Control+J."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "huella": {
+          "ruta": "{juego}/main.exe",
+          "sha256": "3e94bc51d9a1b25b261aa21e20b9026774e68b2923682d31068de8ebc2aac341"
+        }
+      }
+    },
+    {
+      "id": "sku-ever",
+      "nombre": "Sku-Ever (World of Warcraft: Forever)",
+      "juego": "wow-forever",
+      "version": "0.99",
+      "autor": "gitana83 y Sku75",
+      "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
+      "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
+      "idiomas": [
+        "en",
+        "de"
+      ],
+      "pagina": "https://github.com/Sku75/Sku-Ever",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Sku75/Sku-Ever",
+        "patron_archivo": "Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v0.99/Sku-Ever-Installer.exe",
+        "tipo": "exe",
+        "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "Sku-Ever-Installer.exe",
+            "vigilar": []
+          }
+        ]
+      },
+      "idioma_principal": "en"
+    },
+    {
+      "id": "hatred-access",
+      "nombre": "Hatred Access",
+      "juego": "hatred",
+      "version": "0.1.0",
+      "autor": "liliancoghlan1-tech",
+      "descripcion": "El juego de disparos Hatred con NVDA: menús, objetivos, ayuda para apuntar, buscador de objetos y caminar solo.",
+      "descripcion_larga": "Juego para adultos, muy violento. Habla en inglés y solo con NVDA. Sirve solo para la versión de Steam 20919581; si tienes otra, el instalador avisa y no cambia nada. M repite la opción del menú, O dice el objetivo y H la salud. Es una versión de prueba.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/liliancoghlan1-tech/hatred-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "liliancoghlan1-tech/hatred-access",
+        "patron_archivo": "HatredAccess-*.zip",
+        "url": "https://github.com/liliancoghlan1-tech/hatred-access/releases/download/v0.1.0/HatredAccess-0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "6587c66ab421d4fa15f659bd6f5d319b70e3d873854ac1d448ac0e8c95cee2a9",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "HatredAccessSetup.exe",
+            "vigilar": [
+              "{juego}/Hatred/Binaries/Win64/Hatred-Win64-Shipping.exe",
+              "{juego}/Hatred/Binaries/Win64/Hatred-Win64-Shipping.exe.hatred-access-original",
+              "{juego}/Hatred/Binaries/Win64/HatredAccess.dll",
+              "{juego}/Hatred/Binaries/Win64/nvdaControllerClient64.dll"
+            ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/Hatred/Binaries/Win64/HatredAccess.dll",
+            "mensaje": "El instalador de Hatred Access no terminó. Puede que hayas elegido No o que tu juego sea de otra versión"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre NVDA y después el juego desde Steam. En el menú principal debe leerse la opción elegida; M la repite."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true
+    },
+    {
+      "id": "wolfenstein-et-access",
+      "nombre": "Wolfenstein: Enemy Territory accesible",
+      "juego": "wolfenstein-et",
+      "version": "1.4.4.18",
+      "autor": "alexzgeorgian",
+      "descripcion": "Wolfenstein: Enemy Territory, juego gratis de disparos por equipos, con lector de pantalla y sonidos de guía.",
+      "descripcion_larga": "Necesitas ET: Legacy 2.86.2, gratis en etlegacy.com. Su instalador también puede bajar los archivos del juego original. La versión de Steam sola no sirve. Habla en inglés con NVDA o la voz de Windows. En la partida, F5 dice tu estado. El mod avisa en el juego cuando hay una versión nueva.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases",
+        "patron_archivo": "wolfenstein-enemy-territory-accessibility-*-windows.zip",
+        "url": "https://github.com/alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases/releases/download/1.4.4.18/wolfenstein-enemy-territory-accessibility-1.4.4.18-windows.zip",
+        "tipo": "zip",
+        "sha256": "cfee10c424d2c45559bf449b00cb0c9e26d79a21dc75e33f2482f23759418370",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/legacy/legacy_v2.86.2.pk3",
+            "mensaje": "Este mod necesita ET: Legacy 2.86.2, y en esa carpeta hay otra versión o falta"
+          },
+          {
+            "accion": "extraer",
+            "origen": "zzz_accessibility.pk3",
+            "destino": "{juego}/legacy",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "extraer",
+            "origen": "nvda/x64/nvdaControllerClient.dll",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre ET: Legacy como siempre. Los menús deben leerse desde el principio; en la partida, F5 dice tu estado."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "huella": {
+          "ruta": "{juego}/legacy/zzz_accessibility.pk3",
+          "sha256": "d04b289962f54599c58ddec7ac8a0ebb3ee5c3e2df0298b5ba32703d6e71e693"
         }
       }
     }
