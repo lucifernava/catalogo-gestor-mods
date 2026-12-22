@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 05:49:10",
+  "actualizado": "2026-12-22 06:42:12",
   "programa": {
-    "version": "0.7.4",
-    "notas": "Los instaladores de los mods se borran al terminar de instalar, para ahorrar espacio (solo se guardan los de mods que se descargan a mano). Dos mods nuevos: Grey Hack y Scam With Your Friends.",
-    "url": "https://github.com/lucifernava/gestor-mods-accesible/releases/download/v0.7.4/GestorMods-0.7.4.zip",
-    "sha256": "2fcc7f54e0ca8ecd8991733132ef54f13be7954636e874b319f77a8777d2fece"
+    "version": "0.8.0",
+    "notas": "El Gestor de mods accesible ahora se llama Necronomicón Launcher. Es el mismo programa, y tus mods y opciones se conservan. Los accesos directos que ya tienes siguen funcionando.",
+    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.8.0/NecronomiconLauncher-0.8.0.zip",
+    "sha256": "b2e8d6ac57b055be6344b203df4882ff622826a02f2d925e104c7c56c871a1dd"
   },
   "juegos": {
     "112-operator": {
@@ -3427,7 +3427,7 @@
       "version": "0.5.0.024",
       "autor": "Zamar21",
       "descripcion": "Accesibilidad para Inscryption, en 12 idiomas incluido el español.",
-      "descripcion_larga": "Hace accesible el modo Kaycee's Mod de Inscryption (la historia principal todavía no). Habla en los mismos 12 idiomas que el juego, incluido el español; por defecto sigue el idioma del juego. Necesita BepInEx 5 de 32 bits (Inscryption es un juego de 32 bits), que el gestor instala solo. Si ya tienes BepInEx puesto por el instalador del autor (IKMA Manager), se deja como está. El mod trae su propio buscador de actualizaciones: si se actualiza solo, al desinstalarlo desde el gestor puede quedar su archivo nuevo.",
+      "descripcion_larga": "Hace accesible el modo Kaycee's Mod de Inscryption (la historia principal todavía no). Habla en los mismos 12 idiomas que el juego, incluido el español; por defecto sigue el idioma del juego. Necesita BepInEx 5 de 32 bits (Inscryption es un juego de 32 bits), que el launcher instala solo. Si ya tienes BepInEx puesto por el instalador del autor (IKMA Manager), se deja como está. El mod trae su propio buscador de actualizaciones: si se actualiza solo, al desinstalarlo desde el launcher puede quedar su archivo nuevo.",
       "idiomas": [
         "en"
       ],
@@ -3863,7 +3863,7 @@
       "version": "4.5.2",
       "autor": "Pathoschild",
       "descripcion": "Cargador de mods para Stardew Valley; lo necesitan casi todos sus mods.",
-      "descripcion_larga": "El gestor lo pone solo, sin abrir ninguna ventana, y crea en el Escritorio el acceso directo \"Stardew Valley con mods\". Si ya lo tienes puesto y está al día, se deja como está. Al jugar, SMAPI abre además su propia ventana con mensajes: puedes ignorarla, pero no la cierres.",
+      "descripcion_larga": "El launcher lo pone solo, sin abrir ninguna ventana, y crea en el Escritorio el acceso directo \"Stardew Valley con mods\". Si ya lo tienes puesto y está al día, se deja como está. Al jugar, SMAPI abre además su propia ventana con mensajes: puedes ignorarla, pero no la cierres.",
       "pagina": "https://github.com/Pathoschild/SMAPI",
       "descarga": {
         "origen": "github",
@@ -3895,7 +3895,7 @@
           },
           {
             "accion": "mensaje",
-            "texto": "Para jugar con mods usa el acceso directo \"Stardew Valley con mods\" del Escritorio, o Abrir el juego en el gestor. Desde Steam se abre sin mods."
+            "texto": "Para jugar con mods usa el acceso directo \"Stardew Valley con mods\" del Escritorio, o Abrir el juego en el launcher. Desde Steam se abre sin mods."
           }
         ]
       },
@@ -3950,7 +3950,7 @@
       "version": "1.2.0",
       "autor": "Lirin111",
       "descripcion": "Accesibilidad para A Space for the Unbound con lector de pantalla y sonidos.",
-      "descripcion_larga": "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el gestor instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\".",
+      "descripcion_larga": "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\".",
       "idiomas": [
         "en"
       ],
@@ -4035,7 +4035,7 @@
       "version": "0.9.6",
       "autor": "EarthboundPromoter",
       "descripcion": "Accesibilidad para Citizen Sleeper: interfaz, dados, relojes e historia.",
-      "descripcion_larga": "Mod en beta, jugable de principio a fin con teclado. Necesita BepInEx 5 de 64 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Citizen Speaker\"; F1 da la lista de órdenes.",
+      "descripcion_larga": "Mod en beta, jugable de principio a fin con teclado. Necesita BepInEx 5 de 64 bits, que el launcher instala solo. Al abrir el juego debe oírse \"Citizen Speaker\"; F1 da la lista de órdenes.",
       "idiomas": [
         "en"
       ],
@@ -4089,7 +4089,7 @@
       "version": "0.9.5",
       "autor": "objectinspace",
       "descripcion": "Accesibilidad para Coffee Talk: menús, diálogos y preparación de bebidas.",
-      "descripcion_larga": "Funciona con el juego completo y con la demo. Coffee Talk es de 32 bits: necesita MelonLoader de 32 bits, que el gestor instala solo.",
+      "descripcion_larga": "Funciona con el juego completo y con la demo. Coffee Talk es de 32 bits: necesita MelonLoader de 32 bits, que el launcher instala solo.",
       "idiomas": [
         "en"
       ],
@@ -4138,7 +4138,7 @@
       "version": "1.4.0",
       "autor": "zersiax",
       "descripcion": "Accesibilidad para Cryptmaster: salas, combate, inventario y acertijos de palabras.",
-      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Al abrir el juego debe oírse \"Cryptmaster Access loaded\"; F1 da ayuda.",
+      "descripcion_larga": "Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Cryptmaster Access loaded\"; F1 da ayuda.",
       "idiomas": [
         "en"
       ],
@@ -4337,7 +4337,7 @@
       "version": "0.11.0",
       "autor": "aefren",
       "descripcion": "Accesibilidad para Fear & Hunger con lector de pantalla y sonidos de sonar.",
-      "descripcion_larga": "Mod en desarrollo. El gestor copia los complementos y los registra en el juego, sin abrir ventanas. Funciona con la traducción al español del juego.",
+      "descripcion_larga": "Mod en desarrollo. El launcher copia los complementos y los registra en el juego, sin abrir ventanas. Funciona con la traducción al español del juego.",
       "idiomas": [
         "en",
         "es"
@@ -4406,7 +4406,7 @@
       "version": "0.52",
       "autor": "druidah",
       "descripcion": "Accesibilidad completa para Gladiator Manager con navegación por teclado.",
-      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Al llegar al menú debe oírse \"Splash screen screen loaded\".",
+      "descripcion_larga": "Necesita MelonLoader, que el launcher instala solo. Al llegar al menú debe oírse \"Splash screen screen loaded\".",
       "idiomas": [
         "en"
       ],
@@ -4536,7 +4536,7 @@
       "version": "0.3.3",
       "autor": "svenja001",
       "descripcion": "Hace Graveyard Keeper jugable a ciegas: menús, diálogos, mundo, cementerio y DLC.",
-      "descripcion_larga": "Para la versión de Steam (64 bits). Necesita BepInEx 5 de 64 bits, que el gestor instala solo. No instales BepInEx Configuration Manager: rompe el teclado y la voz del mod.",
+      "descripcion_larga": "Para la versión de Steam (64 bits). Necesita BepInEx 5 de 64 bits, que el launcher instala solo. No instales BepInEx Configuration Manager: rompe el teclado y la voz del mod.",
       "idiomas": [
         "en"
       ],
@@ -4826,7 +4826,7 @@
       "version": "0.1.0-beta",
       "autor": "blindpro",
       "descripcion": "Accesibilidad para Ravenfield con lector de pantalla (beta).",
-      "descripcion_larga": "Versión beta. Necesita BepInEx 5 de 64 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Ravenfield Access loaded\".",
+      "descripcion_larga": "Versión beta. Necesita BepInEx 5 de 64 bits, que el launcher instala solo. Al abrir el juego debe oírse \"Ravenfield Access loaded\".",
       "idiomas": [
         "en"
       ],
@@ -5017,7 +5017,7 @@
       "version": "0.17.6",
       "autor": "musicman1300",
       "descripcion": "Accesibilidad para King Oddball: menús, mapa, enemigos y tono para apuntar.",
-      "descripcion_larga": "No cambia archivos del juego: añade winmm.dll, la biblioteca de NVDA y su configuración junto al juego. Si ya tenías otro winmm.dll, el gestor guarda copia.",
+      "descripcion_larga": "No cambia archivos del juego: añade winmm.dll, la biblioteca de NVDA y su configuración junto al juego. Si ya tenías otro winmm.dll, el launcher guarda copia.",
       "idiomas": [
         "en"
       ],
@@ -5572,7 +5572,7 @@
       "version": "1.10",
       "autor": "RetroSanity",
       "descripcion": "Juega Resident Evil HD Remaster a ciegas con mando o teclado: voz, caminar solo y baliza 3D.",
-      "descripcion_larga": "El mod vive en su propia carpeta (AppData\\Local\\GestorMods\\programas\\ResidentAccess) y trae Python. El gestor añade solo el complemento de mando al juego. Se actualiza solo.",
+      "descripcion_larga": "El mod vive en su propia carpeta (AppData\\Local\\GestorMods\\programas\\ResidentAccess) y trae Python. El launcher añade solo el complemento de mando al juego. Se actualiza solo.",
       "idiomas": [
         "en"
       ],
@@ -5633,7 +5633,7 @@
       "version": "1.0.0",
       "autor": "Lirin111",
       "descripcion": "Accesibilidad completa para Slots & Daggers con lector de pantalla.",
-      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Al abrir debe oírse \"Slots And Daggers Accessibility Mod loaded successfully\".",
+      "descripcion_larga": "Necesita MelonLoader, que el launcher instala solo. Al abrir debe oírse \"Slots And Daggers Accessibility Mod loaded successfully\".",
       "idiomas": [
         "en"
       ],
@@ -5973,7 +5973,7 @@
       "version": "1.6",
       "autor": "liliancoghlan1-tech",
       "descripcion": "Juega UNDERTALE completo con NVDA: historia, menús, combates, navegación y acertijos.",
-      "descripcion_larga": "Para la versión 1.08 de Steam: el gestor la comprueba, y si no coincide no cambia nada. Guarda copia de data.win y lo modifica; tarda unos segundos. Hay una edición aparte en español.",
+      "descripcion_larga": "Para la versión 1.08 de Steam: el launcher la comprueba, y si no coincide no cambia nada. Guarda copia de data.win y lo modifica; tarda unos segundos. Hay una edición aparte en español.",
       "idiomas": [
         "en"
       ],
@@ -6055,7 +6055,7 @@
       "version": "1.6",
       "autor": "liliancoghlan1-tech",
       "descripcion": "UNDERTALE en español para NVDA, sobre la traducción al castellano de la comunidad.",
-      "descripcion_larga": "Antes hay que aplicar la traducción \"Undertale Español Castellano\" v1.2.1 de ArceUseless (no viene incluida). El gestor comprueba que la tengas, guarda copia de data.win y añade la accesibilidad. Pon la voz de NVDA en español.",
+      "descripcion_larga": "Antes hay que aplicar la traducción \"Undertale Español Castellano\" v1.2.1 de ArceUseless (no viene incluida). El launcher comprueba que la tengas, guarda copia de data.win y añade la accesibilidad. Pon la voz de NVDA en español.",
       "idiomas": [
         "es"
       ],
@@ -6477,7 +6477,7 @@
       "version": "0.4.1",
       "autor": "EarthboundPromoter",
       "descripcion": "Lector de pantalla para Rift Wizard 2: todos los menús y eventos del juego.",
-      "descripcion_larga": "El autor lo dejó en pausa y sigue en Rift Wizard 3. El gestor lo activa solo; antes hay que haber abierto el juego una vez.",
+      "descripcion_larga": "El autor lo dejó en pausa y sigue en Rift Wizard 3. El launcher lo activa solo; antes hay que haber abierto el juego una vez.",
       "idiomas": [
         "en"
       ],
@@ -6539,7 +6539,7 @@
       "version": "0.7.0",
       "autor": "EarthboundPromoter",
       "descripcion": "Lector de pantalla para Rift Wizard 3: estado del juego, combate y fabricación (beta).",
-      "descripcion_larga": "El gestor lo activa solo; antes hay que haber abierto el juego una vez. Abre tu lector de pantalla antes del juego.",
+      "descripcion_larga": "El launcher lo activa solo; antes hay que haber abierto el juego una vez. Abre tu lector de pantalla antes del juego.",
       "idiomas": [
         "en"
       ],
@@ -7159,7 +7159,7 @@
       "version": "0.3.0",
       "autor": "VIPPotato",
       "descripcion": "Lector de pantalla para Bop It! The Video Game: menús, órdenes del juego, puntos y logros.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Probado con NVDA.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Probado con NVDA.",
       "idiomas": [
         "en"
       ],
@@ -7457,7 +7457,7 @@
       "version": "1.1.1",
       "autor": "Berenion",
       "descripcion": "Accesibilidad completa para Chicken Police: Paint it RED! con lector de pantalla.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Incluye las voces de la galería de tiro.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Incluye las voces de la galería de tiro.",
       "idiomas": [
         "en"
       ],
@@ -7557,7 +7557,7 @@
       "version": "1.2.1",
       "autor": "ObjectInSpace",
       "descripcion": "Hace Death and Taxes jugable a ciegas: voz, teclado completo y algo de mando.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits (versión de Steam), que el gestor instala solo. Al abrir el juego, el lector avisa que el mod cargó.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits (versión de Steam), que el launcher instala solo. Al abrir el juego, el lector avisa que el mod cargó.",
       "idiomas": [
         "en"
       ],
@@ -7611,7 +7611,7 @@
       "version": "1.2.0",
       "autor": "RealAmethyst",
       "descripcion": "Hace Digimon World: Next Order jugable a ciegas: menús, batallas, navegación y caminar solo.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Importante: en Steam desactiva Steam Input para este juego y no uses Big Picture.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Importante: en Steam desactiva Steam Input para este juego y no uses Big Picture.",
       "idiomas": [
         "en"
       ],
@@ -7739,7 +7739,7 @@
       "version": "0.2.5",
       "autor": "amerikrainian",
       "descripcion": "Accesibilidad para EXAPUNKS con lector de pantalla, incluido el editor de código.",
-      "descripcion_larga": "Copia el mod en la carpeta del juego (reemplaza EXAPUNKS.exe.config; el gestor guarda copia). La guía queda en EchopunksDocs\\index.html dentro de la carpeta del juego.",
+      "descripcion_larga": "Copia el mod en la carpeta del juego (reemplaza EXAPUNKS.exe.config; el launcher guarda copia). La guía queda en EchopunksDocs\\index.html dentro de la carpeta del juego.",
       "idiomas": [
         "en"
       ],
@@ -7780,7 +7780,7 @@
       "version": "1.0.5",
       "autor": "shaysters",
       "descripcion": "Hace la novela visual Eliza jugable con lector de pantalla: diálogos, teléfono, sesiones y minijuegos.",
-      "descripcion_larga": "Copia el mod en la carpeta del juego (reemplaza Eliza.exe.config; el gestor guarda copia). Si no arranca y menciona VCRUNTIME140.dll, instala Microsoft Visual C++ Redistributable x64.",
+      "descripcion_larga": "Copia el mod en la carpeta del juego (reemplaza Eliza.exe.config; el launcher guarda copia). Si no arranca y menciona VCRUNTIME140.dll, instala Microsoft Visual C++ Redistributable x64.",
       "idiomas": [
         "en"
       ],
@@ -8300,7 +8300,7 @@
       "version": "1.6.2",
       "autor": "stardew-access",
       "descripcion": "Hace Stardew Valley accesible con lector de pantalla.",
-      "descripcion_larga": "Narra el juego, los menús, los diálogos y mucho más. Necesita SMAPI, Kokoro y Project Fluent, que el gestor instala antes. Abre el juego con StardewModdingAPI.exe. El paquete trae sus textos solo en inglés.",
+      "descripcion_larga": "Narra el juego, los menús, los diálogos y mucho más. Necesita SMAPI, Kokoro y Project Fluent, que el launcher instala antes. Abre el juego con StardewModdingAPI.exe. El paquete trae sus textos solo en inglés.",
       "idiomas": [
         "en"
       ],
@@ -8384,7 +8384,7 @@
       "version": "1.0.2",
       "autor": "DoctorBoomstick",
       "descripcion": "Hace Fallout 2 jugable a ciegas: escáner, navegación, inventario, combate y Pip-Boy.",
-      "descripcion_larga": "Necesita el Restoration Project (RPU), que el gestor instala antes, y un teclado numérico físico. Su instalador pide la carpeta de Fallout 2. Abre siempre el juego con el acceso directo Fallout 2 (Access Never Changes), en la carpeta Lights Not Included del menú Inicio; debe oírse \"Fallout 2 accessibility connected\".",
+      "descripcion_larga": "Necesita el Restoration Project (RPU), que el launcher instala antes, y un teclado numérico físico. Su instalador pide la carpeta de Fallout 2. Abre siempre el juego con el acceso directo Fallout 2 (Access Never Changes), en la carpeta Lights Not Included del menú Inicio; debe oírse \"Fallout 2 accessibility connected\".",
       "idiomas": [
         "en"
       ],
@@ -8625,7 +8625,7 @@
       "version": "1.4.3",
       "autor": "zersiax",
       "descripcion": "Teclado y lector de pantalla para Yu-Gi-Oh! Duel Links (alfa): duelos, tutorial, mazos y tiendas.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Probado con NVDA; abre NVDA antes del juego.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Probado con NVDA; abre NVDA antes del juego.",
       "idiomas": [
         "en"
       ],
@@ -8669,7 +8669,7 @@
       "version": "0.1.2",
       "autor": "buu420",
       "descripcion": "Echo Stone: lector de pantalla, sonidos de combate y descripciones de la historia para Marvel vs. Capcom Infinite (beta).",
-      "descripcion_larga": "El gestor comprueba que el juego sea la versión de Steam que pide el mod y guarda copias. Cierra el juego antes.",
+      "descripcion_larga": "El launcher comprueba que el juego sea la versión de Steam que pide el mod y guarda copias. Cierra el juego antes.",
       "idiomas": [
         "en"
       ],
@@ -8755,7 +8755,7 @@
       "version": "2.2.0",
       "autor": "PawsTogetherGaming",
       "descripcion": "Hace Football Simulator accesible con NVDA: menús, elección de jugadas y eventos del partido.",
-      "descripcion_larga": "Necesita BepInEx 5 de 64 bits, que el gestor instala solo, y un mando (el juego lo exige). Juego en acceso anticipado.",
+      "descripcion_larga": "Necesita BepInEx 5 de 64 bits, que el launcher instala solo, y un mando (el juego lo exige). Juego en acceso anticipado.",
       "idiomas": [
         "en"
       ],
@@ -8997,7 +8997,7 @@
       "version": "1.0.3",
       "autor": "ObjectInSpace",
       "descripcion": "Lector de pantalla para el juego de terror No, I'm not a Human: diálogos, menús, avisos y más.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo.",
       "idiomas": [
         "en"
       ],
@@ -9121,7 +9121,7 @@
       "version": "1.0.0",
       "autor": "objectinspace",
       "descripcion": "Hace Killer Frequency jugable a ciegas: voz y tonos que avisan cuando un objeto o respuesta está a tu alcance.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo.",
       "idiomas": [
         "en"
       ],
@@ -9165,7 +9165,7 @@
       "version": "1.4",
       "autor": "VIPPotato",
       "descripcion": "Lector de pantalla para el juego de ritmo Melatonin, con audiodescripción de escenas.",
-      "descripcion_larga": "Necesita MelonLoader de 32 bits, que el gestor instala solo. Textos del mod en varios idiomas, incluido el español.",
+      "descripcion_larga": "Necesita MelonLoader de 32 bits, que el launcher instala solo. Textos del mod en varios idiomas, incluido el español.",
       "idiomas": [
         "en",
         "es"
@@ -9210,7 +9210,7 @@
       "version": "0.1.1",
       "autor": "Sour-Dev-Home",
       "descripcion": "Lee los diálogos de Metaphor ReFantazio en voz alta, con sonidos para moverte y pelear (solo capítulo 1 por ahora).",
-      "descripcion_larga": "Versión temprana: la mayoría de los menús todavía no se leen. El gestor pone Reloaded II y el mod sin abrir ventanas; hace falta internet y el juego instalado con Steam. Se juega con el acceso directo \"Metaphor ReFantazio with accessibility\" del Escritorio.",
+      "descripcion_larga": "Versión temprana: la mayoría de los menús todavía no se leen. El launcher pone Reloaded II y el mod sin abrir ventanas; hace falta internet y el juego instalado con Steam. Se juega con el acceso directo \"Metaphor ReFantazio with accessibility\" del Escritorio.",
       "idiomas": [
         "en"
       ],
@@ -9304,7 +9304,7 @@
       "version": "2.3.0",
       "autor": "shaysters",
       "descripcion": "Monster Prom con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
-      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
@@ -9559,7 +9559,7 @@
       "version": "2.2.6",
       "autor": "AquaRose7",
       "descripcion": "Hace Persona 4 Golden jugable a ciegas: lector, mapas descritos, sonidos en mazmorras y más.",
-      "descripcion_larga": "El gestor pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. La voz del mod está en inglés y pide el juego en inglés. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.",
+      "descripcion_larga": "El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. La voz del mod está en inglés y pide el juego en inglés. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.",
       "idiomas": [
         "en"
       ],
@@ -9644,7 +9644,7 @@
       "version": "1.3.3",
       "autor": "LordLuceus",
       "descripcion": "Lector de pantalla para Phoenix Wright Ace Attorney Trilogy: diálogos, menús e interfaz.",
-      "descripcion_larga": "Necesita MelonLoader de 32 bits, que el gestor instala solo (el autor probó 0.7.1).",
+      "descripcion_larga": "Necesita MelonLoader de 32 bits, que el launcher instala solo (el autor probó 0.7.1).",
       "idiomas": [
         "en"
       ],
@@ -9689,7 +9689,7 @@
       "version": "1.0.1",
       "autor": "shaysters",
       "descripcion": "Hace la novela visual Please Be Happy jugable con lector de pantalla, con descripción de imágenes y personajes.",
-      "descripcion_larga": "Necesita BepInEx 5 de 64 bits, que el gestor instala solo, y la versión 2.0 del juego para Windows de 64 bits.",
+      "descripcion_larga": "Necesita BepInEx 5 de 64 bits, que el launcher instala solo, y la versión 2.0 del juego para Windows de 64 bits.",
       "idiomas": [
         "en"
       ],
@@ -10137,7 +10137,7 @@
       "version": "0.7.0",
       "autor": "Yakku5226",
       "descripcion": "Hace Star Ocean The Second Story R jugable a ciegas: menús, diálogos, sonidos y navegación guiada.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Funciona también con la demo.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Funciona también con la demo.",
       "idiomas": [
         "en"
       ],
@@ -10245,7 +10245,7 @@
       "version": "0.1.5",
       "autor": "amerikrainian",
       "descripcion": "SpeechChem: lector de pantalla para SpaceChem (en desarrollo).",
-      "descripcion_larga": "Reemplaza SpaceChem.exe.config (el gestor guarda copia). La guía queda en SpeechChemDocs\\index.html. Las fases de defensa todavía están verdes.",
+      "descripcion_larga": "Reemplaza SpaceChem.exe.config (el launcher guarda copia). La guía queda en SpeechChemDocs\\index.html. Las fases de defensa todavía están verdes.",
       "idiomas": [
         "en"
       ],
@@ -10323,7 +10323,7 @@
       "version": "2.94",
       "autor": "stephenso1120-cmyk",
       "descripcion": "Lector de pantalla para Super Robot Wars Y: menús, diálogos y batallas.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo (el autor probó 0.7.1).",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo (el autor probó 0.7.1).",
       "idiomas": [
         "en"
       ],
@@ -11202,7 +11202,7 @@
       "version": "1.1",
       "autor": "Lethal-Lawnmower",
       "descripcion": "Da voz a Buckshot Roulette con la voz de Windows, no con NVDA (acceso anticipado; sin multijugador).",
-      "descripcion_larga": "Importante: este mod no habla por NVDA, usa la voz de Windows, que suena aparte y puede oírse baja. Si quieres que hable NVDA, instala Buckshot Access (Arctic Labs). El gestor aplica el parche él mismo, sin el instalador .bat del mod (ese solo encuentra el juego en algunas carpetas de Steam), así que funciona también con copias que no son de Steam. Necesita el Buckshot Roulette.exe original, sin otros parches. Para quitarlo, desinstálalo desde el gestor: vuelve a poner el .exe original. No se puede tener a la vez que Buckshot Access (Arctic Labs): si instalaste ese, primero quítalo con su parcheador (Unmodify).",
+      "descripcion_larga": "Importante: este mod no habla por NVDA, usa la voz de Windows, que suena aparte y puede oírse baja. Si quieres que hable NVDA, instala Buckshot Access (Arctic Labs). El launcher aplica el parche él mismo, sin el instalador .bat del mod (ese solo encuentra el juego en algunas carpetas de Steam), así que funciona también con copias que no son de Steam. Necesita el Buckshot Roulette.exe original, sin otros parches. Para quitarlo, desinstálalo desde el launcher: vuelve a poner el .exe original. No se puede tener a la vez que Buckshot Access (Arctic Labs): si instalaste ese, primero quítalo con su parcheador (Unmodify).",
       "idiomas": [
         "en"
       ],
@@ -11264,7 +11264,7 @@
       "version": "1.0",
       "autor": "Molitvan",
       "descripcion": "Accesibilidad con lector de pantalla para el juego de ritmo A Dance of Fire and Ice.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo.",
       "idiomas": [
         "en"
       ],
@@ -11309,7 +11309,7 @@
       "version": "2.0.0",
       "autor": "AccessMods",
       "descripcion": "Lector de pantalla para la novela visual Doki Doki Literature Club Plus (versión de Steam).",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el gestor instala solo. Juego con temas de terror psicológico.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Juego con temas de terror psicológico.",
       "idiomas": [
         "en"
       ],
@@ -11406,7 +11406,7 @@
       "version": "0.3.4",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
-      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
       "idiomas": [
         "en"
       ],
@@ -11439,7 +11439,7 @@
       "version": "1.0.58",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para Dragon Quest XI S: Definitive Edition.",
-      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
       "idiomas": [
         "en"
       ],
@@ -11472,7 +11472,7 @@
       "version": "0.2.8",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para Geo Mythica.",
-      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
       "idiomas": [
         "en"
       ],
@@ -11505,7 +11505,7 @@
       "version": "0.2.15",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para In Stars And Time.",
-      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
       "idiomas": [
         "en"
       ],
@@ -11538,7 +11538,7 @@
       "version": "1.1.0",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para el musical Stray Gods.",
-      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
       "idiomas": [
         "en"
       ],
@@ -11571,7 +11571,7 @@
       "version": "0.5.3",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para Wizardry: The Five Ordeals.",
-      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el gestor y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
+      "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
       "idiomas": [
         "en"
       ],
@@ -11604,7 +11604,7 @@
       "version": "1.0",
       "autor": "MadnessInnsmouth",
       "descripcion": "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare.",
-      "descripcion_larga": "Solo para la campaña de un jugador: no lo uses en el multijugador, que tiene antitrampas. Descarga directa de la página del autor; la huella la calculó el gestor y fue aprobada a mano.",
+      "descripcion_larga": "Solo para la campaña de un jugador: no lo uses en el multijugador, que tiene antitrampas. Descarga directa de la página del autor; la huella la calculó el launcher y fue aprobada a mano.",
       "idiomas": [
         "en"
       ],
@@ -11637,7 +11637,7 @@
       "version": "1.0",
       "autor": "MGSDeltaA11y",
       "descripcion": "Lee menús, consejos y más de Metal Gear Solid Delta: Snake Eater con NVDA.",
-      "descripcion_larga": "Trae UE4SS y se instala en MGSDelta\\Binaries\\Win64. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "descripcion_larga": "Trae UE4SS y se instala en MGSDelta\\Binaries\\Win64. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.",
       "idiomas": [
         "en",
         "ja"
@@ -11678,7 +11678,7 @@
       "version": "1.3",
       "autor": "LOTR Access",
       "descripcion": "Juego de cartas de El Señor de los Anillos con NVDA y mando o teclado; en francés e inglés.",
-      "descripcion_larga": "Lee menús, cartas, mesa, relatos y objetivos. Trae BepInEx. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "descripcion_larga": "Lee menús, cartas, mesa, relatos y objetivos. Trae BepInEx. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.",
       "idiomas": [
         "fr",
         "en"
@@ -11752,7 +11752,7 @@
       "version": "dev-6048728",
       "autor": "alex19EP",
       "descripcion": "Hace XCOM 2: War of the Chosen jugable con lector de pantalla (Steam o GOG).",
-      "descripcion_larga": "Solo funciona con la expansión War of the Chosen. Además necesita el mod X2WOTC Community Highlander del Workshop de Steam (suscribirse y activarlo). Se baja del servidor propio del autor: cada versión nueva cambia el archivo, y el gestor no la instalará hasta revisar su huella de nuevo. La huella la calculó el gestor y fue aprobada a mano.",
+      "descripcion_larga": "Solo funciona con la expansión War of the Chosen. Además necesita el mod X2WOTC Community Highlander del Workshop de Steam (suscribirse y activarlo). Se baja del servidor propio del autor: cada versión nueva cambia el archivo, y el launcher no la instalará hasta revisar su huella de nuevo. La huella la calculó el launcher y fue aprobada a mano.",
       "idiomas": [
         "en"
       ],
@@ -11791,7 +11791,7 @@
           },
           {
             "accion": "mensaje",
-            "texto": "Este mod necesita además X2WOTC Community Highlander, del Workshop de Steam: suscríbete desde su página y espera a que Steam lo baje antes de instalar este; así el gestor deja activados los dos. Si te suscribiste después, desinstala X2Access y vuelve a instalarlo."
+            "texto": "Este mod necesita además X2WOTC Community Highlander, del Workshop de Steam: suscríbete desde su página y espera a que Steam lo baje antes de instalar este; así el launcher deja activados los dos. Si te suscribiste después, desinstala X2Access y vuelve a instalarlo."
           }
         ]
       },
@@ -11813,7 +11813,7 @@
       "version": "0.2.5",
       "autor": "Heavenay",
       "descripcion": "Programa aparte que lee Fire Emblem: Three Houses con lector de pantalla mientras juegas en el emulador Eden.",
-      "descripcion_larga": "No cambia el juego: funciona al lado del emulador Eden (probado con Eden 0.2.1). Necesitas tu propia copia del juego, versión de EE. UU. con la actualización 1.2.0. Trae buscador de caminos, baliza y sonidos. Es una versión preliminar. Descarga directa de la página del autor; la huella la calculó el gestor y fue aprobada a mano. Como el juego no se detecta solo, elige a mano la carpeta del emulador Eden (pestaña Juegos, Control+O).",
+      "descripcion_larga": "No cambia el juego: funciona al lado del emulador Eden (probado con Eden 0.2.1). Necesitas tu propia copia del juego, versión de EE. UU. con la actualización 1.2.0. Trae buscador de caminos, baliza y sonidos. Es una versión preliminar. Descarga directa de la página del autor; la huella la calculó el launcher y fue aprobada a mano. Como el juego no se detecta solo, elige a mano la carpeta del emulador Eden (pestaña Juegos, Control+O).",
       "idiomas": [
         "en"
       ],
@@ -11977,7 +11977,7 @@
       "version": "0.6",
       "autor": "Destranis",
       "descripcion": "Hace Marvel Snap accesible con lector de pantalla: mano, ubicaciones, cartas, menús y avisos de turno, con teclado o mando.",
-      "descripcion_larga": "Para la versión de Steam. Necesita MelonLoader de 64 bits, que el gestor instala solo. Pone SnapAccess.dll en la carpeta Mods y SDL3.dll, Tolk.dll y nvdaControllerClient64.dll junto al juego. Al abrir el juego sale una consola; cuando carga el menú se oye \"Mod Loaded\". Basado en el trabajo de Amethyst. Habla inglés y alemán.",
+      "descripcion_larga": "Para la versión de Steam. Necesita MelonLoader de 64 bits, que el launcher instala solo. Pone SnapAccess.dll en la carpeta Mods y SDL3.dll, Tolk.dll y nvdaControllerClient64.dll junto al juego. Al abrir el juego sale una consola; cuando carga el menú se oye \"Mod Loaded\". Basado en el trabajo de Amethyst. Habla inglés y alemán.",
       "pagina": "https://github.com/Destranis/snapaccess",
       "idiomas": [
         "en",
@@ -12037,7 +12037,7 @@
       "version": "0.1.3",
       "autor": "buu420",
       "descripcion": "Hace Yu-Gi-Oh! Master Duel accesible con lector de pantalla: menús, cartas, ataques y datos públicos del duelo. Sigue a BlindDuel.",
-      "descripcion_larga": "Continuación comunitaria de BlindDuel, de Amethyst. Para la versión de Steam. Necesita MelonLoader 0.7.3 de 64 bits, que el gestor instala solo, y el entorno .NET 6 Desktop Runtime de Microsoft. Está probado con la versión 2.9.0 del juego: si el juego se actualiza, puede dejar de funcionar hasta que salga una versión nueva del mod. El primer arranque tarda más. Habla en inglés.",
+      "descripcion_larga": "Continuación comunitaria de BlindDuel, de Amethyst. Para la versión de Steam. Necesita MelonLoader 0.7.3 de 64 bits, que el launcher instala solo, y el entorno .NET 6 Desktop Runtime de Microsoft. Está probado con la versión 2.9.0 del juego: si el juego se actualiza, puede dejar de funcionar hasta que salga una versión nueva del mod. El primer arranque tarda más. Habla en inglés.",
       "pagina": "https://github.com/buu420/MillenniumEye",
       "idiomas": [
         "en"
@@ -12082,7 +12082,7 @@
       "version": "2.0",
       "autor": "Comunidad de Hearthstone Access (parcheador de leibylucw)",
       "descripcion": "Hace Hearthstone jugable con lector de pantalla. Se instala con su parcheador, que descarga el parche de la comunidad y lo pone en el juego.",
-      "descripcion_larga": "El gestor guarda el parcheador en su propia carpeta de AppData; ábrelo, elige la carpeta de Hearthstone y el canal \"stable\" y pulsa \"Patch Hearthstone\". Hay que volver a pasarlo después de cada actualización de Hearthstone; con las actualizaciones grandes hay que esperar a que la comunidad saque un parche nuevo. Para quitarlo, repara el juego desde Battle.net.",
+      "descripcion_larga": "El launcher guarda el parcheador en su propia carpeta de AppData; ábrelo, elige la carpeta de Hearthstone y el canal \"stable\" y pulsa \"Patch Hearthstone\". Hay que volver a pasarlo después de cada actualización de Hearthstone; con las actualizaciones grandes hay que esperar a que la comunidad saque un parche nuevo. Para quitarlo, repara el juego desde Battle.net.",
       "pagina": "https://hearthstoneaccess.com",
       "idiomas": [
         "en"
@@ -12126,7 +12126,7 @@
       "version": "instalador 1.0.3",
       "autor": "GreenBeanGravy",
       "descripcion": "Programa aparte que hace Fortnite jugable sin ver: lee la pantalla, da sonidos de posición, mapa y lugares de interés, e instala y abre el juego.",
-      "descripcion_larga": "El gestor guarda el instalador (Updater.exe) en su propia carpeta de AppData; ábrelo y él descarga FA11y y lo mantiene al día. FA11y también puede instalar, actualizar y abrir Fortnite con tu cuenta de Epic. Lee la pantalla, así que el juego debe verse en el monitor principal. Versión de prueba según su autor.",
+      "descripcion_larga": "El launcher guarda el instalador (Updater.exe) en su propia carpeta de AppData; ábrelo y él descarga FA11y y lo mantiene al día. FA11y también puede instalar, actualizar y abrir Fortnite con tu cuenta de Epic. Lee la pantalla, así que el juego debe verse en el monitor principal. Versión de prueba según su autor.",
       "pagina": "https://github.com/GreenBeanGravy/FA11y",
       "idiomas": [
         "en"
@@ -12339,7 +12339,7 @@
       "version": "1.0.5",
       "autor": "GreenBean",
       "descripcion": "Hace Lethal Company jugable sin ver: menú de navegación con objetos cercanos, ir hacia ellos solo, salud, cuota y hora por voz.",
-      "descripcion_larga": "Usa BepInEx 5 y cinco mods de ayuda de Thunderstore, que el gestor instala solos. Teclas: = y - cambian de categoría, [ y ] de objeto, P camina hacia el objeto elegido, H lee la salud, K la cuota y T la hora. Las instrucciones completas están en BepInEx\\plugins\\Lethal Access.",
+      "descripcion_larga": "Usa BepInEx 5 y cinco mods de ayuda de Thunderstore, que el launcher instala solos. Teclas: = y - cambian de categoría, [ y ] de objeto, P camina hacia el objeto elegido, H lee la salud, K la cuota y T la hora. Las instrucciones completas están en BepInEx\\plugins\\Lethal Access.",
       "pagina": "https://thunderstore.io/c/lethal-company/p/GreenBean/LethalAccess/",
       "idiomas": [
         "en"
@@ -12421,7 +12421,7 @@
       "version": "0.8.24 beta",
       "autor": "Lillaire",
       "descripcion": "Programa aparte que hace Candy Crush Saga (versión de Microsoft Store) jugable con lector de pantalla. No modifica el juego.",
-      "descripcion_larga": "Para la versión de Microsoft Store. El gestor comprueba la versión del juego, activa el vigilante que arranca con Windows y crea el acceso directo \"Candy Crush accesible\" del Escritorio. No necesita permisos de administrador. Una actualización de la Tienda puede pedir una versión nueva del mod. Queda en Documentos\\AccessiCrush.",
+      "descripcion_larga": "Para la versión de Microsoft Store. El launcher comprueba la versión del juego, activa el vigilante que arranca con Windows y crea el acceso directo \"Candy Crush accesible\" del Escritorio. No necesita permisos de administrador. Una actualización de la Tienda puede pedir una versión nueva del mod. Queda en Documentos\\AccessiCrush.",
       "pagina": "https://lillaire.net/accessicrush/",
       "idiomas": [
         "en"
@@ -12946,7 +12946,7 @@
       "version": "0.4.2",
       "autor": "gomods1",
       "descripcion": "Hace Crypt of the NecroDancer jugable sin ver: voz y sonidos posicionales de enemigos, objetos y salidas.",
-      "descripcion_larga": "Para la versión de Steam con SYNCHRONY 4.2. Se instala con el instalador accesible del autor: el gestor lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Tras una actualización del juego, si queda callado, vuelve a instalarlo.",
+      "descripcion_larga": "Para la versión de Steam con SYNCHRONY 4.2. Se instala con el instalador accesible del autor: el launcher lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Tras una actualización del juego, si queda callado, vuelve a instalarlo.",
       "idiomas": [
         "en",
         "es"
@@ -12982,7 +12982,7 @@
       "version": "0.3.0",
       "autor": "gomods1",
       "descripcion": "The Binding of Isaac: Repentance+ con lector de pantalla (usa REPENTOGON).",
-      "descripcion_larga": "Necesita el DLC Repentance+. Se instala con el instalador accesible del autor: el gestor lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Pone también el lanzador de REPENTOGON, que la primera vez prepara su propia copia del juego (cerca de 1 GB). Se juega con el acceso directo The Eye of Isaac que crea el instalador, no con el Jugar de Steam.",
+      "descripcion_larga": "Necesita el DLC Repentance+. Se instala con el instalador accesible del autor: el launcher lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Pone también el lanzador de REPENTOGON, que la primera vez prepara su propia copia del juego (cerca de 1 GB). Se juega con el acceso directo The Eye of Isaac que crea el instalador, no con el Jugar de Steam.",
       "idiomas": [
         "en"
       ],
@@ -13016,7 +13016,7 @@
       "version": "1.7.2",
       "autor": "gomods1",
       "descripcion": "Otro mod para Dicey Dungeons: lo lee entero con lector de pantalla y lo maneja con teclado mediante un mando virtual.",
-      "descripcion_larga": "Se instala con el instalador accesible del autor: el gestor lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Habla en el idioma del juego (español hecho a mano). Es distinto de Blindey Dungeons: no instales los dos a la vez.",
+      "descripcion_larga": "Se instala con el instalador accesible del autor: el launcher lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Habla en el idioma del juego (español hecho a mano). Es distinto de Blindey Dungeons: no instales los dos a la vez.",
       "idiomas": [
         "en",
         "es"
@@ -13134,7 +13134,7 @@
       "version": "1.0.2",
       "autor": "shaysters",
       "descripcion": "Emily is Away con lector de pantalla: lee el chat, las respuestas y los menús.",
-      "descripcion_larga": "Usa BepInEx, que el gestor instala antes. El juego es gratis en Steam. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!.",
+      "descripcion_larga": "Usa BepInEx, que el launcher instala antes. El juego es gratis en Steam. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!.",
       "idiomas": [
         "en"
       ],
@@ -13178,7 +13178,7 @@
       "version": "1.0.4",
       "autor": "shaysters",
       "descripcion": "Emily is Away Too con lector de pantalla y braille: chats, respuestas y menús.",
-      "descripcion_larga": "Usa BepInEx, que el gestor instala antes. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!. (El zip trae también la versión para Emily Online, que el gestor no instala.)",
+      "descripcion_larga": "Usa BepInEx, que el launcher instala antes. Al abrir el juego sale primero una ventanita de configuración de Windows: pulsa Play!. (El zip trae también la versión para Emily Online, que el launcher no instala.)",
       "idiomas": [
         "en"
       ],
@@ -13222,7 +13222,7 @@
       "version": "1.0.1",
       "autor": "shaysters",
       "descripcion": "Emily is Away <3 con lector de pantalla y braille: chats, respuestas y menús.",
-      "descripcion_larga": "Usa BepInEx, que el gestor instala antes.",
+      "descripcion_larga": "Usa BepInEx, que el launcher instala antes.",
       "idiomas": [
         "en"
       ],
@@ -13415,7 +13415,7 @@
       "version": "0.47",
       "autor": "RetroSanity",
       "descripcion": "Resident Evil 0 HD Remaster (Steam) jugable sin ver con un mando de Xbox: voz, listas de la sala y caminar solo.",
-      "descripcion_larga": "Del mismo autor que Resident Access HD. Queda en AppData\\Local\\GestorMods\\programas\\ResidentAccess0 y el gestor lo activa solo. Hace falta un mando de Xbox.",
+      "descripcion_larga": "Del mismo autor que Resident Access HD. Queda en AppData\\Local\\GestorMods\\programas\\ResidentAccess0 y el launcher lo activa solo. Hace falta un mando de Xbox.",
       "idiomas": [
         "en"
       ],
@@ -13658,7 +13658,7 @@
       "version": "2.3.0",
       "autor": "shaysters",
       "descripcion": "Monster Prom 4: Monster Con con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
-      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
@@ -13693,7 +13693,7 @@
       "version": "2.3.0",
       "autor": "shaysters",
       "descripcion": "Monster Prom 3: Monster Roadtrip con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
-      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
@@ -13728,7 +13728,7 @@
       "version": "2.3.0",
       "autor": "shaysters",
       "descripcion": "Monster Prom 2: Monster Camp con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.",
-      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el gestor instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
+      "descripcion_larga": "Monster Prom Hub es un solo mod para los cuatro Monster Prom y reemplaza a los mods sueltos del mismo autor. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Al abrir el juego debe oírse \"Monster Prom Hub loaded.\" Si tenías el mod viejo puesto a mano y el juego dice que sigue instalado, bórralo o desinstálalo primero.",
       "idiomas": [
         "en"
       ],
@@ -13763,7 +13763,7 @@
       "version": "2.13.31",
       "autor": "hasajaza",
       "descripcion": "Into the Breach con lector de pantalla: el tablero, los menús y cada pantalla, con teclado.",
-      "descripcion_larga": "Para Into the Breach 1.2.93. El gestor pone el Into the Breach Mod Loader y el mod. Versión de prueba de un solo jugador. Con JAWS: ciérralo, abre el juego y vuelve a abrir JAWS.",
+      "descripcion_larga": "Para Into the Breach 1.2.93. El launcher pone el Into the Breach Mod Loader y el mod. Versión de prueba de un solo jugador. Con JAWS: ciérralo, abre el juego y vuelve a abrir JAWS.",
       "idiomas": [
         "en"
       ],
@@ -13877,7 +13877,7 @@
       "version": "0.4.31",
       "autor": "csm120",
       "descripcion": "Star Trek: Voyager - Across the Unknown con lector de pantalla (también la demo gratis de Steam).",
-      "descripcion_larga": "Se instala con el instalador del autor (firmado): el gestor lo descarga y lo abre. Funciona con el juego completo o con la demo gratuita. Hecho por un jugador ciego.",
+      "descripcion_larga": "Se instala con el instalador del autor (firmado): el launcher lo descarga y lo abre. Funciona con el juego completo o con la demo gratuita. Hecho por un jugador ciego.",
       "idiomas": [
         "en"
       ],
@@ -13911,7 +13911,7 @@
       "version": "1.0.2",
       "autor": "Weston Wright",
       "descripcion": "Ayudante que hace jugable con NVDA el port de PC de Infinity Blade II: menús, combate con flechas y sonidos.",
-      "descripcion_larga": "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el gestor abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Trae su propio Python. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.",
+      "descripcion_larga": "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Trae su propio Python. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.",
       "idiomas": [
         "en"
       ],
@@ -13921,7 +13921,7 @@
         "origen": "manual",
         "tipo": "zip",
         "pagina_descarga": "https://www.icloud.com/iclouddrive/02baFH1NmcBI9zyWsvhfY9v0Q#Infinity_Blade_II_Accessibility_Mod_v1.0.2",
-        "instrucciones": "En la página de iCloud pulsa el botón de descargar. Baja el archivo Infinity Blade II Accessibility Mod v1.0.2.zip (unos 23 MB); no hace falta cuenta de Apple. Luego elígelo en el gestor."
+        "instrucciones": "En la página de iCloud pulsa el botón de descargar. Baja el archivo Infinity Blade II Accessibility Mod v1.0.2.zip (unos 23 MB); no hace falta cuenta de Apple. Luego elígelo en el launcher."
       },
       "manifiesto": {
         "instalar": [
@@ -13967,7 +13967,7 @@
       "version": "0.3.7",
       "autor": "AlexJVPA (asociación JVPA)",
       "descripcion": "Complemento de NVDA que hace accesible el cliente de PokerStars: salas (Cash, Zoom, Fusion, Sit & Go, torneos) y mesas de juego.",
-      "descripcion_larga": "No es un mod del juego: es un complemento de NVDA (pide NVDA 2026.2 o más nuevo, instalado, no portátil). PokerStars puede estar en francés o en inglés; la ayuda del complemento está en francés e inglés. El gestor guarda el archivo en AppData\\Local\\GestorMods\\programas\\PokerStarsNVDA y lo abre; NVDA pregunta si lo instalas y pide reiniciarse. Para quitarlo usa la Tienda de complementos de NVDA.",
+      "descripcion_larga": "No es un mod del juego: es un complemento de NVDA (pide NVDA 2026.2 o más nuevo, instalado, no portátil). PokerStars puede estar en francés o en inglés; la ayuda del complemento está en francés e inglés. El launcher guarda el archivo en AppData\\Local\\GestorMods\\programas\\PokerStarsNVDA y lo abre; NVDA pregunta si lo instalas y pide reiniciarse. Para quitarlo usa la Tienda de complementos de NVDA.",
       "idiomas": [
         "fr",
         "en"
@@ -14008,7 +14008,7 @@
       "version": "0.2.0",
       "autor": "AquaRose7 (Heavenay)",
       "descripcion": "Mod de accesibilidad para Persona 5 Royal: lee menús, diálogos, combates y escenas, y añade sonidos para moverse por la ciudad, los Palacios y Mementos.",
-      "descripcion_larga": "Solo para la versión de Steam (no Xbox ni Game Pass). Versión temprana: probado desde el inicio hasta finales de octubre del calendario del juego. Habla en el idioma del juego, también en español (el inglés es el más probado). El gestor abre el instalador del autor: elige Estable (0.2.0) o Pruebas, con o sin Reloaded II; necesita cerca de 1 GB y puede bajar .NET 9 de Microsoft. Para actualizarlo o quitarlo, usa ese mismo instalador o Agregar o quitar programas de Windows. F1 dentro del juego abre el menú del mod.",
+      "descripcion_larga": "Solo para la versión de Steam (no Xbox ni Game Pass). Versión temprana: probado desde el inicio hasta finales de octubre del calendario del juego. Habla en el idioma del juego, también en español (el inglés es el más probado). El launcher abre el instalador del autor: elige Estable (0.2.0) o Pruebas, con o sin Reloaded II; necesita cerca de 1 GB y puede bajar .NET 9 de Microsoft. Para actualizarlo o quitarlo, usa ese mismo instalador o Agregar o quitar programas de Windows. F1 dentro del juego abre el menú del mod.",
       "idiomas": [
         "en",
         "es",
@@ -14053,7 +14053,7 @@
       "version": "2026.12.18.1",
       "autor": "Asociación JVPA (Jeux Vidéo Pour Aveugles)",
       "descripcion": "Programa de la asociación JVPA que instala juegos de consola accesibles con su emulador: Fire Emblem, Street Fighter II, Pokémon, Final Fantasy y más.",
-      "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego (desde la versión 0.7.0 del gestor). Está en español y en otros idiomas. La primera vez pide dónde instalar los juegos (C:\\JVPAGames si no eliges otra; evita Archivos de programa). Baja cada juego y su emulador, comprueba los archivos y se actualiza solo. Las ROM de los juegos no vienen incluidas: pon la tuya. También ofrece complementos de NVDA (PokerStars, LocalTranslate, Audio Preview) y el cliente de MUD NTLyntin. Ábrelo con Control+J en la pestaña Juegos. Quitarlo del gestor no borra los juegos que bajó.",
+      "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego (desde la versión 0.7.0 del launcher). Está en español y en otros idiomas. La primera vez pide dónde instalar los juegos (C:\\JVPAGames si no eliges otra; evita Archivos de programa). Baja cada juego y su emulador, comprueba los archivos y se actualiza solo. Las ROM de los juegos no vienen incluidas: pon la tuya. También ofrece complementos de NVDA (PokerStars, LocalTranslate, Audio Preview) y el cliente de MUD NTLyntin. Ábrelo con Control+J en la pestaña Juegos. Quitarlo del launcher no borra los juegos que bajó.",
       "idiomas": [
         "fr",
         "en",
@@ -14101,7 +14101,7 @@
       "version": "1.4.0",
       "autor": "Arctic Labs (a partir del mod de Lethal-Lawnmower)",
       "descripcion": "Versión mejorada del mod de Buckshot Roulette: multijugador, más menús accesibles y todos los lectores de pantalla.",
-      "descripcion_larga": "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Arctic Labs solo lo da desde su página o su programa Glacier, con una cuenta gratis: por eso la descarga es manual. Antes de instalar, verifica los archivos del juego en Steam. El gestor respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.",
+      "descripcion_larga": "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Arctic Labs solo lo da desde su página o su programa Glacier, con una cuenta gratis: por eso la descarga es manual. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.",
       "idiomas": [
         "en"
       ],
@@ -14142,7 +14142,7 @@
       "version": "1.4.1",
       "autor": "Lirin111",
       "descripcion": "Hace la aventura Loco Motive jugable con lector de pantalla.",
-      "descripcion_larga": "Lee menús, diálogos y objetos con NVDA u otro lector de pantalla. Necesita MelonLoader, que el gestor instala solo. F2 activa o desactiva la lectura de los subtítulos del juego.",
+      "descripcion_larga": "Lee menús, diálogos y objetos con NVDA u otro lector de pantalla. Necesita MelonLoader, que el launcher instala solo. F2 activa o desactiva la lectura de los subtítulos del juego.",
       "idiomas": [
         "en"
       ],
@@ -14612,7 +14612,7 @@
       "juego": "hades-2",
       "version": "1.0.125",
       "autor": "Hell2Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14642,7 +14642,7 @@
       "juego": "hades-2",
       "version": "1.2.1",
       "autor": "LuaENVY",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14672,7 +14672,7 @@
       "juego": "hades-2",
       "version": "1.2.1",
       "autor": "SGG_Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14705,7 +14705,7 @@
       "juego": "hades-2",
       "version": "2.1.2",
       "autor": "SGG_Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14739,7 +14739,7 @@
       "juego": "hades-2",
       "version": "1.0.3",
       "autor": "SGG_Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14773,7 +14773,7 @@
       "juego": "hades-2",
       "version": "1.0.3",
       "autor": "SGG_Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14807,7 +14807,7 @@
       "juego": "hades-2",
       "version": "1.1.1",
       "autor": "SGG_Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14844,7 +14844,7 @@
       "juego": "hades-2",
       "version": "4.0.1",
       "autor": "SGG_Modding",
-      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el gestor la instala sola.",
+      "descripcion": "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.",
       "idiomas": [
         "en"
       ],
@@ -14879,7 +14879,7 @@
       "juego": "hades-2",
       "version": "2.0.0",
       "autor": "Lirin",
-      "descripcion": "Hace que Hades II hable con NVDA. Lo necesitan los mods de accesibilidad; el gestor lo instala solo.",
+      "descripcion": "Hace que Hades II hable con NVDA. Lo necesitan los mods de accesibilidad; el launcher lo instala solo.",
       "idiomas": [
         "en"
       ],
@@ -14952,7 +14952,7 @@
           }
         ]
       },
-      "descripcion_larga": "El gestor instala solo todas las piezas que necesita, sin r2modman. Teclas: B abre la lista de lugares en la base; B y luego I, las puertas; B y luego C, las recompensas. Al subir en la lista de puertas o recompensas se oyen la vida, el oro y la armadura. Para oír enemigos y guiarte con sonidos, añade también Hades II Access.",
+      "descripcion_larga": "El launcher instala solo todas las piezas que necesita, sin r2modman. Teclas: B abre la lista de lugares en la base; B y luego I, las puertas; B y luego C, las recompensas. Al subir en la lista de puertas o recompensas se oyen la vida, el oro y la armadura. Para oír enemigos y guiarte con sonidos, añade también Hades II Access.",
       "reconocer": {
         "archivos": [
           "{juego}/Ship/ReturnOfModding/plugins/Lirin-Blind_Accessibility/config.lua"
@@ -15142,7 +15142,7 @@
       "version": "rtcw-test-405",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
-      "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el gestor los copia solo. Versión de prueba que cambia casi a diario.",
+      "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el launcher los copia solo. Versión de prueba que cambia casi a diario.",
       "idiomas": [
         "en"
       ],
@@ -16483,7 +16483,7 @@
       "version": "0.22.0",
       "autor": "Elitarnyles",
       "descripcion": "MiSide completo con lector de pantalla y teclado, incluidos los minijuegos.",
-      "descripcion_larga": "F5 dice las teclas del momento. El autor lo probó con MelonLoader 0.7.2; el gestor instala la 0.7.3. El juego tiene sustos con ruidos fuertes y luces que parpadean.",
+      "descripcion_larga": "F5 dice las teclas del momento. El autor lo probó con MelonLoader 0.7.2; el launcher instala la 0.7.3. El juego tiene sustos con ruidos fuertes y luces que parpadean.",
       "idiomas": [
         "en",
         "pl"
@@ -17394,7 +17394,7 @@
       "version": "1.0.0",
       "autor": "LuciferM242",
       "descripcion": "La novela visual de terror The Letter completa con lector de pantalla.",
-      "descripcion_larga": "Necesita BepInEx de 32 bits, que el gestor instala solo. Habla con NVDA o JAWS.",
+      "descripcion_larga": "Necesita BepInEx de 32 bits, que el launcher instala solo. Habla con NVDA o JAWS.",
       "idiomas": [
         "en"
       ],
@@ -19310,7 +19310,7 @@
       "version": "1.1",
       "autor": "Amethyst",
       "descripcion": "Digimon Story: Time Stranger completo a ciegas, con voz, sonidos y guía de caminos. Habla español.",
-      "descripcion_larga": "Necesita un mando y tener apagado Steam Input para este juego. R3 abre el menú de navegación y L3, en combate, el menú del mod. Su instalador pide permiso de administrador para que el juego cargue el mod al abrirse. Para desinstalarlo, usa la versión 0.7.1 o más nueva del gestor: ejecuta sola el desinstalador del mod, que vuelve a pedir permiso.",
+      "descripcion_larga": "Necesita un mando y tener apagado Steam Input para este juego. R3 abre el menú de navegación y L3, en combate, el menú del mod. Su instalador pide permiso de administrador para que el juego cargue el mod al abrirse. Para desinstalarlo, usa la versión 0.7.1 o más nueva del launcher: ejecuta sola el desinstalador del mod, que vuelve a pedir permiso.",
       "idiomas": [
         "en",
         "es",
@@ -19377,7 +19377,7 @@
       "version": "0.1.0",
       "autor": "desconocido (foro de audiogames)",
       "descripcion": "Hace A Normal Lost Phone jugable con NVDA: cada pantalla del teléfono se recorre con el teclado y se lee, con descripciones de las fotos.",
-      "descripcion_larga": "Trae BepInEx y su ajuste para que el juego no se quede en negro. Al abrir el juego, NVDA dice \"A Normal Lost Phone accessibility mod loaded\". La tecla H dice la ayuda. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "descripcion_larga": "Trae BepInEx y su ajuste para que el juego no se quede en negro. Al abrir el juego, NVDA dice \"A Normal Lost Phone accessibility mod loaded\". La tecla H dice la ayuda. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.",
       "idiomas": [
         "en"
       ],
@@ -19417,7 +19417,7 @@
       "version": "0.1.0",
       "autor": "desconocido (foro de audiogames)",
       "descripcion": "Hace Another Lost Phone: Laura's Story jugable con NVDA: cada pantalla del teléfono se recorre con el teclado y se lee, con descripciones de las fotos.",
-      "descripcion_larga": "Trae BepInEx. Al abrir el juego puede salir primero una ventanita de configuración: pulsa Intro para jugar. La tecla H dice la ayuda. El juego ya no se vende en Steam, pero funciona si ya lo tienes. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "descripcion_larga": "Trae BepInEx. Al abrir el juego puede salir primero una ventanita de configuración: pulsa Intro para jugar. La tecla H dice la ayuda. El juego ya no se vende en Steam, pero funciona si ya lo tienes. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.",
       "idiomas": [
         "en"
       ],
@@ -19496,7 +19496,7 @@
       "version": "2026-10",
       "autor": "desconocido (foro de audiogames)",
       "descripcion": "Lee Pokémon Rubí Omega y Zafiro Alfa en el emulador Azahar: menús, diálogos, combates, mapa y vuelo, con guía de caminos.",
-      "descripcion_larga": "Es un programa aparte que lee el juego mientras corre en Azahar (versión 2126 o más nueva), sin cambiar el juego ni la partida. Necesitas tu propia copia del juego en Azahar. Una sola vez, en Azahar: Emulación, Configurar, pestaña Depuración, marca Activar servidor RPC, pon el filtro de registro *:Info RPC_Server:Warning y reinicia Azahar. Después abre el juego, abre ORAS Access con Control+J y pulsa Start reading. Habla en el idioma de tu partida, también en español, con NVDA o la voz de Windows. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el gestor no lo instalará hasta revisarla de nuevo.",
+      "descripcion_larga": "Es un programa aparte que lee el juego mientras corre en Azahar (versión 2126 o más nueva), sin cambiar el juego ni la partida. Necesitas tu propia copia del juego en Azahar. Una sola vez, en Azahar: Emulación, Configurar, pestaña Depuración, marca Activar servidor RPC, pon el filtro de registro *:Info RPC_Server:Warning y reinicia Azahar. Después abre el juego, abre ORAS Access con Control+J y pulsa Start reading. Habla en el idioma de tu partida, también en español, con NVDA o la voz de Windows. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.",
       "idiomas": [
         "en",
         "es",
@@ -19550,7 +19550,7 @@
       "version": "1.3.3",
       "autor": "zersiax",
       "descripcion": "Grey Hack con lector de pantalla y braille: escritorio, ventanas, terminal, correo, navegador, mapas y tutorial.",
-      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Habla en inglés. Abre NVDA antes del juego; al empezar dice \"GreyHaccess loaded. F1 for help.\" La primera vez tarda un poco más. F1 da los atajos del escritorio y Mayúsculas+F1 la ayuda de la ventana en la que estás. Está en fase beta.",
+      "descripcion_larga": "Necesita MelonLoader, que el launcher instala solo. Habla en inglés. Abre NVDA antes del juego; al empezar dice \"GreyHaccess loaded. F1 for help.\" La primera vez tarda un poco más. F1 da los atajos del escritorio y Mayúsculas+F1 la ayuda de la ventana en la que estás. Está en fase beta.",
       "idiomas": [
         "en"
       ],
@@ -19995,7 +19995,7 @@
       "version": "2026.12.21",
       "autor": "Arctic Labs",
       "descripcion": "Who Wants To Be A Millionaire con lector de pantalla: preguntas, respuestas y comodines.",
-      "descripcion_larga": "Necesita MelonLoader, que el gestor instala solo. Habla en inglés.",
+      "descripcion_larga": "Necesita MelonLoader, que el launcher instala solo. Habla en inglés.",
       "idiomas": [
         "en"
       ],
@@ -20058,7 +20058,7 @@
       "version": "1.9.68",
       "autor": "Arctic Labs",
       "descripcion": "Otro mod de Plague Inc: Evolved con NVDA, de Arctic Labs: menús, mapa del mundo y evolución de la enfermedad.",
-      "descripcion_larga": "Habla en inglés. Reemplaza un archivo del juego (Assembly-CSharp.dll); el gestor guarda el original y lo devuelve al desinstalar. Al abrir el juego dice \"Loading PIE access, please wait\" y después \"PIE access loaded with NVDA\".",
+      "descripcion_larga": "Habla en inglés. Reemplaza un archivo del juego (Assembly-CSharp.dll); el launcher guarda el original y lo devuelve al desinstalar. Al abrir el juego dice \"Loading PIE access, please wait\" y después \"PIE access loaded with NVDA\".",
       "idiomas": [
         "en"
       ],
@@ -20370,7 +20370,7 @@
       "version": "0.1.39.6-a11y.2",
       "autor": "piapenia (port de z3xox)",
       "descripcion": "Port para PC de Budokai Tenkaichi 3 con lector de pantalla: menús, vida, ki y blast por voz, y sonidos para transformarse. Habla español.",
-      "descripcion_larga": "Necesita tu imagen de PlayStation 2 de Estados Unidos (SLUS-21678) en .iso; el gestor la comprueba. Se instala en AppData\\Local\\GestorMods\\programas\\Tenkaichi3Decomp: el gestor copia el programa y ejecuta su instalador sin ventana, que lee los datos del juego de tu imagen (unos 4 GB, dos o tres minutos). La imagen no se cambia. Se juega con Tenkaichi3Decomp.exe. No es una versión oficial del port original: si el juego ofrece actualizarse, no lo hagas, porque perderías la accesibilidad. Probado con NVDA. Con el gestor 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
+      "descripcion_larga": "Necesita tu imagen de PlayStation 2 de Estados Unidos (SLUS-21678) en .iso; el launcher la comprueba. Se instala en AppData\\Local\\GestorMods\\programas\\Tenkaichi3Decomp: el launcher copia el programa y ejecuta su instalador sin ventana, que lee los datos del juego de tu imagen (unos 4 GB, dos o tres minutos). La imagen no se cambia. Se juega con Tenkaichi3Decomp.exe. No es una versión oficial del port original: si el juego ofrece actualizarse, no lo hagas, porque perderías la accesibilidad. Probado con NVDA. Con el launcher 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
       "pagina": "https://github.com/piapenia/Tenkaichi3Decompa11y",
       "idiomas": [
         "es",
@@ -20426,7 +20426,7 @@
       "version": "0.1.12",
       "autor": "Ali-Bueno (port de patchzyy)",
       "descripcion": "Port para PC de Mario Kart Wii con menús narrados y guía de conducción por sonido: curvas, bordes, cajas de objetos. Habla español.",
-      "descripcion_larga": "Necesita tu imagen europea limpia (RMCP01); el gestor la comprueba. Con el gestor 0.7.3 o posterior todo es automático: el gestor ejecuta el instalador del mod sin ventana, que compila el juego en tu equipo con tu imagen. Tarda de 20 minutos a más de una hora y necesita unos 21 GB libres mientras trabaja; no cierres el gestor. Queda en AppData\\Local\\GestorMods\\programas\\MKWiiAccess, con el acceso directo wiicompiled (base) (beta). Hace falta un mando. El idioma se elige en el juego. Se quita con Desinstalar, como cualquier mod. Ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
+      "descripcion_larga": "Necesita tu imagen europea limpia (RMCP01); el launcher la comprueba. Con el launcher 0.7.3 o posterior todo es automático: el launcher ejecuta el instalador del mod sin ventana, que compila el juego en tu equipo con tu imagen. Tarda de 20 minutos a más de una hora y necesita unos 21 GB libres mientras trabaja; no cierres el launcher. Queda en AppData\\Local\\GestorMods\\programas\\MKWiiAccess, con el acceso directo wiicompiled (base) (beta). Hace falta un mando. El idioma se elige en el juego. Se quita con Desinstalar, como cualquier mod. Ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
       "pagina": "https://github.com/Ali-Bueno/Wiicompiled",
       "idiomas": [
         "en",
@@ -20505,7 +20505,7 @@
       "version": "a11y 0.4.0",
       "autor": "ohylli (port melee-pc de 999sian)",
       "descripcion": "Port para PC de Super Smash Bros. Melee jugable sin ver: menús con lector de pantalla y sonidos en los combates.",
-      "descripcion_larga": "Necesita tu imagen de Estados Unidos, revisión 2 (NTSC-U 1.02, GALE01); el gestor la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\NonVisualMelee. La primera vez, al abrir melee.exe, pulsa Choose Disc y elige tu imagen. Necesita una tarjeta gráfica con Direct3D 12 u 11 y voces OneCore de Windows para los anuncios del combate. Mando o teclado. Versión de prueba. Con el gestor 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
+      "descripcion_larga": "Necesita tu imagen de Estados Unidos, revisión 2 (NTSC-U 1.02, GALE01); el launcher la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\NonVisualMelee. La primera vez, al abrir melee.exe, pulsa Choose Disc y elige tu imagen. Necesita una tarjeta gráfica con Direct3D 12 u 11 y voces OneCore de Windows para los anuncios del combate. Mando o teclado. Versión de prueba. Con el launcher 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
       "pagina": "https://github.com/ohylli/non-visual-melee",
       "idiomas": [
         "en"
@@ -20550,7 +20550,7 @@
       "version": "1.0.30",
       "autor": "BlindChallengerX",
       "descripcion": "Lector de pantalla y sonidos para Mortal Kombat Komplete Edition en PC, con el port MK9 by Lauta. Habla español.",
-      "descripcion_larga": "Necesita tu imagen de Xbox 360 de Mortal Kombat Komplete Edition, versión europea, en .iso, y unos 8 GB libres en el disco de Windows. Con el gestor 0.7.1 o posterior todo es automático: al instalar descarga el port MK9 by Lauta, copia el juego desde tu imagen y crea el acceso directo Mortal Kombat 9 en el escritorio y en el menú Inicio; también se abre desde la pestaña Juegos con Abrir el juego (Control+J). Queda en AppData\\Local\\GestorMods\\programas\\MK9. Con Control+F12 cambias el idioma; en español, el mod también habla español. Se actualiza solo. Con un gestor anterior se abre con MK9 Access launch.cmd, que pide la imagen en una consola.",
+      "descripcion_larga": "Necesita tu imagen de Xbox 360 de Mortal Kombat Komplete Edition, versión europea, en .iso, y unos 8 GB libres en el disco de Windows. Con el launcher 0.7.1 o posterior todo es automático: al instalar descarga el port MK9 by Lauta, copia el juego desde tu imagen y crea el acceso directo Mortal Kombat 9 en el escritorio y en el menú Inicio; también se abre desde la pestaña Juegos con Abrir el juego (Control+J). Queda en AppData\\Local\\GestorMods\\programas\\MK9. Con Control+F12 cambias el idioma; en español, el mod también habla español. Se actualiza solo. Con un launcher anterior se abre con MK9 Access launch.cmd, que pide la imagen en una consola.",
       "pagina": "https://github.com/BlindChallengerX/MK9Access",
       "idiomas": [
         "en",
@@ -20637,7 +20637,7 @@
       "version": "0.6.0",
       "autor": "ChrisTavar2022",
       "descripcion": "Port para PC de Luigi's Mansion, accesible con lector de pantalla, que se prepara con tu propia imagen de GameCube.",
-      "descripcion_larga": "Necesita tu imagen de Estados Unidos (GLME01) o europea (GLMP01): iso, gcm, rvz, wia, gcz o ciso; el gestor la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\LuigisMansionRecomp. La primera vez el programa pide la imagen (Browse..., luego Install) y prepara el juego en tu equipo; ocupa unos 2 GB. Necesita una tarjeta gráfica con Direct3D 12. F1 abre todas las opciones. Con el gestor 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
+      "descripcion_larga": "Necesita tu imagen de Estados Unidos (GLME01) o europea (GLMP01): iso, gcm, rvz, wia, gcz o ciso; el launcher la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\LuigisMansionRecomp. La primera vez el programa pide la imagen (Browse..., luego Install) y prepara el juego en tu equipo; ocupa unos 2 GB. Necesita una tarjeta gráfica con Direct3D 12. F1 abre todas las opciones. Con el launcher 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
       "idiomas": [
         "en"
       ],
@@ -20681,7 +20681,7 @@
       "version": "0.8.11",
       "autor": "BlindChallengerX",
       "descripcion": "Kirby's Return to Dream Land para PC (Kirby Wii Recomp) con lector de pantalla y sonidos posicionales.",
-      "descripcion_larga": "Necesita tu imagen de Estados Unidos (SUKE01) en .wbfs o .iso; el gestor la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\KirbyAccess. La primera vez, Play Kirby Access ofrece descargar el port Kirby Wii Recomp de su página oficial y pide tu imagen. F11 abre Aprender sonidos y F1 dice las teclas; no pulses Escape, que cierra el juego. Con el gestor 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
+      "descripcion_larga": "Necesita tu imagen de Estados Unidos (SUKE01) en .wbfs o .iso; el launcher la comprueba. Queda en AppData\\Local\\GestorMods\\programas\\KirbyAccess. La primera vez, Play Kirby Access ofrece descargar el port Kirby Wii Recomp de su página oficial y pide tu imagen. F11 abre Aprender sonidos y F1 dice las teclas; no pulses Escape, que cierra el juego. Con el launcher 0.7.0 o posterior, ábrelo desde la pestaña Juegos con Abrir el juego (Control+J).",
       "idiomas": [
         "en"
       ],
