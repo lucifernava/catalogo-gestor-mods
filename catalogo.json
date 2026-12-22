@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 10:06:56",
+  "actualizado": "2026-12-22 11:20:25",
   "programa": {
     "version": "0.8.0",
     "notas": "El Gestor de mods accesible ahora se llama Necronomicón Launcher. Es el mismo programa, y tus mods y opciones se conservan. Los accesos directos que ya tienes siguen funcionando.",
@@ -373,6 +373,15 @@
         "archivo_clave": "Buckshot Roulette.exe",
         "ejecutables": [
           "Buckshot Roulette.exe"
+        ]
+      }
+    },
+    "budokai-3-access": {
+      "nombre": "Dragon Ball Z Budokai 3 HD (versión de PC accesible)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "Play Budokai 3 Access.exe"
         ]
       }
     },
@@ -2156,6 +2165,24 @@
         "archivo_clave": "Game.exe"
       }
     },
+    "pokemon-stadium-access": {
+      "nombre": "Pokémon Stadium (Nintendo 64, con tu ROM)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "PokemonStadiumAccess.exe"
+        ]
+      }
+    },
+    "pokemon-tcg-gbc": {
+      "nombre": "Pokémon Trading Card Game (Game Boy Color, con tu ROM)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "poketcg-access/PlayTCG.bat"
+        ]
+      }
+    },
     "pokerstars": {
       "nombre": "PokerStars (cliente de Windows)",
       "deteccion": {
@@ -2579,6 +2606,15 @@
         "programa": true,
         "ejecutables": [
           "Play Soulcalibur Access.exe"
+        ]
+      }
+    },
+    "soulcalibur-3-access": {
+      "nombre": "Soul Calibur III (versión de PC accesible)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "Play SC3 Access.exe"
         ]
       }
     },
@@ -17210,7 +17246,7 @@
       "version": "0.1.2",
       "autor": "jonathon946",
       "descripcion": "Shroom and Gloom con lector de pantalla (versión de prueba).",
-      "descripcion_larga": "Trae MelonLoader. Si a tu Windows le falta .NET 6, se instala solo y Windows pedirá permiso. El primer arranque del juego tarda unos minutos y es silencioso.",
+      "descripcion_larga": "Trae MelonLoader. Si a tu Windows le falta .NET 6, el launcher intenta instalarlo y Windows pedirá permiso. El primer arranque del juego tarda unos minutos y es silencioso.",
       "idiomas": [
         "en"
       ],
@@ -17227,6 +17263,26 @@
       "manifiesto": {
         "instalar": [
           {
+            "accion": "extraer",
+            "origen": "version.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "MelonLoader",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "Mods",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "UserLibs",
+            "destino": "{juego}"
+          },
+          {
             "accion": "ejecutar",
             "archivo": "install.ps1",
             "argumentos_silenciosos": [],
@@ -17238,12 +17294,17 @@
             ],
             "respuestas": [
               "{juego}"
-            ]
+            ],
+            "opcional": true
           },
           {
             "accion": "comprobar",
             "ruta": "{juego}/version.dll",
             "mensaje": "El instalador del mod no dejó sus archivos. Puede que el juego sea de otra versión"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "La primera vez el juego tarda unos minutos en silencio, y necesita internet. Si después no dice \"Shroom Access loaded\", instala .NET 6 Desktop Runtime de 64 bits desde la página de Microsoft y vuelve a abrirlo."
           }
         ]
       },
@@ -21375,6 +21436,228 @@
         "huella": {
           "ruta": "{juego}/lua/tetris_a11y.lua",
           "sha256": "7556589828b9b5f18fa5eca7f871d7e4be41c9af03f2550577da5b4637677439"
+        }
+      }
+    },
+    {
+      "id": "bizhawk-accesible",
+      "categoria": "requisito",
+      "nombre": "BizHawk accesible (emulador)",
+      "version": "1.1",
+      "autor": "Amethyst",
+      "descripcion": "Emulador BizHawk con voz para lectores de pantalla. El launcher lo instala solo con el mod que lo necesita.",
+      "pagina": "https://github.com/RealAmethyst/BizHawk",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "RealAmethyst/BizHawk",
+        "patron_archivo": "bizhawk-win.zip",
+        "url": "https://github.com/RealAmethyst/BizHawk/releases/download/v1.1/bizhawk-win.zip",
+        "tipo": "zip",
+        "sha256": "f17a5ec6192b5c568858f4a75fd4b22627e229b80d8f3fa3adbf2206ddf11e22",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "actualizar_desde_github": false,
+      "marcador": {
+        "existe": [
+          "EmuHawk.exe",
+          "dll/prism.dll"
+        ]
+      }
+    },
+    {
+      "id": "pokemon-tcg-access",
+      "nombre": "Pokémon TCG Access",
+      "juego": "pokemon-tcg-gbc",
+      "version": "1.2",
+      "autor": "Spacefrag5000",
+      "descripcion": "El juego de cartas Pokémon de Game Boy Color con lector de pantalla: menús, textos, duelos y guía para caminar.",
+      "descripcion_larga": "Habla en inglés. El launcher instala solo el emulador BizHawk con voz (109 MB). Necesitas tu propia ROM de Estados Unidos (suele decir \"USA, Australia\"), en .gbc y sin comprimir; con otra versión no funciona. Teclas del juego: flechas, X es A, Z es B, Intro es Start y Espacio es Select. Del mod: T lee la pantalla, K repite, Q calla o activa la voz; al caminar, J y L eligen a dónde ir y P te guía; en un duelo, H dice tu mano y B tu Pokémon activo, y con Mayúsculas, los del rival. Guarda con el Diario del juego (Start, DIARY, YES) antes de cerrar.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Spacefrag5000/pokemon-tcg-access",
+      "requiere": [
+        "bizhawk-accesible"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Spacefrag5000/pokemon-tcg-access",
+        "patron_archivo": "PokemonTCG-Access-Spacefrag5000.zip",
+        "url": "https://github.com/Spacefrag5000/pokemon-tcg-access/releases/download/v1.2/PokemonTCG-Access-Spacefrag5000.zip",
+        "tipo": "zip",
+        "sha256": "7a64339375d04fdfdd22aa3f441cfdb890ffd1b47c50c4557f0eeb57ecf93f26",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "poketcg-access",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta tu ROM. En la pestaña Juegos elige Pokémon Trading Card Game y pulsa Control+E: se abre su carpeta. Pega ahí tu archivo .gbc, sin comprimir. Vuelve al launcher y pulsa Control+J. Debe decir \"Trading card game reader ready\"."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/poketcg-access/tcg_access.lua"
+        ],
+        "huella": {
+          "ruta": "{juego}/poketcg-access/tcg_access.lua",
+          "sha256": "36c8a6cb67ccfe3b1b929d4cbb896237c52d3fa16c47926a5316ca38420f0492"
+        }
+      }
+    },
+    {
+      "id": "soulcalibur-3-access",
+      "nombre": "Soulcalibur III Access",
+      "juego": "soulcalibur-3-access",
+      "version": "0.9.10",
+      "autor": "Bartholomue",
+      "descripcion": "Soul Calibur III en PC con lector de pantalla: menús, historia, tienda, creación de personajes y sonidos en las peleas.",
+      "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de PlayStation 2, versión de Estados Unidos, en .iso o en .bin con .cue; no viene incluida. La primera vez pregunta si baja la versión de PC del juego (gratis), busca tu disco en Descargas, Escritorio y Documentos o te deja elegirlo, y prepara el juego: tarda unos 20 minutos y va diciendo cada paso. Habla en inglés. Mantener Tab abre sus opciones y G describe lo elegido. Se actualiza solo, preguntando antes. Quitarlo del launcher no borra el juego de PC que bajó.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/Bartholomue/Soul-Calibur-3-Access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "Bartholomue/Soul-Calibur-3-Access",
+        "patron_archivo": "SoulCalibur3Access-*.zip",
+        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.10/SoulCalibur3Access-0.9.10.zip",
+        "tipo": "zip",
+        "sha256": "65eec0fe34f6cf161100a95b3f1cd89cf49d7544cb5e9d941bdf29c9c01a290d",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Para jugar, ve a la pestaña Juegos, elige Soul Calibur III y pulsa Control+J. La primera vez necesita internet, te pide tu imagen de disco de PlayStation 2 de Estados Unidos y tarda unos 20 minutos."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/SC3Access/SC3Access.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/SC3Access/SC3Access.dll",
+          "sha256": "3ccfc65c845a46deea410f30acc6de89942751f9844596b6b47b78d85ae9b30c"
+        }
+      }
+    },
+    {
+      "id": "budokai-3-access",
+      "nombre": "Budokai 3 Access",
+      "juego": "budokai-3-access",
+      "version": "1.0.11",
+      "autor": "BlindChallengerX",
+      "descripcion": "Dragon Ball Z Budokai 3 en PC con lector de pantalla. Trae el juego de PC de NovaPowers; pones tu propio disco de Xbox 360.",
+      "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen .iso de Dragon Ball Z Budokai HD Collection de Xbox 360, versión de Estados Unidos; no viene incluida. Se juega con mando o teclado: W, A, S y D mueven, L es puño, Espacio es patada o aceptar, Retroceso es guardia, P es ki o volver e Intro es Start. Con Mayúsculas+F12 dice los botones de PlayStation. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/BlindChallengerX/BudokaiAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "BlindChallengerX/BudokaiAccess",
+        "patron_archivo": "Budokai3Access-with-port.zip",
+        "url": "https://github.com/BlindChallengerX/BudokaiAccess/releases/download/v1.0.11/Budokai3Access-with-port.zip",
+        "tipo": "zip",
+        "sha256": "39ea807aba8e589f296069119be4f3157c3c37c500c99548473bf6913060ff7e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta tu disco. En la pestaña Juegos elige Dragon Ball Z Budokai 3 HD y pulsa Control+E: se abre su carpeta. Pega ahí tu .iso de Budokai HD Collection. Vuelve al launcher y pulsa Control+J. Debe decir \"Budokai 3 Access loaded\"."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/Budokai3Access/Budokai3Access.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/Budokai3Access/Budokai3Access.dll",
+          "sha256": "42059d23c5a8682c6103b22470a6e437d2ee8e93fa413f3b0b1702fbdc5de98d"
+        }
+      }
+    },
+    {
+      "id": "pokemon-stadium-access",
+      "nombre": "Pokémon Stadium Access",
+      "juego": "pokemon-stadium-access",
+      "version": "0.2.3",
+      "autor": "ulisesmonge",
+      "descripcion": "Pokémon Stadium de Nintendo 64 con lector de pantalla: lee menús y combates mientras juegas en el emulador Project64.",
+      "descripcion_larga": "Necesitas el emulador Project64 3.0, que instalas tú, y tu propia ROM de Estados Unidos; no vienen incluidos. Cada vez: abre primero la ROM en Project64, después abre el mod y vuelve a la ventana de Project64. Teclas: M dice tus ataques y su botón, H la vida, E el estado, T tu equipo, Y el rival y R repite. No lee los minijuegos. Habla en inglés. El autor avisa que es una versión temprana.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ulisesmonge/PokemonStadiumAccess",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ulisesmonge/PokemonStadiumAccess",
+        "patron_archivo": "PokemonStadiumAccess-*.zip",
+        "url": "https://github.com/ulisesmonge/PokemonStadiumAccess/releases/download/v0.2.3/PokemonStadiumAccess-0.2.3.zip",
+        "tipo": "zip",
+        "sha256": "f46d4279c2776a47b2fbb48015a17f55b062c33895110222bbdaad4a1cf05b00",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre primero tu ROM de Pokémon Stadium en Project64 3.0. Después ve a la pestaña Juegos, elige Pokémon Stadium y pulsa Control+J: debe decir \"Pokémon Stadium Access ready\". Vuelve a la ventana de Project64 para jugar."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/PokemonStadiumAccess.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/PokemonStadiumAccess.exe",
+          "sha256": "a7d79789a1af0884928df23a269c4b86ef3e09d50ef502a78e47455e408cca2d"
         }
       }
     }
