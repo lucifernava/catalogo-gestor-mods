@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-23 11:52:20",
+  "actualizado": "2026-12-23 12:19:50",
   "programa": {
     "version": "0.9.1",
     "notas": "El catálogo tiene más de veinte mods al día y queda solo con mods: ya no trae juegos completos. Los mods en pruebas ahora avisan también de sus versiones de prueba, y ya no se ofrece por error una versión más vieja.",
@@ -2432,15 +2432,6 @@
       "deteccion": {
         "steam_appid": "4954910",
         "archivo_clave": "Scam With Your Friends.exe"
-      }
-    },
-    "scp-access": {
-      "nombre": "SCP: Project Unity (demo accesible)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "SCPPU-Dev-A11yTest.exe"
-        ]
       }
     },
     "shambles": {
@@ -18265,54 +18256,6 @@
       }
     },
     {
-      "id": "scp-access",
-      "nombre": "SCP Containment Breach: demo accesible",
-      "juego": "scp-access",
-      "version": "demo 1",
-      "autor": "piapenia",
-      "descripcion": "Demo en español de la accesibilidad de SCP Containment Breach: escaneo con sonidos y brújula hablada.",
-      "descripcion_larga": "Programa aparte y gratis: no necesitas el juego. Es un mapa de prueba, todavía sin criaturas ni historia. Abre NVDA antes. B escanea la zona, H dice tu estado y, en pausa, G explica los sonidos. Pesa unos 230 MB.",
-      "idiomas": [
-        "es"
-      ],
-      "pagina": "https://github.com/piapenia/scp-access",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "piapenia/scp-access",
-        "patron_archivo": "SCP-Access-A11y-Demo-Windows-v*.zip",
-        "url": "https://github.com/piapenia/scp-access/releases/download/a11y-demo-v1/SCP-Access-A11y-Demo-Windows-v1.zip",
-        "tipo": "zip",
-        "sha256": "baa3e1876214fce9f21a74b6dc9b4bdbf852e14115e5973e9000020e1914099e",
-        "huella_origen": "publicada por GitHub",
-        "patron_etiqueta": "a11y-demo-v*"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}"
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para jugar, ve a la pestaña Juegos, elige SCP: Project Unity y pulsa Control+J, con NVDA ya abierto."
-          }
-        ]
-      },
-      "actualizar_desde_github": false,
-      "idioma_principal": "es",
-      "beta": true,
-      "reconocer": {
-        "archivos": [
-          "{juego}/SCPPU-Dev-A11yTest.exe"
-        ],
-        "huella": {
-          "ruta": "{juego}/SCPPU-Dev-A11yTest.exe",
-          "sha256": "ea7c6e6870e9e88f3a2729f7ae69cbc563808c579e859de9466efab0a2c6af08"
-        }
-      }
-    },
-    {
       "id": "wc3-access",
       "nombre": "WC3 Access (Warcraft III: Reforged)",
       "juego": "warcraft-3-reforged",
@@ -23002,10 +22945,6 @@
       "Guarda copia del archivo del juego que cambia.": "It saves a copy of the game file it changes.",
       "Tekken 7 con NVDA: menús, selección de personaje, historia y avisos de combate.": "Tekken 7 with NVDA: menus, character selection, story and fight announcements.",
       "Lee menús, modos de juego, listas de golpes, vida y tiempo. El autor la llama versión preliminar.": "Reads menus, game modes, move lists, health and time. The author calls it a preliminary version.",
-      "Demo en español de la accesibilidad de SCP Containment Breach: escaneo con sonidos y brújula hablada.": "Spanish demo of accessibility for SCP Containment Breach: scanning with sounds and a spoken compass.",
-      "Programa aparte y gratis: no necesitas el juego. Es un mapa de prueba, todavía sin criaturas ni historia. Abre NVDA antes. B escanea la zona, H dice tu estado y, en pausa, G explica los sonidos. Pesa unos 230 MB.": "A separate, free program: you do not need the game. It is a test map, with no creatures or story yet. Open NVDA first. B scans the area, H tells you your status and, when paused, G explains the sounds. It is about 230 MB.",
-      "Para jugar, ve a la pestaña Juegos, elige SCP: Project Unity y pulsa Control+J, con NVDA ya abierto.": "To play, go to the Games tab, choose SCP: Project Unity and press Control+J, with NVDA already open.",
-      "SCP Containment Breach: demo accesible": "SCP Containment Breach: accessible demo",
       "Warcraft III: Reforged con lector de pantalla: menús, partidas contra la máquina y campaña.": "Warcraft III: Reforged with a screen reader: menus, games against the computer and campaign.",
       "El juego debe estar en inglés y en su versión 3.0.1.24371. WC3 Access es un programa aparte: ábrelo con su acceso directo del Escritorio antes que el juego.": "The game must be in English and on version 3.0.1.24371. WC3 Access is a separate program: open it with its shortcut on the Desktop before the game.",
       "Para jugar, abre primero el acceso directo WC3 Access del Escritorio y después Warcraft III desde Battle.net.": "To play, first open the WC3 Access shortcut on the Desktop and then Warcraft III from Battle.net.",
@@ -23251,7 +23190,6 @@
       "Pokémon Trading Card Game (Game Boy Color, con tu ROM)": "Pokémon Trading Card Game (Game Boy Color, with your ROM)",
       "PokerStars (cliente de Windows)": "PokerStars (Windows client)",
       "Civilization V accesible (Rashad's Access Mods)": "Civilization V accessible (Rashad's Access Mods)",
-      "SCP: Project Unity (demo accesible)": "SCP: Project Unity (accessible demo)",
       "Soulcalibur II (versión de PC accesible)": "Soulcalibur II (accessible PC version)",
       "Soul Calibur III (versión de PC accesible)": "Soul Calibur III (accessible PC version)",
       "3D Pinball Space Cadet (versión accesible)": "3D Pinball Space Cadet (accessible version)",
