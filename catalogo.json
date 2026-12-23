@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-23 12:19:50",
+  "actualizado": "2026-12-23 12:48:14",
   "programa": {
-    "version": "0.9.1",
-    "notas": "El catálogo tiene más de veinte mods al día y queda solo con mods: ya no trae juegos completos. Los mods en pruebas ahora avisan también de sus versiones de prueba, y ya no se ofrece por error una versión más vieja.",
-    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.9.1/NecronomiconLauncher-0.9.1.zip",
-    "sha256": "e0c212d72f18c35b3e8897d26f11c21bdb2f6209fa333eaf8bc4ca0fc259c76a"
+    "version": "0.9.2",
+    "notas": "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.",
+    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.9.2/NecronomiconLauncher-0.9.2.zip",
+    "sha256": "ab5e471d6a73d82cd808b09681149a3fa25183ce1e92c4ca92723fa0132679d9"
   },
   "juegos": {
     "112-operator": {
@@ -3460,7 +3460,8 @@
           "ruta": "{juego}/devilutionx.exe",
           "sha256": "2d058e8d6409e23dba6a3758083a32a1ef3e7ba48a86c6c47d95661cdca58110"
         }
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "hades-accessibility",
@@ -3526,7 +3527,8 @@
           "ruta": "{juego}/x64/xinput1_4.dll",
           "sha256": "3918eb4ae52c7dcd01e143c034a5f2ac65baec3d5b0e869d88cca4de6a53fe36"
         }
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "ftl-access",
@@ -3562,7 +3564,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "inscryption-access",
@@ -3618,7 +3621,8 @@
           "ruta": "{juego}/BepInEx/plugins/IKMAccess.dll",
           "sha256": "e8a63a76883ff822e4dc0bbdec6d983e0a8061591fd077b280eda8f4877e6c8a"
         }
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "injustice-2-accessibility",
@@ -3659,7 +3663,8 @@
         "archivos": [
           "{documentos}/Injustice 2 Accessibility/Injustice2Access.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "mk11-accessibility",
@@ -3709,7 +3714,8 @@
         "archivos": [
           "{juego}/Reloaded-II/Mods/MK11.Accessibility/MK11.Accessibility.dll"
         ]
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "ygol-access",
@@ -3758,7 +3764,8 @@
           "ruta": "{juego}/xinput9_1_0.dll",
           "sha256": "464af19a580f6f3368233c2a4c41aa088f535d9ebbbc050b5f9ec17fae58eb94"
         }
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "kof13-accessibility-mod",
@@ -3837,7 +3844,8 @@
           "ruta": "{juego}/dinput8.dll",
           "sha256": "e85db70b9f0408b7c0966e678f0ae4d021479cd04364154353a6c7d35acb499c"
         }
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "pvza11y",
@@ -3885,7 +3893,8 @@
       },
       "reconocer": {
         "buscar": "PvZA11y.exe"
-      }
+      },
+      "agregado": "2026-12-13"
     },
     {
       "id": "civ-vi-accessibility-integration",
@@ -3946,7 +3955,8 @@
           "ruta": "{documentos}/My Games/Sid Meier's Civilization VI/Mods/CivVi-Accessibility-Integration/CivViAccess.modinfo",
           "sha256": "e42fbff16196846f8b388b482727f449d9bcff942af19336f1ce6cb85f291f2c"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "voice-of-the-old-republic",
@@ -3998,7 +4008,8 @@
         "archivos": [
           "{juego}/VoiceOfTheOldRepublic_Uninstaller.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "smapi",
@@ -4130,7 +4141,8 @@
           "ruta": "{juego}/Mods/AsftuAccessibilityMod.dll",
           "sha256": "2a4f906477cf1b571b25607afeb0512c89761f2be18754132c1c4f32f723b709"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "beholder",
@@ -4171,7 +4183,8 @@
           "ruta": "{juego}/BepInEx/plugins/SkaldAccessibility/SkaldAccessibility.dll",
           "sha256": "416e11b46294cf1578ad8e0b81a6f4bd27929d4ae292e1ae85f0e395baba838a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "citizen-speaker",
@@ -4225,7 +4238,8 @@
           "ruta": "{juego}/BepInEx/plugins/CSAccess.dll",
           "sha256": "0b006fe5c7b8a60ce37351fde6541358fb0c962b92ce5981c4b1237718efb094"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "coffee-talk-access",
@@ -4274,7 +4288,8 @@
           "ruta": "{juego}/Mods/CoffeeTalkAccess.dll",
           "sha256": "5b17493aa9408f8476f39387f10a48de2195fc09e1d38c09089be537cbbf8c67"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "cryptmasteraccess",
@@ -4328,7 +4343,8 @@
           "ruta": "{juego}/Mods/CryptmasterAccess.dll",
           "sha256": "d17984aaa13714dc2dc6f199d359ad078f2f18ef6a90a7ec02fba29aab5927fc"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "cultaccess",
@@ -4411,7 +4427,8 @@
         "archivos": [
           "{juego}/BepInEx/plugins/CultAccess/CultAccess.dll"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "drg-access",
@@ -4473,7 +4490,8 @@
           "ruta": "{juego}/BepInEx/plugins/drgAccess/drgAccess.dll",
           "sha256": "3ef731baaa1249d144a7472b456e89e103862d87c25eb882040dd2d2e5c69f09"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "fear-and-hunger-accessibility",
@@ -4542,7 +4560,8 @@
           "ruta": "{juego}/www/js/plugins/ScreenReaderAccess.js",
           "sha256": "6dab7aac3aa56a1d531af151e215713b8cb1f7ab9230532979aaf00639f439e5"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "gladiator-manager-access",
@@ -4596,7 +4615,8 @@
           "ruta": "{juego}/Mods/GladiatorManagerAccess.dll",
           "sha256": "f97db00a5b5397d231a2b030091ceb47ebaaca57c521fa6d4579c473843c8d5f"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "bdc-access",
@@ -4630,7 +4650,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "dressmaker-access",
@@ -4672,7 +4693,8 @@
           "ruta": "{juego}/BepInEx/plugins/DressmakerAccess/DressmakerAccess.dll",
           "sha256": "226ae3ff526eb0f7856056effe41733d40dd03bef0fa191ca4a7d402b72cecaf"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "graveyard-keeper-accessibility-mod",
@@ -4716,7 +4738,8 @@
           "ruta": "{juego}/BepInEx/plugins/GraveyardKeeperAccessibility/GraveyardKeeperAccessibility.dll",
           "sha256": "68367eff05d982f46fc132292127a851b7fa98438d4e327a84998f5f7ee61b09"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "harkest-dungeon",
@@ -4784,7 +4807,8 @@
           "ruta": "{juego}/BepInEx/plugins/HarkestDungeon/HarkestDungeon.Core.dll",
           "sha256": "5fb7770754855e7b09cf40b9023e2c08036a51faf6bbb2fd2bc714e055d849ee"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "house-access",
@@ -4826,7 +4850,8 @@
           "ruta": "{juego}/BepInEx/plugins/HouseAccess.dll",
           "sha256": "5e7e4051fce51eb3ec863b31dbcb9ed534e667f8c069b8bbf013f576c5879dbd"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "hypnagogiaaccess",
@@ -4867,7 +4892,8 @@
           "ruta": "{juego}/BepInEx/plugins/HypnagogiaAccess.dll",
           "sha256": "8e2d230143b9d2af5bc27824e7650243f3cda2c1967c4041cfb74b39f8ed185d"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "monster-tra11y",
@@ -4913,7 +4939,8 @@
           "ruta": "{juego}/BepInEx/plugins/MonsterTrainAccessibility.dll",
           "sha256": "3651ba320eecfac16eeb4ba68a7e0a78b4bf4315cade5bf1792832fa1fd16881"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "project-hortator",
@@ -4962,7 +4989,8 @@
           "{escritorio}/Morrowind accesible.lnk",
           "{appdata_local}/GestorMods/programas/ProjectHortator/openmw-launcher.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ravenfield-access",
@@ -5007,7 +5035,8 @@
           "ruta": "{juego}/BepInEx/plugins/RavenfieldAccessibility/RavenfieldAccessibility.dll",
           "sha256": "8e660aba1fad9660d2928a675286de9cd574d7592114b0a034e7efd758d336ca"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "castlecrashers-access",
@@ -5064,7 +5093,8 @@
           "ruta": "{juego}/CastleAccess/CastleAccessSpeech.exe",
           "sha256": "1a59cd22da45040b90eb119c3fd59896a595d24c1e27e4c2e37ae3a199faaeb1"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "foresight",
@@ -5106,7 +5136,8 @@
           "ruta": "{juego}/Reloaded-II/Mods/chrono.trigger.accessibility/ChronoTriggerAccessibility.Core.dll",
           "sha256": "b57d84c211a95b1a4a5ebe0856e8b25124af7608ae19005d0576037fba5dc387"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "killer-instinct-accessibility-mod",
@@ -5153,7 +5184,8 @@
           "ruta": "{juego}/kiaccess/data/fighter_names.json",
           "sha256": "427dc37a7f1cbf2f238091e376d4e7f28c23c68f657f426d06f26c203e4c5b1c"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "kingoddball-accessmod",
@@ -5208,7 +5240,8 @@
           "ruta": "{juego}/winmm.dll",
           "sha256": "070b2985bcb6177f148d2d30ae0c8ad337f65afe7916aa8de764dfb6d2189bc3"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ohsiraccess",
@@ -5299,7 +5332,8 @@
           "ruta": "{juego}/BepInEx/plugins/OhSirAccess/OhSirAccess.dll",
           "sha256": "5ff42fac7cb56b67a79ca6b747bba84614fda6cc34cd47865ab74761ad99e23b"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "shank-access",
@@ -5334,7 +5368,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "six-ages-1-accessibility",
@@ -5376,7 +5411,8 @@
           "ruta": "{juego}/BepInEx/plugins/SixAgesAccessibility/SixAgesAccessibility.dll",
           "sha256": "e2838286c2612a0b39c8b25de79343e10c7ed1cc5658f229f37f9bddb939e24b"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "sleeptalker",
@@ -5417,7 +5453,8 @@
           "ruta": "{juego}/BepInEx/plugins/Sleeptalker.dll",
           "sha256": "6305711cf8e7dd6b1fd3b7891213436efc4f4b7161b70a413ba57ad7d860c955"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ballpitaccess",
@@ -5483,7 +5520,8 @@
           "ruta": "{juego}/Mods/BallPitAccess.dll",
           "sha256": "a3ce1d510703959c210bd45b2a46f81f508886a1c19f1a306a043b198b532b83"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "blindfold",
@@ -5538,7 +5576,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "d2r-access",
@@ -5584,7 +5623,8 @@
           "ruta": "{juego}/d2rloader/plugins/d2rl-d2r-access.dll",
           "sha256": "34c35e578a1a4e4f60daeb5fb6a89d3ab4584581ee5f944c003bdabbbee34362"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "fighting-chance",
@@ -5636,7 +5676,8 @@
           "ruta": "{juego}/scripts/USF4Access.asi",
           "sha256": "cb3691024be7e43c4f54ace79a940f3931235324265fbca8c2b9d1654db8f429"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "persona-3-access",
@@ -5708,7 +5749,8 @@
           "ruta": "{juego}/P3R/Binaries/Win64/Arcana/arcana.dll",
           "sha256": "3970bad6e118296184d35fa260608801eb60d47954c9efdfbd8d61d613ecf991"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "resident-access-hd",
@@ -5769,7 +5811,8 @@
             "texto": "Abre el juego desde Steam: el mod arranca solo. Debe oírse \"Resident Access ready\"."
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "slots-and-daggers-access",
@@ -5823,7 +5866,8 @@
           "ruta": "{juego}/Mods/SlotsAndDaggersAccessibilityMod.dll",
           "sha256": "31f28f51f47f8b218eb0ed3a1023c54d6d12804fd35e443ea783d02493099c53"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "snd-access",
@@ -5857,7 +5901,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "chronophone",
@@ -5898,7 +5943,8 @@
           "ruta": "{juego}/Chronophone/OPTIONS.md",
           "sha256": "c4488e505249ad56e5bb8f2997973d5eaec9400adf8da742e0bba22bffb6a5a6"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "op1-access",
@@ -5939,7 +5985,8 @@
           "ruta": "{juego}/Octopath_Traveler/Binaries/Win64/ue4ss/Mods/OP1Access/Scripts/OP1AccessShim.dll",
           "sha256": "de0b388a4aebdfa8d009d21925a574f5d3857ae0893e20956b50791e219cf508"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "plagueincaccess",
@@ -5985,7 +6032,8 @@
           "ruta": "{juego}/BepInEx/plugins/PlagueIncAccess/PlagueIncAccess.dll",
           "sha256": "b065b95863440baa77a518d6058f19ecc15b90e5d781ff8bf4b10004b0ef1e9c"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "steingate",
@@ -6041,7 +6089,8 @@
           "ruta": "{juego}/SteinsGateAccess/SGALaunch.exe",
           "sha256": "52d28867de100cc1cf5dc230c25f79f3b4129003f877c36f26e5d61907d0cdbe"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "superautoaccessibility",
@@ -6075,7 +6124,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "tmnt-shredders-revenge-accessibility",
@@ -6109,7 +6159,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "undertale-nvda-access",
@@ -6191,7 +6242,8 @@
           "{juego}/nvda_gm.dll",
           "{juego}/data.win.NVDA-BACKUP"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "undertale-nvda-access-es",
@@ -6277,7 +6329,8 @@
           "{juego}/nvda_gm.dll",
           "{juego}/data.win.ES-BACKUP"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "kof-xiv-reader",
@@ -6338,7 +6391,8 @@
           "ruta": "{juego}/winmm.dll",
           "sha256": "fdf2fd50275fcd149bfdafe6734fbd7a18276f181a5b32c9e1a1217da1df6cd7"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "samsho-reader",
@@ -6398,7 +6452,8 @@
           "ruta": "{juego}/SamuraiShodown/Binaries/Win64/ue4ss/Mods/SamShoReader/Scripts/button_config_reader.lua",
           "sha256": "fc17c0e0206295e9b3a8c9ba15f6b9bb3251b054bef048cd15f2db114ab2a9d8"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "vampirecrawlersaccessibility",
@@ -6439,7 +6494,8 @@
           "ruta": "{juego}/Mods/VampireCrawlersAccessibility.dll",
           "sha256": "2af82c61c3ab2b007694089c87969478056897204f0f1a4cfadfed3715edbf11"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "verbally-blind-cultist",
@@ -6495,7 +6551,8 @@
           "ruta": "{juego}/BepInEx/plugins/CultistAccessibility/CultistAccessibility.dll",
           "sha256": "f8722dce5a0f58214b634c2cd4a7ebdf3f702b9b2b2ad126ea0c404cf3efd6c3"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "vigil",
@@ -6533,7 +6590,8 @@
           "ruta": "{juego}/game/vigil/host.py",
           "sha256": "88710484336acdaff79edceca15bf3d6cee6357bc5244e56e4ae06e688b2df5f"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "voiceofcardsaccess",
@@ -6574,7 +6632,8 @@
           "ruta": "{juego}/Mods/VoiceOfCardsAccess.dll",
           "sha256": "48ce2c906827adc63fe5ae3ea34a4a332a526ac9bbe7eb7f7b0d3321d85bb9ac"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "witcheraccess",
@@ -6613,7 +6672,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "words-of-power",
@@ -6675,7 +6735,8 @@
           "ruta": "{juego}/mods/screen_reader/enable_screen_reader.exe",
           "sha256": "f5a1da38153ebb48ca3bddd172bee633fb9865ac6676038fcecfd57f19046892"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "words-of-power-ii",
@@ -6737,7 +6798,8 @@
           "ruta": "{juego}/mods/screen_reader/wizard_state.py",
           "sha256": "85202c80194c968caee2c78dddf7b45a6f41955fbcdc7857b5cafbb5f15a41b6"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffpr-screen-reader-ff1",
@@ -6776,7 +6838,8 @@
           "ruta": "{juego}/hid.dll",
           "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffpr-screen-reader-ff2",
@@ -6815,7 +6878,8 @@
           "ruta": "{juego}/hid.dll",
           "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffpr-screen-reader-ff3",
@@ -6854,7 +6918,8 @@
           "ruta": "{juego}/hid.dll",
           "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffpr-screen-reader-ff4",
@@ -6893,7 +6958,8 @@
           "ruta": "{juego}/hid.dll",
           "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffpr-screen-reader-ff5",
@@ -6932,7 +6998,8 @@
           "ruta": "{juego}/hid.dll",
           "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffpr-screen-reader-ff6",
@@ -6971,7 +7038,8 @@
           "ruta": "{juego}/hid.dll",
           "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffx-x2-screen-reader",
@@ -7005,7 +7073,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "zomboid-access",
@@ -7040,7 +7109,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "aia-access",
@@ -7081,7 +7151,8 @@
           "ruta": "{juego}/Mods/AAIAccess.dll",
           "sha256": "a4bd5436d784652d07c66f308ca5ab52ffc61b800e30ed01323927e4574bf577"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "amonstersexpedition-access",
@@ -7122,7 +7193,8 @@
           "ruta": "{juego}/BepInEx/plugins/AMEAccess.dll",
           "sha256": "453c64499d67f03d95ed657c2c7e0de50d1a554d6206d2c688efb3abd8c94d56"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ats-accessibility-mod",
@@ -7178,7 +7250,8 @@
           "ruta": "{juego}/BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll",
           "sha256": "3c381029b0dd51af993ffcdb4390457224aca37d365759737aa0f0d8e41a130f"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "beacon-pines-access",
@@ -7219,7 +7292,8 @@
           "ruta": "{juego}/Beacon Pines/BepInEx/plugins/BeaconPinesAccess.dll",
           "sha256": "c0dcab8af7034162c68647864ab259e7e0210f2a58fd8a34d8c8c548e297b70a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "beamng-accessibility-mod",
@@ -7260,7 +7334,8 @@
             "texto": "Para abrirlo, usa el acceso directo \"BeamNG Access\" del Escritorio. La primera vez, pulsa en su ventana el botón Install Mod. Luego abre el juego."
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "bg3access",
@@ -7295,7 +7370,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "blind-it",
@@ -7339,7 +7415,8 @@
           "ruta": "{juego}/Mods/BlindIt.dll",
           "sha256": "12c4c27609fad4699a2bca6d620ede4ab792809e632a2d3401ed48bc9ff041d0"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "blindest-dungeon",
@@ -7378,7 +7455,8 @@
           "ruta": "{juego}/_windows/win64/version.dll",
           "sha256": "b48b38d8abb12b953cccea03c181753d31ee13b4c4b7d9722bf3f35f5ca441e1"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "blindey-dungeons",
@@ -7412,7 +7490,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "braverys-vision",
@@ -7459,7 +7538,8 @@
           "ruta": "{juego}/Accessibility/Tools/Test-BraverysVisionInstall.ps1",
           "sha256": "66464c52b4e96e6642aab59e9f3db8455b2afb81b13e366963c730d91bd508ee"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "brilliant-shadows-accessibility-mod",
@@ -7510,7 +7590,8 @@
           "ruta": "{juego}/game/brilliant_shadows_accessibility.rpy",
           "sha256": "2a1927ccda0ddd259ebecc1677c6e3a3245d40c06e7359d3112e36345358aa49"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "cfc2-access",
@@ -7559,7 +7640,8 @@
           "ruta": "{juego}/dinput8.dll",
           "sha256": "5b9929e6c5e68d5833933809768c3bfd09dc0426a59b34a167e6742f98d82320"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ch-patcher",
@@ -7593,7 +7675,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "chicken-police-accessibility-mod",
@@ -7652,7 +7735,8 @@
           "ruta": "{juego}/Mods/ChickenPoliceAccessibility.dll",
           "sha256": "e2b8cb3a98d0aa1a4c00946406930de0363d666fc4c8c25b87c352d04fe366e4"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "date-everything-access",
@@ -7693,7 +7777,8 @@
           "ruta": "{juego}/BepInEx/plugins/DateEverythingAccess.dll",
           "sha256": "d4505fdcdb7e57d3349d9562bd5502e5b30046d3a5e56319debb90fdc43243fe"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "death-and-access",
@@ -7748,7 +7833,8 @@
           "ruta": "{juego}/Mods/Death and Access.dll",
           "sha256": "0d17048cda865c79411bb7ef564cb462bf515f5d70e4c3476f62f75693b033eb"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "digimonnoaccess",
@@ -7796,7 +7882,8 @@
           "ruta": "{juego}/Mods/DigimonNOAccess.dll",
           "sha256": "5d58e511967ada98fd9256d14eb950f24c22885b5bc9f628f0402919380fc287"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "nonvisualcalculus",
@@ -7837,7 +7924,8 @@
           "ruta": "{juego}/BepInEx/plugins/NonVisualCalculus/NonVisualCalculus.Core.dll",
           "sha256": "094f870eee5ae9d333a732ce38c0e38861a380f747497fa1a88ca7335252716c"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "dbz-kakarot-access",
@@ -7876,7 +7964,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "echopunks",
@@ -7917,7 +8006,8 @@
           "ruta": "{juego}/Echopunks.Module.dll",
           "sha256": "2c5d3fa29fcb7d770280b036f0f01706907dc2c516eab0e2af7b1905ba1f2bbe"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "eliza-access",
@@ -7958,7 +8048,8 @@
           "ruta": "{juego}/ElizaAccessBootstrap.dll",
           "sha256": "82a6970676879101b33c6531568f7028b174d63b70c589e79f991da35a173fec"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "the-unseen-banner",
@@ -8025,7 +8116,8 @@
         "archivos": [
           "{escritorio}/Battle Brothers accesible.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffc-access",
@@ -8059,7 +8151,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "visions-of-grandshelt",
@@ -8110,7 +8203,8 @@
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
           "sha256": "c989eceaafd1a3d1745243b645c2c90461d1b346fa0738db6733958b8f5d8fb4"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "sunless-sea-access",
@@ -8149,7 +8243,8 @@
           "ruta": "{juego}/BepInEx/plugins/SunlessSeaAccessibility.dll",
           "sha256": "ab46edcc2e0d650899edc8c640eea86b0f3721be9b114ce4a783043a64247509"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "zafehouse-access",
@@ -8181,7 +8276,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "mkx-accessibility",
@@ -8237,7 +8333,8 @@
           "ruta": "{juego}/Binaries/Retail/MKXAccess.asi",
           "sha256": "c0e9be333ae40ba2bf34a765fbdd5fd6aead636a606b9d8522db7f3695238d27"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "dragon-warrior-access",
@@ -8303,7 +8400,8 @@
           "ruta": "{juego}/Lua/DragonWarriorAccess/DragonWarriorAccess V1.0.lua",
           "sha256": "6c0541f744e2a0ffc40f24c9671ba3af33119ab60d1913927531eb5137fa6607"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "zelda1access",
@@ -8369,7 +8467,8 @@
           "ruta": "{juego}/Lua/Zelda1 Access/Zelda1Access.lua",
           "sha256": "5e7bde069445f3aa26ef750fcde1de86224bbcd72de0b14d7ae837a1dd132346"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "kokoro",
@@ -8487,7 +8586,8 @@
           "ruta": "{juego}/Mods/stardew-access/stardew-access.dll",
           "sha256": "4dbc376467f6faeae83082bd4e930f7e24c620b24b1e533359eea3c7301c5886"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "fallout2-rpu",
@@ -8559,7 +8659,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "accessiblearena",
@@ -8598,7 +8699,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "bazaar-access",
@@ -8640,7 +8742,8 @@
           "ruta": "{juego}/BepInEx/plugins/BazaarAccess.dll",
           "sha256": "cafd9a70193ecb29634f66c254c3adfc839851b3fb09f5dca1412eb9ab5dab1a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "beforethestormaccess",
@@ -8681,7 +8784,8 @@
           "ruta": "{juego}/BepInEx/plugins/BeforeTheStormAccess.dll",
           "sha256": "5aa89abaa68bade83887d33b866447967f786994e8f19e31e358ab05ea12ea37"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "brante-access",
@@ -8722,7 +8826,8 @@
           "ruta": "{juego}/BepInEx/plugins/BranteAccess/BranteAccess.Core.dll",
           "sha256": "5162e1ca79dc87655d90f3cc9389c4c43327a10ad21427ea36a1a453b1fc777a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "dawn-access",
@@ -8763,7 +8868,8 @@
           "ruta": "{juego}/Windows/Bates/Binaries/Win64/ue4ss/Mods/DawnAccess/dlls/main.dll",
           "sha256": "bdad6dad9a9bfa043e389817e14c5feb7bf1721d6ac02ad4dbefc954fb9696cf"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "duellinksaccess",
@@ -8807,7 +8913,8 @@
           "ruta": "{juego}/Mods/DuelLinksAccess.dll",
           "sha256": "72a751d7b0672a639653bf3fac87cca07e25f23cb3e746d51e5ce13faa234a30"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "echo-stone",
@@ -8855,7 +8962,8 @@
           "ruta": "{juego}/MVCI/Binaries/Win64/scripts/MVCIAccess.asi",
           "sha256": "9429528f51633beb70ed05f2a1b9bba65e253d18b33d57617900c4f0ae5e7bcc"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ffxii-screen-reader",
@@ -8893,7 +9001,8 @@
           "ruta": "{juego}/x64/dinput8.dll",
           "sha256": "b4930ade6cebeb1dfe7691ec92d073b4fe1b6ff39a700fba9fcae6d3d3f7d3b8"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "footballsimulatoraccessmod",
@@ -8937,7 +9046,8 @@
           "ruta": "{juego}/BepInEx/plugins/FootballAccessMod.dll",
           "sha256": "41fe462fa827606dafc25b64054f6af3de503850820b1fdff4a2bb0e7d9818a9"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "graveyard-keeper-ii-access",
@@ -8978,7 +9088,8 @@
           "ruta": "{juego}/BepInEx/plugins/GraveyardKeeper2Accessibility/GraveyardKeeper2Accessibility.dll",
           "sha256": "a04abaaa18a8113ad011fb40978770937df1860baf0630b5aa22a5316a68da10"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "grimdark",
@@ -9012,7 +9123,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "guildrun-access",
@@ -9053,7 +9165,8 @@
           "ruta": "{juego}/BepInEx/plugins/GuildrunAccess/GuildrunAccess.Contracts.dll",
           "sha256": "68c82e919d15a3b98f1630b1ecc8ad726f9d6fb3ce8f94044691f7d812b7b198"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "hand-of-fate-access",
@@ -9094,7 +9207,8 @@
           "ruta": "{juego}/BepInEx/plugins/HandOfFateAccess.Core.dll",
           "sha256": "2f208e1da126a2fa9965282b21654142dc979228daa04e7d4c100ccdcfd2f000"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "hear-her-story",
@@ -9135,7 +9249,8 @@
           "ruta": "{juego}/Mods/HearHerStory.dll",
           "sha256": "3e817fd0a883333794fee1b0da5546b55a076520fd7f6e260f100eee881b9813"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "im-a-blind-human",
@@ -9180,7 +9295,8 @@
           "ruta": "{juego}/Mods/NoImNotAHumanAccess.dll",
           "sha256": "661adebb6b67310a0590a9fb3037b028adcd0b84bac72b90b9a9560480748db6"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "iron-lung-accessibility",
@@ -9221,7 +9337,8 @@
           "ruta": "{juego}/BepInEx/plugins/IronLungAccess.dll",
           "sha256": "f98573b873a02c7dc0487921df3a8c61c683398630889a4a5f549a963a920108"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "kc-accessibility",
@@ -9259,7 +9376,8 @@
           "ruta": "{juego}/mods/kc-accessibility/ScreenReaderAccessibilityBehaviour.MenuSettingsHelpers.cs",
           "sha256": "e2a99d96136888752b15109f9ad6eba735012da291bc733589daaa508f2313f3"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "killer-frequency-access",
@@ -9303,7 +9421,8 @@
           "ruta": "{juego}/Mods/Killer Frequency Access.dll",
           "sha256": "ddabc87cdbfa756040c88db88786da7ef58fd641c921cafc78f880378e3bd657"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "melatonin-access",
@@ -9348,7 +9467,8 @@
           "ruta": "{juego}/Mods/MelatoninAccess.dll",
           "sha256": "c57af398452906b1244c7dc6dcc212a9f15fa3af93ef425282b921130f571ea7"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "metaphor-accessibility",
@@ -9410,7 +9530,8 @@
         "archivos": [
           "{escritorio}/Metaphor ReFantazio with accessibility.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "mk-legacy-kollection-accessibility-mod",
@@ -9442,7 +9563,8 @@
             "vigilar": []
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "monsterprom-accessibility-mod",
@@ -9477,7 +9599,8 @@
             "destino": "{juego}/BepInEx/plugins"
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "mt2-access",
@@ -9518,7 +9641,8 @@
           "ruta": "{juego}/BepInEx/plugins/MonsterTrainAccessibility/MonsterTrainAccessibility.Contracts.dll",
           "sha256": "a6681ee32f5f62af3397586ace65a6f4e42d4ecd60560e269f8ef94e22f3ec59"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "nocturne-access",
@@ -9559,7 +9683,8 @@
           "ruta": "{juego}/Mods/NocturneAccess.dll",
           "sha256": "988ff74a902b89105617ff22469ebae3b8ec2567c3c47149177432981452907d"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "oniaccess",
@@ -9609,7 +9734,8 @@
           "ruta": "{documentos}/Klei/OxygenNotIncluded/mods/local/OniAccess/OniAccess.dll",
           "sha256": "1121a093dea80482975bd59c169f5c2eca44f209135cffee4124d92493fa3cb1"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "openrct2-access",
@@ -9656,7 +9782,8 @@
           "{escritorio}/OpenRCT2 accesible.lnk",
           "{appdata_local}/GestorMods/programas/OpenRCT2Access/openrct2.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "paralivesaccess",
@@ -9697,7 +9824,8 @@
           "ruta": "{juego}/BepInEx/plugins/ParalivesAccess.dll",
           "sha256": "b07f26ac262ceb66823622bfa99dc4656ae89c6081dffa14412489b363e77595"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "persona-4-golden-access",
@@ -9782,7 +9910,8 @@
         "archivos": [
           "{escritorio}/Persona 4 Golden accesible.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "phoenixwrighttrilogy",
@@ -9827,7 +9956,8 @@
           "ruta": "{juego}/AccessibilityMod.dll",
           "sha256": "6b872c092dec8b7efe82699fa7f209d701b3c2a34c64caabd76c28a4750e8470"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "please-be-happy-access",
@@ -9871,7 +10001,8 @@
           "ruta": "{juego}/BepInEx/plugins/PleaseBeHappyAccess/PleaseBeHappyAccess.dll",
           "sha256": "3c2cae7d3c040e10d9b3614c41ce5afd4cb26d448ba9e42848df95c5632e88cb"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "pokeessentialsaccess",
@@ -9922,7 +10053,8 @@
           "{escritorio}/PokeEssentialsAccess.lnk",
           "{appdata_local}/GestorMods/programas/PokeEssentialsAccess/pokeessentialsaccess-launcher.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "reigns-access",
@@ -9970,7 +10102,8 @@
           "ruta": "{juego}/BepInEx/plugins/ReignsAccess.dll",
           "sha256": "939e924d491cdc1900f32a6ab11dbfb8756868994e157cfd80382c8349026d9a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "sally-face-access",
@@ -10011,7 +10144,8 @@
           "ruta": "{juego}/Mods/SallyFaceAccess.dll",
           "sha256": "0b4bdad4cf3e94346c67779de2c633af9187e013b49f42b8d367355c38dcdc3f"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "say-the-spire2",
@@ -10045,7 +10179,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "sf6access",
@@ -10091,7 +10226,8 @@
           "ruta": "{juego}/reframework/plugins/managed/SF6Access.dll",
           "sha256": "9ae47442b6a8406f767982b8f02f6b12dad7f7aa6437c606bdf617d11c1a9f28"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "shamblesaccess",
@@ -10146,7 +10282,8 @@
           "ruta": "{juego}/ShamblesAccess/Module/ShamblesAccess.Module.dll",
           "sha256": "e8d3a25e025ae11fc1f10eb0455ea80d8b169bbab10498bf09579462e23fa32e"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "sims4access",
@@ -10180,7 +10317,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "six-ages-2-accessibility",
@@ -10221,7 +10359,8 @@
           "ruta": "{juego}/BepInEx/plugins/SixAgesAccessibility/SixAgesAccessibility.dll",
           "sha256": "d0af9c17fb86fc4ee2ec0674ca84ec7b59d2002670e1109c74b9a2ceb43d0268"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "smac-access",
@@ -10275,7 +10414,8 @@
           "ruta": "{juego}/thinker.dll",
           "sha256": "62214229c05f220b3ce97d1538e7e10f5669ea1485d0ca83950cab1eb7d49cbf"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "so2raccess",
@@ -10332,7 +10472,8 @@
           "ruta": "{juego}/Mods/SO2RAccess.dll",
           "sha256": "7bdbe40720b6bca345db2478f6c14bfe07a5c5b46ff74e0e0b5200ed91fee911"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "soul-guide",
@@ -10383,7 +10524,8 @@
           "ruta": "{juego}/SoulcaliburAccess/Reloaded-II/Mods/buu420.sc6.accessibility/SoulcaliburAccess.dll",
           "sha256": "4343061f4b94f7b93e541be2b81e63b97b75d7ae6919f3b4b1e1de7497be3c9a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "speechchem",
@@ -10424,7 +10566,8 @@
           "ruta": "{juego}/SpeechChem.Module.dll",
           "sha256": "04cb993d2a446660af54857f3070271bf2dc9ca7aa4486ec2aefc630764795ee"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "squadsight-xcom-accessibility-mod",
@@ -10461,7 +10604,8 @@
             "vigilar": []
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "srwy-accessibility",
@@ -10505,7 +10649,8 @@
           "ruta": "{juego}/Mods/SRWYAccess.dll",
           "sha256": "1309898059c26b2e4e1d133015f8fb9425ca60b784eade940e073f9cadd3eac3"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "stickybusinessaccess",
@@ -10546,7 +10691,8 @@
           "ruta": "{juego}/BepInEx/plugins/StickyBusinessAccess/StickyBusinessAccess.dll",
           "sha256": "77465ed8a619f3c4e7fffb94ac334c827721fce408b9ee56b529f1f503e6f068"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "street-fighter-v-access",
@@ -10588,7 +10734,8 @@
             "texto": "Para jugar, abre el acceso directo \"Street Fighter V Access\" del Escritorio y después el juego desde Steam. Alt+K dice las teclas y F10 cierra el mod."
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "suzerain-access",
@@ -10633,7 +10780,8 @@
           "ruta": "{juego}/BepInEx/plugins/SuzerainAccess.dll",
           "sha256": "222417a60c2bbfb4c3a51f252ad08500975a90127c3c49bd532720348ca420c0"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "tcg-card-shop-simulator-prologue-access",
@@ -10675,7 +10823,8 @@
           "ruta": "{juego}/BepInEx/plugins/TCGAccessibility.dll",
           "sha256": "5a5dff3e65cd3f21e10f81e2a88c348e77875fa1f934200a9c9b0211e7d0c7b6"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "tekken8access",
@@ -10716,7 +10865,8 @@
           "ruta": "{juego}/Polaris/Binaries/Win64/Mods/TekkenA11y/speaker/TekkenA11yHelper.exe",
           "sha256": "716062d1df8f219709df9b4522058daebdb0b8302c330c960c97681b6d867128"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "terrariaaccess",
@@ -10751,7 +10901,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "the-drifter-accessibility-mod",
@@ -10792,7 +10943,8 @@
           "ruta": "{juego}/Mods/TheDrifterAccessibility.dll",
           "sha256": "fd2ea1f24a0ddb7d88483d06e88070a93a028e7a45d8f932c2883b0e2d8f0329"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "the-longest-journey-access",
@@ -10825,7 +10977,8 @@
             "vigilar": []
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "the-quarry-access",
@@ -10866,7 +11019,8 @@
           "ruta": "{juego}/SMG026/Binaries/Win64/ue4ss/Mods/QuarryAccess/dlls/main.dll",
           "sha256": "d4374fd380708ac65b2f2bf1c1d87d5a741a7f3f35fba2a2778f6b27cd0a0614"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "twdaccess",
@@ -10917,7 +11071,8 @@
       },
       "reconocer": {
         "buscar": "TWDAccess.exe"
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "vaudeville-access",
@@ -10958,7 +11113,8 @@
           "ruta": "{juego}/Mods/VaudevilleAccess.dll",
           "sha256": "a3345bdebc164543274047b4fbba45122cfc8b98359756a7af7348e90eabeb40"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "vcmiaccess",
@@ -11011,7 +11167,8 @@
           "{escritorio}/Heroes 3 accesible.lnk",
           "{appdata_local}/GestorMods/programas/VcmiAccess/VcmiAccess-04-18/VCMI_client.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "wasteland2-accessibility-mod",
@@ -11046,7 +11203,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "welcome-to-the-dark-place-accessibility-mods",
@@ -11088,7 +11246,8 @@
           "ruta": "{juego}/BepInEx/plugins/Dark-Place_Access.dll",
           "sha256": "3c0948a3aafee00f56ac75d03947b69f3e7c97e1eeeae998cbc6cdac06f5e11b"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "wendyquestaccess",
@@ -11127,7 +11286,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "wingspan-access",
@@ -11168,7 +11328,8 @@
           "ruta": "{juego}/BepInEx/plugins/WingspanAccess/WingspanAccess.dll",
           "sha256": "20848874cb156c61282ab19dd4bb188d8bacca940754b4dd160e94ad6963f015"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "wolfamongusaccess",
@@ -11219,7 +11380,8 @@
           "ruta": "{juego}/Archives/_resdesc_50_WolfAccess.lua",
           "sha256": "702cff65b919aec75dbdfb6c6b28c174edb9c8d3b951f546e0c5f09c96305f03"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "worldboxaccess",
@@ -11261,7 +11423,8 @@
           "ruta": "{juego}/BepInEx/plugins/WorldBoxAccess.dll",
           "sha256": "8a0b4f02bb368e36e8508b4836cd51cfcf59092c4e5ddbb492926ce4fafe15c5"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "gba-fire-embem-for-screen-readers",
@@ -11308,7 +11471,8 @@
           "{escritorio}/Fire Emblem GBA accesible.lnk",
           "{appdata_local}/GestorMods/programas/FireEmblemGBA/vba.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "wowvision",
@@ -11340,7 +11504,8 @@
             "vigilar": []
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "buckshot-access",
@@ -11402,7 +11567,8 @@
           "ruta": "{juego}/override.cfg",
           "sha256": "55d695f08b58522f8089d78384f946bb4f3ed1a2a9ed6bb11be3501cc557997f"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "adofai-access",
@@ -11447,7 +11613,8 @@
           "ruta": "{juego}/Mods/ADOFAI_Access.dll",
           "sha256": "31473d8377c29836d4be977e09bed7e8637d25c61531f9b490dc4b23487a43a3"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ddlcplusaccess",
@@ -11496,7 +11663,8 @@
           "ruta": "{juego}/Mods/DDLCPlusAccess.dll",
           "sha256": "5481725b59b9d6965aa2768aa1b8b208c92308cc5b74dcf96ccc2420388b350a"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "soc-access",
@@ -11530,7 +11698,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "8bitadventures-access",
@@ -11563,7 +11732,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "dq11-access",
@@ -11596,7 +11766,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "geomythica-access",
@@ -11629,7 +11800,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "instars-access",
@@ -11662,7 +11834,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "stray-gods-access",
@@ -11695,7 +11868,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "five-ordeals-access",
@@ -11728,7 +11902,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "cod4-access",
@@ -11761,7 +11936,8 @@
           }
         ]
       },
-      "actualizar_desde_github": false
+      "actualizar_desde_github": false,
+      "agregado": "2026-12-14"
     },
     {
       "id": "mgs-delta-a11y",
@@ -11802,7 +11978,8 @@
           "ruta": "{juego}/MGSDelta/Binaries/Win64/ue4ss/Mods/MGSDeltaA11y/Scripts/areas.lua",
           "sha256": "b2798a0d90371b6072814185cd7349309e9a6a097bd082632d97283df292404e"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "lotr-access",
@@ -11843,7 +12020,8 @@
           "ruta": "{juego}/BepInEx/plugins/LotrAccess/LotrAccess.dll",
           "sha256": "d4591e082500a11b490f46aebc0760beab4bfb3f95f1452a9b7bbcc542943000"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "ultimate-asi-loader-xcom2",
@@ -11937,7 +12115,8 @@
           "ruta": "{juego}/XCom2-WarOfTheChosen/Binaries/Win64/scripts/X2Access.asi",
           "sha256": "1cda499f69ee3034f5cf54f86843260387891f0ec3229c06926e03ef86eafaa9"
         }
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "fe3h-access",
@@ -11989,7 +12168,8 @@
       "actualizar_desde_github": false,
       "reconocer": {
         "buscar": "FE3HAccess.exe"
-      }
+      },
+      "agregado": "2026-12-14"
     },
     {
       "id": "poe1access",
@@ -12041,7 +12221,8 @@
       },
       "reconocer": {
         "buscar": "PoE1Access.exe"
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "poe2-access",
@@ -12101,7 +12282,8 @@
       },
       "reconocer": {
         "buscar": "Poe2Access.exe"
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "snapaccess",
@@ -12161,7 +12343,8 @@
           "ruta": "{juego}/Mods/SnapAccess.dll",
           "sha256": "5c8f48a32e1a321ea8464cf170ea0f19a523103a7b4386fc886c34a31f130fe1"
         }
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "millennium-eye",
@@ -12206,7 +12389,8 @@
           "ruta": "{juego}/Mods/BlindDuel.dll",
           "sha256": "1c772aaeb0a0872247464964a521937c337c0a5e1a751b8a0d95b8aa53f97714"
         }
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "hearthstone-access",
@@ -12250,7 +12434,8 @@
       },
       "reconocer": {
         "buscar": "HearthstoneAccessPatcher.exe"
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "fa11y",
@@ -12293,7 +12478,8 @@
             "texto": "Para abrirlo, usa el acceso directo \"FA11y, instalar y actualizar\" del Escritorio. Descarga FA11y y lo deja listo."
           }
         ]
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "lethal-speech-output",
@@ -12511,7 +12697,8 @@
           "ruta": "{juego}/BepInEx/plugins/Lethal Access/LethalAccess Remake.dll",
           "sha256": "887ae6c96327c63689238e5a7c024a82382c7c7d4aa66a8666fa54071e9f8a69"
         }
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "gta-access",
@@ -12546,7 +12733,8 @@
             "vigilar": []
           }
         ]
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "accessicrush",
@@ -12620,7 +12808,8 @@
         "archivos": [
           "{escritorio}/Candy Crush accesible.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "probably-accessible",
@@ -12661,7 +12850,8 @@
           "ruta": "{juego}/BepInEx/plugins/ProbablyAccessible/ProbablyAccessible.dll",
           "sha256": "f2a258ee1d32f5f27c720dbb8047b6686ddbf91558031764c6a702152da8b456"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "undisputed-access",
@@ -12709,7 +12899,8 @@
           "ruta": "{juego}/Mods/UndisputedAccess.dll",
           "sha256": "31b7950ee78d8bc8ea1dc08af3f8b09803c52468e2d888fa038cb21b126d4510"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "tangledeeper",
@@ -12754,7 +12945,8 @@
           "ruta": "{juego}/BepInEx/plugins/Tangledeeper/Tangledeeper.dll",
           "sha256": "2504f59e90fe7651f3c224e7bb6b25fd8f8d6775f3c262d68c50f04c4c47ea6c"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "ck3-access",
@@ -12799,7 +12991,8 @@
           "ruta": "{juego}/binaries/CK3Access/SRAL.dll",
           "sha256": "64b6ec9c2b38f1040dd5271affad21c7cf277f37094ae0a5566ba63ef0605135"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "rift-access",
@@ -12844,7 +13037,8 @@
           "ruta": "{juego}/BepInEx/plugins/RiftAccess/RiftAccess.dll",
           "sha256": "6245c7683e8683066b0de5780a15e6719a7a140244a9ea7ea4ea22fd3dd060fa"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "sims-access",
@@ -12886,7 +13080,8 @@
           "ruta": "{juego}/SimsAccess/SimsAccess.dll",
           "sha256": "8b5a5bf95546214171baa5b8000846e3729f6a3bb11f53bd27cdc64e17ee915d"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "sims2-access",
@@ -12928,7 +13123,8 @@
           "ruta": "{juego}/EP9/TSBin/Sims2Access/Sims2Access.dll",
           "sha256": "c6e24b3e2224161ec81a508db44b5873525b6c394171e59b48770069337caf0d"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "hand-of-fate-2-access",
@@ -12970,7 +13166,8 @@
           "ruta": "{juego}/BepInEx/plugins/HandOfFate2Access/HandOfFate2Access.Core.dll",
           "sha256": "6f791d5abb7183c7ffbc5ebf1acd86012b42e90da54d58c7e38948405821fa4b"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "hours-accessibility",
@@ -13015,7 +13212,8 @@
           "ruta": "{juego}/BepInEx/plugins/HoursAccessibility/HoursAccessibility.dll",
           "sha256": "ee5a16eb7cc65a6583c853aa94956f1529d5d0abcfbbdc1c297b1c1a1a01ad93"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "wildfrost-accessibility",
@@ -13071,7 +13269,8 @@
           "ruta": "{juego}/Modded/Wildfrost_Data/StreamingAssets/Mods/WildfrostAccessibility/WildfrostAccessibility.dll",
           "sha256": "b86bb52f4b54193eaf9614f28ac396d0e8b9c6c9cd297871ae31ec081ffbc0ed"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "crypt-access",
@@ -13107,7 +13306,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "eye-of-isaac",
@@ -13141,7 +13341,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "dicey-a11y",
@@ -13176,7 +13377,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "stagetouraccess",
@@ -13217,7 +13419,8 @@
           "ruta": "{juego}/BepInEx/plugins/StageTourAccess.dll",
           "sha256": "d36e8d8d94cef3614f371fac28427e311d4f50802b46f679efc5defd7bcfdb46"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "leaccess",
@@ -13259,7 +13462,8 @@
           "ruta": "{juego}/BepInEx/patchers/LeAccess.InteropRepair/LeAccess.InteropRepair.dll",
           "sha256": "dc74d5319e8a57b3ba85de453548bcb000974d684cd3001f796cd355a6180c95"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "emily-is-away-access",
@@ -13308,7 +13512,8 @@
           "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
           "sha256": "f3892378f853caea7e877277c24fddbffd7b5ecd923ae2b00c15d6fee443fbbc"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "emily-is-away-too-access",
@@ -13352,7 +13557,8 @@
           "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
           "sha256": "f3892378f853caea7e877277c24fddbffd7b5ecd923ae2b00c15d6fee443fbbc"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "emily-is-away-3-access",
@@ -13396,7 +13602,8 @@
           "ruta": "{juego}/BepInEx/plugins/EmilyIsAwayHub/EmilyIsAwayHub.dll",
           "sha256": "f3892378f853caea7e877277c24fddbffd7b5ecd923ae2b00c15d6fee443fbbc"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "katawa-shoujo-accessibility",
@@ -13452,7 +13659,8 @@
           "ruta": "{juego}/game/ks_accessibility.rpy",
           "sha256": "deb8217d70abb204f3eae4d481c71e3f3d80ed971b7e35ad1405b60f7126cc9b"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "everlasting-summer-access",
@@ -13493,7 +13701,8 @@
           "ruta": "{juego}/game/zz_es_a11y_core.rpy",
           "sha256": "2d25f2b2877337efd34d16414db7a84fdfe63609b0ca6e8431c448796e546356"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "sc5p2-accessmod",
@@ -13545,7 +13754,8 @@
           "ruta": "{juego}/winmm.dll",
           "sha256": "572aa1c3a6b694b0108a9025e6219a3661202f27d1bbd7ec5a149d87ba63c8d2"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "resident-access-0",
@@ -13606,7 +13816,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "injustice-access",
@@ -13647,7 +13858,8 @@
           "ruta": "{juego}/DiscContentPCG/dinput8.dll",
           "sha256": "6575b6cfb9fc01affba14b935bc34d33bd887231d9880a4484c7b6674d921147"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "injustice-2-access",
@@ -13691,7 +13903,8 @@
           "ruta": "{juego}/Binaries/Retail/InjusticeAccess/Remove Other Mod.exe",
           "sha256": "5e21f52b098281daaf68aad5a24be84574cf970bab62ff4282c4c22332641545"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "our-life-access",
@@ -13737,7 +13950,8 @@
           "ruta": "{juego}/game/zz_ol_a11y_core.rpy",
           "sha256": "4766fb86c2613374b6fa0d1a1ef863ec2c200619003db90ea319913d89c53c49"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "pale-spectrum-access",
@@ -13788,7 +14002,8 @@
           "ruta": "{juego}/game/zz_ps_a11y_core.rpy",
           "sha256": "c2995662b6422dee807c2b1e367796754a5b2f6e0038c695f8276d62ffe9c997"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "monster-con-accessibility",
@@ -13823,7 +14038,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "monster-roadtrip-accessibility",
@@ -13858,7 +14074,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "monster-camp-accessibility",
@@ -13893,7 +14110,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "itb-access",
@@ -13954,7 +14172,8 @@
         "archivos": [
           "{juego}/mods/ITB_Speech/scripts/init.lua"
         ]
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "wesnoth-access",
@@ -14007,7 +14226,8 @@
         "archivos": [
           "{escritorio}/Wesnoth Access.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "voyageraccess",
@@ -14041,7 +14261,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-17"
     },
     {
       "id": "infinity-blade-2-access",
@@ -14097,7 +14318,8 @@
         "archivos": [
           "{escritorio}/Infinity Blade II accesible.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "pokerstars-nvda",
@@ -14138,7 +14360,8 @@
             "vigilar": []
           }
         ]
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "unseen-desire",
@@ -14183,7 +14406,8 @@
             "texto": "Abre Persona 5 Royal desde Steam como siempre. En la pantalla de título el mod hace unas preguntas; F1 abre su menú."
           }
         ]
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "jvpagames",
@@ -14231,7 +14455,8 @@
           "ruta": "{juego}/JVPAGames.exe",
           "sha256": "0b43c9b38aa14c1f886c8a74aa2011362614b4040391609f35852540890485f6"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "buckshot-access-arctic",
@@ -14272,7 +14497,8 @@
           "{juego}/prism_gdextension.dll",
           "{juego}/prism.gdextension"
         ]
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "locomotive-accessibility-mod",
@@ -14316,7 +14542,8 @@
           "ruta": "{juego}/Mods/LocoMotiveAccessibilityMod.dll",
           "sha256": "571788cb2e01fcceddf0b270a8bdca85a848529959fb7b2a31b3cbf185a39f3b"
         }
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "soulcalibur-2-access",
@@ -14361,7 +14588,8 @@
           "ruta": "{juego}/Play Soulcalibur Access.exe",
           "sha256": "1a24a5f447717a87e782d3860af1b8ffa5c401e52e697dafe9de37aff2e1a635"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "access-delicious-1",
@@ -14397,7 +14625,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "access-delicious-2",
@@ -14433,7 +14662,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "access-delicious-3",
@@ -14469,7 +14699,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "wyrmy-words",
@@ -14505,7 +14736,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "witcher-access-3",
@@ -14574,7 +14806,8 @@
         "archivos": [
           "{juego}/mods/modWitcherAccess/content/metadata.store"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "bills-access",
@@ -14619,7 +14852,8 @@
             ]
           }
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "space-cadet-access",
@@ -14660,7 +14894,8 @@
           "ruta": "{juego}/SDL2.dll",
           "sha256": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "hell2modding",
@@ -15017,7 +15252,8 @@
           "ruta": "{juego}/Ship/ReturnOfModding/plugins/Lirin-Blind_Accessibility/config.lua",
           "sha256": "fb342802a5489cadb4ae8151ba940898efc21c73af26f5900ddf5bb6de3a5610"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "hades-2-access",
@@ -15080,7 +15316,8 @@
           "ruta": "{juego}/Ship/ReturnOfModding/plugins/FlatArther-HadesIIAccess/def.lua",
           "sha256": "890697d1f7c6de0f8252000d2d22f9d0b1ce9c80234030100bcca83f9a2cb951"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "puppergeist-access",
@@ -15124,7 +15361,8 @@
           "ruta": "{juego}/Mods/PuppergeistAccess.dll",
           "sha256": "01b4dbfa4e39f9ba7384d5d8dcc86769920d6593bc8d0b6cd2895225160980a2"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "accessible-ck3-no-ocr",
@@ -15190,7 +15428,8 @@
         "archivos": [
           "{escritorio}/Crusader Kings III accesible.lnk"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "rtcw-accessibility",
@@ -15266,7 +15505,8 @@
           "{escritorio}/Return to Castle Wolfenstein accesible.lnk",
           "{appdata_local}/GestorMods/programas/RTCW/ioWolfSP.x64.exe"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "baba-is-read",
@@ -15307,7 +15547,8 @@
           "ruta": "{juego}/Data/Lua/baba_is_read/bin/babaisread.dll",
           "sha256": "2fa0d4c542d8163e7dc82e55bb8bc84987e3cbbc13f4378a02b379e04804cb40"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "dicevoders",
@@ -15354,7 +15595,8 @@
           "ruta": "{juego}/BepInEx/plugins/DiceVoders/DiceVoders.Contracts.dll",
           "sha256": "4d91387712e7d62e08b80e48896555bd3632b6a51aaa1bb2331beb5fdc9e7aec"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "earplay",
@@ -15396,7 +15638,8 @@
           "ruta": "{juego}/BepInEx/plugins/Earplay/Earplay.Contracts.dll",
           "sha256": "67b0dbb4dff77bc5a766098bf7387b40cbf7ad1731c949433e2633f9d2196134"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "magnum-opus",
@@ -15441,7 +15684,8 @@
           "ruta": "{juego}/MagnumOpus.Contracts.dll",
           "sha256": "baefd618c8d5fef932545d4eef6ce6851222cec0c9b35b820c5fbd503c7b0757"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "pixel-heroes-access",
@@ -15483,7 +15727,8 @@
           "ruta": "{juego}/BepInEx/plugins/PixelHeroesAccess/PixelHeroesAccess.Contracts.dll",
           "sha256": "1246eedfe3aab12e3bdbe6995c8f00e907b5191fc077a01990119adc4ff2faca"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "starvoders",
@@ -15531,7 +15776,8 @@
           "ruta": "{juego}/BepInEx/patchers/StarVoders/StarVoders.Patcher.dll",
           "sha256": "af1f04eda5b7b0b0ecb48f9d5276f3355d7f8c1b4f71e291a2a74a391fc7734a"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "into-the-dead-access",
@@ -15569,7 +15815,8 @@
           "ruta": "{juego}/ITD_visualaccessibility/sounds/Grabbed.wav",
           "sha256": "87e5c07407c0fbcf4d2bf1cdde0263e6151c58daa07ef495759ae820368018a5"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "dragon-age-origins-access",
@@ -15609,7 +15856,8 @@
         ]
       },
       "idioma_principal": "ru",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-18"
     },
     {
       "id": "dragon-age-2-access",
@@ -15649,7 +15897,8 @@
         ]
       },
       "idioma_principal": "ru",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-18"
     },
     {
       "id": "age-of-the-ring-access",
@@ -15691,7 +15940,8 @@
           "ruta": "{juego}/rotwk/scripts/AotRAccess.asi",
           "sha256": "d9ef6545adf5076cb2a27d7659ccd3948a8101128c3831a644005310aa70a485"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "jerian-access",
@@ -15733,7 +15983,8 @@
           "ruta": "{juego}/BepInEx/plugins/JerianAccess/JerianAccess.Core.dll",
           "sha256": "7f0f12194b2e54b95d6c38b4ec22616f10911f3aba3a71b90529b3be2fb4fb5f"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "aokana-access",
@@ -15776,7 +16027,8 @@
           "ruta": "{juego}/Mods/AokanaAccess.dll",
           "sha256": "cc56cb67a60a43ad142e1917cab0e52e4fa4e35d40c606ebb916a238e2382777"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "aokana-extra1-access",
@@ -15819,7 +16071,8 @@
           "ruta": "{juego}/Mods/AokanaAccess.dll",
           "sha256": "cc56cb67a60a43ad142e1917cab0e52e4fa4e35d40c606ebb916a238e2382777"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "darkvision-wotr",
@@ -15853,7 +16106,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "guide-cat",
@@ -15898,7 +16152,8 @@
           }
         ]
       },
-      "idioma_principal": "es"
+      "idioma_principal": "es",
+      "agregado": "2026-12-18"
     },
     {
       "id": "echos-of-gaia",
@@ -15933,7 +16188,8 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-18"
     },
     {
       "id": "whispers-of-balamb",
@@ -15999,7 +16255,8 @@
         "archivos": [
           "{juego}/Ff8.Launcher.Accessibility.dll"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "navi-relay",
@@ -16054,7 +16311,8 @@
           "ruta": "{juego}/exe/mods/mmbnlc-accessibility/mmbnlc_accessibility.dll",
           "sha256": "f5b6613d2794f1cc7b7656141c953722ac40361293d56dc028df7f2354561602"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "radar-clash",
@@ -16096,7 +16354,8 @@
           "ruta": "{juego}/scripts/CollectionAccess.asi",
           "sha256": "9cdfe9fd54b2e462a7c847e46506618d585c0cf5f198ea4500ddffd5739ded4c"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "mod-sparking-zero-es",
@@ -16133,7 +16392,8 @@
           }
         ]
       },
-      "idioma_principal": "es"
+      "idioma_principal": "es",
+      "agregado": "2026-12-18"
     },
     {
       "id": "sparking-instinct",
@@ -16180,7 +16440,8 @@
         "archivos": [
           "{juego}/SparkingZeroAccess-Reloaded/Loader/x64/Reloaded.Mod.Loader.dll"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "z-sense",
@@ -16244,7 +16505,8 @@
         "archivos": [
           "{juego}/LaunchFighterZAccess.cmd"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "motorsport-manager-access",
@@ -16286,7 +16548,8 @@
           "ruta": "{juego}/BepInEx/plugins/MMAccess.dll",
           "sha256": "5b39dd344a36f23e64c14965e4875a961f1209acf83558b398ef4a4f5c9f7f5f"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "gta2-accessibility-mod",
@@ -16329,7 +16592,8 @@
           "ruta": "{juego}/dplayx.dll",
           "sha256": "349915571004b7162a018ef1d23ad925c990d5de65c03b79af137358f0a77f24"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "cyber-quest-access",
@@ -16370,7 +16634,8 @@
           "ruta": "{juego}/BepInEx/plugins/CyberQuestAccessibility/CyberQuestAccessibility.dll",
           "sha256": "9bd288ab62270fc546760945664f69ae8e359b9636740119ba7aafd0c8e0a8a3"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "fm26-access",
@@ -16411,7 +16676,8 @@
           "ruta": "{juego}/BepInEx/plugins/FM26Access/FM26Access.Host.dll",
           "sha256": "66e7ac760aafa5b7f439e60a30a7c5454142d4cbf629696c5cf299619f5e647b"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "fm27-access",
@@ -16445,7 +16711,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "silksong-access",
@@ -16488,7 +16755,8 @@
           "ruta": "{juego}/BepInEx/plugins/SilksongAccess.dll",
           "sha256": "ab27fa829f89747a3690bcd2476c06d722100ffef61d985f28f14f4e34a99ff8"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "gta3-access",
@@ -16531,7 +16799,8 @@
           "ruta": "{juego}/GTA3Access.asi",
           "sha256": "af4cff02c3c13b5c99d473a4bacacc807a18dc41e995fb4c29560864657906e2"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "miside-access",
@@ -16576,7 +16845,8 @@
           "ruta": "{juego}/Mods/MiSideAccess.dll",
           "sha256": "9869b42776a9e089e1ed390de7d0ce2afa65c1953a1e9c84efd6dbdcafe7e831"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "apidya-access",
@@ -16618,7 +16888,8 @@
           "ruta": "{juego}/ApidyaAccess/ApidyaAccessSpeech.exe",
           "sha256": "352f10868a6ea256dd2638104c4e7ae8d2e0bcc90407a1f33aa9765898382b9c"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "idol-showdown-access",
@@ -16675,7 +16946,8 @@
           "ruta": "{juego}/BepInEx/plugins/IdolShowdownAccess/IdolShowdownAccess.dll",
           "sha256": "077c711e46f4411422710fa10e4e8ce0ac19c4e0bd686d59ef8d1e0a1bbe06ba"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "kof14-access",
@@ -16718,7 +16990,8 @@
           "ruta": "{juego}/KOFXIVAccess_Daten_sammeln.exe",
           "sha256": "318a87c985e87bd7a6772585c463fecc1895cc364acdf5483443273ed6a77bb7"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "kof15-access",
@@ -16762,7 +17035,8 @@
           "ruta": "{juego}/KOFXV/Binaries/Win64/KOFAccess/KOFAccessSpeech.exe",
           "sha256": "61ff77125932e9c67508c33b094ce47fc3b52d81b053dc2d8671a0cac3343a82"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "mci-access",
@@ -16805,7 +17079,8 @@
           "ruta": "{juego}/MCIAccess.dll",
           "sha256": "59e9e02c9e6096122f1fed414fb3717f03c453f57656e7d8b7eeb9c7cb54f14c"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "marvel-cosmic-invasion-accessibility",
@@ -16839,7 +17114,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "rcg-access",
@@ -16883,7 +17159,8 @@
           "ruta": "{juego}/BepInEx/plugins/RCGAccess/RCGAccess.dll",
           "sha256": "d9b940e0687306456d377c4d636e2058ba7cfb790b555150caf5d1e97611a3c1"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "sky-force-reloaded-access",
@@ -16937,7 +17214,8 @@
           "ruta": "{juego}/mod_collect_data.ps1",
           "sha256": "8a73936ce7e93e1aee7677b8bc73ff8ce8594e66031886df1ba0b90c3f02e7e7"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "usf4-access",
@@ -16980,7 +17258,8 @@
           "ruta": "{juego}/USF4Access/USF4AccessSpeech.exe",
           "sha256": "28596f7c7347bce3a8bdb0e4414c74132cedb096f641c4128dd9801ecd16b4da"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "re4access-gvendony",
@@ -17022,7 +17301,8 @@
           "ruta": "{juego}/reframework/plugins/re4access_speech.dll",
           "sha256": "da88046164f29255bf18a0396879c4e4c2fc984079b7ce44320c5ba590fdad28"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "re4-access-mmaslo",
@@ -17056,7 +17336,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "hoop-land-access",
@@ -17100,7 +17381,8 @@
           "ruta": "{juego}/Mods/HoopLandAccess.dll",
           "sha256": "f8443773303ccd3ced63c2725faa8e0e86228743d8112fc70e512752ff753dab"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "underspace-access",
@@ -17144,7 +17426,8 @@
           "ruta": "{juego}/Mods/UnderspaceAccess.dll",
           "sha256": "f8fde37936fc4a781299e13829065b36a18c2144f07c72cb591fb87426990263"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "shroom-access",
@@ -17221,7 +17504,8 @@
         "archivos": [
           "{juego}/Mods/ShroomAccess.dll"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "core-keeper-access",
@@ -17265,7 +17549,8 @@
         "archivos": [
           "{juego}/CoreKeeper_Data/StreamingAssets/Mods/CoreKeeperAccess/ModManifest.json"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "bejeweled3-access",
@@ -17307,7 +17592,8 @@
           "ruta": "{juego}/licences/LICENSE-Bejeweled3-Access.txt",
           "sha256": "e57f1c320b8cf8798a7d2ff83a6f9e06a33a03585f6e065fea97f1d86db84052"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "broken-sword-reforged-access",
@@ -17341,7 +17627,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "jitsu-squad-accessibility",
@@ -17375,7 +17662,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "monkey-island-access",
@@ -17421,7 +17709,8 @@
           }
         ]
       },
-      "idioma_principal": "es"
+      "idioma_principal": "es",
+      "agregado": "2026-12-18"
     },
     {
       "id": "overclocked-access",
@@ -17468,7 +17757,8 @@
           }
         ]
       },
-      "idioma_principal": "es"
+      "idioma_principal": "es",
+      "agregado": "2026-12-18"
     },
     {
       "id": "the-letter-access",
@@ -17512,7 +17802,8 @@
           "ruta": "{juego}/BepInEx/plugins/TheLetterAccess.dll",
           "sha256": "a6c0d5fc3845d408e486bfc581e5328c37078c66063c2a3687ae4bf4ce407b2d"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "wandsong",
@@ -17558,7 +17849,8 @@
         "archivos": [
           "{juego}/Phoenix/Binaries/Win64/ue4ss/Mods/Wandsong/Scripts/speech.lua"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "ssbc-accessibility",
@@ -17613,7 +17905,8 @@
           "ruta": "{juego}/access/ssbc_access.dll",
           "sha256": "b332f4c262c4d6c4ffabc30b4241103dfdca157c2dc3e1f70a8648b2cff3db57"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "pokemon-desolation-accessibility",
@@ -17661,7 +17954,8 @@
           "ruta": "{juego}/Data/Mods/AccessibilityLoader.rb",
           "sha256": "1c7ad029bdbfc6d579e55f1205da4aad9f824035dc315012543acc4c8048035b"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "pokemon-insurgence-access",
@@ -17718,7 +18012,8 @@
           "ruta": "{juego}/accessibility/game/insurgence.rb",
           "sha256": "0a8c5c73ed6ee3747d078261b61fd6f0d2ae336aeb48308cb9ee2100f01698e8"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "diablo-2-access",
@@ -17776,7 +18071,8 @@
           "ruta": "{juego}/D2AccessHook.dll",
           "sha256": "5eccb015d761d7512206780036ee7bc0693934c140566b15f8cc577bd24ddc3f"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "endless-space-2-access",
@@ -17829,7 +18125,8 @@
           "ruta": "{juego}/BepInEx/plugins/ES2Access/ES2Access.Loader.dll",
           "sha256": "f2c2449557a7883ca91b9ddc21734664cda06557a69fc9c04c73716bf0dce082"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "5omeday-a11y",
@@ -17870,7 +18167,8 @@
           "ruta": "{juego}/BepInEx/plugins/5omeday-a11y.dll",
           "sha256": "50a0cbea726bf2e7a91440b52c6a33fa4cca609d77963a3cc1f0ef021d1c1934"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "belfry-a11y",
@@ -17911,7 +18209,8 @@
           "ruta": "{juego}/BepInEx/plugins/BelfryA11y.dll",
           "sha256": "7ec58f6a99870d53d9ce64cec74112d456e91459c405b548ae1334d5f4e1607b"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "just-lilith-a11y",
@@ -17952,7 +18251,8 @@
           "ruta": "{juego}/BepInEx/plugins/JustLilithA11y.dll",
           "sha256": "1b78a444bd63c56050be1307a6547b09fc4ce25a8137d9bc8ed1cdeb2f2d9477"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "manosaba-a11y",
@@ -17993,7 +18293,8 @@
           "ruta": "{juego}/BepInEx/plugins/manosaba_a11y/ManosabaA11y.dll",
           "sha256": "1471bb8a09c29a0097dca68abf7fbfc631c3aabd50575ce28711faa3c3dee1d2"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "meikong-a11y",
@@ -18035,7 +18336,8 @@
           "ruta": "{juego}/BepInEx/plugins/MeiKongA11y.dll",
           "sha256": "4e90f34097c26b7b3601272a72e3273e810c4bd34857a6480f57515895f45965"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "our-brief-eternity-a11y",
@@ -18077,7 +18379,8 @@
           "ruta": "{juego}/game/a11y_platform/01_speech.rpy",
           "sha256": "b0d6f3c5bd732f5dbf06e4d9d2082acef8554d7a30bc1b521d717b5b1eb485e2"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "noexistence-a11y",
@@ -18118,7 +18421,8 @@
           "ruta": "{juego}/BepInEx/plugins/NoExistenceA11y.dll",
           "sha256": "566379c6e5b673b9580a40860f5a6fc17a32694697484bfda2ef3d9ebf58d485"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "transparent-her-a11y",
@@ -18159,7 +18463,8 @@
           "ruta": "{juego}/BepInEx/plugins/TransparentHerA11y.dll",
           "sha256": "62a8097b2a7bc78094d16224750264b27e7c9651b536276a27e67341ace9b9be"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "contradiction-access",
@@ -18209,7 +18514,8 @@
         "archivos": [
           "{juego}/package.nw/js/a11y.js"
         ]
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "tekken-7-access",
@@ -18253,7 +18559,8 @@
           "ruta": "{juego}/TekkenGame/Binaries/Win64/TekkenAccessibility.dll",
           "sha256": "93c6dca08c64fc14788e5854ea29d60a4ec2a2d1d907584da4d316e7581a82fb"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "wc3-access",
@@ -18311,7 +18618,8 @@
       "beta": true,
       "reconocer": {
         "buscar": "WC3 Access.exe"
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "cfc-access",
@@ -18346,7 +18654,8 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-18"
     },
     {
       "id": "mb-access",
@@ -18381,7 +18690,8 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-18"
     },
     {
       "id": "rg-access",
@@ -18415,7 +18725,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "the-glorious-mod",
@@ -18450,7 +18761,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "adcap-access",
@@ -18484,7 +18796,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "class09-access",
@@ -18525,7 +18838,8 @@
           "ruta": "{juego}/game/class09_access.rpy",
           "sha256": "e6939a08bc6b86f82268e92a893fb67ef8a29c20e5f94c8cf42f3969a6b8c463"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "class09-re-up-access",
@@ -18566,7 +18880,8 @@
           "ruta": "{juego}/game/class09_access.rpy",
           "sha256": "e6939a08bc6b86f82268e92a893fb67ef8a29c20e5f94c8cf42f3969a6b8c463"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "wyrmspan-access",
@@ -18608,7 +18923,8 @@
           "ruta": "{juego}/BepInEx/plugins/WyrmspanAccess/WyrmspanAccess.dll",
           "sha256": "bd532428f58ab6799ecfc70bba48f31fe23d7ee190d419d7128f2a0da1e8e599"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "cookie-clicker-access",
@@ -18649,7 +18965,8 @@
           "ruta": "{juego}/resources/app/mods/local/Cookie-Clicker-Access/main.js",
           "sha256": "0394c2f3f7714a4ea63e2e31af2e088a7da052edf199d49519832fc4970455cc"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "rdle-access",
@@ -18691,7 +19008,8 @@
           "ruta": "{juego}/BepInEx/plugins/RDLevelEditorAccess.dll",
           "sha256": "7172cb5851367c1aef935067645b0e42925b2473bf8d8b24462f1f6acf4ee509"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "hometown-store-access",
@@ -18736,7 +19054,8 @@
           "ruta": "{juego}/BepInEx/plugins/HometownStoreAccess/HometownStoreAccess.Core.dll",
           "sha256": "7e41deee320b61b0c3386a73ba494dcd1a2c5b044bf0393ed637e9b02a27094c"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "milki-delivery-access",
@@ -18778,7 +19097,8 @@
           "ruta": "{juego}/BepInEx/plugins/MilkiDeliveryAccess/MilkiDeliveryAccess.Core.dll",
           "sha256": "418b3b230186564318d4ed2d855593fc438c45a26ecddc1bf4a58da106612807"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "sun-haven-access",
@@ -18813,7 +19133,8 @@
         ]
       },
       "idioma_principal": "fr",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-18"
     },
     {
       "id": "msfs-blind-assist",
@@ -18859,7 +19180,8 @@
           "ruta": "{juego}/MSFSBlindAssist.DisplayLayouts.dll",
           "sha256": "4da5669818b5b24bcc976ec24dc8eeb5d7b8b1f7b42aeee61c8425c54fe5035e"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "bop-it-access",
@@ -18910,7 +19232,8 @@
           "ruta": "{juego}/Mods/BopItAccess.dll",
           "sha256": "3aca4b952cd2c00e9247f8cdb0af060df84ee481f5392c2f9d8d3fab9fb0b302"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "ssvs-accessibility",
@@ -18961,7 +19284,8 @@
           "ruta": "{juego}/NarradorAccesible/SsvsNarrator.exe",
           "sha256": "520893b696c74b81b758fdd387145dbd05f5a19bcc0eeff0a3983c6d297e9704"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "among-us-access",
@@ -19003,7 +19327,8 @@
           "ruta": "{juego}/BepInEx/plugins/Among Us Accessibility Mod.dll",
           "sha256": "98bbc9a54215b91292daf164afe2625c505660817c9d4c64516470cef084f509"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "accessxi",
@@ -19037,7 +19362,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "ff14-accessibility",
@@ -19076,7 +19402,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "elite-dangerous-access",
@@ -19124,7 +19451,8 @@
           "ruta": "{juego}/access.py",
           "sha256": "af492e333cd6d8f0e00868d6132884a299cd5caee9a2f73e8cf6ee7c1666bd2d"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "echoes-unseen",
@@ -19170,7 +19498,8 @@
           "ruta": "{juego}/Echoes.Unseen.exe",
           "sha256": "7d45b98b2b5950cadd8cb23f685886c310271b09bca30203c250aabd430c27ef"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "pbr-access",
@@ -19211,7 +19540,8 @@
           "ruta": "{juego}/BepInEx/plugins/AccessibilityMod/AccessibilityMod.dll",
           "sha256": "f1fd796c59f84ec98d29cc6159565e85ca0e5b01894d95ddaf67cc8b34a679f8"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "bmg-updater",
@@ -19248,7 +19578,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-18"
     },
     {
       "id": "d4-assist",
@@ -19294,7 +19625,8 @@
           "ruta": "{juego}/D4Assist.exe",
           "sha256": "7511d29e81def3b215cdcad23397e28c08e1028b29875365f7b3395beff5adc8"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "crossed-eyes",
@@ -19337,7 +19669,8 @@
           "ruta": "{juego}/assets/mods/crossedeyes.ccmod",
           "sha256": "79fad2ee86c4839ba46091bedeba2473623fd1f698e2919284642714f750eb27"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "time-stranger-access",
@@ -19404,7 +19737,8 @@
           "ruta": "{juego}/Reloaded-II/Mods/DSTS.Accessibility/DSTS.Accessibility.dll",
           "sha256": "3ce18c97733082e947401cf582fc25206659c74cbfbfb51dff2a6ed28aba6c7a"
         }
-      }
+      },
+      "agregado": "2026-12-18"
     },
     {
       "id": "anlpaccess",
@@ -19444,7 +19778,8 @@
           "ruta": "{juego}/BepInEx/plugins/ANLPAccess/ANLPAccess.dll",
           "sha256": "44725087be0ddc0e4a818df404160fc1474c08222669e4e0bc0cd74de098f9c0"
         }
-      }
+      },
+      "agregado": "2026-12-21"
     },
     {
       "id": "alpaccess",
@@ -19484,7 +19819,8 @@
           "ruta": "{juego}/BepInEx/plugins/ALPAccess/ALPAccess.dll",
           "sha256": "6420290fd59bb1d7961cf4922c28f170f7b809153313684e1a5142b62eb153bd"
         }
-      }
+      },
+      "agregado": "2026-12-21"
     },
     {
       "id": "forza-companion",
@@ -19524,7 +19860,8 @@
       },
       "reconocer": {
         "buscar": "ART Forza Companion.exe"
-      }
+      },
+      "agregado": "2026-12-21"
     },
     {
       "id": "oras-access",
@@ -19578,7 +19915,8 @@
       "actualizar_desde_github": false,
       "reconocer": {
         "buscar": "ORAS Access.exe"
-      }
+      },
+      "agregado": "2026-12-21"
     },
     {
       "id": "greyhaccess",
@@ -19624,7 +19962,8 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-21"
     },
     {
       "id": "hustle-by-ear",
@@ -19662,7 +20001,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "gibbous-access",
@@ -19710,7 +20050,8 @@
           }
         ]
       },
-      "idioma_principal": "es"
+      "idioma_principal": "es",
+      "agregado": "2026-12-21"
     },
     {
       "id": "cassette-beasts-access-enhanced",
@@ -19755,7 +20096,8 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-21"
     },
     {
       "id": "accessible-operator",
@@ -19789,7 +20131,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "accessible-operator-ii",
@@ -19823,7 +20166,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "darkest-skies",
@@ -19853,7 +20197,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "voice-of-the-frontiers",
@@ -19887,7 +20232,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "trivia-tvi",
@@ -19917,7 +20263,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "access-dragon-pass",
@@ -19947,7 +20294,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "vi-millionaire",
@@ -19980,7 +20328,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "unseen-flips",
@@ -20010,7 +20359,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "pie-access",
@@ -20040,7 +20390,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "cookie-clicker-access-arctic",
@@ -20070,7 +20421,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-21"
     },
     {
       "id": "toby-accessibility-mod",
@@ -20249,7 +20601,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-22"
     },
     {
       "id": "super-blind-kart",
@@ -20293,7 +20646,8 @@
           "ruta": "{juego}/Spaghettify.exe",
           "sha256": "fe44abcc91b95f3557ea2bdcfc1fa107f1df0e36bcee7ad180c84ed0e0e50a11"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "pocket-accessibility",
@@ -20340,7 +20694,8 @@
           "ruta": "{juego}/game/launcher/mods/crystal_randomizer/modules/pokemon.lua",
           "sha256": "aba1a2b01366cc3baf5715b7efa6aec463c336c4edd5561e7319249014ddc1df"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "rashads-access-mods",
@@ -20396,7 +20751,8 @@
           "ruta": "{juego}/RashadsAccessMods.exe",
           "sha256": "f68b3706dcbed7a4a56e2a2bf40ede0dde398c2f5cdb5a278be75ee5187d4547"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "sku-wow",
@@ -20431,7 +20787,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-22"
     },
     {
       "id": "scam-access",
@@ -20472,7 +20829,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-22"
     },
     {
       "id": "blippo-nvda",
@@ -20576,7 +20934,8 @@
           "ruta": "{juego}/Mods/BlippoAccess.dll",
           "sha256": "118f4741c199784fbf2c2b99027dafe3c8985786d1ed0c92cdf43055a8f641cb"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "heaven-studio-a11y",
@@ -20617,7 +20976,8 @@
           "ruta": "{juego}/mods/HeavenStudioScreenReader.dll",
           "sha256": "1bb364ff6fb53fd4ca672882acdb3b2aec35d59de62976e2934a6d88e97acfef"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "pastel-parade-a11y",
@@ -20658,7 +21018,8 @@
           "ruta": "{juego}/tolk/BoyCtrl-x64.dll",
           "sha256": "b33402a41c2b7af7f31d8e627c278a13b4eb6d23b40dd2a7719fb8fa7c155acb"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "rhythm-animal-cafe-a11y",
@@ -20700,7 +21061,8 @@
           "ruta": "{juego}/BepInEx/plugins/RhythmAnimalCafeAccess/RhythmAnimalCafeAccess.dll",
           "sha256": "ce2a58d26f81515599dd28ab87ff4a8c9aed3ab1ac738ea89fd3e824dad2b4f3"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "melonloader-054-x86",
@@ -20779,7 +21141,8 @@
           "ruta": "{juego}/Mods/SilenceAccessibilityMod.dll",
           "sha256": "77e1bb9b16165f50593808eb724f754c91e375033d863e424ae774a2b578890b"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "hacknet-pathfinder",
@@ -20892,7 +21255,8 @@
           "ruta": "{juego}/BepInEx/plugins/HacknetAccess.dll",
           "sha256": "198dff47b3f898fb1e3e7536fc4ee914f0803e576cc560ce4252f132890846f0"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "bepinex-6-il2cpp-753",
@@ -21035,7 +21399,8 @@
           "ruta": "{juego}/BepInEx/plugins/KingdomAccess/KingdomAccess.Core.dll",
           "sha256": "4617da4fa8753fb1f9129da5cedc44b6e2b3fc61843839617f5b15f15dec78b7"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "endless-sky-access",
@@ -21083,7 +21448,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-22"
     },
     {
       "id": "tetris-gameboy-a11y",
@@ -21129,7 +21495,8 @@
           "ruta": "{juego}/lua/tetris_a11y.lua",
           "sha256": "7556589828b9b5f18fa5eca7f871d7e4be41c9af03f2550577da5b4637677439"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "bizhawk-accesible",
@@ -21211,7 +21578,8 @@
           "ruta": "{juego}/poketcg-access/tcg_access.lua",
           "sha256": "36c8a6cb67ccfe3b1b929d4cbb896237c52d3fa16c47926a5316ca38420f0492"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "soulcalibur-3-access",
@@ -21258,7 +21626,8 @@
           "ruta": "{juego}/SC3Access/SC3Access.dll",
           "sha256": "886237d3e3df2e90f56c155b6e07afea6e752c75facc2c31c25f73425780d14e"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "budokai-3-access",
@@ -21304,7 +21673,8 @@
           "ruta": "{juego}/Budokai3Access/Budokai3Access.dll",
           "sha256": "42059d23c5a8682c6103b22470a6e437d2ee8e93fa413f3b0b1702fbdc5de98d"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "pokemon-stadium-access",
@@ -21351,7 +21721,8 @@
           "ruta": "{juego}/PokemonStadiumAccess.exe",
           "sha256": "a7d79789a1af0884928df23a269c4b86ef3e09d50ef502a78e47455e408cca2d"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "home-safety-hotline-access",
@@ -21400,7 +21771,8 @@
           "ruta": "{juego}/BepInEx/plugins/HomeSafetyHotline.Accessibility.dll",
           "sha256": "6a3a9a70e0249cb9cddadde570153c9bd9170def9cc2e4905126ef085f72a19d"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "wide-ocean-access",
@@ -21444,7 +21816,8 @@
           "ruta": "{juego}/BepInEx/plugins/WideOceanBigJacketAccess/WideOceanBigJacketAccess.dll",
           "sha256": "19dbd1b2bc69e8214b74528068ceca516c28a7f4bcbf6152320a983913a50277"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "chainsaw-warrior-access",
@@ -21507,7 +21880,8 @@
           "ruta": "{juego}/CWAccess/CWAccess.Boot.dll",
           "sha256": "14e1dba0fc51443789e3cd7b6434cd3841ff08522765f9ef70aac5c11bb09d91"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "samurai-shodown-iv-narrator",
@@ -21564,7 +21938,8 @@
           "ruta": "{juego}/mod/Ss4Narrator.exe",
           "sha256": "b1c33127f424243e680822e0ec272dac695621500a8c15446acf6d332ae9e0d7"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "pvz-replanted-a11y",
@@ -21618,7 +21993,8 @@
           "ruta": "{juego}/Mods/PvZRA11y.dll",
           "sha256": "169de2d7fa759d7d44fdee1b6ac2626ccc164e954e2d0966c47c5139d9958043"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "yarg-access-launcher",
@@ -21664,7 +22040,8 @@
           "ruta": "{juego}/YargAccessLauncher.exe",
           "sha256": "6a5ee8e8fa33dd7d6564e8685c99618741b6e23a27380bc3e47bb23c86d5e325"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     },
     {
       "id": "sku-ever",
@@ -21697,7 +22074,8 @@
           }
         ]
       },
-      "idioma_principal": "en"
+      "idioma_principal": "en",
+      "agregado": "2026-12-22"
     },
     {
       "id": "hatred-access",
@@ -21744,7 +22122,8 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
+      "beta": true,
+      "agregado": "2026-12-22"
     },
     {
       "id": "wolfenstein-et-access",
@@ -21799,7 +22178,8 @@
           "ruta": "{juego}/legacy/zzz_accessibility.pk3",
           "sha256": "d04b289962f54599c58ddec7ac8a0ebb3ee5c3e2df0298b5ba32703d6e71e693"
         }
-      }
+      },
+      "agregado": "2026-12-22"
     }
   ],
   "juegos_imagen": {
@@ -21928,7 +22308,8 @@
       },
       "reconocer": {
         "buscar": "a11y_es.txt"
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "mkwii-accessibility",
@@ -22007,7 +22388,8 @@
       },
       "reconocer": {
         "buscar": "mkwii-access-install.json"
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "non-visual-melee",
@@ -22052,7 +22434,8 @@
         ],
         "copiar_imagen": true,
         "aviso": "Si pide la imagen (la primera vez, con Choose Disc), pega su ruta con Control+V: ya está copiada."
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "mk9access",
@@ -22139,7 +22522,8 @@
         "conservar": [
           "saves"
         ]
-      }
+      },
+      "agregado": "2026-12-16"
     },
     {
       "id": "luigis-mansion-recompiled-access",
@@ -22183,7 +22567,8 @@
         ],
         "copiar_imagen": true,
         "aviso": "La primera vez, en Browse..., pega la ruta de tu imagen con Control+V: ya está copiada. Luego pulsa Install."
-      }
+      },
+      "agregado": "2026-12-17"
     },
     {
       "id": "kirby-access",
@@ -22229,7 +22614,8 @@
       },
       "reconocer": {
         "buscar": "Play Kirby Access.exe"
-      }
+      },
+      "agregado": "2026-12-17"
     }
   ],
   "textos": {
@@ -23232,7 +23618,7 @@
       "Habla español si el juego está en español. Es experimental y pide la versión 1.21 de Steam (cualquier 1.21.x) y un lector de pantalla. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access. La versión 14.0 del launcher es la 0.14.0 del autor, que corrigió su numeración.": "It speaks Spanish if the game is in Spanish. It is experimental and needs the Steam version 1.21 (any 1.21.x) and a screen reader. Open the game with the \"Crusader Kings III accesible\" shortcut on the Desktop, not from Steam. Do not use it together with CK3 Access. Version 14.0 in the launcher is the author's 0.14.0, after they corrected their numbering.",
       "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\". La versión 1.2.0.3 del launcher es la 1.0.3 del autor, que es más reciente que su 1.2.0.": "Reads menus, dialogs and objects with your screen reader and adds sound cues. It needs MelonLoader, which the launcher installs automatically. When the game opens you should hear \"Accessibility Mod Loaded\". Version 1.2.0.3 in the launcher is the author's 1.0.3, which is more recent than their 1.2.0.",
       "Necesitas Age of the Ring 10.1.1 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.": "You need Age of the Ring 10.1.1 in its standalone installation, with its own launcher. The mod's announcements are in Russian.",
-      "El catálogo tiene más de veinte mods al día y queda solo con mods: ya no trae juegos completos. Los mods en pruebas ahora avisan también de sus versiones de prueba, y ya no se ofrece por error una versión más vieja.": "The catalog has more than twenty updated mods and now holds only mods: complete games are gone. Beta mods now also tell you about their test versions, and an older version is no longer offered by mistake."
+      "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.": "New view: What's new (Control+Shift+7), with recently added mods and their dates. When it opens, the program tells you how many new mods there are since last time. The GestorMods.exe file, no longer needed, removes itself, and shortcuts now point to Necronomicon Launcher.exe."
     }
   }
 }
