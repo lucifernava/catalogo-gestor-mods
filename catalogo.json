@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-22 16:29:37",
+  "actualizado": "2026-12-23 11:52:20",
   "programa": {
-    "version": "0.9.0",
-    "notas": "El programa y el catálogo ya están también en inglés. El idioma se elige en el menú Ver, Idioma del programa, y cambia al volver a abrir.",
-    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.9.0/NecronomiconLauncher-0.9.0.zip",
-    "sha256": "a6e9dfd8647103925d106292c9520351e07cdd5e37acdfad1c88a5c5b61c4c3c"
+    "version": "0.9.1",
+    "notas": "El catálogo tiene más de veinte mods al día y queda solo con mods: ya no trae juegos completos. Los mods en pruebas ahora avisan también de sus versiones de prueba, y ya no se ofrece por error una versión más vieja.",
+    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.9.1/NecronomiconLauncher-0.9.1.zip",
+    "sha256": "e0c212d72f18c35b3e8897d26f11c21bdb2f6209fa333eaf8bc4ca0fc259c76a"
   },
   "juegos": {
     "112-operator": {
@@ -230,24 +230,6 @@
         "archivo_clave": "Balls.exe",
         "ejecutables": [
           "Balls.exe"
-        ]
-      }
-    },
-    "baloncesto-accesible": {
-      "nombre": "Baloncesto Accesible",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "BaloncestoAccesible.exe"
-        ]
-      }
-    },
-    "basquetbol-accesible": {
-      "nombre": "Juego de Baloncesto Accesible (OL Producciones)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "BasquetbolAccesible.exe"
         ]
       }
     },
@@ -683,15 +665,6 @@
         "archivo_clave": "Date Everything.exe",
         "ejecutables": [
           "Date Everything.exe"
-        ]
-      }
-    },
-    "dbz-stories-untold": {
-      "nombre": "DBZ: Stories Untold (audiojuego)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "DBZStoriesUntold.exe"
         ]
       }
     },
@@ -1178,15 +1151,6 @@
         "programa": true,
         "ejecutables": [
           "ART Forza Companion.exe"
-        ]
-      }
-    },
-    "friday-night-funkin-accesible": {
-      "nombre": "Friday Night Funkin' accesible (versión web)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "start.cmd"
         ]
       }
     },
@@ -2057,15 +2021,6 @@
         ]
       }
     },
-    "parcheesi-access": {
-      "nombre": "Parcheesi Access (parchís)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "Parcheesi-Access.exe"
-        ]
-      }
-    },
     "pastel-parade": {
       "nombre": "Pastel Parade",
       "deteccion": {
@@ -2320,15 +2275,6 @@
         "archivo_clave": "Reigns.exe",
         "ejecutables": [
           "Reigns.exe"
-        ]
-      }
-    },
-    "remnants-accessible": {
-      "nombre": "Remnants of the Precursors accesible",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "Remnants Accessible.bat"
         ]
       }
     },
@@ -2777,15 +2723,6 @@
         ]
       }
     },
-    "strange-adventures-accesible": {
-      "nombre": "Strange Adventures in Infinite Space (versión accesible)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "strange.exe"
-        ]
-      }
-    },
     "stray-gods": {
       "nombre": "Stray Gods: The Roleplaying Musical",
       "deteccion": {
@@ -2970,15 +2907,6 @@
         ]
       }
     },
-    "the-long-count": {
-      "nombre": "The Long Count (boxeo)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "TheLongCount.exe"
-        ]
-      }
-    },
     "the-longest-journey": {
       "nombre": "The Longest Journey",
       "deteccion": {
@@ -3080,15 +3008,6 @@
         "archivo_clave": "TransparentHer.exe",
         "ejecutables": [
           "TransparentHer.exe"
-        ]
-      }
-    },
-    "treasure-hunt": {
-      "nombre": "Treasure Hunt (audiojuego)",
-      "deteccion": {
-        "programa": true,
-        "ejecutables": [
-          "main.exe"
         ]
       }
     },
@@ -3508,7 +3427,8 @@
             "destino": "{juego}"
           }
         ]
-      }
+      },
+      "actualizar_desde_github": false
     },
     {
       "id": "diablo-access",
@@ -3555,7 +3475,7 @@
       "id": "hades-accessibility",
       "nombre": "Hades Accessibility Mods",
       "juego": "hades",
-      "version": "36.1",
+      "version": "36.2",
       "autor": "MichaelJohann1",
       "descripcion": "Mods de accesibilidad para Hades, en 11 idiomas incluido el español.",
       "descripcion_larga": "Hace accesibles los menús, objetos, bendiciones y textos del juego. Habla en 10 idiomas además del inglés, incluido el español, y sigue el idioma elegido en el juego.",
@@ -3591,9 +3511,10 @@
         "origen": "github",
         "repositorio": "MichaelJohann1/hades-accessibility-mods",
         "patron_archivo": "HadesAccessibilityMods*.zip",
-        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v36.1/HadesAccessibilityModsV36.1.zip",
+        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v36.2/HadesAccessibilityModsV36.2.zip",
         "tipo": "zip",
-        "sha256": "d80a45c1dadd0f3b1eda74d30dd5d78a065b025c56222bb07cd3cd62142dc2cc"
+        "sha256": "7d773c3050cf061c31d64a3e1af8c0757695d431b2ddb7efec99d112034d1294",
+        "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
         "instalar": [
@@ -3604,28 +3525,15 @@
             "quitar_carpeta_raiz": true
           },
           {
-            "accion": "extraer",
-            "origen": "languages",
-            "destino": "{juego}/x64",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "extraer",
-            "origen": "subtitles",
-            "destino": "{juego}/x64",
-            "quitar_carpeta_raiz": true
-          },
-          {
             "accion": "mensaje",
-            "texto": "Listo. Si tenías una versión vieja de estos mods, borra de la carpeta Content del juego la carpeta Mods y los archivos modimporter.py y mod.log. Abre el juego desde Steam; la barra invertida activa o desactiva la lectura de subtítulos."
+            "texto": "Listo. Si tenías una versión muy vieja de estos mods, borra de la carpeta Content del juego la carpeta Mods y los archivos modimporter.py y mod.log. Abre el juego desde Steam. Los subtítulos se leen si la opción Subtítulos del juego está activada."
           }
         ]
       },
-      "actualizar_desde_github": false,
       "reconocer": {
         "huella": {
-          "ruta": "{juego}/x64/subtitles/ru.lua",
-          "sha256": "a5ed4495a555464bbf739df9023bf4a905958c27c1e977f69f336b5e41476272"
+          "ruta": "{juego}/x64/xinput1_4.dll",
+          "sha256": "3918eb4ae52c7dcd01e143c034a5f2ac65baec3d5b0e869d88cca4de6a53fe36"
         }
       }
     },
@@ -4186,16 +4094,17 @@
             "destino": "{juego}"
           }
         ]
-      }
+      },
+      "actualizar_desde_github": false
     },
     {
       "id": "a-space-for-the-unbound-accessibility",
       "nombre": "A Space for the Unbound Accessibility",
       "juego": "a-space-for-the-unbound",
-      "version": "1.2.0",
+      "version": "1.2.0.3",
       "autor": "Lirin111",
       "descripcion": "Accesibilidad para A Space for the Unbound con lector de pantalla y sonidos.",
-      "descripcion_larga": "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\".",
+      "descripcion_larga": "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\". La versión 1.2.0.3 del launcher es la 1.0.3 del autor, que es más reciente que su 1.2.0.",
       "idiomas": [
         "en"
       ],
@@ -4208,9 +4117,9 @@
         "origen": "github",
         "repositorio": "Lirin111/A-Space-For-The-Unbound-accessibility",
         "patron_archivo": "AsftuAccessibilityMod-v*.zip",
-        "url": "https://github.com/Lirin111/A-Space-For-The-Unbound-accessibility/releases/download/v1.2.0/AsftuAccessibilityMod-v1.1.0.zip",
+        "url": "https://github.com/Lirin111/A-Space-For-The-Unbound-accessibility/releases/download/v1.0.3/AsftuAccessibilityMod-v1.0.3-Release.zip",
         "tipo": "zip",
-        "sha256": "7fdf6a8c5bee3207b3d2514774d3e3ac9ccabfa12609d0a8f6cc5943ef312ba3",
+        "sha256": "e533b5e8ec1a0846ef57e071f7df3776a76fe98c9caa9d374b99e6d00a9ba010",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -4228,7 +4137,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/AsftuAccessibilityMod.dll",
-          "sha256": "9130239062799b87886c2f1154aa92f04758c18a88e3d0406b1ae1c914f0f5f9"
+          "sha256": "2a4f906477cf1b571b25607afeb0512c89761f2be18754132c1c4f32f723b709"
         }
       }
     },
@@ -5644,7 +5553,7 @@
       "id": "d2r-access",
       "nombre": "D2R Access (Diablo II: Resurrected)",
       "juego": "diablo-2-resurrected",
-      "version": "1.0.42",
+      "version": "1.0.43",
       "autor": "Ali-Bueno",
       "descripcion": "Hace Diablo II: Resurrected jugable a ciegas, con voz en español y sonidos espaciales.",
       "descripcion_larga": "Paquete completo: el mod, D2RLoader y Visual C++. Para Steam o Battle.net (versión 3.3 o 3.4). Cierra el juego antes. El manual está en README.html dentro de la carpeta del juego.",
@@ -5662,9 +5571,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/d2r-access",
         "patron_archivo": "D2RAccess.zip",
-        "url": "https://github.com/Ali-Bueno/d2r-access/releases/download/1.0.42/D2RAccess.zip",
+        "url": "https://github.com/Ali-Bueno/d2r-access/releases/download/1.0.43/D2RAccess.zip",
         "tipo": "zip",
-        "sha256": "1d1c00e5ecb664b005dd595ad74283808d624a1ad45a964a293be5ff833a74b6",
+        "sha256": "1bc60b17970a8039420fc7fa5903002225349f1519b23038c09148265afc719f",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5682,7 +5591,7 @@
         ],
         "huella": {
           "ruta": "{juego}/d2rloader/plugins/d2rl-d2r-access.dll",
-          "sha256": "0a8ab4df0d90cfec2924abfdcf30d9e7c6cd0f7a39b5d993ab04edbd939c79b5"
+          "sha256": "34c35e578a1a4e4f60daeb5fb6a89d3ab4584581ee5f944c003bdabbbee34362"
         }
       }
     },
@@ -7077,7 +6986,7 @@
       "id": "ffx-x2-screen-reader",
       "nombre": "FFX/X-2 Screen Reader",
       "juego": "final-fantasy-10",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy X HD Remaster de Steam (FFX-2 está planeado).",
       "descripcion_larga": "Su instalador (necesita internet) descarga la última versión estable, revisa los archivos del juego y guarda copias en FFX_SR_Install_Backups. Quita otros mods DLL o ASI que no estén en su lista segura. Cierra el juego y el lanzador antes.",
@@ -7228,7 +7137,7 @@
       "id": "ats-accessibility-mod",
       "nombre": "Stormwatcher (Against the Storm)",
       "juego": "against-the-storm",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "autor": "rashadnaqeeb",
       "descripcion": "Stormwatcher: Against the Storm completo, con sus DLC, con teclado y lector de pantalla; habla en español.",
       "descripcion_larga": "Trae BepInEx incluido. La versión 2 se hizo de nuevo y cambió casi todas las teclas: el signo de interrogación dice las que sirven en cada momento, y Control+M abre el menú del mod, donde está la ayuda.",
@@ -7256,9 +7165,9 @@
         "origen": "github",
         "repositorio": "rashadnaqeeb/ats-accessibility-mod",
         "patron_archivo": "Stormwatcher-v*-with-BepInEx.zip",
-        "url": "https://github.com/rashadnaqeeb/stormwatcher/releases/download/v2.0.0/Stormwatcher-v2.0.0-with-BepInEx.zip",
+        "url": "https://github.com/rashadnaqeeb/stormwatcher/releases/download/v2.0.1/Stormwatcher-v2.0.1-with-BepInEx.zip",
         "tipo": "zip",
-        "sha256": "64baeba8d6986a103181fe5a935638fc953f46a328983ec61079b3faaad2dcda",
+        "sha256": "dd8958e8bc5b1ae7754bb6d3310bbe511246c8575cb9ac2c17a0e331d4d87483",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7276,7 +7185,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll",
-          "sha256": "ba1588c0b270e8178ca13cc015e1b152242f72fece7accc04feeedd47c9cd788"
+          "sha256": "3c381029b0dd51af993ffcdb4390457224aca37d365759737aa0f0d8e41a130f"
         }
       }
     },
@@ -7518,7 +7427,7 @@
       "id": "braverys-vision",
       "nombre": "Bravery's Vision (Dissidia NT)",
       "juego": "dissidia-nt",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "autor": "buu420",
       "descripcion": "Voz y sonidos de combate para Dissidia Final Fantasy NT Free Edition (beta).",
       "descripcion_larga": "Versión beta para la edición gratuita de Steam, build 4740933, con el juego en inglés. Si ya tienes otro dinput8.dll en la carpeta del juego, choca con él. F11 repite; Ctrl+F11 da ayuda.",
@@ -7532,9 +7441,9 @@
         "origen": "github",
         "repositorio": "buu420/braverys-vision",
         "patron_archivo": "BraverysVision-*-Windows.zip",
-        "url": "https://github.com/buu420/braverys-vision/releases/download/v0.1.1/BraverysVision-0.1.1-Windows.zip",
+        "url": "https://github.com/buu420/braverys-vision/releases/download/v0.1.2/BraverysVision-0.1.2-Windows.zip",
         "tipo": "zip",
-        "sha256": "fc2bc108510a0b612024f854a13d5436f21b56c181fac719f325ac2f51d8650b",
+        "sha256": "801fcfe4881405d23fe09ff615e2a480a09ba2c28c3aa1a317f3334631c57866",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7557,7 +7466,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Accessibility/Tools/Test-BraverysVisionInstall.ps1",
-          "sha256": "93368adf1080e6e1163d2cb955ccc786d002b2f2e42657d643f2e34d10b3a486"
+          "sha256": "66464c52b4e96e6642aab59e9f3db8455b2afb81b13e366963c730d91bd508ee"
         }
       }
     },
@@ -7818,7 +7727,8 @@
         "url": "https://github.com/ObjectInSpace/Death-and-access/releases/download/v1.2.1/death-and-access-release.zip",
         "tipo": "zip",
         "sha256": "d219f6e85240d39ee512690fae8e57c0a9aa44a639ccfc93b2df46274b5c32a8",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "v*"
       },
       "manifiesto": {
         "instalar": [
@@ -8063,7 +7973,7 @@
       "id": "the-unseen-banner",
       "nombre": "The Unseen Banner (Battle Brothers)",
       "juego": "battle-brothers",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "autor": "aefren",
       "descripcion": "The Unseen Banner: Battle Brothers para jugadores ciegos, con su app de voz acompañante.",
       "descripcion_larga": "El juego debe estar en inglés. Se juega con el acceso directo \"Battle Brothers accesible\" del Escritorio, que abre la voz y después el juego por Steam. Queda en AppData\\Local\\GestorMods\\programas\\TheUnseenBanner.",
@@ -8076,9 +7986,9 @@
         "origen": "github",
         "repositorio": "aefren/the-unseen-banner",
         "patron_archivo": "TheUnseenBanner-*.zip",
-        "url": "https://github.com/aefren/the-unseen-banner/releases/download/v1.7.0/TheUnseenBanner-1.7.0.zip",
+        "url": "https://github.com/aefren/the-unseen-banner/releases/download/v1.8.0/TheUnseenBanner-1.8.0.zip",
         "tipo": "zip",
-        "sha256": "3b42c8f2d14593442ecef304cc144109d81d86977460ab81d5f19e261b634780",
+        "sha256": "22f96bb9538c47ec1831de613207f9373b688aabafd13ca63650179e9df723b8",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8164,7 +8074,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.115",
+      "version": "0.2.118",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8178,9 +8088,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.115/Visions-of-Grandshelt-0.2.115-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.118/Visions-of-Grandshelt-0.2.118-Windows.zip",
         "tipo": "zip",
-        "sha256": "e945a81c70fbca1bb0f5a366c31cdfe02e547d15527b1bcf5986a20943b60470",
+        "sha256": "2bff282118b82f2f8d5548aecf68a1e93a3ad6ae7d71f3e2d6a6dc505e55669b",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8207,7 +8117,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "4cf4b2715f500feb5b3f8953729c19b9e4a60c249d21f31709e711fc417229ed"
+          "sha256": "c989eceaafd1a3d1745243b645c2c90461d1b346fa0738db6733958b8f5d8fb4"
         }
       }
     },
@@ -8608,7 +8518,8 @@
         "url": "https://github.com/BGforgeNet/Fallout2_Restoration_Project/releases/download/v2.4.34/rpu_v2.4.34.exe",
         "tipo": "exe",
         "sha256": "226b2252840a9230bb4ced1550becb2bd69d3580c15ee5c2148d5dc0a750f898",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "[v]2.4.*"
       },
       "manifiesto": {
         "instalar": [
@@ -9622,7 +9533,7 @@
       "id": "nocturne-access",
       "nombre": "Nocturne Access",
       "juego": "smt-nocturne",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "autor": "Artemis626",
       "descripcion": "Hace Shin Megami Tensei III Nocturne HD Remaster jugable de principio a fin con NVDA.",
       "descripcion_larga": "Paquete completo con MelonLoader 0.6.1 incluido. Se recomienda el DLC gratuito Chronicle Pack. La guía y las teclas quedan en la carpeta Nocturne Access del juego.",
@@ -9635,9 +9546,9 @@
         "origen": "github",
         "repositorio": "Artemis626/nocturne-access",
         "patron_archivo": "NocturneAccess-*-full.zip",
-        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.4/NocturneAccess-1.0.4-full.zip",
+        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.5/NocturneAccess-1.0.5-full.zip",
         "tipo": "zip",
-        "sha256": "2f91c8dc5becdf8e7fd36cc46450b0096635a3826b22d72505b83c0398386245",
+        "sha256": "b2e4b775da5ffe2c86d293f3cf113807a14bc2de0db96b13bcff8d48f21f6c35",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9655,7 +9566,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/NocturneAccess.dll",
-          "sha256": "ad7582392cada6a87fe8eb020d93ab98142fe5d33bda99f3832e91878abc9663"
+          "sha256": "988ff74a902b89105617ff22469ebae3b8ec2567c3c47149177432981452907d"
         }
       }
     },
@@ -9975,7 +9886,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "0.10.4",
+      "version": "1.0.0",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -9989,9 +9900,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v0.10.4/PokeEssentialsAccess_v0.10.4.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.0/PokeEssentialsAccess_v1.0.0.zip",
         "tipo": "zip",
-        "sha256": "4799af23a839be61712ae658583b6c222ce4500624c0d8d77ef756b8e2801e8e",
+        "sha256": "4e54fa90c0188bb644339cb357ebc2cd641c752b9a98a1c38f9064c5443729f6",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10379,7 +10290,7 @@
       "id": "so2raccess",
       "nombre": "SO2R Access (Star Ocean)",
       "juego": "star-ocean-2r",
-      "version": "0.7.0",
+      "version": "0.7.2",
       "autor": "Yakku5226",
       "descripcion": "Hace Star Ocean The Second Story R jugable a ciegas: menús, diálogos, sonidos y navegación guiada.",
       "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Funciona también con la demo.",
@@ -10395,9 +10306,9 @@
         "origen": "github",
         "repositorio": "Yakku5226/SO2RAccess",
         "patron_archivo": "SO2RAccess.zip",
-        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v0.7.0/SO2RAccess.zip",
+        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v0.7.2/SO2RAccess.zip",
         "tipo": "zip",
-        "sha256": "2c5bc724337b7b105e284a59339f4a702544601a02d69d56bc78ca8b9b617d7c",
+        "sha256": "d0d88a155d70b8215f08be3f478c0f3925b36e136289b97734d75d5968fa8f02",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10428,7 +10339,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/SO2RAccess.dll",
-          "sha256": "f118ae3b128aa1f36e8d0586c0761fa787b1cdfe54f1187b5fd2eecc5e85e620"
+          "sha256": "7bdbe40720b6bca345db2478f6c14bfe07a5c5b46ff74e0e0b5200ed91fee911"
         }
       }
     },
@@ -11231,7 +11142,7 @@
       "id": "wingspan-access",
       "nombre": "Wingspan Access",
       "juego": "wingspan",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "autor": "Timtam",
       "descripcion": "Lee los menús de Wingspan y permite jugar con teclado (desarrollo temprano).",
       "descripcion_larga": "Trae BepInEx 6 incluido. Por ahora son accesibles los menús, la preparación de partida y una partida básica contra la IA.",
@@ -11244,9 +11155,9 @@
         "origen": "github",
         "repositorio": "Timtam/wingspan-access",
         "patron_archivo": "WingspanAccess-*.zip",
-        "url": "https://github.com/Timtam/wingspan-access/releases/download/v0.4.0/WingspanAccess-0.4.0.zip",
+        "url": "https://github.com/Timtam/wingspan-access/releases/download/v0.4.1/WingspanAccess-0.4.1.zip",
         "tipo": "zip",
-        "sha256": "667c0c1a5ca6cb646753df746165dad8829a6924323363f5e7636c09af24236f",
+        "sha256": "2ee1f76bc475a335d218c9ab0b8832cee6aa1f40e00a509829f7a08e655df812",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11264,7 +11175,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/WingspanAccess/WingspanAccess.dll",
-          "sha256": "2d61cca5b7a61634e6727fef8be6a3f56ce2dcb13495e03321e60d7dcdb084d2"
+          "sha256": "20848874cb156c61282ab19dd4bb188d8bacca940754b4dd160e94ad6963f015"
         }
       }
     },
@@ -11600,7 +11511,7 @@
       "id": "soc-access",
       "nombre": "Songs of Conquest Access",
       "juego": "songs-of-conquest",
-      "version": "1.1.2",
+      "version": "1.1.3",
       "autor": "Neurrone",
       "descripcion": "Hace Songs of Conquest jugable con lector de pantalla.",
       "descripcion_larga": "Su instalador encuentra el juego y pone el mod. La guía completa está en la página del mod.",
@@ -11613,7 +11524,7 @@
         "origen": "github",
         "repositorio": "Neurrone/soc-access",
         "patron_archivo": "SongsOfConquestAccessInstaller.exe",
-        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.1.2/SongsOfConquestAccessInstaller.exe",
+        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.1.3/SongsOfConquestAccessInstaller.exe",
         "tipo": "exe",
         "sha256": "0900b0b7bebd97cd29d044516ee4bbaad9e5d87bd33b1a0dbbb2c57a6cfeff63",
         "huella_origen": "publicada por GitHub"
@@ -11634,7 +11545,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11645,16 +11556,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.4.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.5.exe",
         "tipo": "exe",
-        "sha256": "7d0f9c481a46da79ec731ca391005c9101f1e0dbd502c30ca1051f58f5ffbbee",
+        "sha256": "ca4b3866a3d2b30e35e20d9a5fe373119433395201bac1a2ab1d1e29b839b9f4",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.4.exe",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.5.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -12371,7 +12282,8 @@
         "url": "https://github.com/GreenBeanGravy/FA11y/releases/download/installer-v1.0.3/Updater.exe",
         "tipo": "exe",
         "sha256": "cde2a6c972269c64d0eefa71a7c3e29c738ceafe008694dc55ae6f2c4bb2a40a",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "installer-v*"
       },
       "manifiesto": {
         "instalar": [
@@ -12614,7 +12526,7 @@
       "id": "gta-access",
       "nombre": "GTA Access (Grand Theft Auto V Legacy)",
       "juego": "gta-v-legacy",
-      "version": "1.0.169",
+      "version": "1.0.172",
       "autor": "Madness Innsmouth",
       "descripcion": "Lector de pantalla para GTA V Legacy en PC: hace el juego jugable sin ver. Se instala con su propio instalador.",
       "descripcion_larga": "Solo para GTA V Legacy, no para la edición Enhanced; Steam o Rockstar (Epic sin probar). Antes hay que descargar Script Hook V de dev-c.com y dejar el zip en la carpeta Descargas, sin abrirlo. El instalador añade lo que falte; responde Sí a sus dos preguntas. Al abrir el juego se oye \"GTA Access ready\". Avisa cuando hay versión nueva y se actualiza con Mayúsculas+U. Versión de prueba.",
@@ -12626,9 +12538,9 @@
       "beta": true,
       "descarga": {
         "origen": "directo",
-        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.169.exe",
+        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.172.exe",
         "tipo": "exe",
-        "sha256": "61c0f9a52be235e2bfa2e6395fc18a40ff8fac89b6e215db6c2e87e6876560b8",
+        "sha256": "d52c882412c0279b1c5deadabf002fb9154c6ac8dfdd5990d9fa29f483cb36cd",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -14416,51 +14328,10 @@
       }
     },
     {
-      "id": "fnf-accesible-web",
-      "nombre": "Friday Night Funkin' accesible",
-      "juego": "friday-night-funkin-accesible",
-      "version": "0.5.0",
-      "autor": "ninjamuffin99 y equipo (juego); versión accesible compartida en el foro de audiogames.net",
-      "descripcion": "El juego de ritmo Friday Night Funkin' en una versión web que anuncia lo que pasa al lector de pantalla. Es un programa aparte.",
-      "descripcion_larga": "Es el juego completo (gratis) en versión web, con anuncios para el lector de pantalla. No necesita carpeta de ningún juego. Para jugar, ve a la pestaña Juegos y pulsa Control+J: se abre una ventana de texto (el servidor del juego) y el navegador con el juego. La primera vez necesita internet. Para salir, cierra el navegador y luego esa ventana. Ocupa unos 700 MB.",
-      "idiomas": [
-        "en"
-      ],
-      "idioma_principal": "en",
-      "pagina": "https://forum.audiogames.net/topic/57690/",
-      "descarga": {
-        "origen": "directo",
-        "tipo": "zip",
-        "url": "https://drive.usercontent.google.com/download?id=11mRgmRCmXT8hwd3odkoK92vG5snHtM3d&export=download&confirm=t",
-        "sha256": "7d1b04376eae81ed5d1313473eb6f4c38b0e887111770c6951194a02cba8cdcf",
-        "huella_origen": "calculada localmente"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para jugar, ve a la pestaña Juegos, elige Friday Night Funkin' accesible y pulsa Control+J. Se abre una ventana de texto y el navegador con el juego; la primera vez necesita internet. Para salir, cierra el navegador y después la ventana de texto."
-          }
-        ]
-      },
-      "reconocer": {
-        "huella": {
-          "ruta": "{juego}/deno.exe",
-          "sha256": "0696741477f0b73463f08abac08a8c96d38fbc8ec83bc684c898851b32403e86"
-        }
-      }
-    },
-    {
       "id": "soulcalibur-2-access",
       "nombre": "Soulcalibur Access (Soulcalibur II)",
       "juego": "soulcalibur-2-access",
-      "version": "0.4.6",
+      "version": "0.4.8",
       "autor": "BlindChallengerX",
       "descripcion": "Soulcalibur II en PC con NVDA: lee menús, historia y tienda, y da señales de sonido en las peleas. Necesita tu propio disco de Xbox.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de Soulcalibur II de Xbox (.iso, de Estados Unidos o Europa), sin comprimir; no viene incluida. La primera vez, unas ventanas de mensaje te guían: baja la versión de PC del juego (Soulcalibur II Recomp, gratis) y busca tu disco en Descargas, Escritorio y Documentos, o te deja elegirlo. Link y Heihachi son opcionales y piden tus discos de GameCube y PlayStation 2. F12 dice las teclas. Se actualiza solo, preguntando antes.",
@@ -14473,9 +14344,9 @@
         "origen": "github",
         "repositorio": "BlindChallengerX/SoulcaliburIIAccess",
         "patron_archivo": "SoulcaliburIIAccess.zip",
-        "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases/download/v0.4.6/SoulcaliburIIAccess.zip",
+        "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases/download/v0.4.8/SoulcaliburIIAccess.zip",
         "tipo": "zip",
-        "sha256": "e75b7d9a4ea7ac6f30f4557261088417490a4de3e2bf1f0f130b6ecda1414773",
+        "sha256": "82faed2406815da18d91fdd7f73aa2a23fb2c145bb0170049261be752a64e007",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -14497,7 +14368,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Play Soulcalibur Access.exe",
-          "sha256": "644dfb63a2396b4cde787827cb95117e5c783d010d1386e7c1a838b52047e8e0"
+          "sha256": "1a24a5f447717a87e782d3860af1b8ffa5c401e52e697dafe9de37aff2e1a635"
         }
       }
     },
@@ -14797,48 +14668,6 @@
         "huella": {
           "ruta": "{juego}/SDL2.dll",
           "sha256": "b37740a72a7a9706216df9f0134894bb7a850b356fd149398c67d874cbcfacb4"
-        }
-      }
-    },
-    {
-      "id": "sais-accessibility",
-      "nombre": "Strange Adventures in Infinite Space accesible",
-      "juego": "strange-adventures-accesible",
-      "version": "1.0",
-      "autor": "Digital Eel (juego); versión accesible compartida en el foro de audiogames.net",
-      "descripcion": "Juego corto de exploración espacial, completo y gratis, con NVDA: mapa de estrellas, combate, comercio y diálogos.",
-      "descripcion_larga": "Es un programa aparte y trae el juego completo: no necesitas nada más. Habla en inglés o alemán, con NVDA o la voz de Windows. F3 da la ayuda de cada pantalla, Tab cambia de modo, las flechas mueven y Enter confirma. Ábrelo con Control+J en la pestaña Juegos.",
-      "idiomas": [
-        "en",
-        "de"
-      ],
-      "idioma_principal": "en",
-      "pagina": "https://forum.audiogames.net/topic/58475/",
-      "descarga": {
-        "origen": "directo",
-        "url": "https://www.dropbox.com/scl/fi/ltbmiu57h0i4zuqc69bmn/SAIS-Accessibility-Release.7z?rlkey=kmv85or7s4m7ikn9thjc3pqvm&dl=1",
-        "tipo": "7z",
-        "sha256": "76aaf962bf4eddda0467486ee7ae0b985efae08ca08fa42afef688cbb663188f",
-        "huella_origen": "calculada localmente"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para jugar, ve a la pestaña Juegos, elige Strange Adventures in Infinite Space y pulsa Control+J. F3 da la ayuda de cada pantalla."
-          }
-        ]
-      },
-      "reconocer": {
-        "huella": {
-          "ruta": "{juego}/strange.exe",
-          "sha256": "3c5e0ca134742bb94cc5ab93067825f565f77069f7bf3595e8881c88511496a7"
         }
       }
     },
@@ -15310,10 +15139,10 @@
       "id": "accessible-ck3-no-ocr",
       "nombre": "Accessible CK3 (sin OCR)",
       "juego": "crusader-kings-3",
-      "version": "1.13.0",
+      "version": "14.0",
       "autor": "aefren",
       "descripcion": "Crusader Kings III en español o inglés con NVDA y solo teclado, leyendo los textos del propio juego.",
-      "descripcion_larga": "Habla español si el juego está en español. Es experimental y pide exactamente la versión 1.21.2 de Steam y NVDA. Instalarlo puede tardar un par de minutos. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access.",
+      "descripcion_larga": "Habla español si el juego está en español. Es experimental y pide la versión 1.21 de Steam (cualquier 1.21.x) y un lector de pantalla. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access. La versión 14.0 del launcher es la 0.14.0 del autor, que corrigió su numeración.",
       "idiomas": [
         "es",
         "en"
@@ -15327,10 +15156,11 @@
         "origen": "github",
         "repositorio": "aefren/accessible-ck3-no-ocr",
         "patron_archivo": "accessible-ck3-no-ocr-*.zip",
-        "url": "https://github.com/aefren/accessible-ck3-no-ocr/releases/download/v1.13.0/accessible-ck3-no-ocr-1.13.0.zip",
+        "url": "https://github.com/aefren/accessible-ck3-no-ocr/releases/download/v0.14.0/accessible-ck3-no-ocr-0.14.0.zip",
         "tipo": "zip",
-        "sha256": "0e45f99d4188c29acd57bd25302dffc5a8f4d8d2ea15b10311985b1f8ed7cf01",
-        "huella_origen": "publicada por GitHub"
+        "sha256": "69909557b5330cd9fc5409a5a72f85e39ac619575c56d3adcfb3be98b46f582f",
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "v0.*"
       },
       "manifiesto": {
         "instalar": [
@@ -15375,7 +15205,7 @@
       "id": "rtcw-accessibility",
       "nombre": "Return to Castle Wolfenstein accesible",
       "juego": "rtcw",
-      "version": "rtcw-test-405",
+      "version": "rtcw-test-409",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
       "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el launcher los copia solo. Versión de prueba que cambia casi a diario.",
@@ -15387,9 +15217,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/RTCW-accessibility-mode",
         "patron_archivo": "rtcw-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-405/rtcw-accessibility-rtcw-test-405-windows.zip",
+        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-409/rtcw-accessibility-rtcw-test-409-windows.zip",
         "tipo": "zip",
-        "sha256": "8cfd0a5c6fdb9c6f3e18b8f364a9fdf2ba3a2cea1f3e40b1ac8d79489ae22103",
+        "sha256": "c2fbba6532d7b30edbd120abf00b4dc73aa1ff3d35abbcd14eeb9b052f390f96",
         "patron_etiqueta": "rtcw-test-*",
         "huella_origen": "publicada por GitHub"
       },
@@ -15834,10 +15664,10 @@
       "id": "age-of-the-ring-access",
       "nombre": "Age of the Ring Access",
       "juego": "age-of-the-ring",
-      "version": "0.1.0",
+      "version": "0.2.1",
       "autor": "blindadventurer",
       "descripcion": "Age of the Ring, la estrategia de El Señor de los Anillos, con lector de pantalla. Avisos en ruso.",
-      "descripcion_larga": "Necesitas Age of the Ring 10.0.2 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.",
+      "descripcion_larga": "Necesitas Age of the Ring 10.1.1 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.",
       "idiomas": [
         "ru"
       ],
@@ -15846,9 +15676,9 @@
         "origen": "github",
         "repositorio": "blindadventurer/AgeOfTheRingAccess",
         "patron_archivo": "AotRAccess-*.zip",
-        "url": "https://github.com/blindadventurer/AgeOfTheRingAccess/releases/download/v0.1.0/AotRAccess-0.1.0.zip",
+        "url": "https://github.com/blindadventurer/AgeOfTheRingAccess/releases/download/v0.2.1/AotRAccess-0.2.1.zip",
         "tipo": "zip",
-        "sha256": "e8d690f4a3db13cbe75f0f640261a174fd1ae565e5e843b4d4c165b4c5655a6b",
+        "sha256": "9cc4bff1d1233fcb493902793f0471975c88fed6ad13caeeff5280256104f75c",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -15868,7 +15698,7 @@
         ],
         "huella": {
           "ruta": "{juego}/rotwk/scripts/AotRAccess.asi",
-          "sha256": "99ecff3d03843c46cebce84e37c1b73e11862fe9390819b4f9c7dfa9e100b1a8"
+          "sha256": "d9ef6545adf5076cb2a27d7659ccd3948a8101128c3831a644005310aa70a485"
         }
       }
     },
@@ -16118,7 +15948,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.231",
+      "version": "0.1.236",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -16143,9 +15973,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.231/WhispersOfBalamb-v0.1.231-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.236/WhispersOfBalamb-v0.1.236-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "6275c90ebc2a1f46839244abddfeb8378a5646c1ea6cf80aae386d0bf8aacbea",
+        "sha256": "96d5ce61e0597a668790aabd01fe4a8b19b9784bcc2f3da8fcd1ec8822ecf284",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -16239,7 +16069,7 @@
       "id": "radar-clash",
       "nombre": "Radar Clash (Marvel vs. Capcom Collection)",
       "juego": "mvc-arcade-classics",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "autor": "buu420",
       "descripcion": "Lector de pantalla para Marvel vs. Capcom Fighting Collection: Arcade Classics.",
       "descripcion_larga": "Trae todo lo que necesita. Abre NVDA antes del juego.",
@@ -16251,9 +16081,9 @@
         "origen": "github",
         "repositorio": "buu420/radar-clash",
         "patron_archivo": "RadarClash-*-Windows.zip",
-        "url": "https://github.com/buu420/radar-clash/releases/download/v0.1.0/RadarClash-0.1.0-Windows.zip",
+        "url": "https://github.com/buu420/radar-clash/releases/download/v0.1.1/RadarClash-0.1.1-Windows.zip",
         "tipo": "zip",
-        "sha256": "07f656b054f348839d7bce1caab867b776a500b564c589029b5be4561e557d0d",
+        "sha256": "d2b273d4bd3f3acb87298da027c88dbbf6e602cf495d8a113833890d2723cc3c",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17040,7 +16870,8 @@
         "url": "https://github.com/grybyx/RCGAccess/releases/download/V0.5.5/RCGAccess_0.5.5.zip",
         "tipo": "zip",
         "sha256": "717130243191f3587c52ec28d5f57c285fe686ab9ca2a4994dfe58087beab237",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "V*.*.*"
       },
       "manifiesto": {
         "instalar": [
@@ -17206,7 +17037,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.30.1",
+      "version": "0.35.2",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17218,9 +17049,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.30.1/RE4Access_Setup_0.30.1.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.35.2/RE4Access_Setup_0.35.2.exe",
         "tipo": "exe",
-        "sha256": "38c79211c53b8ef98add612b258555cf48f0a5dfbba0fd3863d13433343502aa",
+        "sha256": "e39c136ff2440570b54db7a85445e98291a48de570beb75e4907f41462d1a1f1",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -18452,7 +18283,8 @@
         "url": "https://github.com/piapenia/scp-access/releases/download/a11y-demo-v1/SCP-Access-A11y-Demo-Windows-v1.zip",
         "tipo": "zip",
         "sha256": "baa3e1876214fce9f21a74b6dc9b4bdbf852e14115e5973e9000020e1914099e",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "a11y-demo-v*"
       },
       "manifiesto": {
         "instalar": [
@@ -18922,7 +18754,7 @@
       "id": "hometown-store-access",
       "nombre": "Hometown Store Access",
       "juego": "hometown-store",
-      "version": "1.5.6",
+      "version": "1.5.8",
       "autor": "wightfall",
       "descripcion": "El juego de atender una tienda Hometown Store con voz, teclado y mando.",
       "descripcion_larga": "Trae BepInEx incluido.",
@@ -18938,9 +18770,9 @@
         "origen": "github",
         "repositorio": "wightfall/HometownStoreAccess",
         "patron_archivo": "HometownStoreAccess-*.zip",
-        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.6/HometownStoreAccess-1.5.6.zip",
+        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.8/HometownStoreAccess-1.5.8.zip",
         "tipo": "zip",
-        "sha256": "9b519222f8f9bf095505ba84b4ea7d2013a579ab7041456d808420db2c8340c1",
+        "sha256": "a9ed2c308e8652760b3a1d307d6245284e6633e9ace461f5ff104fe88e392962",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -18959,7 +18791,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/HometownStoreAccess/HometownStoreAccess.Core.dll",
-          "sha256": "7a3a9c8898953d875606801b26bc2da925018567b3c4d98f13b1f56a3903c69b"
+          "sha256": "7e41deee320b61b0c3386a73ba494dcd1a2c5b044bf0393ed637e9b02a27094c"
         }
       }
     },
@@ -19044,7 +18876,7 @@
       "id": "msfs-blind-assist",
       "nombre": "MSFS Blind Assist",
       "juego": "msfs-blind-assist",
-      "version": "10.1.3",
+      "version": "11.0.0",
       "autor": "oasis1701",
       "descripcion": "Programa para pilotar a ciegas en Microsoft Flight Simulator 2020 y 2024.",
       "descripcion_larga": "Es un programa aparte que se usa junto con el simulador. Necesita .NET 10 Desktop Runtime de Microsoft. Trae la guía y las teclas.",
@@ -19056,9 +18888,9 @@
         "origen": "github",
         "repositorio": "oasis1701/msfs-blind-assist",
         "patron_archivo": "MSFSBA.zip",
-        "url": "https://github.com/oasis1701/msfs-blind-assist/releases/download/v10.1.3/MSFSBA.zip",
+        "url": "https://github.com/oasis1701/msfs-blind-assist/releases/download/v11.0.0/MSFSBA.zip",
         "tipo": "zip",
-        "sha256": "93c3ecf1711475a7ca722cfa9bbdbe30d5a6c3d2ed4a9d19cf55d5f1e86a2701",
+        "sha256": "f16f3bb7ec49a00bf844e5f7014e5e46fb1237ff3cb886db1dc4c096026669de",
         "patron_etiqueta": "v*",
         "huella_origen": "publicada por GitHub"
       },
@@ -19082,7 +18914,7 @@
         ],
         "huella": {
           "ruta": "{juego}/MSFSBlindAssist.DisplayLayouts.dll",
-          "sha256": "996c9e583f41618bf930b110bd7084ba4a1b6befda4384d45877f8e32e5ad994"
+          "sha256": "4da5669818b5b24bcc976ec24dc8eeb5d7b8b1f7b42aeee61c8425c54fe5035e"
         }
       }
     },
@@ -19322,7 +19154,7 @@
         "patron_archivo": "EliteDangerousAccess-v*-win64-portable.zip",
         "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-beta.5/EliteDangerousAccess-v1.0.0-beta.5-win64-portable.zip",
         "tipo": "zip",
-        "sha256": "04baae8275a10a83f94fac4ff9444083515c3b9f45e4161214067a561ec31f89",
+        "sha256": "1554ba65a71c9c8e2bac3589da080037ffac516772dd894bed82d30aa0cd6f9f",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19731,7 +19563,8 @@
         "url": "https://github.com/RogueEugor/Accessible_Real_Time_Forza_Companion/releases/download/v.15/ART.FC.v.1.5.zip",
         "tipo": "zip",
         "sha256": "0763c54fe5cfc5f38237ccefcf7a4da9f63122c8fcac7c9e8d7a934fce62f416",
-        "huella_origen": "calculada localmente"
+        "huella_origen": "calculada localmente",
+        "patron_etiqueta": "[v]1.*"
       },
       "manifiesto": {
         "instalar": [
@@ -19979,82 +19812,6 @@
         ]
       },
       "idioma_principal": "en",
-      "beta": true
-    },
-    {
-      "id": "baloncesto-accesible",
-      "nombre": "Baloncesto Accesible",
-      "juego": "baloncesto-accesible",
-      "version": "0.86.0",
-      "autor": "claudiaalonso",
-      "descripcion": "Juego de baloncesto con reglas FIBA, sonido 3D y narración en castellano, para jugar con teclado y lector de pantalla.",
-      "descripcion_larga": "Es un juego completo y gratis, no un mod. Mejor con auriculares. La primera vez propone \"Aprende a jugar\", una lección corta. F1 da las teclas durante un partido.",
-      "idiomas": [
-        "es"
-      ],
-      "pagina": "https://github.com/claudiaalonso/baloncesto-accesible",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "claudiaalonso/baloncesto-accesible",
-        "patron_archivo": "BaloncestoAccesible.zip",
-        "url": "https://github.com/claudiaalonso/baloncesto-accesible/releases/download/v0.86.0/BaloncestoAccesible.zip",
-        "tipo": "zip",
-        "sha256": "503aa4a4da49be37b71ae7aae0ca08e480ba1e83238f4108b9f591e31795e7a2",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Baloncesto Accesible y pulsa Control+J."
-          }
-        ]
-      },
-      "idioma_principal": "es",
-      "beta": true
-    },
-    {
-      "id": "basquetbol-accesible",
-      "nombre": "Juego de Baloncesto Accesible (OL Producciones)",
-      "juego": "basquetbol-accesible",
-      "version": "0.8.7",
-      "autor": "OLProducciones",
-      "descripcion": "Juego de baloncesto para jugar de oído, con voz grabada en español: partido completo, marcador, reloj y relato de jugadas.",
-      "descripcion_larga": "Es un juego completo y gratis, no un mod. Se maneja con flechas e Intro. Trae partido de cuatro cuartos o una prueba corta.",
-      "idiomas": [
-        "es"
-      ],
-      "pagina": "https://github.com/OLProducciones/basquetbol-accesible-windows",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "OLProducciones/basquetbol-accesible-windows",
-        "patron_archivo": "BasquetbolAccesible-Windows-*.exe",
-        "url": "https://github.com/OLProducciones/basquetbol-accesible-windows/releases/download/v0.8.7/BasquetbolAccesible-Windows-0.8.7-d93cb40d.exe",
-        "tipo": "archivo",
-        "sha256": "9031a0ef439a0ac75dba0727facb11a7faba3221aa5135c26a18f2b19788122c",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "copiar",
-            "origen": "BasquetbolAccesible-Windows-*.exe",
-            "destino": "{juego}",
-            "nombre": "BasquetbolAccesible.exe"
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Juego de Baloncesto Accesible (OL Producciones) y pulsa Control+J."
-          }
-        ]
-      },
-      "idioma_principal": "es",
       "beta": true
     },
     {
@@ -20552,104 +20309,6 @@
       "idioma_principal": "en"
     },
     {
-      "id": "the-long-count",
-      "nombre": "The Long Count",
-      "juego": "the-long-count",
-      "version": "0.1.16",
-      "autor": "BlindChallengerX",
-      "descripcion": "Simulador de boxeo para jugar de oído: entrena en un gimnasio pequeño y pelea hasta el título mundial.",
-      "descripcion_larga": "Es un juego completo y gratis, no un mod. Habla en inglés con tu lector de pantalla o la voz de Windows. Se juega con mando o teclado y conviene usar auriculares. Para empezar, elige \"Learn to box\" en el menú. El autor avisa que todavía es una versión de prueba.",
-      "idiomas": [
-        "en"
-      ],
-      "pagina": "https://github.com/BlindChallengerX/TheLongCount",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "BlindChallengerX/TheLongCount",
-        "patron_archivo": "TheLongCount.zip",
-        "url": "https://github.com/BlindChallengerX/TheLongCount/releases/download/v0.1.16/TheLongCount.zip",
-        "tipo": "zip",
-        "sha256": "c4cd394308f48a61b410950ae6c8fc82261bc3ee0d18c87f3f46f794179c14aa",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para abrirlo, ve a la pestaña Juegos, elige The Long Count y pulsa Control+J."
-          }
-        ]
-      },
-      "idioma_principal": "en",
-      "beta": true,
-      "reconocer": {
-        "archivos": [
-          "{juego}/TheLongCount.exe"
-        ],
-        "huella": {
-          "ruta": "{juego}/TheLongCount.exe",
-          "sha256": "675c70849c4a0d8e5f30d9107008ca8793fa6ae7e5851a779719fd968efa6adc"
-        }
-      }
-    },
-    {
-      "id": "remnants-accessible",
-      "nombre": "Remnants of the Precursors accesible",
-      "juego": "remnants-accessible",
-      "version": "1.0.6",
-      "autor": "hasajaza",
-      "descripcion": "Juego de estrategia espacial por turnos, versión moderna de Master of Orion, jugable entero con teclado y lector de pantalla.",
-      "descripcion_larga": "Es el juego completo y gratis, con la accesibilidad ya puesta: no hace falta nada más. La descarga pesa 1 GB y ocupa unos 2,5 GB. Habla en inglés con NVDA, JAWS o la voz de Windows. Al abrir tarda unos segundos en hablar; si no oyes nada, pulsa Alt+Tab hasta la ventana del juego. F1 dice las teclas de cada pantalla y N termina el turno.",
-      "idiomas": [
-        "en"
-      ],
-      "pagina": "https://github.com/hasajaza/RemnantsOfThePrecursorsAccess",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "hasajaza/RemnantsOfThePrecursorsAccess",
-        "patron_archivo": "RemnantsAccessible-*-win64.zip",
-        "url": "https://github.com/hasajaza/RemnantsOfThePrecursorsAccess/releases/download/accessibility-v1.0.6/RemnantsAccessible-1.0.6-win64.zip",
-        "tipo": "zip",
-        "sha256": "4104c8bea4236d5419cdd5f225ac4414335f796f10070bf91d5c0556461e7acc",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "acceso_directo",
-            "nombre": "Remnants of the Precursors accesible",
-            "programa": "{juego}/Remnants Accessible.bat"
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Se abre con el acceso directo \"Remnants of the Precursors accesible\" del Escritorio. Tarda unos segundos en empezar a hablar."
-          }
-        ]
-      },
-      "idioma_principal": "en",
-      "reconocer": {
-        "archivos": [
-          "{juego}/Remnants.jar"
-        ],
-        "huella": {
-          "ruta": "{juego}/Remnants.jar",
-          "sha256": "4cefdc2d0a87aa4756beb1bbfe9ed157cb5d1451360ca9df90909e8a6d025fe5"
-        }
-      }
-    },
-    {
       "id": "super-blind-kart",
       "nombre": "Super Blind Kart (Mario Kart 64)",
       "juego": "super-blind-kart",
@@ -20744,7 +20403,7 @@
       "id": "rashads-access-mods",
       "nombre": "Civ V Access (Rashad's Access Mods)",
       "juego": "rashads-access-mods",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "autor": "Rashad Naqeeb",
       "descripcion": "Hace Civilization V jugable entero con lector de pantalla. Se pone con el programa accesible de su autor.",
       "descripcion_larga": "Civ V Access está en español y otros idiomas, pero solo se instala con el programa de su autor, Rashad's Access Mods. El launcher te lo pone; dentro, elige Civ V Access en la lista, pulsa Install y contesta quién va a jugar y qué versión del juego tienes. Con ese mismo programa se actualiza y se quita: quítalo ahí antes de desinstalarlo del launcher. Windows puede avisar que no tiene firma digital. En el juego, Mayúsculas+/ dice las teclas.",
@@ -20767,9 +20426,9 @@
         "origen": "github",
         "repositorio": "rashadnaqeeb/loadstone-registry",
         "patron_archivo": "RashadsAccessMods.exe",
-        "url": "https://github.com/rashadnaqeeb/loadstone-registry/releases/download/v0.2.0/RashadsAccessMods.exe",
+        "url": "https://github.com/rashadnaqeeb/loadstone-registry/releases/download/v0.2.1/RashadsAccessMods.exe",
         "tipo": "exe",
-        "sha256": "d1db38fade13eadcc154548f01c0db60cbb55341ae98e20f91af781efdaffd94",
+        "sha256": "f68b3706dcbed7a4a56e2a2bf40ede0dde398c2f5cdb5a278be75ee5187d4547",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -20792,7 +20451,7 @@
         ],
         "huella": {
           "ruta": "{juego}/RashadsAccessMods.exe",
-          "sha256": "d1db38fade13eadcc154548f01c0db60cbb55341ae98e20f91af781efdaffd94"
+          "sha256": "f68b3706dcbed7a4a56e2a2bf40ede0dde398c2f5cdb5a278be75ee5187d4547"
         }
       }
     },
@@ -20817,7 +20476,8 @@
         "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.10/SkuInstaller.exe",
         "tipo": "exe",
         "sha256": "f3c0e26038e90435c94e3d18fd006cfa53ba46fa0305683f2c55f34219fc4685",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "v*"
       },
       "manifiesto": {
         "instalar": [
@@ -20886,7 +20546,8 @@
         "url": "https://github.com/zersiax/BlippoAccess/releases/download/v1.0.0/nvdaControllerClient64.dll",
         "tipo": "archivo",
         "sha256": "41c1f5df5997e798fcfbf7c8f2589de811e768b069a60710600cf57cb23a0b09",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "[v]1.0.*"
       },
       "manifiesto": {
         "instalar": [
@@ -20914,7 +20575,8 @@
         "url": "https://github.com/zersiax/BlippoAccess/releases/download/v1.0.0/Tolk.dll",
         "tipo": "archivo",
         "sha256": "c4fb11d3ed236f27532c7ab8370ebde75133f322a069450f17e38d7548197225",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "[v]1.0.*"
       },
       "manifiesto": {
         "instalar": [
@@ -21112,7 +20774,8 @@
         "url": "https://github.com/LavaGang/MelonLoader/releases/download/v0.5.4/MelonLoader.x86.zip",
         "tipo": "zip",
         "sha256": "115ab0e5be5914f08dc42d345e2385b2f2d545c772dee312b06bdfdd1eb65884",
-        "huella_origen": "calculada localmente"
+        "huella_origen": "calculada localmente",
+        "patron_etiqueta": "[v]0.5.4"
       },
       "manifiesto": {
         "instalar": [
@@ -21408,7 +21071,8 @@
         "url": "https://github.com/kaminosekai54/kingdom-access/releases/download/v0.12.0/KingdomAccess-0.12.0.zip",
         "tipo": "zip",
         "sha256": "7b6a4999e0740e146919b923d5c35ff636d289ba3426bab69eabff2dc9a5d66e",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "v*"
       },
       "manifiesto": {
         "instalar": [
@@ -21610,7 +21274,7 @@
       "id": "soulcalibur-3-access",
       "nombre": "Soulcalibur III Access",
       "juego": "soulcalibur-3-access",
-      "version": "0.9.10",
+      "version": "0.9.15",
       "autor": "Bartholomue",
       "descripcion": "Soul Calibur III en PC con lector de pantalla: menús, historia, tienda, creación de personajes y sonidos en las peleas.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de PlayStation 2, versión de Estados Unidos, en .iso o en .bin con .cue; no viene incluida. La primera vez pregunta si baja la versión de PC del juego (gratis), busca tu disco en Descargas, Escritorio y Documentos o te deja elegirlo, y prepara el juego: tarda unos 20 minutos y va diciendo cada paso. Habla en inglés. Mantener Tab abre sus opciones y G describe lo elegido. Se actualiza solo, preguntando antes. Quitarlo del launcher no borra el juego de PC que bajó.",
@@ -21622,9 +21286,9 @@
         "origen": "github",
         "repositorio": "Bartholomue/Soul-Calibur-3-Access",
         "patron_archivo": "SoulCalibur3Access-*.zip",
-        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.10/SoulCalibur3Access-0.9.10.zip",
+        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.15/SoulCalibur3Access-0.9.15.zip",
         "tipo": "zip",
-        "sha256": "65eec0fe34f6cf161100a95b3f1cd89cf49d7544cb5e9d941bdf29c9c01a290d",
+        "sha256": "f489a11eb50c3cb5382d981ad5dfcf4f8a1feb874627f56d0e333091227cd293",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21649,7 +21313,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SC3Access/SC3Access.dll",
-          "sha256": "3ccfc65c845a46deea410f30acc6de89942751f9844596b6b47b78d85ae9b30c"
+          "sha256": "886237d3e3df2e90f56c155b6e07afea6e752c75facc2c31c25f73425780d14e"
         }
       }
     },
@@ -21750,7 +21414,7 @@
       "id": "home-safety-hotline-access",
       "nombre": "Home Safety Hotline Accessibility",
       "juego": "home-safety-hotline",
-      "version": "0.4.1",
+      "version": "1.0.0",
       "autor": "Jericho-Dread",
       "descripcion": "Atiende la línea de plagas y peligros del hogar con teclado y NVDA: escritorio, catálogo, llamadas e imágenes descritas.",
       "descripcion_larga": "Habla en inglés y solo con NVDA. Necesita BepInEx 5 de 32 bits, que el launcher instala solo. Sirve con o sin el DLC Seasonal Worker. Describe las imágenes, los vídeos y los finales. En el escritorio del juego, F1 da ayuda y F2 repite dónde estás. Es un juego de terror suave.",
@@ -21765,9 +21429,9 @@
         "origen": "github",
         "repositorio": "Jericho-Dread/HomeSafetyHotlineAccess",
         "patron_archivo": "HSH_Access.zip",
-        "url": "https://github.com/Jericho-Dread/HomeSafetyHotlineAccess/releases/download/v0.4.1/HSH_Access.zip",
+        "url": "https://github.com/Jericho-Dread/HomeSafetyHotlineAccess/releases/download/v1.0.0/HSH_Access.zip",
         "tipo": "zip",
-        "sha256": "fd513c66f3333a1c4fe9a77e1a62eae2ce52a295f0903349ed83da52cf5a400e",
+        "sha256": "697098706d0d7f789fa13f88be38880a353621b3bb4a11ccc97f1b85088ba3ad",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21791,7 +21455,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/HomeSafetyHotline.Accessibility.dll",
-          "sha256": "083436d06e5f51755d64bbee0edd4bf6aba0a749ef46939ee4b45acd6a554ae6"
+          "sha256": "6a3a9a70e0249cb9cddadde570153c9bd9170def9cc2e4905126ef085f72a19d"
         }
       }
     },
@@ -21799,7 +21463,7 @@
       "id": "wide-ocean-access",
       "nombre": "Wide Ocean Big Jacket Access",
       "juego": "wide-ocean-big-jacket",
-      "version": "1.1.2",
+      "version": "1.2.1",
       "autor": "shaysters",
       "descripcion": "La historia de campamento Wide Ocean Big Jacket sin ver: diálogos, lugares descritos y una guía de sonido para caminar.",
       "descripcion_larga": "Habla en inglés con tu lector de pantalla o la voz de Windows, y también en braille. Necesita BepInEx 5, que el launcher instala solo. Avanzar página y Retroceder página recorren lo que hay alrededor, G te guía con sonidos y Mayúsculas+G camina solo.",
@@ -21814,9 +21478,9 @@
         "origen": "github",
         "repositorio": "shaysters/wide-ocean-access",
         "patron_archivo": "WideOceanBigJacketAccess.zip",
-        "url": "https://github.com/shaysters/wide-ocean-access/releases/download/v1.1.2/WideOceanBigJacketAccess.zip",
+        "url": "https://github.com/shaysters/wide-ocean-access/releases/download/v1.2.1/WideOceanBigJacketAccess.zip",
         "tipo": "zip",
-        "sha256": "d7e2484da2dbc60e596cf5e24054919dc5692ce880f11197a41ee5b2f13f2237",
+        "sha256": "96892e2d9d8a4db38a8335d336da36f6748eccf0bd68de814c487c100d9ebf06",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21835,7 +21499,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/WideOceanBigJacketAccess/WideOceanBigJacketAccess.dll",
-          "sha256": "5bb01251701db8f22424f76ea3973e2ff157f5471e74acd943d879d5941c86ff"
+          "sha256": "19dbd1b2bc69e8214b74528068ceca516c28a7f4bcbf6152320a983913a50277"
         }
       }
     },
@@ -22017,7 +21681,7 @@
       "id": "yarg-access-launcher",
       "nombre": "YARG Access",
       "juego": "yarg",
-      "version": "0.1.13",
+      "version": "0.1.14",
       "autor": "MichaelJohann1",
       "descripcion": "YARG, juego de ritmo gratis de guitarra, bajo, batería y voz, para tocar de oído con lector de pantalla.",
       "descripcion_larga": "Es un programa aparte, en inglés: él mismo baja YARG y el mod, los actualiza y descarga canciones. En la pestaña Game elige instalar YARG y el mod, y después Play YARG. Usa la versión Stable. Quitarlo del launcher no borra el YARG que bajó.",
@@ -22029,9 +21693,9 @@
         "origen": "github",
         "repositorio": "MichaelJohann1/YargAccessLauncher",
         "patron_archivo": "YargAccessLauncher-*.zip",
-        "url": "https://github.com/MichaelJohann1/YargAccessLauncher/releases/download/v0.1.13/YargAccessLauncher-0.1.13.zip",
+        "url": "https://github.com/MichaelJohann1/YargAccessLauncher/releases/download/v0.1.14/YargAccessLauncher-0.1.14.zip",
         "tipo": "zip",
-        "sha256": "b4908cc8fe1711c3c9a317c674a44d5d6e3dd9be2a9071de038a18f5c5f4fd43",
+        "sha256": "ae72b020dca6936d78f39fc8f3465faa877ce426953bde572ff52064c71868e5",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -22055,144 +21719,7 @@
         ],
         "huella": {
           "ruta": "{juego}/YargAccessLauncher.exe",
-          "sha256": "988efeb086c673c6266c58a5b283137cbef521d6626f7c1944f68faa7f37e8c6"
-        }
-      }
-    },
-    {
-      "id": "parcheesi-access",
-      "nombre": "Parcheesi Access",
-      "juego": "parcheesi-access",
-      "version": "1.3.0",
-      "autor": "PlatinumTsuki",
-      "descripcion": "Parchís accesible para jugar con teclado contra la computadora o con otras personas en el mismo equipo.",
-      "descripcion_larga": "En español, inglés y francés. Es un juego completo y gratis, no un mod. Tiene tutorial hablado, tres niveles de dificultad y guarda la partida sola. Todavía no tiene juego por internet. F2 pone la pausa.",
-      "idiomas": [
-        "es",
-        "en",
-        "fr"
-      ],
-      "pagina": "https://github.com/PlatinumTsuki/Parcheesi-Access",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "PlatinumTsuki/Parcheesi-Access",
-        "patron_archivo": "Parcheesi-Access-v*.zip",
-        "url": "https://github.com/PlatinumTsuki/Parcheesi-Access/releases/download/v1.3.0/Parcheesi-Access-v1.3.0.zip",
-        "tipo": "zip",
-        "sha256": "f4c1282632b2c736e0a8fcc7ad7340d23af806a505202c3c884f8c145a5032f8",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}"
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Parcheesi Access y pulsa Control+J."
-          }
-        ]
-      },
-      "idioma_principal": "es",
-      "reconocer": {
-        "archivos": [
-          "{juego}/Parcheesi-Access.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/Parcheesi-Access.dll",
-          "sha256": "87339dc775f8528e5adb1ae32ba6ace304a72c6c2ac43802dd6d5f50c1b1f00b"
-        }
-      }
-    },
-    {
-      "id": "dbz-stories-untold",
-      "nombre": "DBZ: Stories Untold",
-      "juego": "dbz-stories-untold",
-      "version": "0.9.6",
-      "autor": "BlindChallengerX",
-      "descripcion": "Audiojuego de peleas y aventura de Dragon Ball Z hecho por fans, para jugar todo de oído.",
-      "descripcion_larga": "Es un juego completo y gratis, del autor de The Long Count. Habla en inglés con tu lector de pantalla o la voz de Windows. Se juega con teclado o mando de Xbox. Por ahora tiene los tres primeros capítulos y se actualiza solo.",
-      "idiomas": [
-        "en"
-      ],
-      "pagina": "https://github.com/BlindChallengerX/DBZ-Stories-Untold",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "BlindChallengerX/DBZ-Stories-Untold",
-        "patron_archivo": "DBZ-Stories-Untold.zip",
-        "url": "https://github.com/BlindChallengerX/DBZ-Stories-Untold/releases/download/v0.9.6/DBZ-Stories-Untold.zip",
-        "tipo": "zip",
-        "sha256": "01888369c44823b94f7e45f7101e5dd49b225ba5da7ff66d9e40ddb3baaf6d4d",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}",
-            "quitar_carpeta_raiz": true
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para abrirlo, ve a la pestaña Juegos, elige DBZ: Stories Untold y pulsa Control+J."
-          }
-        ]
-      },
-      "idioma_principal": "en",
-      "beta": true,
-      "reconocer": {
-        "archivos": [
-          "{juego}/DBZStoriesUntold.exe"
-        ],
-        "huella": {
-          "ruta": "{juego}/DBZStoriesUntold.exe",
-          "sha256": "816498e566885c882706267a994fd4a631994efef39134a8bd5c4ef4603eada0"
-        }
-      }
-    },
-    {
-      "id": "treasure-hunt-nvgt",
-      "nombre": "Treasure Hunt",
-      "juego": "treasure-hunt",
-      "version": "1.0",
-      "autor": "boz700908",
-      "descripcion": "El audiojuego de disparos Treasure Hunt, de 2004, rehecho para que hable con tu lector de pantalla.",
-      "descripcion_larga": "Es un juego completo y gratis, no un mod. Está en inglés y chino; el idioma se cambia en el menú principal. Conserva las voces grabadas del original.",
-      "idiomas": [
-        "en",
-        "zh"
-      ],
-      "pagina": "https://github.com/boz700908/treasure-hunt-nvgt",
-      "descarga": {
-        "origen": "github",
-        "repositorio": "boz700908/treasure-hunt-nvgt",
-        "patron_archivo": "treasure-hunt-nvgt-windows.zip",
-        "url": "https://github.com/boz700908/treasure-hunt-nvgt/releases/download/v1.0/treasure-hunt-nvgt-windows.zip",
-        "tipo": "zip",
-        "sha256": "67d58ff120c950103b98be8e18e511bf27ca6ac42a7de083c46071345212d0ee",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{juego}"
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Para abrirlo, ve a la pestaña Juegos, elige Treasure Hunt y pulsa Control+J."
-          }
-        ]
-      },
-      "idioma_principal": "en",
-      "reconocer": {
-        "huella": {
-          "ruta": "{juego}/main.exe",
-          "sha256": "3e94bc51d9a1b25b261aa21e20b9026774e68b2923682d31068de8ebc2aac341"
+          "sha256": "6a5ee8e8fa33dd7d6564e8685c99618741b6e23a27380bc3e47bb23c86d5e325"
         }
       }
     },
@@ -22295,7 +21822,8 @@
         "url": "https://github.com/alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases/releases/download/1.4.4.18/wolfenstein-enemy-territory-accessibility-1.4.4.18-windows.zip",
         "tipo": "zip",
         "sha256": "cfee10c424d2c45559bf449b00cb0c9e26d79a21dc75e33f2482f23759418370",
-        "huella_origen": "publicada por GitHub"
+        "huella_origen": "publicada por GitHub",
+        "patron_etiqueta": "[0-9]*"
       },
       "manifiesto": {
         "instalar": [
@@ -22769,7 +22297,6 @@
       "Hace Diablo jugable con lector de pantalla.": "Makes Diablo playable with a screen reader.",
       "Mods de accesibilidad para Hades, en 11 idiomas incluido el español.": "Accessibility mods for Hades, in 11 languages including Spanish.",
       "Hace accesibles los menús, objetos, bendiciones y textos del juego. Habla en 10 idiomas además del inglés, incluido el español, y sigue el idioma elegido en el juego.": "Makes the game's menus, items, boons and texts accessible. It speaks 10 languages besides English, including Spanish, and follows the language chosen in the game.",
-      "Listo. Si tenías una versión vieja de estos mods, borra de la carpeta Content del juego la carpeta Mods y los archivos modimporter.py y mod.log. Abre el juego desde Steam; la barra invertida activa o desactiva la lectura de subtítulos.": "Done. If you had an old version of these mods, delete the Mods folder and the files modimporter.py and mod.log from the game's Content folder. Open the game from Steam; backslash turns subtitle reading on or off.",
       "Accesibilidad para FTL con instalador propio.": "Accessibility for FTL with its own installer.",
       "Lee mapas, eventos y tutorial. Solo está verificado con el juego en inglés.": "Reads maps, events and the tutorial. It has only been checked with the game in English.",
       "Accesibilidad para Inscryption, en 12 idiomas incluido el español.": "Accessibility for Inscryption, in 12 languages including Spanish.",
@@ -22796,7 +22323,6 @@
       "SMAPI (cargador de mods de Stardew Valley)": "SMAPI (Stardew Valley mod loader)",
       "Cargador de mods para juegos de 32 bits hechos con Unity.": "Mod loader for 32-bit games made with Unity.",
       "Accesibilidad para A Space for the Unbound con lector de pantalla y sonidos.": "Accessibility for A Space for the Unbound with a screen reader and sounds.",
-      "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\".": "Reads menus, dialogs and objects with your screen reader and adds sound cues. It needs MelonLoader, which the launcher installs automatically. When the game opens you should hear \"Accessibility Mod Loaded\".",
       "Accesibilidad para SKALD: historia, exploración, fichas y combate por turnos.": "Accessibility for SKALD: story, exploration, character sheets and turn-based combat.",
       "Mod en beta. Trae BepInEx y las bibliotecas de voz incluidas. Al abrir el juego debe oírse \"Beholder loaded\". Cambia dos teclas del juego: Siguiente personaje pasa a punto e Inventario a coma.": "Beta mod. Includes BepInEx and the speech libraries. When the game opens you should hear \"Beholder loaded\". It changes two of the game's keys: Next character becomes period and Inventory becomes comma.",
       "Accesibilidad para Citizen Sleeper: interfaz, dados, relojes e historia.": "Accessibility for Citizen Sleeper: interface, dice, clocks and story.",
@@ -23296,11 +22822,6 @@
       "Arctic Labs (a partir del mod de Lethal-Lawnmower)": "Arctic Labs (based on Lethal-Lawnmower's mod)",
       "Hace la aventura Loco Motive jugable con lector de pantalla.": "Makes the adventure Loco Motive playable with a screen reader.",
       "Lee menús, diálogos y objetos con NVDA u otro lector de pantalla. Necesita MelonLoader, que el launcher instala solo. F2 activa o desactiva la lectura de los subtítulos del juego.": "Reads menus, dialogs and objects with NVDA or another screen reader. It needs MelonLoader, which the launcher installs automatically. F2 turns reading of the game's subtitles on or off.",
-      "El juego de ritmo Friday Night Funkin' en una versión web que anuncia lo que pasa al lector de pantalla. Es un programa aparte.": "The rhythm game Friday Night Funkin' in a web version that announces what is happening to the screen reader. It is a separate program.",
-      "Es el juego completo (gratis) en versión web, con anuncios para el lector de pantalla. No necesita carpeta de ningún juego. Para jugar, ve a la pestaña Juegos y pulsa Control+J: se abre una ventana de texto (el servidor del juego) y el navegador con el juego. La primera vez necesita internet. Para salir, cierra el navegador y luego esa ventana. Ocupa unos 700 MB.": "It is the complete game (free) in a web version, with announcements for the screen reader. It does not need any game's folder. To play, go to the Games tab and press Control+J: a text window (the game's server) and the browser with the game open. The first time, it needs internet. To exit, close the browser and then that window. It takes up about 700 MB.",
-      "Para jugar, ve a la pestaña Juegos, elige Friday Night Funkin' accesible y pulsa Control+J. Se abre una ventana de texto y el navegador con el juego; la primera vez necesita internet. Para salir, cierra el navegador y después la ventana de texto.": "To play, go to the Games tab, choose Friday Night Funkin' accessible and press Control+J. A text window and the browser with the game open; the first time, it needs internet. To exit, close the browser and then the text window.",
-      "Friday Night Funkin' accesible": "Friday Night Funkin' accessible",
-      "ninjamuffin99 y equipo (juego); versión accesible compartida en el foro de audiogames.net": "ninjamuffin99 and team (game); accessible version shared on the audiogames.net forum",
       "Soulcalibur II en PC con NVDA: lee menús, historia y tienda, y da señales de sonido en las peleas. Necesita tu propio disco de Xbox.": "Soulcalibur II on PC with NVDA: reads menus, story and shop, and gives sound cues in fights. You need your own Xbox disc.",
       "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de Soulcalibur II de Xbox (.iso, de Estados Unidos o Europa), sin comprimir; no viene incluida. La primera vez, unas ventanas de mensaje te guían: baja la versión de PC del juego (Soulcalibur II Recomp, gratis) y busca tu disco en Descargas, Escritorio y Documentos, o te deja elegirlo. Link y Heihachi son opcionales y piden tus discos de GameCube y PlayStation 2. F12 dice las teclas. Se actualiza solo, preguntando antes.": "It is a separate program: it does not need any game's folder. You need your own Xbox disc image of Soulcalibur II (.iso, from the United States or Europe), uncompressed; it is not included. The first time, some message windows guide you: it downloads the PC version of the game (Soulcalibur II Recomp, free) and looks for your disc in Downloads, Desktop and Documents, or lets you choose it. Link and Heihachi are optional and require your GameCube and PlayStation 2 discs. F12 tells you the keys. It updates itself, asking first.",
       "Para jugar, ve a la pestaña Juegos, elige Soulcalibur II (versión de PC accesible) y pulsa Control+J. La primera vez te pide tu imagen de disco de Xbox (.iso) y baja el juego de PC; necesita internet.": "To play, go to the Games tab, choose Soulcalibur II (accessible PC version) and press Control+J. The first time, it asks for your Xbox disc image (.iso) and downloads the PC game; it needs internet.",
@@ -23324,11 +22845,6 @@
       "El pinball de Windows, jugable de oído con lector de pantalla. Necesita los archivos del juego original.": "The Windows pinball game, playable by ear with a screen reader. It needs the original game's files.",
       "Es un programa aparte. No trae los datos del juego: necesitas PINBALL.DAT, FONT.DAT y los archivos SOUND*.WAV del pinball original de Windows (por ejemplo, de Windows XP). Después de instalarlo, ve a la pestaña Juegos, pulsa Control+E para abrir su carpeta y copia ahí esos archivos. La bola es un tono que se mueve con ella. Z y C son las palancas, Espacio lanza la bola y F1 da la ayuda.": "It is a separate program. The game's data is not included: you need PINBALL.DAT, FONT.DAT and the SOUND*.WAV files from the original Windows pinball (for example, from Windows XP). After installing it, go to the Games tab, press Control+E to open its folder and copy those files there. The ball is a tone that moves with it. Z and C are the flippers, Space launches the ball and F1 gives help.",
       "Falta un paso: copia PINBALL.DAT, FONT.DAT y los archivos SOUND*.WAV del pinball original de Windows a la carpeta del programa. En la pestaña Juegos, Control+E abre esa carpeta. Luego ábrelo con Control+J.": "One step is left: copy PINBALL.DAT, FONT.DAT and the SOUND*.WAV files from the original Windows pinball into the program's folder. In the Games tab, Control+E opens that folder. Then open it with Control+J.",
-      "Juego corto de exploración espacial, completo y gratis, con NVDA: mapa de estrellas, combate, comercio y diálogos.": "Short space exploration game, complete and free, with NVDA: star map, combat, trade and dialogs.",
-      "Es un programa aparte y trae el juego completo: no necesitas nada más. Habla en inglés o alemán, con NVDA o la voz de Windows. F3 da la ayuda de cada pantalla, Tab cambia de modo, las flechas mueven y Enter confirma. Ábrelo con Control+J en la pestaña Juegos.": "It is a separate program and includes the complete game: you need nothing else. It speaks English or German, with NVDA or the Windows voice. F3 gives help for each screen, Tab changes mode, the arrow keys move and Enter confirms. Open it with Control+J in the Games tab.",
-      "Para jugar, ve a la pestaña Juegos, elige Strange Adventures in Infinite Space y pulsa Control+J. F3 da la ayuda de cada pantalla.": "To play, go to the Games tab, choose Strange Adventures in Infinite Space and press Control+J. F3 gives help for each screen.",
-      "Strange Adventures in Infinite Space accesible": "Strange Adventures in Infinite Space accessible",
-      "Digital Eel (juego); versión accesible compartida en el foro de audiogames.net": "Digital Eel (game); accessible version shared on the audiogames.net forum",
       "Pieza que necesitan los mods de accesibilidad de Hades II; el launcher la instala sola.": "Component needed by the Hades II accessibility mods; the launcher installs it automatically.",
       "Hace que Hades II hable con NVDA. Lo necesitan los mods de accesibilidad; el launcher lo instala solo.": "Makes Hades II speak through NVDA. The accessibility mods need it; the launcher installs it automatically.",
       "Hace Hades II jugable con NVDA: menús leídos y listas para ir a puertas, recompensas y puntos de la base.": "Makes Hades II playable with NVDA: menus are read, and there are lists for going to doors, rewards and places in the base.",
@@ -23340,7 +22856,6 @@
       "Hace Puppergeist jugable con lector de pantalla.": "Makes Puppergeist playable with a screen reader.",
       "Por ahora el autor solo lo garantiza con la demo. Trae incluido el cargador MelonLoader. Si tienes la demo, elige su carpeta a mano en la pestaña Juegos.": "For now the author only guarantees it with the demo. The MelonLoader loader is included. If you have the demo, choose its folder by hand in the Games tab.",
       "Crusader Kings III en español o inglés con NVDA y solo teclado, leyendo los textos del propio juego.": "Crusader Kings III in Spanish or English with NVDA and only the keyboard, reading the game's own texts.",
-      "Habla español si el juego está en español. Es experimental y pide exactamente la versión 1.21.2 de Steam y NVDA. Instalarlo puede tardar un par de minutos. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access.": "It speaks Spanish if the game is in Spanish. It is experimental and requires exactly Steam version 1.21.2 and NVDA. Installing it may take a couple of minutes. The game is opened with the \"Crusader Kings III accesible\" shortcut on the Desktop, not from Steam. Do not use it together with CK3 Access.",
       "Para jugar, usa el acceso directo \"Crusader Kings III accesible\" del Escritorio, con NVDA abierto. Si abres el juego desde Steam, el mod no habla. Las teclas están en documents\\spanish\\ATAJOS.md, en la carpeta AppData\\Local\\GestorMods\\programas\\AccessibleCK3.": "To play, use the \"Crusader Kings III accesible\" shortcut on the Desktop, with NVDA open. If you open the game from Steam, the mod does not speak. The keys are in documents\\spanish\\ATAJOS.md, in the folder AppData\\Local\\GestorMods\\programas\\AccessibleCK3.",
       "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.": "The Return to Castle Wolfenstein campaign with NVDA: menus, missions, guiding sounds and described scenes.",
       "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el launcher los copia solo. Versión de prueba que cambia casi a diario.": "It is a separate engine (iortcw) that uses the files from your copy of the game; the launcher copies them by itself. A test version that changes almost daily.",
@@ -23365,7 +22880,6 @@
       "Dragon Age II con lector de pantalla. Atención: los avisos del mod están en ruso.": "Dragon Age II with a screen reader. Note: the mod's announcements are in Russian.",
       "Los mensajes propios del mod solo están en ruso; los textos del juego se leen en el idioma del juego. Lee menús, diálogos, inventario y combate, y camina solo hasta lo que elijas. El mismo instalador sirve para Origins y para Dragon Age II: elige Dragon Age II. Pide permiso de administrador e internet.": "The mod's own messages are only in Russian; the game's texts are read in the game's language. It reads menus, dialogs, inventory and combat, and walks by itself to whatever you choose. The same installer works for Origins and for Dragon Age II: choose Dragon Age II. It asks for administrator permission and needs internet.",
       "Age of the Ring, la estrategia de El Señor de los Anillos, con lector de pantalla. Avisos en ruso.": "Age of the Ring, the Lord of the Rings strategy game, with a screen reader. Announcements in Russian.",
-      "Necesitas Age of the Ring 10.0.2 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.": "You need Age of the Ring 10.0.2 in its standalone installation, with its own launcher. The mod's announcements are in Russian.",
       "The Life and Suffering of Prince Jerian completo con voz y solo teclado.": "All of The Life and Suffering of Prince Jerian with speech and only the keyboard.",
       "Trae BepInEx incluido. Habla en el idioma que tenga el juego. Las teclas están en JerianAccess-KEYS.txt, en la carpeta del juego.": "Includes BepInEx. It speaks whatever language the game is in. The keys are in JerianAccess-KEYS.txt, in the game's folder.",
       "La novela visual Aokana con lector de pantalla: diálogos, opciones, historial y menús.": "The visual novel Aokana with a screen reader: dialogs, options, history and menus.",
@@ -23574,12 +23088,6 @@
       "Cassette Beasts de principio a fin con lector de pantalla: menús, combates, caminos guiados y habilidades para moverse.": "Cassette Beasts from start to finish with a screen reader: menus, battles, guided paths and movement abilities.",
       "Habla en inglés con NVDA, JAWS o la voz de Windows. El juego debe abrirse con mods: usa el acceso directo \"Cassette Beasts con mods\" del Escritorio. La primera vez pregunta si activar los mods: pulsa Intro. Después, en Settings, la pestaña Accessibility Mod tiene dos ajustes recomendados.": "It speaks English with NVDA, JAWS or the Windows voice. The game must be opened with mods: use the \"Cassette Beasts con mods\" shortcut on the Desktop. The first time, it asks whether to turn on mods: press Enter. Afterwards, in Settings, the Accessibility Mod tab has two recommended settings.",
       "Para jugar con el mod usa el acceso directo \"Cassette Beasts con mods\" del Escritorio. Desde Steam se abre sin mods, salvo que pongas -load-mods en sus opciones de lanzamiento. La primera vez pregunta si activar los mods: pulsa Intro.": "To play with the mod, use the \"Cassette Beasts con mods\" shortcut on the Desktop. From Steam it opens without mods, unless you put -load-mods in its launch options. The first time, it asks whether to turn on mods: press Enter.",
-      "Juego de baloncesto con reglas FIBA, sonido 3D y narración en castellano, para jugar con teclado y lector de pantalla.": "Basketball game with FIBA rules, 3D sound and narration in Spanish, for playing with the keyboard and a screen reader.",
-      "Es un juego completo y gratis, no un mod. Mejor con auriculares. La primera vez propone \"Aprende a jugar\", una lección corta. F1 da las teclas durante un partido.": "It is a complete, free game, not a mod. Best with headphones. The first time, it suggests \"Aprende a jugar\" (Learn to play), a short lesson. F1 gives the keys during a match.",
-      "Para abrirlo, ve a la pestaña Juegos, elige Baloncesto Accesible y pulsa Control+J.": "To open it, go to the Games tab, choose Baloncesto Accesible and press Control+J.",
-      "Juego de baloncesto para jugar de oído, con voz grabada en español: partido completo, marcador, reloj y relato de jugadas.": "Basketball game for playing by ear, with recorded Spanish speech: a full match, score, clock and play-by-play.",
-      "Es un juego completo y gratis, no un mod. Se maneja con flechas e Intro. Trae partido de cuatro cuartos o una prueba corta.": "It is a complete, free game, not a mod. It is controlled with the arrow keys and Enter. Includes a four-quarter match or a short trial.",
-      "Para abrirlo, ve a la pestaña Juegos, elige Juego de Baloncesto Accesible (OL Producciones) y pulsa Control+J.": "To open it, go to the Games tab, choose Juego de Baloncesto Accesible (OL Producciones) and press Control+J.",
       "911 Operator con lector de pantalla: llamadas de emergencia, mapa de la ciudad y envío de unidades.": "911 Operator with a screen reader: emergency calls, city map and sending units.",
       "Trae BepInEx incluido. Habla en inglés. Antes de jugar, en Steam abre las propiedades del juego y desactiva \"Activar la interfaz de Steam\" (Steam overlay).": "Includes BepInEx. It speaks English. Before playing, in Steam open the game's properties and turn off \"Enable the Steam Overlay while in-game\".",
       "Antes de jugar, en Steam abre las propiedades del juego y desactiva \"Activar la interfaz de Steam\" (Steam overlay).": "Before playing, in Steam open the game's properties and turn off \"Enable the Steam Overlay while in-game\".",
@@ -23604,13 +23112,6 @@
       "Trae el programa GZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La página del autor está marcada para mayores de 18 por la violencia del juego.": "The GZDoom program is included. It speaks English. You need your own files from The Ultimate Doom and Doom II (Steam or GOG) or, at the very least, the free Freedoom; Heretic and Hexen only for their parts. It is played with the \"Toby\" shortcuts on the Desktop. The author's page is marked as over 18 because of the game's violence.",
       "En la página, confirma que tienes 18 años o más y baja \"Toby Accessibility Mod V 9.0 - Official Release\" (TobyAccessibilityMod_V9-0.zip, 162 MB). No hace falta cuenta. Después elige ese archivo.": "On the page, confirm that you are 18 or over and download \"Toby Accessibility Mod V 9.0 - Official Release\" (TobyAccessibilityMod_V9-0.zip, 162 MB). You do not need an account. Then choose that file.",
       "Se juega con los accesos directos del Escritorio que empiezan con \"Toby\". Necesitas The Ultimate Doom y Doom II (por ejemplo de Steam) o el Freedoom gratis; para Heretic y Hexen, esos juegos. El manual está en la carpeta \"Documents, Info, Help\" del mod.": "It is played with the shortcuts on the Desktop that start with \"Toby\". You need The Ultimate Doom and Doom II (for example from Steam) or the free Freedoom; for Heretic and Hexen, those games. The manual is in the mod's \"Documents, Info, Help\" folder.",
-      "Simulador de boxeo para jugar de oído: entrena en un gimnasio pequeño y pelea hasta el título mundial.": "Boxing simulator for playing by ear: train in a small gym and fight your way to the world title.",
-      "Es un juego completo y gratis, no un mod. Habla en inglés con tu lector de pantalla o la voz de Windows. Se juega con mando o teclado y conviene usar auriculares. Para empezar, elige \"Learn to box\" en el menú. El autor avisa que todavía es una versión de prueba.": "It is a complete, free game, not a mod. It speaks English through your screen reader or the Windows voice. It is played with a controller or keyboard, and headphones are recommended. To begin, choose \"Learn to box\" in the menu. The author says it is still a test version.",
-      "Para abrirlo, ve a la pestaña Juegos, elige The Long Count y pulsa Control+J.": "To open it, go to the Games tab, choose The Long Count and press Control+J.",
-      "Juego de estrategia espacial por turnos, versión moderna de Master of Orion, jugable entero con teclado y lector de pantalla.": "Turn-based space strategy game, a modern version of Master of Orion, fully playable with the keyboard and a screen reader.",
-      "Es el juego completo y gratis, con la accesibilidad ya puesta: no hace falta nada más. La descarga pesa 1 GB y ocupa unos 2,5 GB. Habla en inglés con NVDA, JAWS o la voz de Windows. Al abrir tarda unos segundos en hablar; si no oyes nada, pulsa Alt+Tab hasta la ventana del juego. F1 dice las teclas de cada pantalla y N termina el turno.": "It is the complete, free game with the accessibility already built in: nothing else is needed. The download is 1 GB and it takes up about 2.5 GB. It speaks English with NVDA, JAWS or the Windows voice. When it opens it takes a few seconds to speak; if you hear nothing, press Alt+Tab until you reach the game's window. F1 tells you the keys for each screen and N ends the turn.",
-      "Se abre con el acceso directo \"Remnants of the Precursors accesible\" del Escritorio. Tarda unos segundos en empezar a hablar.": "It is opened with the \"Remnants of the Precursors accesible\" shortcut on the Desktop. It takes a few seconds to start speaking.",
-      "Remnants of the Precursors accesible": "Remnants of the Precursors accessible",
       "Mario Kart 64 en PC con lector de pantalla y sonidos que te guían por la pista, avisan las curvas y los objetos.": "Mario Kart 64 on PC with a screen reader and sounds that guide you along the track and announce curves and items.",
       "Necesitas tu propia ROM de Mario Kart 64, la versión de Estados Unidos en formato .z64; la europea no sirve. La primera vez pregunta \"No O2R files found. Generate one now?\": responde que sí, elige tu ROM y espera unos minutos. Habla en inglés. Usa auriculares: si el motor suena en el centro, vas bien. Mayúsculas izquierda acelera, las flechas giran y los ajustes están en Options, Accessibility.": "You need your own Mario Kart 64 ROM, the United States version in .z64 format; the European one does not work. The first time, it asks \"No O2R files found. Generate one now?\": answer yes, choose your ROM and wait a few minutes. It speaks English. Use headphones: if the engine sounds in the center, you are on course. Left Shift accelerates, the arrow keys steer and the settings are in Options, Accessibility.",
       "Necesitas tu ROM de Mario Kart 64 de Estados Unidos (.z64). Para abrirlo, ve a la pestaña Juegos, elige Super Blind Kart y pulsa Control+J. La primera vez, responde que sí y elige la ROM.": "You need your Mario Kart 64 ROM from the United States (.z64). To open it, go to the Games tab, choose Super Blind Kart and press Control+J. The first time, answer yes and choose the ROM.",
@@ -23695,15 +23196,6 @@
       "YARG, juego de ritmo gratis de guitarra, bajo, batería y voz, para tocar de oído con lector de pantalla.": "YARG, a free rhythm game with guitar, bass, drums and vocals, for playing by ear with a screen reader.",
       "Es un programa aparte, en inglés: él mismo baja YARG y el mod, los actualiza y descarga canciones. En la pestaña Game elige instalar YARG y el mod, y después Play YARG. Usa la versión Stable. Quitarlo del launcher no borra el YARG que bajó.": "It is a separate program, in English: it downloads YARG and the mod by itself, updates them and downloads songs. In the Game tab choose to install YARG and the mod, and then Play YARG. Use the Stable version. Removing it from the launcher does not delete the YARG it downloaded.",
       "Para abrirlo, ve a la pestaña Juegos, elige YARG y pulsa Control+J. En su pestaña Game, instala YARG con el mod.": "To open it, go to the Games tab, choose YARG and press Control+J. In its Game tab, install YARG with the mod.",
-      "Parchís accesible para jugar con teclado contra la computadora o con otras personas en el mismo equipo.": "Accessible Parcheesi for playing with the keyboard against the computer or with other people on the same computer.",
-      "En español, inglés y francés. Es un juego completo y gratis, no un mod. Tiene tutorial hablado, tres niveles de dificultad y guarda la partida sola. Todavía no tiene juego por internet. F2 pone la pausa.": "In Spanish, English and French. It is a complete, free game, not a mod. It has a spoken tutorial, three difficulty levels and saves the game by itself. It has no internet play yet. F2 pauses.",
-      "Para abrirlo, ve a la pestaña Juegos, elige Parcheesi Access y pulsa Control+J.": "To open it, go to the Games tab, choose Parcheesi Access and press Control+J.",
-      "Audiojuego de peleas y aventura de Dragon Ball Z hecho por fans, para jugar todo de oído.": "Fan-made Dragon Ball Z fighting and adventure audio game, for playing entirely by ear.",
-      "Es un juego completo y gratis, del autor de The Long Count. Habla en inglés con tu lector de pantalla o la voz de Windows. Se juega con teclado o mando de Xbox. Por ahora tiene los tres primeros capítulos y se actualiza solo.": "It is a complete, free game, from the author of The Long Count. It speaks English through your screen reader or the Windows voice. It is played with the keyboard or an Xbox controller. For now it has the first three chapters, and it updates itself.",
-      "Para abrirlo, ve a la pestaña Juegos, elige DBZ: Stories Untold y pulsa Control+J.": "To open it, go to the Games tab, choose DBZ: Stories Untold and press Control+J.",
-      "El audiojuego de disparos Treasure Hunt, de 2004, rehecho para que hable con tu lector de pantalla.": "The 2004 shooting audio game Treasure Hunt, remade so that it speaks through your screen reader.",
-      "Es un juego completo y gratis, no un mod. Está en inglés y chino; el idioma se cambia en el menú principal. Conserva las voces grabadas del original.": "It is a complete, free game, not a mod. It is in English and Chinese; the language is changed in the main menu. It keeps the original's recorded voices.",
-      "Para abrirlo, ve a la pestaña Juegos, elige Treasure Hunt y pulsa Control+J.": "To open it, go to the Games tab, choose Treasure Hunt and press Control+J.",
       "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.": "Speech interface for playing World of Warcraft: Forever without sight: menus, combat, quests and sound navigation.",
       "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".": "It is the version of Sku for WoW: Forever. Its authors' installer opens, accessible and in English or German: it finds your WoW folder and downloads everything it needs. Have WoW installed and closed. Windows asks for administrator permission. To update it, use the \"Sku-Ever Updater\" shortcut.",
       "El juego de disparos Hatred con NVDA: menús, objetivos, ayuda para apuntar, buscador de objetos y caminar solo.": "The shooter Hatred with NVDA: menus, objectives, aiming help, object finder and auto-walk.",
@@ -23749,12 +23241,10 @@
       "Dragon Ball Z Budokai 3 HD (versión de PC accesible)": "Dragon Ball Z Budokai 3 HD (accessible PC version)",
       "Diablo II clásico (1.14b)": "Diablo II classic (1.14b)",
       "Fire Emblem: The Sacred Stones (GBA, con tu ROM)": "Fire Emblem: The Sacred Stones (GBA, with your ROM)",
-      "Friday Night Funkin' accesible (versión web)": "Friday Night Funkin' accessible (web version)",
       "Grand Theft Auto III (GTA 3, clásico)": "Grand Theft Auto III (GTA 3, classic)",
       "Infinity Blade II (port de PC)": "Infinity Blade II (PC port)",
       "JVPAGames (juegos de emulador accesibles)": "JVPAGames (accessible emulator games)",
       "ORAS Access (Pokémon Rubí Omega y Zafiro Alfa)": "ORAS Access (Pokémon Omega Ruby and Alpha Sapphire)",
-      "Parcheesi Access (parchís)": "Parcheesi Access",
       "Pocket Accessibility (Pokémon de Game Boy)": "Pocket Accessibility (Game Boy Pokémon)",
       "Fangames de Pokémon Essentials": "Pokémon Essentials fan games",
       "Pokémon Stadium (Nintendo 64, con tu ROM)": "Pokémon Stadium (Nintendo 64, with your ROM)",
@@ -23765,7 +23255,6 @@
       "Soulcalibur II (versión de PC accesible)": "Soulcalibur II (accessible PC version)",
       "Soul Calibur III (versión de PC accesible)": "Soul Calibur III (accessible PC version)",
       "3D Pinball Space Cadet (versión accesible)": "3D Pinball Space Cadet (accessible version)",
-      "Strange Adventures in Infinite Space (versión accesible)": "Strange Adventures in Infinite Space (accessible version)",
       "Tetris de Game Boy": "Game Boy Tetris",
       "YARG (juego de ritmo) accesible": "YARG (rhythm game) accessible",
       "Dragon Ball Z: Budokai Tenkaichi 3 (imagen de PS2)": "Dragon Ball Z: Budokai Tenkaichi 3 (PS2 image)",
@@ -23781,7 +23270,6 @@
       "BepInEx 5 (64 bits)": "BepInEx 5 (64-bit)",
       "BizHawk (emulador)": "BizHawk (emulator)",
       "Cyber Quest: accesibilidad": "Cyber Quest: accessibility",
-      "DBZ: Stories Untold (audiojuego)": "DBZ: Stories Untold (audio game)",
       "Dark Place Access y Journal": "Dark Place Access and Journal",
       "Equipo BepInEx": "BepInEx team",
       "Fire Emblem: Three Houses (emulador Eden)": "Fire Emblem: Three Houses (Eden emulator)",
@@ -23797,14 +23285,16 @@
       "Samurai Shodown V Special: narrador": "Samurai Shodown V Special: narrator",
       "Sku75 y colaboradores": "Sku75 and contributors",
       "The Belfry (钟塔): accesibilidad": "The Belfry (钟塔): accessibility",
-      "The Long Count (boxeo)": "The Long Count (boxing)",
       "The NOexistenceN of Lilith: accesibilidad": "The NOexistenceN of Lilith: accessibility",
       "The NOexistenceN of you AND me: accesibilidad": "The NOexistenceN of you AND me: accessibility",
       "Toby Accessibility Mod (Doom, Heretic y Hexen)": "Toby Accessibility Mod (Doom, Heretic and Hexen)",
       "TransparentHer (透明的她与真实的我): accesibilidad": "TransparentHer (透明的她与真实的我): accessibility",
-      "Treasure Hunt (audiojuego)": "Treasure Hunt (audio game)",
       "gitana83 y Sku75": "gitana83 and Sku75",
-      "El programa y el catálogo ya están también en inglés. El idioma se elige en el menú Ver, Idioma del programa, y cambia al volver a abrir.": "The program and the catalog are now also in English. Choose the language in the View menu, Program language (Ver, Idioma del programa in Spanish); it changes the next time you open it."
+      "Listo. Si tenías una versión muy vieja de estos mods, borra de la carpeta Content del juego la carpeta Mods y los archivos modimporter.py y mod.log. Abre el juego desde Steam. Los subtítulos se leen si la opción Subtítulos del juego está activada.": "Done. If you had a very old version of these mods, delete the Mods folder and the files modimporter.py and mod.log from the game's Content folder. Open the game from Steam. Subtitles are read when the game's Subtitles option is on.",
+      "Habla español si el juego está en español. Es experimental y pide la versión 1.21 de Steam (cualquier 1.21.x) y un lector de pantalla. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access. La versión 14.0 del launcher es la 0.14.0 del autor, que corrigió su numeración.": "It speaks Spanish if the game is in Spanish. It is experimental and needs the Steam version 1.21 (any 1.21.x) and a screen reader. Open the game with the \"Crusader Kings III accesible\" shortcut on the Desktop, not from Steam. Do not use it together with CK3 Access. Version 14.0 in the launcher is the author's 0.14.0, after they corrected their numbering.",
+      "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\". La versión 1.2.0.3 del launcher es la 1.0.3 del autor, que es más reciente que su 1.2.0.": "Reads menus, dialogs and objects with your screen reader and adds sound cues. It needs MelonLoader, which the launcher installs automatically. When the game opens you should hear \"Accessibility Mod Loaded\". Version 1.2.0.3 in the launcher is the author's 1.0.3, which is more recent than their 1.2.0.",
+      "Necesitas Age of the Ring 10.1.1 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.": "You need Age of the Ring 10.1.1 in its standalone installation, with its own launcher. The mod's announcements are in Russian.",
+      "El catálogo tiene más de veinte mods al día y queda solo con mods: ya no trae juegos completos. Los mods en pruebas ahora avisan también de sus versiones de prueba, y ya no se ofrece por error una versión más vieja.": "The catalog has more than twenty updated mods and now holds only mods: complete games are gone. Beta mods now also tell you about their test versions, and an older version is no longer offered by mistake."
     }
   }
 }
