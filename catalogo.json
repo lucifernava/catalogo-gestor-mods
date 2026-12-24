@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-23 12:48:14",
+  "actualizado": "2026-12-23 20:12:02",
   "programa": {
     "version": "0.9.2",
     "notas": "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.",
@@ -8158,7 +8158,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.118",
+      "version": "0.2.119",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8172,9 +8172,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.118/Visions-of-Grandshelt-0.2.118-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.119/Visions-of-Grandshelt-0.2.119-Windows.zip",
         "tipo": "zip",
-        "sha256": "2bff282118b82f2f8d5548aecf68a1e93a3ad6ae7d71f3e2d6a6dc505e55669b",
+        "sha256": "c05aeb15f2e335235c077c8bfb35896f8987f0e042810bd05258d5e97a127b1d",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8201,7 +8201,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "c989eceaafd1a3d1745243b645c2c90461d1b346fa0738db6733958b8f5d8fb4"
+          "sha256": "6228313ca56b14854a303c447e12a3e210940ed4adda4a93b8df2311f826c971"
         }
       },
       "agregado": "2026-12-14"
@@ -8283,7 +8283,7 @@
       "id": "mkx-accessibility",
       "nombre": "MKX Access",
       "juego": "mortal-kombat-x",
-      "version": "1.1.2",
+      "version": "1.1.4",
       "autor": "ItsTBlaze",
       "descripcion": "Lee los menús de Mortal Kombat X y añade sonidos en las peleas; trae instrucciones en español.",
       "descripcion_larga": "Para la versión de Steam. Unos 2 segundos después de abrir el juego debe oírse \"MKX Access\" y \"cargado\". La guía en español queda junto al juego: MKXAccess-LEEME.txt.",
@@ -8299,9 +8299,9 @@
       "pagina": "https://github.com/ItsTBlaze/MKX-accessibility",
       "descarga": {
         "origen": "directo",
-        "url": "https://raw.githubusercontent.com/ItsTBlaze/MKX-accessibility/255113fdd0a6569e53f56ba5f4a48e3fbc798564/download/MKXAccess.zip",
+        "url": "https://raw.githubusercontent.com/ItsTBlaze/MKX-accessibility/87f5ee04e56cdf270a64f95e1ea0b53d74efd083/download/MKXAccess.zip",
         "tipo": "zip",
-        "sha256": "0693ee001afe6dfcb254c3b5cc05cadac9a381da9302427d4425acbd0db1404b",
+        "sha256": "3f741486c9efe18690d1f9df2710c9697c9bed4f941d5a97f641cdf330b6f054",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -8331,7 +8331,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Binaries/Retail/MKXAccess.asi",
-          "sha256": "c0e9be333ae40ba2bf34a765fbdd5fd6aead636a606b9d8522db7f3695238d27"
+          "sha256": "0146b82832e74aa474402a7bd6d3de719aa2dd7100972051232088996670fd2e"
         }
       },
       "agregado": "2026-12-14"
@@ -9648,7 +9648,7 @@
       "id": "nocturne-access",
       "nombre": "Nocturne Access",
       "juego": "smt-nocturne",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "autor": "Artemis626",
       "descripcion": "Hace Shin Megami Tensei III Nocturne HD Remaster jugable de principio a fin con NVDA.",
       "descripcion_larga": "Paquete completo con MelonLoader 0.6.1 incluido. Se recomienda el DLC gratuito Chronicle Pack. La guía y las teclas quedan en la carpeta Nocturne Access del juego.",
@@ -9661,9 +9661,9 @@
         "origen": "github",
         "repositorio": "Artemis626/nocturne-access",
         "patron_archivo": "NocturneAccess-*-full.zip",
-        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.5/NocturneAccess-1.0.5-full.zip",
+        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.6/NocturneAccess-1.0.6-full.zip",
         "tipo": "zip",
-        "sha256": "b2e4b775da5ffe2c86d293f3cf113807a14bc2de0db96b13bcff8d48f21f6c35",
+        "sha256": "83ea09127cc5c08c5c0f4dddf76e17b1b173502da39b9c3eb80db4f2703b5f01",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9681,7 +9681,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/NocturneAccess.dll",
-          "sha256": "988ff74a902b89105617ff22469ebae3b8ec2567c3c47149177432981452907d"
+          "sha256": "3a8d92e18a5346d192413eb32e79626b7ab8d080289fe93df66325b55166a8f1"
         }
       },
       "agregado": "2026-12-14"
@@ -11909,7 +11909,7 @@
       "id": "cod4-access",
       "nombre": "CoD4 Access",
       "juego": "call-of-duty-4",
-      "version": "1.0",
+      "version": "1.15",
       "autor": "MadnessInnsmouth",
       "descripcion": "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare.",
       "descripcion_larga": "Solo para la campaña de un jugador: no lo uses en el multijugador, que tiene antitrampas. Descarga directa de la página del autor; la huella la calculó el launcher y fue aprobada a mano.",
@@ -12228,7 +12228,7 @@
       "id": "poe2-access",
       "nombre": "Poe2Access (Path of Exile 2)",
       "juego": "path-of-exile-2",
-      "version": "2026.12.20",
+      "version": "2026.12.23",
       "autor": "Ali-Bueno",
       "descripcion": "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
@@ -12251,9 +12251,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/poe2-access",
         "patron_archivo": "Poe2Access.zip",
-        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.20/Poe2Access.zip",
+        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.23/Poe2Access.zip",
         "tipo": "zip",
-        "sha256": "3ab04831f0944c2d98bad5d67b31d749c418db49b60be907de056e31437ab070",
+        "sha256": "ffd7efe33f1ddfd8f52ee2edb9e33df4fa2cd910be6c5d992441dfca60871e25",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -15435,7 +15435,7 @@
       "id": "rtcw-accessibility",
       "nombre": "Return to Castle Wolfenstein accesible",
       "juego": "rtcw",
-      "version": "rtcw-test-409",
+      "version": "rtcw-test-410",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
       "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el launcher los copia solo. Versión de prueba que cambia casi a diario.",
@@ -15447,9 +15447,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/RTCW-accessibility-mode",
         "patron_archivo": "rtcw-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-409/rtcw-accessibility-rtcw-test-409-windows.zip",
+        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-410/rtcw-accessibility-rtcw-test-410-windows.zip",
         "tipo": "zip",
-        "sha256": "c2fbba6532d7b30edbd120abf00b4dc73aa1ff3d35abbcd14eeb9b052f390f96",
+        "sha256": "339bd9cc7d5196b74ec4f687e1b258eb4ab9bb2f32e408f302c1d4288eaf1e1c",
         "patron_etiqueta": "rtcw-test-*",
         "huella_origen": "publicada por GitHub"
       },
@@ -21585,7 +21585,7 @@
       "id": "soulcalibur-3-access",
       "nombre": "Soulcalibur III Access",
       "juego": "soulcalibur-3-access",
-      "version": "0.9.15",
+      "version": "0.9.16",
       "autor": "Bartholomue",
       "descripcion": "Soul Calibur III en PC con lector de pantalla: menús, historia, tienda, creación de personajes y sonidos en las peleas.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de PlayStation 2, versión de Estados Unidos, en .iso o en .bin con .cue; no viene incluida. La primera vez pregunta si baja la versión de PC del juego (gratis), busca tu disco en Descargas, Escritorio y Documentos o te deja elegirlo, y prepara el juego: tarda unos 20 minutos y va diciendo cada paso. Habla en inglés. Mantener Tab abre sus opciones y G describe lo elegido. Se actualiza solo, preguntando antes. Quitarlo del launcher no borra el juego de PC que bajó.",
@@ -21597,9 +21597,9 @@
         "origen": "github",
         "repositorio": "Bartholomue/Soul-Calibur-3-Access",
         "patron_archivo": "SoulCalibur3Access-*.zip",
-        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.15/SoulCalibur3Access-0.9.15.zip",
+        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.16/SoulCalibur3Access-0.9.16.zip",
         "tipo": "zip",
-        "sha256": "f489a11eb50c3cb5382d981ad5dfcf4f8a1feb874627f56d0e333091227cd293",
+        "sha256": "30325ee74258fc2f00cd6002250495a683c370f7f959b504bc35fa05c87d0ce7",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21624,7 +21624,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SC3Access/SC3Access.dll",
-          "sha256": "886237d3e3df2e90f56c155b6e07afea6e752c75facc2c31c25f73425780d14e"
+          "sha256": "71f52cd2f9d94f724e39f8124b25ccc78a6219986e5b040d5e7b837ec2c8c5b3"
         }
       },
       "agregado": "2026-12-22"
@@ -21778,7 +21778,7 @@
       "id": "wide-ocean-access",
       "nombre": "Wide Ocean Big Jacket Access",
       "juego": "wide-ocean-big-jacket",
-      "version": "1.2.1",
+      "version": "1.2.2",
       "autor": "shaysters",
       "descripcion": "La historia de campamento Wide Ocean Big Jacket sin ver: diálogos, lugares descritos y una guía de sonido para caminar.",
       "descripcion_larga": "Habla en inglés con tu lector de pantalla o la voz de Windows, y también en braille. Necesita BepInEx 5, que el launcher instala solo. Avanzar página y Retroceder página recorren lo que hay alrededor, G te guía con sonidos y Mayúsculas+G camina solo.",
@@ -21793,9 +21793,9 @@
         "origen": "github",
         "repositorio": "shaysters/wide-ocean-access",
         "patron_archivo": "WideOceanBigJacketAccess.zip",
-        "url": "https://github.com/shaysters/wide-ocean-access/releases/download/v1.2.1/WideOceanBigJacketAccess.zip",
+        "url": "https://github.com/shaysters/wide-ocean-access/releases/download/v1.2.2/WideOceanBigJacketAccess.zip",
         "tipo": "zip",
-        "sha256": "96892e2d9d8a4db38a8335d336da36f6748eccf0bd68de814c487c100d9ebf06",
+        "sha256": "0f2d460664bda7201aa29068f0f9b88d0edee9e4ca8cdd22276985516705bad4",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21814,7 +21814,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/WideOceanBigJacketAccess/WideOceanBigJacketAccess.dll",
-          "sha256": "19dbd1b2bc69e8214b74528068ceca516c28a7f4bcbf6152320a983913a50277"
+          "sha256": "d6787fd34d7c39cca4f3f8e4ce1e34ce2d505da8e54877ecf15dafbb27933519"
         }
       },
       "agregado": "2026-12-22"
@@ -22047,7 +22047,7 @@
       "id": "sku-ever",
       "nombre": "Sku-Ever (World of Warcraft: Forever)",
       "juego": "wow-forever",
-      "version": "0.99",
+      "version": "1.01",
       "autor": "gitana83 y Sku75",
       "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
       "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
@@ -22060,7 +22060,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-Ever",
         "patron_archivo": "Sku-Ever-Installer.exe",
-        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v0.99/Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.01/Sku-Ever-Installer.exe",
         "tipo": "exe",
         "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
         "huella_origen": "publicada por GitHub"
@@ -22081,7 +22081,7 @@
       "id": "hatred-access",
       "nombre": "Hatred Access",
       "juego": "hatred",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "autor": "liliancoghlan1-tech",
       "descripcion": "El juego de disparos Hatred con NVDA: menús, objetivos, ayuda para apuntar, buscador de objetos y caminar solo.",
       "descripcion_larga": "Juego para adultos, muy violento. Habla en inglés y solo con NVDA. Sirve solo para la versión de Steam 20919581; si tienes otra, el instalador avisa y no cambia nada. M repite la opción del menú, O dice el objetivo y H la salud. Es una versión de prueba.",
@@ -22093,9 +22093,9 @@
         "origen": "github",
         "repositorio": "liliancoghlan1-tech/hatred-access",
         "patron_archivo": "HatredAccess-*.zip",
-        "url": "https://github.com/liliancoghlan1-tech/hatred-access/releases/download/v0.1.0/HatredAccess-0.1.0.zip",
+        "url": "https://github.com/liliancoghlan1-tech/hatred-access/releases/download/v0.2.0/HatredAccess-0.2.0.zip",
         "tipo": "zip",
-        "sha256": "6587c66ab421d4fa15f659bd6f5d319b70e3d873854ac1d448ac0e8c95cee2a9",
+        "sha256": "a634e6d27178e692825a8c2a58c47190a7baf837583c6082ea643d4edd4298ed",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
