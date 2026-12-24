@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-24 13:06:08",
+  "actualizado": "2026-12-24 13:16:14",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -11739,7 +11739,7 @@
       "id": "dq11-access",
       "nombre": "DQ11 Access",
       "juego": "dragon-quest-11",
-      "version": "1.0.58",
+      "version": "1.0.59",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para Dragon Quest XI S: Definitive Edition.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11750,16 +11750,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.58.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.59.exe",
         "tipo": "exe",
-        "sha256": "5bb9d066b28fdf0d3e28ba8bf7bc10b4e4e35d8c5acfdd8bbad33256a5d644be",
+        "sha256": "823fd66d8f017bb7c5e97b23762e3d3970f7d985e27db619f0dc4d9b8b56eb16",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "DQ11Access_Setup_1.0.58.exe",
+            "archivo": "DQ11Access_Setup_1.0.59.exe",
             "vigilar": [
               "{juego}"
             ]
