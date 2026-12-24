@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-23 20:12:02",
+  "actualizado": "2026-12-24 10:55:48",
   "programa": {
     "version": "0.9.2",
     "notas": "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.",
@@ -5683,7 +5683,7 @@
       "id": "persona-3-access",
       "nombre": "Arcana (Persona 3 Reload)",
       "juego": "persona-3-reload",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "autor": "ChipsAhoiMcCoy",
       "descripcion": "Arcana: accesibilidad para Persona 3 Reload con sonidos para moverse; habla en español.",
       "descripcion_larga": "Lee el juego con tu lector de pantalla y añade tonos de pared, sonar de personas y puertas, y caminar solo a cualquier lugar. Versión beta. Ajustes y registros en AppData\\Local\\Arcana. Varios idiomas del mod, incluido el español.",
@@ -5722,9 +5722,9 @@
         "origen": "github",
         "repositorio": "ChipsAhoiMcCoy/persona-3-access",
         "patron_archivo": "arcana-*.zip",
-        "url": "https://github.com/ChipsAhoiMcCoy/arcana/releases/download/v0.12.0/arcana-0.12.0.zip",
+        "url": "https://github.com/ChipsAhoiMcCoy/arcana/releases/download/v0.13.0/arcana-0.13.0.zip",
         "tipo": "zip",
-        "sha256": "b8901c34cab1e3bee109b8f6966f20489142127bc46fbf47509e919d9c74481d",
+        "sha256": "a4c2592d9c41183537daa55e55504a89d4e608f0bfc9c57e4bd4a248687a7258",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5747,7 +5747,7 @@
         ],
         "huella": {
           "ruta": "{juego}/P3R/Binaries/Win64/Arcana/arcana.dll",
-          "sha256": "3970bad6e118296184d35fa260608801eb60d47954c9efdfbd8d61d613ecf991"
+          "sha256": "83d1b5f3388e927cf915eb611f5e4016888fec00816254a84f4a752cdbf6c35f"
         }
       },
       "agregado": "2026-12-14"
@@ -8158,7 +8158,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.119",
+      "version": "0.2.120",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8172,9 +8172,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.119/Visions-of-Grandshelt-0.2.119-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.120/Visions-of-Grandshelt-0.2.120-Windows.zip",
         "tipo": "zip",
-        "sha256": "c05aeb15f2e335235c077c8bfb35896f8987f0e042810bd05258d5e97a127b1d",
+        "sha256": "560052573e1331ad682e721107eb9e3062a6bfa7253448906a423ea04fa32680",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8201,7 +8201,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "6228313ca56b14854a303c447e12a3e210940ed4adda4a93b8df2311f826c971"
+          "sha256": "df3cfe3f6513397d604415065f83c7389b99f8c211c5c6517393c6ff862e8150"
         }
       },
       "agregado": "2026-12-14"
@@ -9690,7 +9690,7 @@
       "id": "oniaccess",
       "nombre": "Vision Not Included (Oxygen Not Included)",
       "juego": "oxygen-not-included",
-      "version": "1.8.2",
+      "version": "1.9.0",
       "autor": "rashadnaqeeb",
       "descripcion": "Vision Not Included: hace Oxygen Not Included jugable a ciegas; el mod habla en español.",
       "descripcion_larga": "Se instala en Documentos\\Klei\\OxygenNotIncluded\\mods\\local\\OniAccess. Falta activarlo: descarga EnableMod.exe de la página del mod y ejecútalo, o usa el Steam Workshop. En Steam quita el overlay en el juego y el atajo de captura de pantalla.",
@@ -9708,9 +9708,9 @@
         "origen": "github",
         "repositorio": "rashadnaqeeb/OniAccess",
         "patron_archivo": "release.zip",
-        "url": "https://github.com/rashadnaqeeb/VisionNotIncluded/releases/download/v1.8.2/release.zip",
+        "url": "https://github.com/rashadnaqeeb/VisionNotIncluded/releases/download/v1.9.0/release.zip",
         "tipo": "zip",
-        "sha256": "e404001030d7aa53f239c608d34d7adfe6495d9696fe7b88b9a24956309164d2",
+        "sha256": "a722204ca36fdcc778cb9742310e60bd37c89c0307a5be080e627428a9e36d83",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9732,7 +9732,7 @@
         ],
         "huella": {
           "ruta": "{documentos}/Klei/OxygenNotIncluded/mods/local/OniAccess/OniAccess.dll",
-          "sha256": "1121a093dea80482975bd59c169f5c2eca44f209135cffee4124d92493fa3cb1"
+          "sha256": "580897ad53b04d0a068f621d8c5866346b0914e6667454ac0ae01fd03a4d32ad"
         }
       },
       "agregado": "2026-12-14"
@@ -10008,7 +10008,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -10022,9 +10022,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.0/PokeEssentialsAccess_v1.0.0.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.1/PokeEssentialsAccess_v1.0.1.zip",
         "tipo": "zip",
-        "sha256": "4e54fa90c0188bb644339cb357ebc2cd641c752b9a98a1c38f9064c5443729f6",
+        "sha256": "9ef2b1632992c353ad4f2fbac5d09a14f129fb07a3e8b7b3e2cec6da637766a8",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12228,7 +12228,7 @@
       "id": "poe2-access",
       "nombre": "Poe2Access (Path of Exile 2)",
       "juego": "path-of-exile-2",
-      "version": "2026.12.23",
+      "version": "2026.12.24",
       "autor": "Ali-Bueno",
       "descripcion": "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
@@ -12251,9 +12251,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/poe2-access",
         "patron_archivo": "Poe2Access.zip",
-        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.23/Poe2Access.zip",
+        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.24/Poe2Access.zip",
         "tipo": "zip",
-        "sha256": "ffd7efe33f1ddfd8f52ee2edb9e33df4fa2cd910be6c5d992441dfca60871e25",
+        "sha256": "b986b9d372e1039c3905cb3e999b7697ab293d14afba366a9fe0ea7a306a3038",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13044,7 +13044,7 @@
       "id": "sims-access",
       "nombre": "Sims Accessibility",
       "juego": "the-sims-legacy",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "autor": "gomods1",
       "descripcion": "Los Sims (Legacy Collection de Steam) con lector de pantalla: cada pantalla leída, mapa de la casa y narrador.",
       "descripcion_larga": "Para la versión de Steam de 2025. Control+F1 dice las teclas de la pantalla; Control+Shift+F1 abre el manual en el idioma del juego.",
@@ -13057,9 +13057,9 @@
         "origen": "github",
         "repositorio": "gomods1/sims1_access",
         "patron_archivo": "SimsAccess-v*.zip",
-        "url": "https://github.com/gomods1/sims1_access/releases/download/v0.4.0/SimsAccess-v0.4.0.zip",
+        "url": "https://github.com/gomods1/sims1_access/releases/download/v0.5.0/SimsAccess-v0.5.0.zip",
         "tipo": "zip",
-        "sha256": "275f1f077ddf71616250fc422516b68500feb91f3f41ca545ff4ae7b48c6719e",
+        "sha256": "019bcfd005f4b47e8f362d2fcce2392b8ff830576fece92ea640b980b9daee3a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13078,7 +13078,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SimsAccess/SimsAccess.dll",
-          "sha256": "8b5a5bf95546214171baa5b8000846e3729f6a3bb11f53bd27cdc64e17ee915d"
+          "sha256": "8ee923aa4a752b8583c41e360c02521aa67b9a18f42ae18ba12b42c2a54bc67e"
         }
       },
       "agregado": "2026-12-17"
@@ -13087,7 +13087,7 @@
       "id": "sims2-access",
       "nombre": "Sims 2 Accessibility",
       "juego": "the-sims-2-legacy",
-      "version": "0.13.0",
+      "version": "0.14.1",
       "autor": "gomods1",
       "descripcion": "Los Sims 2 (Legacy Collection de Steam) con lector de pantalla: pantallas, mapa con sonidos y narrador.",
       "descripcion_larga": "Para la versión actual de Steam. Va en EP9\\TSBin, junto a Sims2EP9.exe. Necesita un lector de pantalla (NVDA, JAWS o Narrador). Control+F1 dice las teclas; Control+Shift+F1 abre el manual.",
@@ -13100,9 +13100,9 @@
         "origen": "github",
         "repositorio": "gomods1/sims2",
         "patron_archivo": "Sims2Access-v*.zip",
-        "url": "https://github.com/gomods1/sims2/releases/download/v0.13.0/Sims2Access-v0.13.0.zip",
+        "url": "https://github.com/gomods1/sims2/releases/download/v0.14.1/Sims2Access-v0.14.1.zip",
         "tipo": "zip",
-        "sha256": "2579f5a529b7e1e827406e600ec5996c39c7659da289ca4a928c78aeb392f5a0",
+        "sha256": "d88021cfe62a57ceda9095751c63c73a13dde96eea70e9de906a65cd285e872f",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13121,7 +13121,7 @@
         ],
         "huella": {
           "ruta": "{juego}/EP9/TSBin/Sims2Access/Sims2Access.dll",
-          "sha256": "c6e24b3e2224161ec81a508db44b5873525b6c394171e59b48770069337caf0d"
+          "sha256": "cd486760899acafb2d0714242e3d15abbef2093dcc8f56768831dad8f80672ea"
         }
       },
       "agregado": "2026-12-17"
@@ -18258,7 +18258,7 @@
       "id": "manosaba-a11y",
       "nombre": "Magical Girl Witch Trials: accesibilidad",
       "juego": "manosaba",
-      "version": "0.1.0.0",
+      "version": "0.1.1.1",
       "autor": "Nornageste-mh",
       "descripcion": "La novela Magical Girl Witch Trials con voz en historia, opciones y menús.",
       "descripcion_larga": "Trae BepInEx incluido. La primera vez tarda bastante en abrir.",
@@ -18270,9 +18270,9 @@
         "origen": "github",
         "repositorio": "Nornageste-mh/ManosabaForAccessibility",
         "patron_archivo": "ManosabaA11y-*.zip",
-        "url": "https://github.com/Nornageste-mh/ManosabaForAccessibility/releases/download/v0.1.0.0/ManosabaA11y-0.1.0.0.zip",
+        "url": "https://github.com/Nornageste-mh/ManosabaForAccessibility/releases/download/v0.1.1.1/ManosabaA11y-0.1.1.1.zip",
         "tipo": "zip",
-        "sha256": "186fe4a9431869468960166379fde524422069c2c45c39eba9195ddd51c023e2",
+        "sha256": "0f66cba6e8d1288f7dd454bf3eccb192fc5e4d08a1664a15279320591675ad8a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -18291,7 +18291,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/manosaba_a11y/ManosabaA11y.dll",
-          "sha256": "1471bb8a09c29a0097dca68abf7fbfc631c3aabd50575ce28711faa3c3dee1d2"
+          "sha256": "4723bab7eeb947257466de2baae55bf50fe0ca50b65413d8a788e224046fa466"
         }
       },
       "agregado": "2026-12-18"
@@ -19015,7 +19015,7 @@
       "id": "hometown-store-access",
       "nombre": "Hometown Store Access",
       "juego": "hometown-store",
-      "version": "1.5.8",
+      "version": "1.5.9",
       "autor": "wightfall",
       "descripcion": "El juego de atender una tienda Hometown Store con voz, teclado y mando.",
       "descripcion_larga": "Trae BepInEx incluido.",
@@ -19031,9 +19031,9 @@
         "origen": "github",
         "repositorio": "wightfall/HometownStoreAccess",
         "patron_archivo": "HometownStoreAccess-*.zip",
-        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.8/HometownStoreAccess-1.5.8.zip",
+        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.9/HometownStoreAccess-1.5.9.zip",
         "tipo": "zip",
-        "sha256": "a9ed2c308e8652760b3a1d307d6245284e6633e9ace461f5ff104fe88e392962",
+        "sha256": "ed817b379b9de36846be0c06bcd8fb9c391311ea14b00e30f96395e0ecfb2127",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19052,7 +19052,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/HometownStoreAccess/HometownStoreAccess.Core.dll",
-          "sha256": "7e41deee320b61b0c3386a73ba494dcd1a2c5b044bf0393ed637e9b02a27094c"
+          "sha256": "0931d742acda1c2f9f6f88c742ee7e8bc389e44f9d2f8906b43bd641de55f62a"
         }
       },
       "agregado": "2026-12-18"
@@ -20008,7 +20008,7 @@
       "id": "gibbous-access",
       "nombre": "Gibbous Access",
       "juego": "gibbous",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "autor": "Lirin111",
       "descripcion": "La aventura Gibbous completa con lector de pantalla: diálogos, objetos, inventario, puzles y descripciones de los videos. Habla español.",
       "descripcion_larga": "Habla en el idioma del juego, español incluido. Se abre su instalador, que también habla español: elige Instalar y ciérralo al terminar. Al abrir el juego dice \"Gibbous accessibility loaded\" en tu idioma. Las flechas izquierda y derecha recorren lo que hay en el lugar, arriba y abajo eligen la acción e Intro la hace. El manual con todas las teclas viene en la descarga.",
@@ -20033,9 +20033,9 @@
         "origen": "github",
         "repositorio": "Lirin111/GibbousAccess",
         "patron_archivo": "GibbousAccess-*.zip",
-        "url": "https://github.com/Lirin111/GibbousAccess/releases/download/v1.0.2/GibbousAccess-1.0.2.zip",
+        "url": "https://github.com/Lirin111/GibbousAccess/releases/download/v1.0.3/GibbousAccess-1.0.3.zip",
         "tipo": "zip",
-        "sha256": "5d548f5ec57581232383cd9948611e8240b7b9d819a5ceee9afbe72e5a4bb433",
+        "sha256": "7384b2612c6ce5eb96355f419d79b2a12afd1be10c271903bb36f21090f5ce7d",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
