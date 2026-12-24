@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-24 10:55:48",
+  "actualizado": "2026-12-24 11:06:11",
   "programa": {
     "version": "0.9.2",
     "notas": "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.",
@@ -7200,7 +7200,7 @@
       "id": "ats-accessibility-mod",
       "nombre": "Stormwatcher (Against the Storm)",
       "juego": "against-the-storm",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "autor": "rashadnaqeeb",
       "descripcion": "Stormwatcher: Against the Storm completo, con sus DLC, con teclado y lector de pantalla; habla en español.",
       "descripcion_larga": "Trae BepInEx incluido. La versión 2 se hizo de nuevo y cambió casi todas las teclas: el signo de interrogación dice las que sirven en cada momento, y Control+M abre el menú del mod, donde está la ayuda.",
@@ -7228,9 +7228,9 @@
         "origen": "github",
         "repositorio": "rashadnaqeeb/ats-accessibility-mod",
         "patron_archivo": "Stormwatcher-v*-with-BepInEx.zip",
-        "url": "https://github.com/rashadnaqeeb/stormwatcher/releases/download/v2.0.1/Stormwatcher-v2.0.1-with-BepInEx.zip",
+        "url": "https://github.com/rashadnaqeeb/stormwatcher/releases/download/v2.0.2/Stormwatcher-v2.0.2-with-BepInEx.zip",
         "tipo": "zip",
-        "sha256": "dd8958e8bc5b1ae7754bb6d3310bbe511246c8575cb9ac2c17a0e331d4d87483",
+        "sha256": "d99353ebb7b257738e786e6d4dbf07d9051f24f45eb4e85642b5ed0e8153d348",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7248,7 +7248,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/ATSAccessibility/module/ATSAccessibility.Module.dll",
-          "sha256": "3c381029b0dd51af993ffcdb4390457224aca37d365759737aa0f0d8e41a130f"
+          "sha256": "0433e01f6f596907ac9bcd855d5818e00578381796792fa24f8254572fc41c90"
         }
       },
       "agregado": "2026-12-14"
@@ -17308,7 +17308,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.35.2",
+      "version": "0.35.3",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17320,9 +17320,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.35.2/RE4Access_Setup_0.35.2.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.35.3/RE4Access_Setup_0.35.3.exe",
         "tipo": "exe",
-        "sha256": "e39c136ff2440570b54db7a85445e98291a48de570beb75e4907f41462d1a1f1",
+        "sha256": "b335ad8250358113c91ad66a56fc5c3278500d8daf082dbdd8d790b1ba5da21b",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
