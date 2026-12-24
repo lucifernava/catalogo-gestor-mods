@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-24 11:06:11",
+  "actualizado": "2026-12-24 13:06:08",
   "programa": {
-    "version": "0.9.2",
-    "notas": "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.",
-    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.9.2/NecronomiconLauncher-0.9.2.zip",
-    "sha256": "ab5e471d6a73d82cd808b09681149a3fa25183ce1e92c4ca92723fa0132679d9"
+    "version": "0.10.0",
+    "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
+    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.10.0/NecronomiconLauncher-0.10.0.zip",
+    "sha256": "7e7ffdd98b203391e7074fa759e1324b189b7154f6e36b76a6f3861543beb0bb"
   },
   "juegos": {
     "112-operator": {
@@ -23618,7 +23618,7 @@
       "Habla español si el juego está en español. Es experimental y pide la versión 1.21 de Steam (cualquier 1.21.x) y un lector de pantalla. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access. La versión 14.0 del launcher es la 0.14.0 del autor, que corrigió su numeración.": "It speaks Spanish if the game is in Spanish. It is experimental and needs the Steam version 1.21 (any 1.21.x) and a screen reader. Open the game with the \"Crusader Kings III accesible\" shortcut on the Desktop, not from Steam. Do not use it together with CK3 Access. Version 14.0 in the launcher is the author's 0.14.0, after they corrected their numbering.",
       "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\". La versión 1.2.0.3 del launcher es la 1.0.3 del autor, que es más reciente que su 1.2.0.": "Reads menus, dialogs and objects with your screen reader and adds sound cues. It needs MelonLoader, which the launcher installs automatically. When the game opens you should hear \"Accessibility Mod Loaded\". Version 1.2.0.3 in the launcher is the author's 1.0.3, which is more recent than their 1.2.0.",
       "Necesitas Age of the Ring 10.1.1 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.": "You need Age of the Ring 10.1.1 in its standalone installation, with its own launcher. The mod's announcements are in Russian.",
-      "Vista nueva: Novedades (Control+Mayúsculas+7), con los mods agregados hace poco y su fecha. Al abrir, el programa dice cuántos mods nuevos hay desde la última vez. El archivo GestorMods.exe, que ya no hace falta, se quita solo y los accesos directos pasan a Necronomicon Launcher.exe.": "New view: What's new (Control+Shift+7), with recently added mods and their dates. When it opens, the program tells you how many new mods there are since last time. The GestorMods.exe file, no longer needed, removes itself, and shortcuts now point to Necronomicon Launcher.exe."
+      "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.": "New tab, Propose a mod (Control+3): send in mods missing from the catalog, for any game and without creating accounts. The ones you load also show up in Mods and Games."
     }
   }
 }
