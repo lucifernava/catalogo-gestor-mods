@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-26 12:46:21",
+  "actualizado": "2026-12-26 14:38:12",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -7832,55 +7832,6 @@
         "huella": {
           "ruta": "{juego}/Mods/Death and Access.dll",
           "sha256": "0d17048cda865c79411bb7ef564cb462bf515f5d70e4c3476f62f75693b033eb"
-        }
-      },
-      "agregado": "2026-12-14"
-    },
-    {
-      "id": "digimonnoaccess",
-      "nombre": "Digimon NO Access",
-      "juego": "digimon-world-next-order",
-      "version": "1.2.0",
-      "autor": "RealAmethyst",
-      "descripcion": "Hace Digimon World: Next Order jugable a ciegas: menús, batallas, navegación y caminar solo.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Importante: en Steam desactiva Steam Input para este juego y no uses Big Picture.",
-      "idiomas": [
-        "en"
-      ],
-      "idioma_principal": "en",
-      "pagina": "https://github.com/RealAmethyst/DigimonNOAccess",
-      "requiere": [
-        "melonloader-x64"
-      ],
-      "descarga": {
-        "origen": "github",
-        "repositorio": "RealAmethyst/DigimonNOAccess",
-        "patron_archivo": "digimonworldnextorder-v*-amm.zip",
-        "url": "https://github.com/RealAmethyst/DigimonNOAccess/releases/download/v1.2.0/digimonworldnextorder-v1.2.0-amm.zip",
-        "tipo": "zip",
-        "sha256": "b15292ff1cb90dfe6802e4ac7c1984c8111bd466d7321935e7b1bc4aa36630b7",
-        "huella_origen": "publicada por GitHub"
-      },
-      "manifiesto": {
-        "instalar": [
-          {
-            "accion": "extraer",
-            "origen": "files/*",
-            "destino": "{juego}"
-          },
-          {
-            "accion": "mensaje",
-            "texto": "Recuerda: en Steam, Propiedades del juego, pestaña Mando, pon Steam Input en Desactivado. No uses Big Picture."
-          }
-        ]
-      },
-      "reconocer": {
-        "archivos": [
-          "{juego}/Mods/DigimonNOAccess.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/Mods/DigimonNOAccess.dll",
-          "sha256": "5d58e511967ada98fd9256d14eb950f24c22885b5bc9f628f0402919380fc287"
         }
       },
       "agregado": "2026-12-14"
@@ -19698,11 +19649,10 @@
     {
       "id": "time-stranger-access",
       "nombre": "Time Stranger Access",
-      "juego": "digimon-time-stranger",
       "version": "1.1",
       "autor": "Amethyst",
       "descripcion": "Digimon Story: Time Stranger completo a ciegas, con voz, sonidos y guía de caminos. Habla español.",
-      "descripcion_larga": "Necesita un mando y tener apagado Steam Input para este juego. R3 abre el menú de navegación y L3, en combate, el menú del mod. Su instalador pide permiso de administrador para que el juego cargue el mod al abrirse. Para desinstalarlo, usa la versión 0.7.1 o más nueva del launcher: ejecuta sola el desinstalador del mod, que vuelve a pedir permiso.",
+      "descripcion_larga": "Ya no se instala desde el launcher: su autor solo lo ofrece con su propio programa. Si lo tienes, aquí lo puedes desinstalar; el desinstalador del mod vuelve a pedir permiso de administrador.",
       "idiomas": [
         "en",
         "es",
@@ -19752,16 +19702,8 @@
         ]
       },
       "idioma_principal": "es",
-      "reconocer": {
-        "archivos": [
-          "{juego}/Reloaded-II/Mods/DSTS.Accessibility/DSTS.Accessibility.dll"
-        ],
-        "huella": {
-          "ruta": "{juego}/Reloaded-II/Mods/DSTS.Accessibility/DSTS.Accessibility.dll",
-          "sha256": "3ce18c97733082e947401cf582fc25206659c74cbfbfb51dff2a6ed28aba6c7a"
-        }
-      },
-      "agregado": "2026-12-18"
+      "agregado": "2026-12-18",
+      "categoria": "requisito"
     },
     {
       "id": "anlpaccess",
@@ -22838,9 +22780,6 @@
       "Versión con BepInEx incluido; no hace falta instalar nada más.": "Version with BepInEx included; nothing else needs to be installed.",
       "Hace Death and Taxes jugable a ciegas: voz, teclado completo y algo de mando.": "Makes Death and Taxes playable without sight: speech, full keyboard control and some controller support.",
       "Necesita MelonLoader de 64 bits (versión de Steam), que el launcher instala solo. Al abrir el juego, el lector avisa que el mod cargó.": "It needs 64-bit MelonLoader (Steam version), which the launcher installs automatically. When the game opens, your screen reader tells you that the mod has loaded.",
-      "Hace Digimon World: Next Order jugable a ciegas: menús, batallas, navegación y caminar solo.": "Makes Digimon World: Next Order playable without sight: menus, battles, navigation and auto-walk.",
-      "Necesita MelonLoader de 64 bits, que el launcher instala solo. Importante: en Steam desactiva Steam Input para este juego y no uses Big Picture.": "It needs 64-bit MelonLoader, which the launcher installs automatically. Important: in Steam, turn off Steam Input for this game and do not use Big Picture.",
-      "Recuerda: en Steam, Propiedades del juego, pestaña Mando, pon Steam Input en Desactivado. No uses Big Picture.": "Remember: in Steam, in the game's Properties, Controller tab, set Steam Input to Disabled. Do not use Big Picture.",
       "Non-Visual Calculus: Disco Elysium The Final Cut con lector de pantalla, cursor de movimiento y escáner.": "Non-Visual Calculus: Disco Elysium The Final Cut with a screen reader, a movement cursor and a scanner.",
       "Paquete completo con BepInEx y su propio .NET. Funciona con Steam, GOG o Epic.": "Complete package with BepInEx and its own .NET. Works with Steam, GOG or Epic.",
       "Hace Dragon Ball Z: Kakarot jugable a ciegas: menús, diálogos, HUD y radar 3D; habla en español.": "Makes Dragon Ball Z: Kakarot playable without sight: menus, dialogs, HUD and 3D radar; also speaks Spanish.",
@@ -23413,7 +23352,6 @@
       "El juego de rol CrossCode con NVDA y sonidos para moverse y combatir (en desarrollo).": "The role-playing game CrossCode with NVDA and sounds for moving and fighting (in development).",
       "Necesita un mando. Trae el cargador incluido y después se actualiza solo. El manual queda en CROSSEDEYES_MANUAL.md, en la carpeta del juego.": "It needs a controller. The loader is included and it then updates itself. The manual is in CROSSEDEYES_MANUAL.md, in the game's folder.",
       "Digimon Story: Time Stranger completo a ciegas, con voz, sonidos y guía de caminos. Habla español.": "All of Digimon Story: Time Stranger without sight, with speech, sounds and path guidance. Also speaks Spanish.",
-      "Necesita un mando y tener apagado Steam Input para este juego. R3 abre el menú de navegación y L3, en combate, el menú del mod. Su instalador pide permiso de administrador para que el juego cargue el mod al abrirse. Para desinstalarlo, usa la versión 0.7.1 o más nueva del launcher: ejecuta sola el desinstalador del mod, que vuelve a pedir permiso.": "It needs a controller, with Steam Input turned off for this game. R3 opens the navigation menu and L3, in combat, the mod's menu. Its installer asks for administrator permission so that the game loads the mod when it opens. To uninstall it, use launcher version 0.7.1 or newer: it runs the mod's uninstaller by itself, which asks for permission again.",
       "Hace A Normal Lost Phone jugable con NVDA: cada pantalla del teléfono se recorre con el teclado y se lee, con descripciones de las fotos.": "Makes A Normal Lost Phone playable with NVDA: every screen of the phone can be explored with the keyboard and is read aloud, with photo descriptions.",
       "Trae BepInEx y su ajuste para que el juego no se quede en negro. Al abrir el juego, NVDA dice \"A Normal Lost Phone accessibility mod loaded\". La tecla H dice la ayuda. Necesita NVDA abierto: sin NVDA el mod no habla. Habla solo en inglés. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.": "Includes BepInEx and its setting that keeps the game from staying black. When the game opens, NVDA says \"A Normal Lost Phone accessibility mod loaded\". The H key gives help. It needs NVDA open: without NVDA the mod does not speak. It speaks only English. It is downloaded from Dropbox: if the author updates it, the checksum will change and the launcher will not install it until it is reviewed again.",
       "desconocido (foro de audiogames)": "unknown (audiogames forum)",
@@ -23642,7 +23580,8 @@
       "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.": "New tab, Propose a mod (Control+3): send in mods missing from the catalog, for any game and without creating accounts. The ones you load also show up in Mods and Games.",
       "Su instalador encuentra el juego solo. No lo instales junto con MCI Access. Habla en el idioma del juego, también en español.": "Its installer finds the game by itself. Do not install it together with MCI Access. It speaks the game's language, including Spanish.",
       "Necesita MelonLoader de 64 bits, que el launcher instala solo. Habla en el idioma del juego, también en español, aunque el autor avisa de que nadie nativo ha revisado las traducciones.": "It needs 64-bit MelonLoader, which the launcher installs automatically. It speaks the game's language, including Spanish, although the author says no native speaker has checked the translations.",
-      "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. You can also play with the keyboard: it needs ViGEmBus, a free driver, and the mod offers to download it. It speaks the game's ten languages, including Spanish. It updates itself often."
+      "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. You can also play with the keyboard: it needs ViGEmBus, a free driver, and the mod offers to download it. It speaks the game's ten languages, including Spanish. It updates itself often.",
+      "Ya no se instala desde el launcher: su autor solo lo ofrece con su propio programa. Si lo tienes, aquí lo puedes desinstalar; el desinstalador del mod vuelve a pedir permiso de administrador.": "It is no longer installed from the launcher: its author only offers it through their own program. If you have it, you can uninstall it here; the mod's uninstaller asks for administrator permission again."
     }
   }
 }
