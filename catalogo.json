@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-24 13:16:14",
+  "actualizado": "2026-12-26 12:46:21",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -3467,7 +3467,7 @@
       "id": "hades-accessibility",
       "nombre": "Hades Accessibility Mods",
       "juego": "hades",
-      "version": "36.2",
+      "version": "37",
       "autor": "MichaelJohann1",
       "descripcion": "Mods de accesibilidad para Hades, en 11 idiomas incluido el español.",
       "descripcion_larga": "Hace accesibles los menús, objetos, bendiciones y textos del juego. Habla en 10 idiomas además del inglés, incluido el español, y sigue el idioma elegido en el juego.",
@@ -3503,9 +3503,9 @@
         "origen": "github",
         "repositorio": "MichaelJohann1/hades-accessibility-mods",
         "patron_archivo": "HadesAccessibilityMods*.zip",
-        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v36.2/HadesAccessibilityModsV36.2.zip",
+        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v37/HadesAccessibilityModsV37.zip",
         "tipo": "zip",
-        "sha256": "7d773c3050cf061c31d64a3e1af8c0757695d431b2ddb7efec99d112034d1294",
+        "sha256": "e6d117b5eee5434d6824879e7f3d01608ec70f76e21e718ba9fa69b4768bd46a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -3525,7 +3525,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/x64/xinput1_4.dll",
-          "sha256": "3918eb4ae52c7dcd01e143c034a5f2ac65baec3d5b0e869d88cca4de6a53fe36"
+          "sha256": "e796ef2f6753875178008e3490b7b289ef55e58b901ed156956b31de4d772993"
         }
       },
       "agregado": "2026-12-13"
@@ -8158,7 +8158,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.120",
+      "version": "0.2.121",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8172,9 +8172,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.120/Visions-of-Grandshelt-0.2.120-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.121/Visions-of-Grandshelt-0.2.121-Windows.zip",
         "tipo": "zip",
-        "sha256": "560052573e1331ad682e721107eb9e3062a6bfa7253448906a423ea04fa32680",
+        "sha256": "92041ce82644537d480d717eeba464a6fd10353bfb2c4bc2e6a4dcc9232229ec",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8201,7 +8201,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "df3cfe3f6513397d604415065f83c7389b99f8c211c5c6517393c6ff862e8150"
+          "sha256": "3e1750ebd3d3f82ca19b67b0c3d6b00216f0a03456de9c03a2f2efacf54d7698"
         }
       },
       "agregado": "2026-12-14"
@@ -8594,7 +8594,7 @@
       "categoria": "requisito",
       "nombre": "Fallout 2 Restoration Project (RPU)",
       "juego": "fallout-2",
-      "version": "2.4.34",
+      "version": "2.4.35",
       "autor": "BGforgeNet",
       "descripcion": "Restoration Project para Fallout 2: restaura contenido y corrige errores. Lo necesita Access Never Changes.",
       "descripcion_larga": "Pesa casi 1 GB. Debe instalarse sobre el juego sin otros mods y pide empezar partida nueva. Su instalador pide la carpeta de Fallout 2, el idioma y opciones.",
@@ -8606,9 +8606,9 @@
         "origen": "github",
         "repositorio": "BGforgeNet/Fallout2_Restoration_Project",
         "patron_archivo": "rpu_v*.exe",
-        "url": "https://github.com/BGforgeNet/Fallout2_Restoration_Project/releases/download/v2.4.34/rpu_v2.4.34.exe",
+        "url": "https://github.com/BGforgeNet/Fallout2_Restoration_Project/releases/download/v2.4.35/rpu_v2.4.35.exe",
         "tipo": "exe",
-        "sha256": "226b2252840a9230bb4ced1550becb2bd69d3580c15ee5c2148d5dc0a750f898",
+        "sha256": "05980ec5f6329bc9029c206fbd024ea5de20b033c479611bb872ab454b305286",
         "huella_origen": "publicada por GitHub",
         "patron_etiqueta": "[v]2.4.*"
       },
@@ -8616,7 +8616,7 @@
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "rpu_v2.4.34.exe",
+            "archivo": "rpu_v2.4.35.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -9256,14 +9256,27 @@
       "id": "im-a-blind-human",
       "nombre": "I'm a Blind Human",
       "juego": "no-im-not-a-human",
-      "version": "1.0.3",
+      "version": "1.1.0",
       "autor": "ObjectInSpace",
       "descripcion": "Lector de pantalla para el juego de terror No, I'm not a Human: diálogos, menús, avisos y más.",
-      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo.",
+      "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Habla en el idioma del juego, también en español, aunque el autor avisa de que nadie nativo ha revisado las traducciones.",
       "idiomas": [
-        "en"
+        "en",
+        "es",
+        "ar",
+        "de",
+        "fr",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "tr",
+        "uk",
+        "zh"
       ],
-      "idioma_principal": "en",
+      "idioma_principal": "es",
       "pagina": "https://github.com/ObjectInSpace/im-a-blind-human",
       "requiere": [
         "melonloader-x64"
@@ -9271,10 +9284,10 @@
       "descarga": {
         "origen": "github",
         "repositorio": "ObjectInSpace/im-a-blind-human",
-        "patron_archivo": "ImABlindHuman-v*.zip",
-        "url": "https://github.com/ObjectInSpace/im-a-blind-human/releases/download/v1.0.3/ImABlindHuman-v1.0.3.zip",
+        "patron_archivo": "ImABlindHuman-v*[0-9].zip",
+        "url": "https://github.com/ObjectInSpace/im-a-blind-human/releases/download/v1.1.0/ImABlindHuman-v1.1.0.zip",
         "tipo": "zip",
-        "sha256": "7aa4fb16a5bb05889bff9ae303d84dbb49d71d219c1c4859a70a5c5960f8bf6f",
+        "sha256": "afa52b7bd615fd6e80b6825086ce047dfb18693bfb7c9d68bffa072e4e41727d",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9293,7 +9306,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/NoImNotAHumanAccess.dll",
-          "sha256": "661adebb6b67310a0590a9fb3037b028adcd0b84bac72b90b9a9560480748db6"
+          "sha256": "a1d74715b4196958e0956fee931f41c9f4c6dfa79a8eda4331c97e750d15d5e0"
         }
       },
       "agregado": "2026-12-14"
@@ -10421,7 +10434,7 @@
       "id": "so2raccess",
       "nombre": "SO2R Access (Star Ocean)",
       "juego": "star-ocean-2r",
-      "version": "0.7.2",
+      "version": "1.0.1",
       "autor": "Yakku5226",
       "descripcion": "Hace Star Ocean The Second Story R jugable a ciegas: menús, diálogos, sonidos y navegación guiada.",
       "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Funciona también con la demo.",
@@ -10437,9 +10450,9 @@
         "origen": "github",
         "repositorio": "Yakku5226/SO2RAccess",
         "patron_archivo": "SO2RAccess.zip",
-        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v0.7.2/SO2RAccess.zip",
+        "url": "https://github.com/Yakku5226/SO2RAccess/releases/download/v1.0.1/SO2RAccess.zip",
         "tipo": "zip",
-        "sha256": "d0d88a155d70b8215f08be3f478c0f3925b36e136289b97734d75d5968fa8f02",
+        "sha256": "e95cf059331159d4b750a9e07da036677778be0eb42b15ab3a4dfe29e7d1f53e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10470,7 +10483,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/SO2RAccess.dll",
-          "sha256": "7bdbe40720b6bca345db2478f6c14bfe07a5c5b46ff74e0e0b5200ed91fee911"
+          "sha256": "ef3a72257072db0b8298906807f3e5e4acf31fff1d4c9f8d4118b070cf82bb69"
         }
       },
       "agregado": "2026-12-14"
@@ -10479,7 +10492,7 @@
       "id": "soul-guide",
       "nombre": "Soul Guide (Soulcalibur VI)",
       "juego": "soulcalibur-6",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "autor": "buu420",
       "descripcion": "Soul Guide: voz y pitidos de distancia para Soulcalibur VI (beta).",
       "descripcion_larga": "Necesita Microsoft .NET 9 Desktop Runtime x64 y el juego en inglés. Al abrir el juego debe oírse \"Soul Guide loaded\"; F8 repite lo que hay en pantalla. Choca con otros mods que usen dinput8.dll.",
@@ -10493,9 +10506,9 @@
         "origen": "github",
         "repositorio": "buu420/soul-guide",
         "patron_archivo": "SoulGuide-*-Windows.zip",
-        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.0/SoulGuide-0.1.0-Windows.zip",
+        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.1/SoulGuide-0.1.1-Windows.zip",
         "tipo": "zip",
-        "sha256": "8b4ee8b713d8f106c5c7c1019221774849f4c1f7c32a9eae1b437c79abe993db",
+        "sha256": "cf1a0e1bb8ad1d9f33d2e6df12f7f3da5cab8e9b4e2458d5a679da7f86004eb9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10522,7 +10535,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SoulcaliburAccess/Reloaded-II/Mods/buu420.sc6.accessibility/SoulcaliburAccess.dll",
-          "sha256": "4343061f4b94f7b93e541be2b81e63b97b75d7ae6919f3b4b1e1de7497be3c9a"
+          "sha256": "966e886e669232cdeacfb43b4fb7d8e0d7f5b4206c80f8917c4601193eda5724"
         }
       },
       "agregado": "2026-12-14"
@@ -11705,7 +11718,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.5",
+      "version": "0.3.8",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11716,16 +11729,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.5.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.8.exe",
         "tipo": "exe",
-        "sha256": "ca4b3866a3d2b30e35e20d9a5fe373119433395201bac1a2ab1d1e29b839b9f4",
+        "sha256": "8f49c142b27be8caae273044c12e52f837fec0d55ff2be12846c51f637f706c1",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.5.exe",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.8.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -11739,7 +11752,7 @@
       "id": "dq11-access",
       "nombre": "DQ11 Access",
       "juego": "dragon-quest-11",
-      "version": "1.0.59",
+      "version": "1.0.60",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para Dragon Quest XI S: Definitive Edition.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11750,16 +11763,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.59.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/DQ11Access_Setup_1.0.60.exe",
         "tipo": "exe",
-        "sha256": "823fd66d8f017bb7c5e97b23762e3d3970f7d985e27db619f0dc4d9b8b56eb16",
+        "sha256": "60b2941455763868cf4e0698feedbae1fa873f580ba565818f09e338682f421b",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "DQ11Access_Setup_1.0.59.exe",
+            "archivo": "DQ11Access_Setup_1.0.60.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -12228,10 +12241,10 @@
       "id": "poe2-access",
       "nombre": "Poe2Access (Path of Exile 2)",
       "juego": "path-of-exile-2",
-      "version": "2026.12.24",
+      "version": "2026.12.25",
       "autor": "Ali-Bueno",
       "descripcion": "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.",
-      "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
+      "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
       "pagina": "https://github.com/Ali-Bueno/poe2-access",
       "idiomas": [
         "en",
@@ -12251,9 +12264,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/poe2-access",
         "patron_archivo": "Poe2Access.zip",
-        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.24/Poe2Access.zip",
+        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.25/Poe2Access.zip",
         "tipo": "zip",
-        "sha256": "b986b9d372e1039c3905cb3e999b7697ab293d14afba366a9fe0ea7a306a3038",
+        "sha256": "b135327a948b0589eb56eb1f7d1186488179fe80d66c260c5af133889278ad74",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13087,7 +13100,7 @@
       "id": "sims2-access",
       "nombre": "Sims 2 Accessibility",
       "juego": "the-sims-2-legacy",
-      "version": "0.14.1",
+      "version": "0.14.2",
       "autor": "gomods1",
       "descripcion": "Los Sims 2 (Legacy Collection de Steam) con lector de pantalla: pantallas, mapa con sonidos y narrador.",
       "descripcion_larga": "Para la versión actual de Steam. Va en EP9\\TSBin, junto a Sims2EP9.exe. Necesita un lector de pantalla (NVDA, JAWS o Narrador). Control+F1 dice las teclas; Control+Shift+F1 abre el manual.",
@@ -13100,9 +13113,9 @@
         "origen": "github",
         "repositorio": "gomods1/sims2",
         "patron_archivo": "Sims2Access-v*.zip",
-        "url": "https://github.com/gomods1/sims2/releases/download/v0.14.1/Sims2Access-v0.14.1.zip",
+        "url": "https://github.com/gomods1/sims2/releases/download/v0.14.2/Sims2Access-v0.14.2.zip",
         "tipo": "zip",
-        "sha256": "d88021cfe62a57ceda9095751c63c73a13dde96eea70e9de906a65cd285e872f",
+        "sha256": "b725264724e1ebb9d8bd6bef6a251fdd81419f96298f1514284aa8577ea78725",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13121,7 +13134,7 @@
         ],
         "huella": {
           "ruta": "{juego}/EP9/TSBin/Sims2Access/Sims2Access.dll",
-          "sha256": "cd486760899acafb2d0714242e3d15abbef2093dcc8f56768831dad8f80672ea"
+          "sha256": "1b477b67411ad487f77e0a9a60b8e721583b1046a76d79cb55208841f5d399ad"
         }
       },
       "agregado": "2026-12-17"
@@ -13276,7 +13289,7 @@
       "id": "crypt-access",
       "nombre": "Crypt Access",
       "juego": "crypt-of-the-necrodancer",
-      "version": "0.4.2",
+      "version": "0.5.0",
       "autor": "gomods1",
       "descripcion": "Hace Crypt of the NecroDancer jugable sin ver: voz y sonidos posicionales de enemigos, objetos y salidas.",
       "descripcion_larga": "Para la versión de Steam con SYNCHRONY 4.2. Se instala con el instalador accesible del autor: el launcher lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Tras una actualización del juego, si queda callado, vuelve a instalarlo.",
@@ -13289,7 +13302,7 @@
         "origen": "github",
         "repositorio": "gomods1/crypt_access",
         "patron_archivo": "CryptOfTheNecroDancerAccessibilityInstaller.exe",
-        "url": "https://github.com/gomods1/crypt_access/releases/download/v0.4.2/CryptOfTheNecroDancerAccessibilityInstaller.exe",
+        "url": "https://github.com/gomods1/crypt_access/releases/download/v0.5.0/CryptOfTheNecroDancerAccessibilityInstaller.exe",
         "tipo": "exe",
         "sha256": "cf94d1e97f980d42e05102cce2ce03550de82c3946f72752f9d1e4bfe435a087",
         "huella_origen": "publicada por GitHub"
@@ -13384,7 +13397,7 @@
       "id": "stagetouraccess",
       "nombre": "Stage Tour Access",
       "juego": "stage-tour",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "autor": "MichaelJohann1",
       "descripcion": "Stage Tour con lector de pantalla.",
       "descripcion_larga": "Trae BepInEx y su propio .NET. Primera versión publicada.",
@@ -13396,9 +13409,9 @@
         "origen": "github",
         "repositorio": "MichaelJohann1/StageTourAccess",
         "patron_archivo": "StageTourAccess-*.zip",
-        "url": "https://github.com/MichaelJohann1/StageTourAccess/releases/download/v0.1.0/StageTourAccess-0.1.0.zip",
+        "url": "https://github.com/MichaelJohann1/StageTourAccess/releases/download/v0.1.1/StageTourAccess-0.1.1.zip",
         "tipo": "zip",
-        "sha256": "cccfab82e877332086cf5b4855c7ed306ff110ff011f8cc53f009cf59196c853",
+        "sha256": "d66a3dcffd9d980f43ae3dba2a2841bef59db07d484763cf3b492172ffe76732",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13417,7 +13430,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/StageTourAccess.dll",
-          "sha256": "d36e8d8d94cef3614f371fac28427e311d4f50802b46f679efc5defd7bcfdb46"
+          "sha256": "2af78541c121e934acd2523b3e5fe3f166102f1847914a54e2a053e53db21d44"
         }
       },
       "agregado": "2026-12-17"
@@ -13426,7 +13439,7 @@
       "id": "leaccess",
       "nombre": "LeAccess",
       "juego": "last-epoch",
-      "version": "0.2.13",
+      "version": "0.2.14",
       "autor": "Ali-Bueno",
       "descripcion": "Last Epoch con lector de pantalla (paquete de prueba del autor de Bazaar Access).",
       "descripcion_larga": "Para la versión de Steam de 64 bits (preparado con Last Epoch 1.5.1). Trae BepInEx 6 y su propio .NET. Abre NVDA antes del juego. Instrucciones en español en Leeme-LeAccess.txt. El mod busca sus actualizaciones solo.",
@@ -13439,9 +13452,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/LeAccess",
         "patron_archivo": "LeAccess.zip",
-        "url": "https://github.com/Ali-Bueno/LeAccess/releases/download/v0.2.13/LeAccess.zip",
+        "url": "https://github.com/Ali-Bueno/LeAccess/releases/download/v0.2.14/LeAccess.zip",
         "tipo": "zip",
-        "sha256": "32e9645db569469c77876c49a64896c998190010c5df5df1cb1580ae8da940ba",
+        "sha256": "92df7e804bccb855697048286d2319f376bad7eff4efa83dd44af29812f4e32f",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -13460,7 +13473,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/patchers/LeAccess.InteropRepair/LeAccess.InteropRepair.dll",
-          "sha256": "dc74d5319e8a57b3ba85de453548bcb000974d684cd3001f796cd355a6180c95"
+          "sha256": "45d32b1b75b196d72635704f506fe109453a88599c8b38e96e8fb23bb05fc298"
         }
       },
       "agregado": "2026-12-17"
@@ -14325,7 +14338,7 @@
       "id": "pokerstars-nvda",
       "nombre": "PokerStars pour NVDA (complemento de NVDA)",
       "juego": "pokerstars",
-      "version": "0.3.7",
+      "version": "0.3.9",
       "autor": "AlexJVPA (asociación JVPA)",
       "descripcion": "Complemento de NVDA que hace accesible el cliente de PokerStars: salas (Cash, Zoom, Fusion, Sit & Go, torneos) y mesas de juego.",
       "descripcion_larga": "No es un mod del juego: es un complemento de NVDA (pide NVDA 2026.2 o más nuevo, instalado, no portátil). PokerStars puede estar en francés o en inglés; la ayuda del complemento está en francés e inglés. El launcher guarda el archivo en AppData\\Local\\GestorMods\\programas\\PokerStarsNVDA y lo abre; NVDA pregunta si lo instalas y pide reiniciarse. Para quitarlo usa la Tienda de complementos de NVDA.",
@@ -14339,7 +14352,7 @@
         "origen": "directo",
         "tipo": "zip",
         "url": "https://jeuxvideopouraveugles.fr/partage/JVPAGames/utilitaires/PokerStars%20NVDA.zip",
-        "sha256": "fc8dbc024b2f0f95950b4d8c788b22fb7e5ac0e84e676a8facce0d012908e7c3",
+        "sha256": "e0201dbe4bbd1b85d17ff51bc7c38bb10c3546a6f175de5f365ca9e18ef9de96",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -14549,7 +14562,7 @@
       "id": "soulcalibur-2-access",
       "nombre": "Soulcalibur Access (Soulcalibur II)",
       "juego": "soulcalibur-2-access",
-      "version": "0.4.8",
+      "version": "0.4.9",
       "autor": "BlindChallengerX",
       "descripcion": "Soulcalibur II en PC con NVDA: lee menús, historia y tienda, y da señales de sonido en las peleas. Necesita tu propio disco de Xbox.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de Soulcalibur II de Xbox (.iso, de Estados Unidos o Europa), sin comprimir; no viene incluida. La primera vez, unas ventanas de mensaje te guían: baja la versión de PC del juego (Soulcalibur II Recomp, gratis) y busca tu disco en Descargas, Escritorio y Documentos, o te deja elegirlo. Link y Heihachi son opcionales y piden tus discos de GameCube y PlayStation 2. F12 dice las teclas. Se actualiza solo, preguntando antes.",
@@ -14562,9 +14575,9 @@
         "origen": "github",
         "repositorio": "BlindChallengerX/SoulcaliburIIAccess",
         "patron_archivo": "SoulcaliburIIAccess.zip",
-        "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases/download/v0.4.8/SoulcaliburIIAccess.zip",
+        "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases/download/v0.4.9/SoulcaliburIIAccess.zip",
         "tipo": "zip",
-        "sha256": "82faed2406815da18d91fdd7f73aa2a23fb2c145bb0170049261be752a64e007",
+        "sha256": "cf3eb7bcee752c00fedab26a15997fde0ba1b08c61660e4e4de204594f3d97b3",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -14586,7 +14599,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Play Soulcalibur Access.exe",
-          "sha256": "1a24a5f447717a87e782d3860af1b8ffa5c401e52e697dafe9de37aff2e1a635"
+          "sha256": "89eb8db305352a0c90cc366f034f822ddb5d54c6211b9df270a62aff0d45c0a4"
         }
       },
       "agregado": "2026-12-18"
@@ -16195,7 +16208,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.236",
+      "version": "0.1.239",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -16220,9 +16233,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.236/WhispersOfBalamb-v0.1.236-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.239/WhispersOfBalamb-v0.1.239-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "96d5ce61e0597a668790aabd01fe4a8b19b9784bcc2f3da8fcd1ec8822ecf284",
+        "sha256": "65ef692f6b28052593da658c3a445f9104972a621901e95dfafb767ed974fda3",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17086,21 +17099,31 @@
       "id": "marvel-cosmic-invasion-accessibility",
       "nombre": "Marvel Cosmic Invasion Accessibility (Lirin111)",
       "juego": "marvel-cosmic-invasion",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "autor": "Lirin111",
       "descripcion": "Lector de pantalla para Marvel Cosmic Invasion, con su propio instalador.",
-      "descripcion_larga": "Su instalador encuentra el juego solo. No lo instales junto con MCI Access.",
+      "descripcion_larga": "Su instalador encuentra el juego solo. No lo instales junto con MCI Access. Habla en el idioma del juego, también en español.",
       "idiomas": [
-        "en"
+        "en",
+        "es",
+        "fr",
+        "ja",
+        "de",
+        "zh",
+        "it",
+        "pt",
+        "ko",
+        "ru",
+        "uk"
       ],
       "pagina": "https://github.com/Lirin111/MarvelCosmicInvasion-Accessibility",
       "descarga": {
         "origen": "github",
         "repositorio": "Lirin111/MarvelCosmicInvasion-Accessibility",
         "patron_archivo": "MCIAccessibilityInstaller.exe",
-        "url": "https://github.com/Lirin111/MarvelCosmicInvasion-Accessibility/releases/download/v1.0.0/MCIAccessibilityInstaller.exe",
+        "url": "https://github.com/Lirin111/MarvelCosmicInvasion-Accessibility/releases/download/v1.1.0/MCIAccessibilityInstaller.exe",
         "tipo": "exe",
-        "sha256": "1c3082a3a4ff63581d91b1312c2da9c4b1738f2b449fa0502af04b50076bb16b",
+        "sha256": "3f50860dd86f386a52afe405492f50b0378911cde8cf71b15deedef6b3144773",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17114,7 +17137,7 @@
           }
         ]
       },
-      "idioma_principal": "en",
+      "idioma_principal": "es",
       "agregado": "2026-12-18"
     },
     {
@@ -17308,7 +17331,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.35.3",
+      "version": "0.35.4",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17320,9 +17343,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.35.3/RE4Access_Setup_0.35.3.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.35.4/RE4Access_Setup_0.35.4.exe",
         "tipo": "exe",
-        "sha256": "b335ad8250358113c91ad66a56fc5c3278500d8daf082dbdd8d790b1ba5da21b",
+        "sha256": "0d67a5bbeddd9c952cabbddd5813ade982d7230135ec8e1b83d78cd1a8ac681e",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19015,7 +19038,7 @@
       "id": "hometown-store-access",
       "nombre": "Hometown Store Access",
       "juego": "hometown-store",
-      "version": "1.5.9",
+      "version": "1.5.10",
       "autor": "wightfall",
       "descripcion": "El juego de atender una tienda Hometown Store con voz, teclado y mando.",
       "descripcion_larga": "Trae BepInEx incluido.",
@@ -19031,9 +19054,9 @@
         "origen": "github",
         "repositorio": "wightfall/HometownStoreAccess",
         "patron_archivo": "HometownStoreAccess-*.zip",
-        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.9/HometownStoreAccess-1.5.9.zip",
+        "url": "https://github.com/wightfall/HometownStoreAccess/releases/download/v1.5.10/HometownStoreAccess-1.5.10.zip",
         "tipo": "zip",
-        "sha256": "ed817b379b9de36846be0c06bcd8fb9c391311ea14b00e30f96395e0ecfb2127",
+        "sha256": "feb65a4df4ee27448152a719662bf059ffc6e5b09ef31da6f9b12554725a3189",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19052,7 +19075,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/HometownStoreAccess/HometownStoreAccess.Core.dll",
-          "sha256": "0931d742acda1c2f9f6f88c742ee7e8bc389e44f9d2f8906b43bd641de55f62a"
+          "sha256": "0d32481f9869c2cf177302674c1a9a1ea6219c3ebaf179444c6345c6c8719cfb"
         }
       },
       "agregado": "2026-12-18"
@@ -19140,7 +19163,7 @@
       "id": "msfs-blind-assist",
       "nombre": "MSFS Blind Assist",
       "juego": "msfs-blind-assist",
-      "version": "11.0.0",
+      "version": "11.0.1",
       "autor": "oasis1701",
       "descripcion": "Programa para pilotar a ciegas en Microsoft Flight Simulator 2020 y 2024.",
       "descripcion_larga": "Es un programa aparte que se usa junto con el simulador. Necesita .NET 10 Desktop Runtime de Microsoft. Trae la guía y las teclas.",
@@ -19152,9 +19175,9 @@
         "origen": "github",
         "repositorio": "oasis1701/msfs-blind-assist",
         "patron_archivo": "MSFSBA.zip",
-        "url": "https://github.com/oasis1701/msfs-blind-assist/releases/download/v11.0.0/MSFSBA.zip",
+        "url": "https://github.com/oasis1701/msfs-blind-assist/releases/download/v11.0.1/MSFSBA.zip",
         "tipo": "zip",
-        "sha256": "f16f3bb7ec49a00bf844e5f7014e5e46fb1237ff3cb886db1dc4c096026669de",
+        "sha256": "806f0c5e716c32ca11908371554387e82f5736dd1ccefcad8a2f5cb171432dd0",
         "patron_etiqueta": "v*",
         "huella_origen": "publicada por GitHub"
       },
@@ -19178,7 +19201,7 @@
         ],
         "huella": {
           "ruta": "{juego}/MSFSBlindAssist.DisplayLayouts.dll",
-          "sha256": "4da5669818b5b24bcc976ec24dc8eeb5d7b8b1f7b42aeee61c8425c54fe5035e"
+          "sha256": "57f62dc6644f40f6d804aa2b6d55f428df6c3d79f5a2cb758d4bc8ed39c9ecc3"
         }
       },
       "agregado": "2026-12-18"
@@ -21585,7 +21608,7 @@
       "id": "soulcalibur-3-access",
       "nombre": "Soulcalibur III Access",
       "juego": "soulcalibur-3-access",
-      "version": "0.9.16",
+      "version": "0.9.17",
       "autor": "Bartholomue",
       "descripcion": "Soul Calibur III en PC con lector de pantalla: menús, historia, tienda, creación de personajes y sonidos en las peleas.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de PlayStation 2, versión de Estados Unidos, en .iso o en .bin con .cue; no viene incluida. La primera vez pregunta si baja la versión de PC del juego (gratis), busca tu disco en Descargas, Escritorio y Documentos o te deja elegirlo, y prepara el juego: tarda unos 20 minutos y va diciendo cada paso. Habla en inglés. Mantener Tab abre sus opciones y G describe lo elegido. Se actualiza solo, preguntando antes. Quitarlo del launcher no borra el juego de PC que bajó.",
@@ -21597,9 +21620,9 @@
         "origen": "github",
         "repositorio": "Bartholomue/Soul-Calibur-3-Access",
         "patron_archivo": "SoulCalibur3Access-*.zip",
-        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.16/SoulCalibur3Access-0.9.16.zip",
+        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.17/SoulCalibur3Access-0.9.17.zip",
         "tipo": "zip",
-        "sha256": "30325ee74258fc2f00cd6002250495a683c370f7f959b504bc35fa05c87d0ce7",
+        "sha256": "429e93f3d8309282436c9656c808da46fc618cfd315762e131f72d634a2ed3a7",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21624,7 +21647,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SC3Access/SC3Access.dll",
-          "sha256": "71f52cd2f9d94f724e39f8124b25ccc78a6219986e5b040d5e7b837ec2c8c5b3"
+          "sha256": "612e34d49b9d4afb3f5fc9d8269806eaae1c4f04ffc98ff74bda15b22682ef5b"
         }
       },
       "agregado": "2026-12-22"
@@ -22000,7 +22023,7 @@
       "id": "yarg-access-launcher",
       "nombre": "YARG Access",
       "juego": "yarg",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "autor": "MichaelJohann1",
       "descripcion": "YARG, juego de ritmo gratis de guitarra, bajo, batería y voz, para tocar de oído con lector de pantalla.",
       "descripcion_larga": "Es un programa aparte, en inglés: él mismo baja YARG y el mod, los actualiza y descarga canciones. En la pestaña Game elige instalar YARG y el mod, y después Play YARG. Usa la versión Stable. Quitarlo del launcher no borra el YARG que bajó.",
@@ -22012,9 +22035,9 @@
         "origen": "github",
         "repositorio": "MichaelJohann1/YargAccessLauncher",
         "patron_archivo": "YargAccessLauncher-*.zip",
-        "url": "https://github.com/MichaelJohann1/YargAccessLauncher/releases/download/v0.1.14/YargAccessLauncher-0.1.14.zip",
+        "url": "https://github.com/MichaelJohann1/YargAccessLauncher/releases/download/v0.1.15/YargAccessLauncher-0.1.15.zip",
         "tipo": "zip",
-        "sha256": "ae72b020dca6936d78f39fc8f3465faa877ce426953bde572ff52064c71868e5",
+        "sha256": "b850b54b13620ad568a3e9776f0b475bc00eea2265a3ea95038747feaa5055cd",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -22038,7 +22061,7 @@
         ],
         "huella": {
           "ruta": "{juego}/YargAccessLauncher.exe",
-          "sha256": "6a5ee8e8fa33dd7d6564e8685c99618741b6e23a27380bc3e47bb23c86d5e325"
+          "sha256": "10e0a9b33281687cb0d66abcdc6d80538a76fed9d1d1725df5283ea19489f3cf"
         }
       },
       "agregado": "2026-12-22"
@@ -22047,7 +22070,7 @@
       "id": "sku-ever",
       "nombre": "Sku-Ever (World of Warcraft: Forever)",
       "juego": "wow-forever",
-      "version": "1.01",
+      "version": "1.04",
       "autor": "gitana83 y Sku75",
       "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
       "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
@@ -22060,7 +22083,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-Ever",
         "patron_archivo": "Sku-Ever-Installer.exe",
-        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.01/Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.04/Sku-Ever-Installer.exe",
         "tipo": "exe",
         "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
         "huella_origen": "publicada por GitHub"
@@ -23032,7 +23055,6 @@
       "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con PoE1Access.exe. Necesita el entorno .NET 10 Desktop Runtime de Microsoft (el programa avisa si falta) y Visual C++. La primera vez pide descargar Exile API, el programa que lee el juego, y aparta sus complementos que pulsan teclas. El juego debe estar en ventana o ventana a pantalla completa; se recomienda mando.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with PoE1Access.exe. It needs Microsoft's .NET 10 Desktop Runtime (the program tells you if it is missing) and Visual C++. The first time, it asks to download Exile API, the program that reads the game, and sets aside its plugins that press keys. The game must be in windowed or borderless windowed mode; a controller is recommended.",
       "Para abrirlo, usa el acceso directo \"PoE1Access\" del Escritorio. Necesita .NET 10 Desktop Runtime de Microsoft; si falta, el programa te lleva a la página de descarga.": "To open it, use the \"PoE1Access\" shortcut on the Desktop. It needs Microsoft's .NET 10 Desktop Runtime; if it is missing, the program takes you to the download page.",
       "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.": "Separate program that makes Path of Exile 2 playable without sight: menus, inventory, dialogs, radar and sounds; it speaks the game's language.",
-      "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. It speaks the game's ten languages, including Spanish. It updates itself often.",
       "Para jugar, usa el acceso directo \"Path of Exile 2 accesible\" del Escritorio o Abrir el juego (Control+J) en la pestaña Juegos. Abre Steam antes. Su guía es README.txt, en AppData\\Local\\GestorMods\\programas\\Poe2Access.": "To play, use the \"Path of Exile 2 accesible\" shortcut on the Desktop or Open game (Control+J) in the Games tab. Open Steam first. Its guide is README.txt, in AppData\\Local\\GestorMods\\programas\\Poe2Access.",
       "Hace Marvel Snap accesible con lector de pantalla: mano, ubicaciones, cartas, menús y avisos de turno, con teclado o mando.": "Makes Marvel Snap accessible with a screen reader: hand, locations, cards, menus and turn announcements, with keyboard or controller.",
       "Para la versión de Steam. Necesita MelonLoader de 64 bits, que el launcher instala solo. Pone SnapAccess.dll en la carpeta Mods y SDL3.dll, Tolk.dll y nvdaControllerClient64.dll junto al juego. Al abrir el juego sale una consola; cuando carga el menú se oye \"Mod Loaded\". Basado en el trabajo de Amethyst. Habla inglés y alemán.": "For the Steam version. It needs 64-bit MelonLoader, which the launcher installs automatically. It puts SnapAccess.dll in the Mods folder, and SDL3.dll, Tolk.dll and nvdaControllerClient64.dll next to the game. When the game opens, a console appears; when the menu loads you hear \"Mod Loaded\". Based on Amethyst's work. It speaks English and German.",
@@ -23262,7 +23284,6 @@
       "Marvel Cosmic Invasion con menús hablados, textos y sonidos para ubicar enemigos.": "Marvel Cosmic Invasion with spoken menus, texts and sounds for locating enemies.",
       "Al abrir el juego sale primero el menú del mod; elige \"Save\" para jugar. No lo instales junto con el otro mod de este juego.": "When the game opens, the mod's menu appears first; choose \"Save\" to play. Do not install it together with the other mod for this game.",
       "Lector de pantalla para Marvel Cosmic Invasion, con su propio instalador.": "Screen reader for Marvel Cosmic Invasion, with its own installer.",
-      "Su instalador encuentra el juego solo. No lo instales junto con MCI Access.": "Its installer finds the game by itself. Do not install it together with MCI Access.",
       "River City Girls con menús hablados, diálogos y un sistema de sonidos para moverse.": "River City Girls with spoken menus, dialogs and a sound system for getting around.",
       "Trae BepInEx incluido. Al abrir sale el menú del mod; \"Save and close\" empieza el juego.": "Includes BepInEx. When it opens, the mod's menu appears; \"Save and close\" starts the game.",
       "El juego de naves Sky Force Reloaded con menús hablados y sonidos para apuntar y esquivar.": "The shoot 'em up Sky Force Reloaded with spoken menus and sounds for aiming and dodging.",
@@ -23618,7 +23639,10 @@
       "Habla español si el juego está en español. Es experimental y pide la versión 1.21 de Steam (cualquier 1.21.x) y un lector de pantalla. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access. La versión 14.0 del launcher es la 0.14.0 del autor, que corrigió su numeración.": "It speaks Spanish if the game is in Spanish. It is experimental and needs the Steam version 1.21 (any 1.21.x) and a screen reader. Open the game with the \"Crusader Kings III accesible\" shortcut on the Desktop, not from Steam. Do not use it together with CK3 Access. Version 14.0 in the launcher is the author's 0.14.0, after they corrected their numbering.",
       "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\". La versión 1.2.0.3 del launcher es la 1.0.3 del autor, que es más reciente que su 1.2.0.": "Reads menus, dialogs and objects with your screen reader and adds sound cues. It needs MelonLoader, which the launcher installs automatically. When the game opens you should hear \"Accessibility Mod Loaded\". Version 1.2.0.3 in the launcher is the author's 1.0.3, which is more recent than their 1.2.0.",
       "Necesitas Age of the Ring 10.1.1 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.": "You need Age of the Ring 10.1.1 in its standalone installation, with its own launcher. The mod's announcements are in Russian.",
-      "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.": "New tab, Propose a mod (Control+3): send in mods missing from the catalog, for any game and without creating accounts. The ones you load also show up in Mods and Games."
+      "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.": "New tab, Propose a mod (Control+3): send in mods missing from the catalog, for any game and without creating accounts. The ones you load also show up in Mods and Games.",
+      "Su instalador encuentra el juego solo. No lo instales junto con MCI Access. Habla en el idioma del juego, también en español.": "Its installer finds the game by itself. Do not install it together with MCI Access. It speaks the game's language, including Spanish.",
+      "Necesita MelonLoader de 64 bits, que el launcher instala solo. Habla en el idioma del juego, también en español, aunque el autor avisa de que nadie nativo ha revisado las traducciones.": "It needs 64-bit MelonLoader, which the launcher installs automatically. It speaks the game's language, including Spanish, although the author says no native speaker has checked the translations.",
+      "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. You can also play with the keyboard: it needs ViGEmBus, a free driver, and the mod offers to download it. It speaks the game's ten languages, including Spanish. It updates itself often."
     }
   }
 }
