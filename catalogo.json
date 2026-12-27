@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-26 14:38:12",
+  "actualizado": "2026-12-27 12:13:57",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -3467,7 +3467,7 @@
       "id": "hades-accessibility",
       "nombre": "Hades Accessibility Mods",
       "juego": "hades",
-      "version": "37",
+      "version": "38",
       "autor": "MichaelJohann1",
       "descripcion": "Mods de accesibilidad para Hades, en 11 idiomas incluido el español.",
       "descripcion_larga": "Hace accesibles los menús, objetos, bendiciones y textos del juego. Habla en 10 idiomas además del inglés, incluido el español, y sigue el idioma elegido en el juego.",
@@ -3503,9 +3503,9 @@
         "origen": "github",
         "repositorio": "MichaelJohann1/hades-accessibility-mods",
         "patron_archivo": "HadesAccessibilityMods*.zip",
-        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v37/HadesAccessibilityModsV37.zip",
+        "url": "https://github.com/MichaelJohann1/hades-accessibility-mods/releases/download/v38/HadesAccessibilityModsV38.zip",
         "tipo": "zip",
-        "sha256": "e6d117b5eee5434d6824879e7f3d01608ec70f76e21e718ba9fa69b4768bd46a",
+        "sha256": "b394db0d3fc29b4fbee5c9101001b53aef21e1cf3b430e47fcd0bf66d9b349f2",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -3525,7 +3525,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/x64/xinput1_4.dll",
-          "sha256": "e796ef2f6753875178008e3490b7b289ef55e58b901ed156956b31de4d772993"
+          "sha256": "66860f1c4b3a23417b14758abcf6662d6d1d8cbd80fd0fd50160105e98ecb3df"
         }
       },
       "agregado": "2026-12-13"
@@ -8109,7 +8109,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.121",
+      "version": "0.2.122",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8123,9 +8123,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.121/Visions-of-Grandshelt-0.2.121-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.122/Visions-of-Grandshelt-0.2.122-Windows.zip",
         "tipo": "zip",
-        "sha256": "92041ce82644537d480d717eeba464a6fd10353bfb2c4bc2e6a4dcc9232229ec",
+        "sha256": "f16e1fe71c21103022732c5615d530649b753f6055f1733d88fc16a5b0baa76c",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8152,7 +8152,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "3e1750ebd3d3f82ca19b67b0c3d6b00216f0a03456de9c03a2f2efacf54d7698"
+          "sha256": "85eb23dd004f7d88fbebbec692507c5be69d9da101f371bae15a24c751cab035"
         }
       },
       "agregado": "2026-12-14"
@@ -9972,7 +9972,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "1.0.1",
+      "version": "1.0.3",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -9986,9 +9986,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.1/PokeEssentialsAccess_v1.0.1.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.3/PokeEssentialsAccess_v1.0.3.zip",
         "tipo": "zip",
-        "sha256": "9ef2b1632992c353ad4f2fbac5d09a14f129fb07a3e8b7b3e2cec6da637766a8",
+        "sha256": "d6a9d99ad90809412f3dd5d90d84f439e9f60888475cb2e0289f04f159505b71",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11634,7 +11634,7 @@
       "id": "soc-access",
       "nombre": "Songs of Conquest Access",
       "juego": "songs-of-conquest",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "autor": "Neurrone",
       "descripcion": "Hace Songs of Conquest jugable con lector de pantalla.",
       "descripcion_larga": "Su instalador encuentra el juego y pone el mod. La guía completa está en la página del mod.",
@@ -11647,7 +11647,7 @@
         "origen": "github",
         "repositorio": "Neurrone/soc-access",
         "patron_archivo": "SongsOfConquestAccessInstaller.exe",
-        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.1.3/SongsOfConquestAccessInstaller.exe",
+        "url": "https://github.com/Neurrone/soc-access/releases/download/v1.1.4/SongsOfConquestAccessInstaller.exe",
         "tipo": "exe",
         "sha256": "0900b0b7bebd97cd29d044516ee4bbaad9e5d87bd33b1a0dbbb2c57a6cfeff63",
         "huella_origen": "publicada por GitHub"
@@ -11669,7 +11669,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.8",
+      "version": "0.3.10",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11680,16 +11680,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.8.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.10.exe",
         "tipo": "exe",
-        "sha256": "8f49c142b27be8caae273044c12e52f837fec0d55ff2be12846c51f637f706c1",
+        "sha256": "0ca005c396776db75336f119a93a6983dcacf6200c4aab73a39ac8509dc3dc2b",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.8.exe",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.10.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -12668,7 +12668,7 @@
       "id": "gta-access",
       "nombre": "GTA Access (Grand Theft Auto V Legacy)",
       "juego": "gta-v-legacy",
-      "version": "1.0.172",
+      "version": "1.0.174",
       "autor": "Madness Innsmouth",
       "descripcion": "Lector de pantalla para GTA V Legacy en PC: hace el juego jugable sin ver. Se instala con su propio instalador.",
       "descripcion_larga": "Solo para GTA V Legacy, no para la edición Enhanced; Steam o Rockstar (Epic sin probar). Antes hay que descargar Script Hook V de dev-c.com y dejar el zip en la carpeta Descargas, sin abrirlo. El instalador añade lo que falte; responde Sí a sus dos preguntas. Al abrir el juego se oye \"GTA Access ready\". Avisa cuando hay versión nueva y se actualiza con Mayúsculas+U. Versión de prueba.",
@@ -12680,9 +12680,9 @@
       "beta": true,
       "descarga": {
         "origen": "directo",
-        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.172.exe",
+        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.174.exe",
         "tipo": "exe",
-        "sha256": "d52c882412c0279b1c5deadabf002fb9154c6ac8dfdd5990d9fa29f483cb36cd",
+        "sha256": "44cdb9354c6e0507ff82ec4034fee7acd3b141bbbcaa4015a74e5b64a7f7b2aa",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -14513,7 +14513,7 @@
       "id": "soulcalibur-2-access",
       "nombre": "Soulcalibur Access (Soulcalibur II)",
       "juego": "soulcalibur-2-access",
-      "version": "0.4.9",
+      "version": "0.4.10",
       "autor": "BlindChallengerX",
       "descripcion": "Soulcalibur II en PC con NVDA: lee menús, historia y tienda, y da señales de sonido en las peleas. Necesita tu propio disco de Xbox.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de Soulcalibur II de Xbox (.iso, de Estados Unidos o Europa), sin comprimir; no viene incluida. La primera vez, unas ventanas de mensaje te guían: baja la versión de PC del juego (Soulcalibur II Recomp, gratis) y busca tu disco en Descargas, Escritorio y Documentos, o te deja elegirlo. Link y Heihachi son opcionales y piden tus discos de GameCube y PlayStation 2. F12 dice las teclas. Se actualiza solo, preguntando antes.",
@@ -14526,9 +14526,9 @@
         "origen": "github",
         "repositorio": "BlindChallengerX/SoulcaliburIIAccess",
         "patron_archivo": "SoulcaliburIIAccess.zip",
-        "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases/download/v0.4.9/SoulcaliburIIAccess.zip",
+        "url": "https://github.com/BlindChallengerX/SoulcaliburIIAccess/releases/download/v0.4.10/SoulcaliburIIAccess.zip",
         "tipo": "zip",
-        "sha256": "cf3eb7bcee752c00fedab26a15997fde0ba1b08c61660e4e4de204594f3d97b3",
+        "sha256": "f20eaaf5ef9341fecc205a34f014fc4fbb9bffa03b87e8406a019ac06eeb3d84",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -14550,7 +14550,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Play Soulcalibur Access.exe",
-          "sha256": "89eb8db305352a0c90cc366f034f822ddb5d54c6211b9df270a62aff0d45c0a4"
+          "sha256": "d6eacc83946d8c5b0348c90a29ae5739d913a0da4b46d4967b4f8ac92b60d027"
         }
       },
       "agregado": "2026-12-18"
@@ -15399,7 +15399,7 @@
       "id": "rtcw-accessibility",
       "nombre": "Return to Castle Wolfenstein accesible",
       "juego": "rtcw",
-      "version": "rtcw-test-410",
+      "version": "rtcw-test-412",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
       "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el launcher los copia solo. Versión de prueba que cambia casi a diario.",
@@ -15411,9 +15411,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/RTCW-accessibility-mode",
         "patron_archivo": "rtcw-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-410/rtcw-accessibility-rtcw-test-410-windows.zip",
+        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-412/rtcw-accessibility-rtcw-test-412-windows.zip",
         "tipo": "zip",
-        "sha256": "339bd9cc7d5196b74ec4f687e1b258eb4ab9bb2f32e408f302c1d4288eaf1e1c",
+        "sha256": "b19756f453427583b4bb8349582e5aeb172829607c37455d800f85d377685527",
         "patron_etiqueta": "rtcw-test-*",
         "huella_origen": "publicada por GitHub"
       },
@@ -16077,7 +16077,7 @@
       "id": "guide-cat",
       "nombre": "Guide Cat (Exploding Kittens 2)",
       "juego": "exploding-kittens-2",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "autor": "bradjrenshaw",
       "descripcion": "Hace el juego de cartas Exploding Kittens 2 accesible con lector de pantalla. Habla español.",
       "descripcion_larga": "Habla en el idioma del juego; la traducción al español es automática. Su instalador encuentra el juego: pulsa Install. La primera vez que abras el juego necesita internet y tarda un poco.",
@@ -16100,9 +16100,9 @@
         "origen": "github",
         "repositorio": "bradjrenshaw/guide-cat",
         "patron_archivo": "GuideCatInstaller.exe",
-        "url": "https://github.com/bradjrenshaw/guide-cat/releases/download/v1.0.1/GuideCatInstaller.exe",
+        "url": "https://github.com/bradjrenshaw/guide-cat/releases/download/v1.0.2/GuideCatInstaller.exe",
         "tipo": "exe",
-        "sha256": "f91bbb1968d50f2f343297b5bdaf6030cf8ae5f6292640a880fba2761c26eea8",
+        "sha256": "1c06f564620254b681cc134cde0f15747ede484e1badc4023b40842516dd2881",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17282,7 +17282,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.35.4",
+      "version": "0.36.0",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17294,9 +17294,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.35.4/RE4Access_Setup_0.35.4.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.36.0/RE4Access_Setup_0.36.0.exe",
         "tipo": "exe",
-        "sha256": "0d67a5bbeddd9c952cabbddd5813ade982d7230135ec8e1b83d78cd1a8ac681e",
+        "sha256": "5d59fa6082e67e808b477bb4c5b3d8b1e1eb5d436d19b562765ae54153e7a1ef",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19383,10 +19383,10 @@
       "id": "elite-dangerous-access",
       "nombre": "Elite Dangerous Access",
       "juego": "elite-dangerous-access",
-      "version": "1.0.0-beta.5",
+      "version": "1.0.0-rc.1",
       "autor": "sheldon-im",
       "descripcion": "Elite Dangerous con NVDA, braille y sonido 3D: menús, vuelo, comercio, atraque y combate.",
-      "descripcion_larga": "Es un programa aparte que se usa junto con el juego, con teclado. Si tienes Odyssey, elige \"Elite Dangerous: Horizons\" en la pestaña Elite Launcher antes de pulsar Play. Todavía no cubre caminar a pie, la minería ni el tutorial del juego; empieza en Solo Play con la guía tutorial.md.",
+      "descripcion_larga": "Es un programa aparte que se usa junto con el juego, con teclado. Si tienes Odyssey, elige \"Elite Dangerous: Horizons\" en la pestaña Elite Launcher antes de pulsar Play. Todavía no cubre caminar a pie ni el tutorial del juego; empieza en Solo Play con la guía tutorial.md.",
       "idiomas": [
         "en",
         "ko"
@@ -19396,9 +19396,9 @@
         "origen": "github",
         "repositorio": "sheldon-im/elite-dangerous-access",
         "patron_archivo": "EliteDangerousAccess-v*-win64-portable.zip",
-        "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-beta.5/EliteDangerousAccess-v1.0.0-beta.5-win64-portable.zip",
+        "url": "https://github.com/sheldon-im/elite-dangerous-access/releases/download/v1.0.0-rc.1/EliteDangerousAccess-v1.0.0-rc.1-win64-portable.zip",
         "tipo": "zip",
-        "sha256": "1554ba65a71c9c8e2bac3589da080037ffac516772dd894bed82d30aa0cd6f9f",
+        "sha256": "eeacc12ae03e742af7f0f5d96e359811ff3d2d254f1cfc138eaf66358ae209b2",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -22012,7 +22012,7 @@
       "id": "sku-ever",
       "nombre": "Sku-Ever (World of Warcraft: Forever)",
       "juego": "wow-forever",
-      "version": "1.04",
+      "version": "1.06",
       "autor": "gitana83 y Sku75",
       "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
       "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
@@ -22025,7 +22025,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-Ever",
         "patron_archivo": "Sku-Ever-Installer.exe",
-        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.04/Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.06/Sku-Ever-Installer.exe",
         "tipo": "exe",
         "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
         "huella_origen": "publicada por GitHub"
@@ -23334,7 +23334,7 @@
       "Los avisos del mod están en inglés o alemán; los textos se leen en el idioma del juego. Usa XIVLauncher: si no lo tienes, el instalador ofrece bajarlo. Pulsa \"Install or update\" y espera el aviso final. El instalador también ofrece vnavmesh, que sirve para caminar solo. Después abre el juego siempre con XIVLauncher. Control+F1 da la ayuda.": "The mod's announcements are in English or German; the texts are read in the game's language. It uses XIVLauncher: if you do not have it, the installer offers to download it. Press \"Install or update\" and wait for the final message. The installer also offers vnavmesh, which is used for auto-walking. After that, always open the game with XIVLauncher. Control+F1 gives help.",
       "Para jugar, abre el juego con XIVLauncher, no desde Steam ni desde el lanzador oficial.": "To play, open the game with XIVLauncher, not from Steam or the official launcher.",
       "Elite Dangerous con NVDA, braille y sonido 3D: menús, vuelo, comercio, atraque y combate.": "Elite Dangerous with NVDA, braille and 3D sound: menus, flight, trade, docking and combat.",
-      "Es un programa aparte que se usa junto con el juego, con teclado. Si tienes Odyssey, elige \"Elite Dangerous: Horizons\" en la pestaña Elite Launcher antes de pulsar Play. Todavía no cubre caminar a pie, la minería ni el tutorial del juego; empieza en Solo Play con la guía tutorial.md.": "It is a separate program used together with the game, with the keyboard. If you have Odyssey, choose \"Elite Dangerous: Horizons\" in the Elite Launcher tab before pressing Play. It does not cover walking on foot, mining or the game's tutorial yet; start in Solo Play with the guide tutorial.md.",
+      "Es un programa aparte que se usa junto con el juego, con teclado. Si tienes Odyssey, elige \"Elite Dangerous: Horizons\" en la pestaña Elite Launcher antes de pulsar Play. Todavía no cubre caminar a pie ni el tutorial del juego; empieza en Solo Play con la guía tutorial.md.": "It is a separate program used together with the game, with the keyboard. If you have Odyssey, choose \"Elite Dangerous: Horizons\" in the Elite Launcher tab before pressing Play. It does not cover walking on foot or the game's tutorial yet; start in Solo Play with the guide tutorial.md.",
       "Para abrirlo, ve a la pestaña Juegos, elige Elite Dangerous Access y pulsa Control+J.": "To open it, go to the Games tab, choose Elite Dangerous Access and press Control+J.",
       "Ayuda para Guild Wars 2, pensada para baja visión: lee textos en voz alta, marca rutas y busca objetos.": "Helper for Guild Wars 2, designed for low vision: reads texts aloud, marks routes and finds objects.",
       "Programa aparte que se abre después del juego. Está pensado sobre todo para baja visión: lee lo que hay bajo el ratón. Puede hablar con su propia voz o con NVDA. Alt+Flecha abajo abre su menú.": "Separate program opened after the game. It is designed mainly for low vision: it reads what is under the mouse. It can speak with its own voice or through NVDA. Alt+Down Arrow opens its menu.",
