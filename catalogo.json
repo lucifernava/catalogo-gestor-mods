@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-28 13:54:33",
+  "actualizado": "2026-12-28 14:08:04",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -7498,7 +7498,8 @@
       "descripcion": "Hace Dicey Dungeons jugable con lector de pantalla y teclado o mando.",
       "descripcion_larga": "Se usa su instalador propio: encuentra el juego en Steam y descarga la última versión del mod. Luego pulsa Jugar en Steam; el mod arranca con el juego.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/ogomez92/blindey_dungeons",
@@ -9165,7 +9166,8 @@
       "descripcion": "Hace Hand of Fate (el original) jugable sin vista, con voz y sonidos para el combate.",
       "descripcion_larga": "Trae BepInEx incluido. No sirve para Hand of Fate 2.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/hand-of-fate-access",
@@ -18764,7 +18766,8 @@
       "descripcion": "La estrategia histórica Field of Glory II con NVDA.",
       "descripcion_larga": "En la lista de su instalador elige Field of Glory II y pulsa Install. Los demás juegos de la serie aún no están.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/Shehryar157/the-glorious-mod",
       "descarga": {
