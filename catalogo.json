@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-28 12:15:03",
+  "actualizado": "2026-12-28 12:52:31",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -14255,7 +14255,7 @@
       "version": "1.0.2",
       "autor": "Weston Wright",
       "descripcion": "Ayudante que hace jugable con NVDA el port de PC de Infinity Blade II: menús, combate con flechas y sonidos.",
-      "descripcion_larga": "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Trae su propio Python. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.",
+      "descripcion_larga": "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Al instalar sale una ventana en inglés sobre los gráficos: pulsa Intro para dejar los tuyos. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.",
       "idiomas": [
         "en"
       ],
@@ -14265,32 +14265,33 @@
         "origen": "manual",
         "tipo": "zip",
         "pagina_descarga": "https://www.icloud.com/iclouddrive/02baFH1NmcBI9zyWsvhfY9v0Q#Infinity_Blade_II_Accessibility_Mod_v1.0.2",
-        "instrucciones": "En la página de iCloud pulsa el botón de descargar. Baja el archivo Infinity Blade II Accessibility Mod v1.0.2.zip (unos 23 MB); no hace falta cuenta de Apple. Luego elígelo en el launcher."
+        "instrucciones": "En la página de iCloud pulsa el botón de descargar. Baja el archivo Infinity Blade II Accessibility Mod v1.0.2.zip (unos 23 MB); no hace falta cuenta de Apple. Luego elígelo en el launcher.",
+        "sha256": "4eb5d26a57de74434050f2f6304da5cbd2faa9d521e76deaf4dbfeac3e8f118a",
+        "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
-            "accion": "extraer",
-            "origen": "*",
-            "destino": "{appdata_local}/GestorMods/programas/InfinityBlade2Access",
-            "quitar_carpeta_raiz": true
-          },
-          {
             "accion": "ejecutar",
-            "archivo": "{appdata_local}/GestorMods/programas/InfinityBlade2Access/Setup.cmd",
-            "argumentos_silenciosos": [],
-            "vigilar": [
-              "{appdata_local}/GestorMods/programas/InfinityBlade2Access",
+            "archivo": "Support script - Setup.ps1",
+            "argumentos_silenciosos": [
+              "-GameFolder",
               "{juego}"
             ],
-            "respuestas": [
-              "{juego}"
+            "vigilar": [
+              "{juego}",
+              "{documentos}/My Games/Infinity Blade II/SwordGame/Config"
             ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/Infinity Blade II Accessibility Mod/Installed mod information.json",
+            "mensaje": "El instalador no terminó de poner el mod en la carpeta del juego."
           },
           {
             "accion": "acceso_directo",
             "nombre": "Infinity Blade II accesible",
-            "programa": "{appdata_local}/GestorMods/programas/InfinityBlade2Access/Play Infinity Blade II.cmd"
+            "programa": "{juego}/Infinity Blade II Accessibility Mod/Play Infinity Blade II.cmd"
           },
           {
             "accion": "mensaje",
@@ -14449,17 +14450,18 @@
       "version": "1.4.0",
       "autor": "Arctic Labs (a partir del mod de Lethal-Lawnmower)",
       "descripcion": "Versión mejorada del mod de Buckshot Roulette: multijugador, más menús accesibles y todos los lectores de pantalla.",
-      "descripcion_larga": "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Arctic Labs solo lo da desde su página o su programa Glacier, con una cuenta gratis: por eso la descarga es manual. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.",
+      "descripcion_larga": "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.",
       "idiomas": [
         "en"
       ],
       "idioma_principal": "en",
-      "pagina": "https://arctic-labs.com/buckshot-roulette-access",
+      "pagina": "https://arctic-labs.com/store/buckshot-roulette-access",
       "descarga": {
-        "origen": "manual",
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/buckshot-roulette-access/download/3/BuckshotAccessPatcher1.4.0.exe",
         "tipo": "exe",
-        "pagina_descarga": "https://arctic-labs.com/store/buckshot-roulette-access",
-        "instrucciones": "Entra con tu cuenta gratis de Arctic Labs y baja Buckshot Access Patcher.exe (o instálalo con Glacier y busca ese archivo). Si ya lo tienes, elige ese mismo archivo."
+        "sha256": "3df35c8a109c1b342cc10310bb7423294a48530d81573d53ea9404deea578871",
+        "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
@@ -21449,10 +21451,9 @@
       ],
       "pagina": "https://drive.google.com/file/d/1QhjhBh8nfkdzw1Iurl067TgDLQZ2KF36/view",
       "descarga": {
-        "origen": "manual",
+        "origen": "directo",
+        "url": "https://drive.usercontent.google.com/download?id=1QhjhBh8nfkdzw1Iurl067TgDLQZ2KF36&export=download&confirm=t",
         "tipo": "zip",
-        "pagina_descarga": "https://drive.google.com/file/d/1QhjhBh8nfkdzw1Iurl067TgDLQZ2KF36/view",
-        "instrucciones": "En la página de Google Drive pulsa Descargar. Baja Tetris Gameboy a11y 1.2.zip (3 MB). Después elige ese archivo.",
         "sha256": "31ae283bd86026d1b38f50a21c2b463891aacd7fd388d62a0152d6c47c69f1a6",
         "huella_origen": "calculada localmente"
       },
@@ -21472,15 +21473,6 @@
         ]
       },
       "idioma_principal": "en",
-      "reconocer": {
-        "archivos": [
-          "{juego}/lua/tetris_a11y.lua"
-        ],
-        "huella": {
-          "ruta": "{juego}/lua/tetris_a11y.lua",
-          "sha256": "7556589828b9b5f18fa5eca7f871d7e4be41c9af03f2550577da5b4637677439"
-        }
-      },
       "agregado": "2026-12-22"
     },
     {
@@ -23203,7 +23195,6 @@
       "Star Trek: Voyager - Across the Unknown con lector de pantalla (también la demo gratis de Steam).": "Star Trek: Voyager - Across the Unknown with a screen reader (also the free Steam demo).",
       "Se instala con el instalador del autor (firmado): el launcher lo descarga y lo abre. Funciona con el juego completo o con la demo gratuita. Hecho por un jugador ciego.": "It is installed with the author's installer (signed): the launcher downloads and opens it. It works with the full game or the free demo. Made by a blind player.",
       "Ayudante que hace jugable con NVDA el port de PC de Infinity Blade II: menús, combate con flechas y sonidos.": "Helper that makes the PC port of Infinity Blade II playable with NVDA: menus, combat with the arrow keys and sounds.",
-      "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Trae su propio Python. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.": "For the PC port of Infinity Blade II, version 1.0.6b (it is not for iPhone). As the game is not detected automatically, choose its folder by hand in the Games tab (Control+O): the one containing Binaries and SwordGame. The file is on iCloud: the launcher opens the page, you download the zip (no Apple account needed) and then choose it. Includes its own Python. It is played with the \"Infinity Blade II accesible\" shortcut on the Desktop, with NVDA open.",
       "En la página de iCloud pulsa el botón de descargar. Baja el archivo Infinity Blade II Accessibility Mod v1.0.2.zip (unos 23 MB); no hace falta cuenta de Apple. Luego elígelo en el launcher.": "On the iCloud page, press the download button. Download the file Infinity Blade II Accessibility Mod v1.0.2.zip (about 23 MB); you do not need an Apple account. Then choose it in the launcher.",
       "Para jugar, con NVDA abierto, usa el acceso directo \"Infinity Blade II accesible\" del Escritorio.": "To play, with NVDA open, use the \"Infinity Blade II accesible\" shortcut on the Desktop.",
       "Complemento de NVDA que hace accesible el cliente de PokerStars: salas (Cash, Zoom, Fusion, Sit & Go, torneos) y mesas de juego.": "NVDA add-on that makes the PokerStars client accessible: lobbies (Cash, Zoom, Fusion, Sit & Go, tournaments) and game tables.",
@@ -23220,8 +23211,6 @@
       "Para abrir JVPAGames, ve a la pestaña Juegos, elige JVPAGames y pulsa Control+J. La primera vez te pregunta dónde instalar los juegos. Windows puede avisar que el programa no tiene firma digital.": "To open JVPAGames, go to the Games tab, choose JVPAGames and press Control+J. The first time, it asks you where to install the games. Windows may warn you that the program has no digital signature.",
       "Asociación JVPA (Jeux Vidéo Pour Aveugles)": "JVPA association (Jeux Vidéo Pour Aveugles)",
       "Versión mejorada del mod de Buckshot Roulette: multijugador, más menús accesibles y todos los lectores de pantalla.": "Improved version of the Buckshot Roulette mod: multiplayer, more accessible menus and every screen reader.",
-      "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Arctic Labs solo lo da desde su página o su programa Glacier, con una cuenta gratis: por eso la descarga es manual. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.": "It is another version of the Buckshot Roulette Accessibility Mod, made by Arctic Labs: it adds multiplayer and menus that were not read before, and works with NVDA, JAWS and other readers. Arctic Labs only provides it from its page or its Glacier program, with a free account: that is why the download is manual. Before installing, verify the game's files in Steam. The launcher backs up the game's folder and opens the patcher: up arrow to check the game's folder, then Patch, and close it when it says it has finished. You cannot have it at the same time as the other Buckshot mod in the catalog.",
-      "Entra con tu cuenta gratis de Arctic Labs y baja Buckshot Access Patcher.exe (o instálalo con Glacier y busca ese archivo). Si ya lo tienes, elige ese mismo archivo.": "Sign in with your free Arctic Labs account and download Buckshot Access Patcher.exe (or install it with Glacier and look for that file). If you already have it, choose that same file.",
       "Cierra Buckshot Roulette. En el parcheador, pulsa flecha arriba y comprueba que diga la carpeta del juego (si no, usa Browse), luego elige Patch. Cuando avise que terminó, ciérralo.": "Close Buckshot Roulette. In the patcher, press up arrow and check that it says the game's folder (if not, use Browse), then choose Patch. When it says it has finished, close it.",
       "Arctic Labs (a partir del mod de Lethal-Lawnmower)": "Arctic Labs (based on Lethal-Lawnmower's mod)",
       "Hace la aventura Loco Motive jugable con lector de pantalla.": "Makes the adventure Loco Motive playable with a screen reader.",
@@ -23562,7 +23551,6 @@
       "Para jugar usa el acceso directo \"Endless Sky accesible\" del Escritorio, no el de Steam.": "To play, use the \"Endless Sky accesible\" shortcut on the Desktop, not the Steam one.",
       "El Tetris de Game Boy jugable de oído: dice cada pieza, la altura de las columnas y dónde conviene ponerla.": "Game Boy Tetris playable by ear: it tells you each piece, the height of the columns and the best place for the piece.",
       "Trae el emulador. Necesitas tu propia ROM de Tetris (World) (Rev 1). Cada vez que juegues: abre la ROM, ve a Tools, Lua Scripting, New Lua Script Window, elige tetris_a11y.lua de la carpeta lua y pulsa Run; dirá \"Tetris ready\". K dice la pieza y la siguiente, H las alturas y S dónde ponerla. Habla en inglés.": "The emulator is included. You need your own Tetris (World) (Rev 1) ROM. Each time you play: open the ROM, go to Tools, Lua Scripting, New Lua Script Window, choose tetris_a11y.lua from the lua folder and press Run; it will say \"Tetris ready\". K tells you the piece and the next one, H the heights and S where to put it. It speaks English.",
-      "En la página de Google Drive pulsa Descargar. Baja Tetris Gameboy a11y 1.2.zip (3 MB). Después elige ese archivo.": "On the Google Drive page, press Download. Download Tetris Gameboy a11y 1.2.zip (3 MB). Then choose that file.",
       "Ábrelo desde la pestaña Juegos con Control+J. Carga tu ROM y después, en Tools, Lua Scripting, New Lua Script Window, abre tetris_a11y.lua y pulsa Run.": "Open it from the Games tab with Control+J. Load your ROM and then, in Tools, Lua Scripting, New Lua Script Window, open tetris_a11y.lua and press Run.",
       "Emulador BizHawk con voz para lectores de pantalla. El launcher lo instala solo con el mod que lo necesita.": "BizHawk emulator with speech for screen readers. The launcher installs it automatically with the mod that needs it.",
       "BizHawk accesible (emulador)": "Accessible BizHawk (emulator)",
@@ -23701,7 +23689,10 @@
       "Abre tu lector de pantalla y luego el juego desde Steam. A los pocos segundos debe oírse \"AccessDood\", su versión e \"is ready\".": "Open your screen reader and then the game from Steam. After a few seconds you should hear \"AccessDood\", its version and \"is ready\".",
       "Burden of Command con NVDA, en voz y braille: historia, menús, cartas, manual y combates por turnos, todo con el teclado.": "Burden of Command with NVDA, in speech and braille: story, menus, letters, manual and turn-based battles, all from the keyboard.",
       "Primera beta. Solo habla con NVDA. El mod y el juego están en inglés. F1 dice las teclas de cada momento, F4 abre el manual y, en combate, Q resume la batalla. Conviene empezar por los tutoriales. El creador del juego dio permiso para el mod, pero los fallos del mod se cuentan a su autor, no a él.": "First beta. It only speaks with NVDA. The mod and the game are in English. F1 tells the keys for each moment, F4 opens the manual and, in battle, Q sums up the fight. It is best to start with the tutorials. The game's creator gave permission for the mod, but problems with the mod should be reported to its author, not to them.",
-      "Abre NVDA y luego el juego desde Steam. Tarda cerca de un minuto: lo primero que debe oírse es \"Burden of Command is starting, this can take a minute\".": "Open NVDA and then the game from Steam. It takes about a minute: the first thing you should hear is \"Burden of Command is starting, this can take a minute\"."
+      "Abre NVDA y luego el juego desde Steam. Tarda cerca de un minuto: lo primero que debe oírse es \"Burden of Command is starting, this can take a minute\".": "Open NVDA and then the game from Steam. It takes about a minute: the first thing you should hear is \"Burden of Command is starting, this can take a minute\".",
+      "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.": "This is another version of the Buckshot Roulette Accessibility Mod, made by Arctic Labs: it adds multiplayer and menus that were not read before, and works with NVDA, JAWS and other screen readers. Before installing, verify the game files in Steam. The launcher backs up the game folder and opens the patcher: press up arrow to check the game folder, then Patch, and close it when it says it has finished. It cannot be used together with the other Buckshot mod in the catalog.",
+      "El instalador no terminó de poner el mod en la carpeta del juego.": "The installer did not finish putting the mod in the game folder.",
+      "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Al instalar sale una ventana en inglés sobre los gráficos: pulsa Intro para dejar los tuyos. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.": "For the PC port of Infinity Blade II version 1.0.6b (not for iPhone). As the game is not detected on its own, choose its folder by hand in the Games tab (Control+O): the one with Binaries and SwordGame. The file is on iCloud: the launcher opens the page and you download the zip (no Apple account needed), then choose it. While installing, a window about graphics appears: press Enter to keep yours. Play with the \"Infinity Blade II accesible\" shortcut on the Desktop, with NVDA open."
     }
   }
 }
