@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-28 12:52:31",
+  "actualizado": "2026-12-28 13:54:33",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -3450,7 +3450,8 @@
       "descripcion": "Hace Diablo jugable con lector de pantalla.",
       "pagina": "https://github.com/mojsior/diablo-access",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "descarga": {
         "origen": "github",
@@ -3596,7 +3597,8 @@
       "descripcion": "Accesibilidad para Inscryption, en 12 idiomas incluido el español.",
       "descripcion_larga": "Hace accesible el modo Kaycee's Mod de Inscryption (la historia principal todavía no). Habla en los mismos 12 idiomas que el juego, incluido el español; por defecto sigue el idioma del juego. Necesita BepInEx 5 de 32 bits (Inscryption es un juego de 32 bits), que el launcher instala solo. Si ya tienes BepInEx puesto por el instalador del autor (IKMA Manager), se deja como está. El mod trae su propio buscador de actualizaciones: si se actualiza solo, al desinstalarlo desde el launcher puede quedar su archivo nuevo.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idiomas_juego": [
         "en",
@@ -5898,7 +5900,8 @@
       "descripcion": "Accesibilidad para Slice & Dice con lector de pantalla.",
       "descripcion_larga": "Se usa su instalador propio: encuentra el juego de Steam e instala el mod. Luego abre el juego normalmente.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/snd-access",
@@ -6830,7 +6833,8 @@
       "descripcion": "Lector de pantalla nativo para Final Fantasy I Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFI_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
@@ -6870,7 +6874,8 @@
       "descripcion": "Lector de pantalla nativo para Final Fantasy II Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFII_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
@@ -6910,7 +6915,8 @@
       "descripcion": "Lector de pantalla nativo para Final Fantasy III Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFIII_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
@@ -6950,7 +6956,8 @@
       "descripcion": "Lector de pantalla nativo para Final Fantasy IV Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFIV_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
@@ -6990,7 +6997,8 @@
       "descripcion": "Lector de pantalla nativo para Final Fantasy V Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFV_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
@@ -7030,7 +7038,8 @@
       "descripcion": "Lector de pantalla nativo para Final Fantasy VI Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFVI_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bladestorm360/FFPRCore-Screen-Reader",
@@ -7402,7 +7411,8 @@
       "descripcion": "Lector de pantalla para Bop It! The Video Game: menús, órdenes del juego, puntos y logros.",
       "descripcion_larga": "Necesita MelonLoader de 64 bits, que el launcher instala solo. Probado con NVDA.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/VIPPotato/blind-it",
@@ -7447,7 +7457,8 @@
       "descripcion": "Hace Darkest Dungeon totalmente accesible con lector de pantalla y teclado.",
       "descripcion_larga": "Abre el juego una vez antes. Añade version.dll junto a Darkest.exe (carpeta _windows\\win64). Algunos antivirus lo marcan por cómo lee el juego; el autor explica cómo crear una excepción. Avisa de versiones nuevas al abrir el juego.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/Vicorin/Blindest-Dungeon",
@@ -7865,7 +7876,8 @@
       "descripcion": "Non-Visual Calculus: Disco Elysium The Final Cut con lector de pantalla, cursor de movimiento y escáner.",
       "descripcion_larga": "Paquete completo con BepInEx y su propio .NET. Funciona con Steam, GOG o Epic.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/NonVisualCalculus",
@@ -7989,7 +8001,8 @@
       "descripcion": "Hace la novela visual Eliza jugable con lector de pantalla: diálogos, teléfono, sesiones y minijuegos.",
       "descripcion_larga": "Copia el mod en la carpeta del juego (reemplaza Eliza.exe.config; el launcher guarda copia). Si no arranca y menciona VCRUNTIME140.dll, instala Microsoft Visual C++ Redistributable x64.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/shaysters/eliza-access",
@@ -8725,7 +8738,8 @@
       "descripcion": "Lector de pantalla para Life is Strange: Before the Storm original (no la Remastered).",
       "descripcion_larga": "Lee diálogos, menús, elecciones y desafíos de réplica, y te lleva caminando con la búsqueda de caminos del juego. Trae BepInEx incluido.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/ObjectInSpace/BeforeTheStormAccess",
@@ -8767,7 +8781,8 @@
       "descripcion": "Hace The Life and Suffering of Sir Brante jugable entero con voz y teclado.",
       "descripcion_larga": "Trae BepInEx incluido. Las teclas están en BranteAccess-KEYS.txt, en la carpeta del juego.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/rashadnaqeeb/brante-access",
@@ -8809,7 +8824,8 @@
       "descripcion": "Hace Until Dawn (remake de PC) jugable sin vista con lector de pantalla.",
       "descripcion_larga": "Al cargar el juego el mod avisa que cargó. Si sale \"Failed to load UE4SS.dll\", instala Microsoft Visual C++ Redistributable.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/Futyn-Maker/dawn_access",
@@ -9106,7 +9122,8 @@
       "descripcion": "Hace Guildrun jugable a ciegas (juego en acceso anticipado).",
       "descripcion_larga": "Trae BepInEx 6 incluido. La primera vez tarda unos minutos en arrancar; el mod habla en el menú principal. La guía queda en GuildrunAccessDocs\\index.html.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/guildrun-access",
@@ -9595,7 +9612,8 @@
       "descripcion": "Accesibilidad para Monster Train 2 con lector de pantalla.",
       "descripcion_larga": "Trae BepInEx incluido. La guía queda en MT2AccessibilityDocs\\index.html, en la carpeta del juego.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/amerikrainian/mt2-access",
@@ -10098,7 +10116,8 @@
       "descripcion": "Hace Sally Face jugable con lector de pantalla: diálogos, menús, objetos, descripciones y sonidos en minijuegos.",
       "descripcion_larga": "Versión portátil con MelonLoader incluido, para Sally Face 1.5.50. MelonLoader necesita Microsoft .NET 6 Runtime; si no arranca, instálalo.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/president-lion/sally_face_access",
@@ -10140,7 +10159,8 @@
       "descripcion": "Say the Spire 2: lector de pantalla para Slay the Spire 2.",
       "descripcion_larga": "Abre el juego una vez antes de instalar. Su instalador encuentra el juego, copia el mod y activa los mods en los ajustes. Para usar mando, desactiva Steam Input para este juego.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/bradjrenshaw/say-the-spire2",
@@ -10973,7 +10993,8 @@
       "descripcion": "Hace The Quarry jugable sin vista con lector de pantalla.",
       "descripcion_larga": "Al cargar el juego, el mod avisa que cargó.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/futyn-maker/the_quarry_access",
@@ -11109,7 +11130,8 @@
       "descripcion": "VCMI accesible: Heroes of Might and Magic 3 con lector de pantalla, hecho por jugadores ciegos.",
       "descripcion_larga": "Es un programa aparte que se guarda en AppData\\Local\\GestorMods\\programas\\VcmiAccess. Necesitas los archivos del Heroes 3 original (o la demo gratis). Primero abre VCMI_launcher.exe, que te pide dónde están; luego juega con VCMI_client.exe.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/HappyStarfish/VcmiAccess",
@@ -11609,7 +11631,8 @@
       "descripcion": "Lector de pantalla para la novela visual Doki Doki Literature Club Plus (versión de Steam), con escenas e imágenes descritas.",
       "descripcion_larga": "Es la continuación del mod de AccessMods. Necesita MelonLoader de 64 bits, que el launcher instala solo. Describe lo que pasa en pantalla, los poemas y la galería. Juego con temas de terror psicológico.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/gomods1/ddlcplus",
       "requiere": [
@@ -11659,7 +11682,8 @@
       "descripcion": "Hace Songs of Conquest jugable con lector de pantalla.",
       "descripcion_larga": "Su instalador encuentra el juego y pone el mod. La guía completa está en la página del mod.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "idioma_principal": "en",
       "pagina": "https://neurrone.github.io/soc-access/intro.html",
@@ -12804,7 +12828,8 @@
       "descripcion": "Lee todo Probably Stolen con tu lector de pantalla y da teclado a cada pantalla.",
       "descripcion_larga": "Para la versión de Steam (probada con la 1.0.1.5). Trae BepInEx incluido. Al abrir el juego debe oírse \"Probably Accessible loaded\"; F1 en cualquier pantalla dice sus teclas.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/gomods1/probably_accessible",
       "descarga": {
@@ -13208,7 +13233,8 @@
       "descripcion": "Wildfrost con NVDA: menús, cartas, combates y mapa de campaña.",
       "descripcion_larga": "Va en la versión con mods que trae el juego (carpeta Modded). Hay que abrir siempre Modded\\Wildfrost.exe, no el Jugar de Steam: así no se carga el mod. La primera vez el mod se activa solo; debe oírse \"Wildfrost Accessibility loaded\".",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/gomods1/wildfrost",
       "descarga": {
@@ -13302,7 +13328,8 @@
       "descripcion": "The Binding of Isaac: Repentance+ con lector de pantalla (usa REPENTOGON).",
       "descripcion_larga": "Necesita el DLC Repentance+. Se instala con el instalador accesible del autor: el launcher lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Pone también el lanzador de REPENTOGON, que la primera vez prepara su propia copia del juego (cerca de 1 GB). Se juega con el acceso directo The Eye of Isaac que crea el instalador, no con el Jugar de Steam.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/gomods1/eye_of_isaac",
       "descarga": {
@@ -13373,7 +13400,8 @@
       "descripcion": "Stage Tour con lector de pantalla.",
       "descripcion_larga": "Trae BepInEx y su propio .NET. Primera versión publicada.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/MichaelJohann1/StageTourAccess",
       "descarga": {
@@ -14222,7 +14250,8 @@
       "descripcion": "Star Trek: Voyager - Across the Unknown con lector de pantalla (también la demo gratis de Steam).",
       "descripcion_larga": "Se instala con el instalador del autor (firmado): el launcher lo descarga y lo abre. Funciona con el juego completo o con la demo gratuita. Hecho por un jugador ciego.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/csm120/VoyagerAccess",
       "descarga": {
@@ -15939,7 +15968,8 @@
       "descripcion_larga": "Trae BepInEx incluido. Habla en el idioma que tenga el juego. Las teclas están en JerianAccess-KEYS.txt, en la carpeta del juego.",
       "idiomas": [
         "en",
-        "ru"
+        "ru",
+        "es"
       ],
       "pagina": "https://github.com/blindadventurer/jerian-access",
       "descarga": {
@@ -17600,7 +17630,8 @@
       "descripcion": "La aventura Broken Sword: Reforged completa a ciegas, con descripciones de audio.",
       "descripcion_larga": "Funciona en los 12 idiomas del juego. En su instalador pulsa Install. Sirve para la versión 1.1.11 de Steam o la 1.1.8 de GOG.",
       "idiomas": [
-        "en"
+        "en",
+        "es"
       ],
       "pagina": "https://github.com/Lirin111/BrokenSwordReforgedAccess",
       "descarga": {
