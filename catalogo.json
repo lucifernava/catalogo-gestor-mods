@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-28 10:48:50",
+  "actualizado": "2026-12-28 11:15:14",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -3310,6 +3310,16 @@
         "ejecutables": [
           "ZafehouseDiaries.exe",
           "ZafeDiag.exe"
+        ]
+      }
+    },
+    "disgaea-5-complete": {
+      "nombre": "Disgaea 5 Complete",
+      "deteccion": {
+        "steam_appid": "803600",
+        "archivo_clave": "disgaea5.exe",
+        "ejecutables": [
+          "disgaea5.exe"
         ]
       }
     }
@@ -22145,6 +22155,53 @@
         }
       },
       "agregado": "2026-12-22"
+    },
+    {
+      "id": "access-dood",
+      "nombre": "Access, dood! (Disgaea 5 Complete)",
+      "juego": "disgaea-5-complete",
+      "version": "0.1.5",
+      "autor": "zersiax",
+      "descripcion": "Disgaea 5 Complete con lector de pantalla y braille: menús, diálogos, tiendas y combates, con guía para moverse.",
+      "descripcion_larga": "Versión temprana, para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.",
+      "idiomas": [
+        "en"
+      ],
+      "idioma_principal": "en",
+      "beta": true,
+      "pagina": "https://github.com/zersiax/AccessDood",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "zersiax/AccessDood",
+        "patron_archivo": "AccessDood-v*[0-9].zip",
+        "url": "https://github.com/zersiax/AccessDood/releases/download/v0.1.5/AccessDood-v0.1.5.zip",
+        "tipo": "zip",
+        "sha256": "8ba5e7d1eccead8a7b4140bdc0d85c2a3a4cf1fae3ec555a8e3c6fd81dc93775",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre tu lector de pantalla y luego el juego desde Steam. A los pocos segundos debe oírse \"AccessDood\", su versión e \"is ready\"."
+          }
+        ]
+      },
+      "reconocer": {
+        "archivos": [
+          "{juego}/d5_accessibility_payload.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/d5_accessibility_payload.dll",
+          "sha256": "a7956c3be79b106c6bdd2a9d5541af98c5c1cab80086fd085f233169c161f6ff"
+        }
+      },
+      "agregado": "2026-12-28"
     }
   ],
   "juegos_imagen": {
@@ -23581,7 +23638,10 @@
       "Su instalador encuentra el juego solo. No lo instales junto con MCI Access. Habla en el idioma del juego, también en español.": "Its installer finds the game by itself. Do not install it together with MCI Access. It speaks the game's language, including Spanish.",
       "Necesita MelonLoader de 64 bits, que el launcher instala solo. Habla en el idioma del juego, también en español, aunque el autor avisa de que nadie nativo ha revisado las traducciones.": "It needs 64-bit MelonLoader, which the launcher installs automatically. It speaks the game's language, including Spanish, although the author says no native speaker has checked the translations.",
       "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. You can also play with the keyboard: it needs ViGEmBus, a free driver, and the mod offers to download it. It speaks the game's ten languages, including Spanish. It updates itself often.",
-      "Ya no se instala desde el launcher: su autor solo lo ofrece con su propio programa. Si lo tienes, aquí lo puedes desinstalar; el desinstalador del mod vuelve a pedir permiso de administrador.": "It is no longer installed from the launcher: its author only offers it through their own program. If you have it, you can uninstall it here; the mod's uninstaller asks for administrator permission again."
+      "Ya no se instala desde el launcher: su autor solo lo ofrece con su propio programa. Si lo tienes, aquí lo puedes desinstalar; el desinstalador del mod vuelve a pedir permiso de administrador.": "It is no longer installed from the launcher: its author only offers it through their own program. If you have it, you can uninstall it here; the mod's uninstaller asks for administrator permission again.",
+      "Disgaea 5 Complete con lector de pantalla y braille: menús, diálogos, tiendas y combates, con guía para moverse.": "Disgaea 5 Complete with a screen reader and braille: menus, dialogue, shops and battles, with guidance for moving around.",
+      "Versión temprana, para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.": "Early version, for the Steam copy. The mod's own phrases are in English; texts are read in the game's language, which does not include Spanish. If a screen does not speak, press T to hear all its text. The mod's commands are on the keyboard. It conflicts with other mods that use dinput8.dll.",
+      "Abre tu lector de pantalla y luego el juego desde Steam. A los pocos segundos debe oírse \"AccessDood\", su versión e \"is ready\".": "Open your screen reader and then the game from Steam. After a few seconds you should hear \"AccessDood\", its version and \"is ready\"."
     }
   }
 }
