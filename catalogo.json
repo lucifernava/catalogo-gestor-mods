@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-27 12:13:57",
+  "actualizado": "2026-12-28 10:48:50",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -3900,7 +3900,7 @@
       "id": "civ-vi-accessibility-integration",
       "nombre": "Civ VI Accessibility Integration",
       "juego": "civilization-6",
-      "version": "2.0.1",
+      "version": "2.0.2",
       "autor": "flat-arther",
       "descripcion": "Hace Civilization VI jugable con lector de pantalla; habla en español.",
       "descripcion_larga": "Añade voz y navegación con teclado a menús, diálogos y pantallas del juego. Funciona con el juego base, Rise and Fall y Gathering Storm. Traducido por completo al español, francés, polaco y portugués. Copia una carpeta en la del juego y el mod en Documentos\\My Games\\Sid Meier's Civilization VI\\Mods; se activa solo.",
@@ -3924,9 +3924,9 @@
         "origen": "github",
         "repositorio": "flat-arther/Civ-VI-Accessibility-Integration",
         "patron_archivo": "Civ-VI-Accessibility-Integration-*[0-9].zip",
-        "url": "https://github.com/flat-arther/Civ-VI-Accessibility-Integration/releases/download/v2.0.1/Civ-VI-Accessibility-Integration-2.0.1.zip",
+        "url": "https://github.com/flat-arther/Civ-VI-Accessibility-Integration/releases/download/v2.0.2/Civ-VI-Accessibility-Integration-2.0.2.zip",
         "tipo": "zip",
-        "sha256": "ee885bb6e22fe931ac30f6723bf06906b80a6ac5323850f9778d09a95d63b1e0",
+        "sha256": "566380fdfac9ab59a6014e5d3307faec2d569c56a907bfcad92ca579840d9a5d",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -3953,7 +3953,7 @@
         ],
         "huella": {
           "ruta": "{documentos}/My Games/Sid Meier's Civilization VI/Mods/CivVi-Accessibility-Integration/CivViAccess.modinfo",
-          "sha256": "e42fbff16196846f8b388b482727f449d9bcff942af19336f1ce6cb85f291f2c"
+          "sha256": "0ba0ca357c24a324f7d8e5e89e47a8fe351ad99154b899db575b1d8ae9c437e6"
         }
       },
       "agregado": "2026-12-14"
@@ -7158,7 +7158,7 @@
       "id": "amonstersexpedition-access",
       "nombre": "A Monster's Expedition Access",
       "juego": "a-monsters-expedition",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "autor": "hasajaza",
       "descripcion": "Accesibilidad para A Monster's Expedition, solo con teclado y lector de pantalla.",
       "descripcion_larga": "Trae BepInEx 5 de 32 bits y Universal Speech. Si el mod no habla, pulsa F12 para probar cada forma de voz.",
@@ -7171,9 +7171,9 @@
         "origen": "github",
         "repositorio": "hasajaza/AMonstersExpedition-access",
         "patron_archivo": "AMEAccess-*-complete.zip",
-        "url": "https://github.com/hasajaza/AMonstersExpedition-access/releases/download/v1.2.0/AMEAccess-1.2.0-complete.zip",
+        "url": "https://github.com/hasajaza/AMonstersExpedition-access/releases/download/v1.2.1/AMEAccess-1.2.1-complete.zip",
         "tipo": "zip",
-        "sha256": "8de938b1b566d9b43279e6b1d6100c1e309710d6e54aa638d7a89bef4054bdda",
+        "sha256": "43d91c4250efec63271e5bfaa491fa1a5a63fba6f33de9e4654c866509a7a1e7",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7191,7 +7191,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/AMEAccess.dll",
-          "sha256": "453c64499d67f03d95ed657c2c7e0de50d1a554d6206d2c688efb3abd8c94d56"
+          "sha256": "88252490a1e1f85f151cfd4ee1811018d8fde0208470d8a8c7cf99752d6c385a"
         }
       },
       "agregado": "2026-12-14"
@@ -8109,7 +8109,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.122",
+      "version": "0.2.124",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8123,9 +8123,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.122/Visions-of-Grandshelt-0.2.122-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.124/Visions-of-Grandshelt-0.2.124-Windows.zip",
         "tipo": "zip",
-        "sha256": "f16e1fe71c21103022732c5615d530649b753f6055f1733d88fc16a5b0baa76c",
+        "sha256": "db684b6897a36661137209eac9ccecbbc39373143737c343ce6d6dc3095684a9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8152,7 +8152,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "85eb23dd004f7d88fbebbec692507c5be69d9da101f371bae15a24c751cab035"
+          "sha256": "b9abbc7bdfbabf098994579d6f99fcc46a6fe886cce654fa92b2b572088a05e6"
         }
       },
       "agregado": "2026-12-14"
@@ -10443,7 +10443,7 @@
       "id": "soul-guide",
       "nombre": "Soul Guide (Soulcalibur VI)",
       "juego": "soulcalibur-6",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "autor": "buu420",
       "descripcion": "Soul Guide: voz y pitidos de distancia para Soulcalibur VI (beta).",
       "descripcion_larga": "Necesita Microsoft .NET 9 Desktop Runtime x64 y el juego en inglés. Al abrir el juego debe oírse \"Soul Guide loaded\"; F8 repite lo que hay en pantalla. Choca con otros mods que usen dinput8.dll.",
@@ -10457,9 +10457,9 @@
         "origen": "github",
         "repositorio": "buu420/soul-guide",
         "patron_archivo": "SoulGuide-*-Windows.zip",
-        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.1/SoulGuide-0.1.1-Windows.zip",
+        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.2/SoulGuide-0.1.2-Windows.zip",
         "tipo": "zip",
-        "sha256": "cf1a0e1bb8ad1d9f33d2e6df12f7f3da5cab8e9b4e2458d5a679da7f86004eb9",
+        "sha256": "3fb397170397c3129bd8062c5eb41dd12025861f42f061d5bf19ebb404f8c3d6",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10486,7 +10486,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SoulcaliburAccess/Reloaded-II/Mods/buu420.sc6.accessibility/SoulcaliburAccess.dll",
-          "sha256": "966e886e669232cdeacfb43b4fb7d8e0d7f5b4206c80f8917c4601193eda5724"
+          "sha256": "6fd2732bf30e54ac9aa2184bd7c871a128ae4702df8ececd7028edcbd3007686"
         }
       },
       "agregado": "2026-12-14"
@@ -11257,7 +11257,7 @@
       "id": "wingspan-access",
       "nombre": "Wingspan Access",
       "juego": "wingspan",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "autor": "Timtam",
       "descripcion": "Lee los menús de Wingspan y permite jugar con teclado (desarrollo temprano).",
       "descripcion_larga": "Trae BepInEx 6 incluido. Por ahora son accesibles los menús, la preparación de partida y una partida básica contra la IA.",
@@ -11270,9 +11270,9 @@
         "origen": "github",
         "repositorio": "Timtam/wingspan-access",
         "patron_archivo": "WingspanAccess-*.zip",
-        "url": "https://github.com/Timtam/wingspan-access/releases/download/v0.4.1/WingspanAccess-0.4.1.zip",
+        "url": "https://github.com/Timtam/wingspan-access/releases/download/v0.4.2/WingspanAccess-0.4.2.zip",
         "tipo": "zip",
-        "sha256": "2ee1f76bc475a335d218c9ab0b8832cee6aa1f40e00a509829f7a08e655df812",
+        "sha256": "97320e1675e0fdab5e76d8b7862a5cab2bce903e4577b41401c4db1f3897ec87",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11290,7 +11290,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/WingspanAccess/WingspanAccess.dll",
-          "sha256": "20848874cb156c61282ab19dd4bb188d8bacca940754b4dd160e94ad6963f015"
+          "sha256": "fe570ba990e39be7a49c7cca1e64fdc526837b95a522a5efd0abf229409aaab1"
         }
       },
       "agregado": "2026-12-14"
@@ -11669,7 +11669,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.10",
+      "version": "0.3.12",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11680,16 +11680,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.10.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.12.exe",
         "tipo": "exe",
-        "sha256": "0ca005c396776db75336f119a93a6983dcacf6200c4aab73a39ac8509dc3dc2b",
+        "sha256": "02f852bf3a6810100d1c52a5b192f883ee14cacbe25cd80b3acccfbe547db064",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.10.exe",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.12.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -16159,7 +16159,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.239",
+      "version": "0.1.240",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -16184,9 +16184,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.239/WhispersOfBalamb-v0.1.239-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.240/WhispersOfBalamb-v0.1.240-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "65ef692f6b28052593da658c3a445f9104972a621901e95dfafb767ed974fda3",
+        "sha256": "814a493490e19c7b14646a34690c23ec6f94f92d0e8d38bd4ba92e2d1e25246b",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -16363,7 +16363,7 @@
       "id": "sparking-instinct",
       "nombre": "Sparking Instinct",
       "juego": "sparking-zero",
-      "version": "0.2.8",
+      "version": "0.2.9",
       "autor": "buu420",
       "descripcion": "Sparking! Zero con lector de pantalla y descripciones de audio, en inglés.",
       "descripcion_larga": "Necesita .NET 9 Desktop Runtime x64 de Microsoft y la versión actual de Steam. No lo instales junto con el mod en español de este mismo juego.",
@@ -16375,9 +16375,9 @@
         "origen": "github",
         "repositorio": "buu420/sparking-instinct",
         "patron_archivo": "SparkingInstinct-*-Windows.zip",
-        "url": "https://github.com/buu420/sparking-instinct/releases/download/v0.2.8/SparkingInstinct-0.2.8-Windows.zip",
+        "url": "https://github.com/buu420/sparking-instinct/releases/download/v0.2.9/SparkingInstinct-0.2.9-Windows.zip",
         "tipo": "zip",
-        "sha256": "13f760d57b0a38e474b070b5f2e1f31f3841f518db3fee2c89cd26916031bb32",
+        "sha256": "04fd9a6f534ef7582c71378cc52ad8ed1a91a6fd05ceb812a7d326ededf219f4",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17282,7 +17282,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.36.0",
+      "version": "0.37.0",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17294,9 +17294,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.36.0/RE4Access_Setup_0.36.0.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.37.0/RE4Access_Setup_0.37.0.exe",
         "tipo": "exe",
-        "sha256": "5d59fa6082e67e808b477bb4c5b3d8b1e1eb5d436d19b562765ae54153e7a1ef",
+        "sha256": "68e9fe0a8fe3d7377a88e0a31e96f2ce7680d96ccb927f9627900376022fbfb8",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19035,7 +19035,7 @@
       "id": "milki-delivery-access",
       "nombre": "Milki Delivery Access (demo)",
       "juego": "milki-delivery-demo",
-      "version": "1.4.2",
+      "version": "1.4.4",
       "autor": "wightfall",
       "descripcion": "La demo de Milki Delivery, el juego de repartir leche, con voz, teclado y braille.",
       "descripcion_larga": "Por ahora solo sirve para la demo gratuita. Trae BepInEx incluido.",
@@ -19048,9 +19048,9 @@
         "origen": "github",
         "repositorio": "wightfall/MilkiDeliveryAccess",
         "patron_archivo": "MilkiDeliveryAccess-Demo-v*-win-x64.zip",
-        "url": "https://github.com/wightfall/MilkiDeliveryAccess/releases/download/v1.4.2/MilkiDeliveryAccess-Demo-v1.4.2-win-x64.zip",
+        "url": "https://github.com/wightfall/MilkiDeliveryAccess/releases/download/v1.4.4/MilkiDeliveryAccess-Demo-v1.4.4-win-x64.zip",
         "tipo": "zip",
-        "sha256": "a0f13ea6ff1504b9024f525f95dc6783155e739a4d9a19864c6670ed3166d9ce",
+        "sha256": "7b05461c98222003c3fe535e7127d7dea4bd53142218056c8bee1f4baf7cdbd3",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19069,7 +19069,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/MilkiDeliveryAccess/MilkiDeliveryAccess.Core.dll",
-          "sha256": "418b3b230186564318d4ed2d855593fc438c45a26ecddc1bf4a58da106612807"
+          "sha256": "7a287d8a04937fa6a2e647f98eef67513ab0c7b9a5033ec4b6a49bcbe2278bcf"
         }
       },
       "agregado": "2026-12-18"
@@ -20723,7 +20723,7 @@
       "id": "sku-wow",
       "nombre": "Sku (World of Warcraft Classic)",
       "juego": "world-of-warcraft-classic",
-      "version": "43.10",
+      "version": "43.12",
       "autor": "Sku75 y colaboradores",
       "descripcion": "Interfaz con voz para jugar World of Warcraft Classic sin ver: menús, combate, misiones y navegación por balizas de sonido.",
       "descripcion_larga": "Es para el servidor The Burning Crusade Classic Anniversary. Se abre el instalador de sus autores, accesible y en inglés, alemán o francés: busca tu carpeta de WoW y baja Sku con todo lo que necesita. Windows pide permiso de administrador. Para actualizar o quitar Sku usa ese mismo instalador. La primera vez que entras al juego hace falta ayuda de alguien que vea para la pantalla de Battle.net y la licencia. La guía completa está en la página del mod.",
@@ -20737,9 +20737,9 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-WoW-Addon-TBC",
         "patron_archivo": "SkuInstaller.exe",
-        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.10/SkuInstaller.exe",
+        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.12/SkuInstaller.exe",
         "tipo": "exe",
-        "sha256": "f3c0e26038e90435c94e3d18fd006cfa53ba46fa0305683f2c55f34219fc4685",
+        "sha256": "3e86843d70ba88c147b2a5fe567683f3def990b490829a7064aaa8aefdeb2f1c",
         "huella_origen": "publicada por GitHub",
         "patron_etiqueta": "v*"
       },
@@ -22012,7 +22012,7 @@
       "id": "sku-ever",
       "nombre": "Sku-Ever (World of Warcraft: Forever)",
       "juego": "wow-forever",
-      "version": "1.06",
+      "version": "1.08",
       "autor": "gitana83 y Sku75",
       "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
       "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
@@ -22025,7 +22025,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-Ever",
         "patron_archivo": "Sku-Ever-Installer.exe",
-        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.06/Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.08/Sku-Ever-Installer.exe",
         "tipo": "exe",
         "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
         "huella_origen": "publicada por GitHub"
