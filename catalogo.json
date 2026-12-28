@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-28 11:15:14",
+  "actualizado": "2026-12-28 11:39:36",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -12202,7 +12202,7 @@
       "id": "poe2-access",
       "nombre": "Poe2Access (Path of Exile 2)",
       "juego": "path-of-exile-2",
-      "version": "2026.12.25",
+      "version": "2026.12.28",
       "autor": "Ali-Bueno",
       "descripcion": "Programa aparte que hace Path of Exile 2 jugable sin ver: menús, inventario, diálogos, radar y sonidos; habla en el idioma del juego.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.",
@@ -12225,9 +12225,9 @@
         "origen": "github",
         "repositorio": "Ali-Bueno/poe2-access",
         "patron_archivo": "Poe2Access.zip",
-        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.25/Poe2Access.zip",
+        "url": "https://github.com/Ali-Bueno/poe2-access/releases/download/v2026.12.28/Poe2Access.zip",
         "tipo": "zip",
-        "sha256": "b135327a948b0589eb56eb1f7d1186488179fe80d66c260c5af133889278ad74",
+        "sha256": "e3d417144a10e5c7659ee91f287531be0ef9f44bbbb70c56fd47250bc3fe4e39",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -20733,7 +20733,7 @@
       "id": "sku-wow",
       "nombre": "Sku (World of Warcraft Classic)",
       "juego": "world-of-warcraft-classic",
-      "version": "43.12",
+      "version": "43.13",
       "autor": "Sku75 y colaboradores",
       "descripcion": "Interfaz con voz para jugar World of Warcraft Classic sin ver: menús, combate, misiones y navegación por balizas de sonido.",
       "descripcion_larga": "Es para el servidor The Burning Crusade Classic Anniversary. Se abre el instalador de sus autores, accesible y en inglés, alemán o francés: busca tu carpeta de WoW y baja Sku con todo lo que necesita. Windows pide permiso de administrador. Para actualizar o quitar Sku usa ese mismo instalador. La primera vez que entras al juego hace falta ayuda de alguien que vea para la pantalla de Battle.net y la licencia. La guía completa está en la página del mod.",
@@ -20747,7 +20747,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-WoW-Addon-TBC",
         "patron_archivo": "SkuInstaller.exe",
-        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.12/SkuInstaller.exe",
+        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.13/SkuInstaller.exe",
         "tipo": "exe",
         "sha256": "3e86843d70ba88c147b2a5fe567683f3def990b490829a7064aaa8aefdeb2f1c",
         "huella_origen": "publicada por GitHub",
