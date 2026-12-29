@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-28 14:08:04",
+  "actualizado": "2026-12-29 11:39:00",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -8268,7 +8268,7 @@
       "id": "mkx-accessibility",
       "nombre": "MKX Access",
       "juego": "mortal-kombat-x",
-      "version": "1.1.4",
+      "version": "1.1.5",
       "autor": "ItsTBlaze",
       "descripcion": "Lee los menús de Mortal Kombat X y añade sonidos en las peleas; trae instrucciones en español.",
       "descripcion_larga": "Para la versión de Steam. Unos 2 segundos después de abrir el juego debe oírse \"MKX Access\" y \"cargado\". La guía en español queda junto al juego: MKXAccess-LEEME.txt.",
@@ -8284,9 +8284,9 @@
       "pagina": "https://github.com/ItsTBlaze/MKX-accessibility",
       "descarga": {
         "origen": "directo",
-        "url": "https://raw.githubusercontent.com/ItsTBlaze/MKX-accessibility/87f5ee04e56cdf270a64f95e1ea0b53d74efd083/download/MKXAccess.zip",
+        "url": "https://raw.githubusercontent.com/ItsTBlaze/MKX-accessibility/66794e51a26847eef0e5138be1b40a2a01337351/download/MKXAccess.zip",
         "tipo": "zip",
-        "sha256": "3f741486c9efe18690d1f9df2710c9697c9bed4f941d5a97f641cdf330b6f054",
+        "sha256": "68e6d108f4809f5ff6830c60b281fadbee75b42821722ae59b422b293b7ae27a",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -8316,7 +8316,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Binaries/Retail/MKXAccess.asi",
-          "sha256": "0146b82832e74aa474402a7bd6d3de719aa2dd7100972051232088996670fd2e"
+          "sha256": "3145bf99017797f6c5658f32967796bf934dc56d54a24196b55723296249dcff"
         }
       },
       "agregado": "2026-12-14"
@@ -10485,7 +10485,7 @@
       "id": "soul-guide",
       "nombre": "Soul Guide (Soulcalibur VI)",
       "juego": "soulcalibur-6",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "autor": "buu420",
       "descripcion": "Soul Guide: voz y pitidos de distancia para Soulcalibur VI (beta).",
       "descripcion_larga": "Necesita Microsoft .NET 9 Desktop Runtime x64 y el juego en inglés. Al abrir el juego debe oírse \"Soul Guide loaded\"; F8 repite lo que hay en pantalla. Choca con otros mods que usen dinput8.dll.",
@@ -10499,9 +10499,9 @@
         "origen": "github",
         "repositorio": "buu420/soul-guide",
         "patron_archivo": "SoulGuide-*-Windows.zip",
-        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.2/SoulGuide-0.1.2-Windows.zip",
+        "url": "https://github.com/buu420/soul-guide/releases/download/v0.1.3/SoulGuide-0.1.3-Windows.zip",
         "tipo": "zip",
-        "sha256": "3fb397170397c3129bd8062c5eb41dd12025861f42f061d5bf19ebb404f8c3d6",
+        "sha256": "4b13446d5a9ad5d8e413a695fc13ac801f55178108f5a748c1296b15119cc245",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10528,7 +10528,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SoulcaliburAccess/Reloaded-II/Mods/buu420.sc6.accessibility/SoulcaliburAccess.dll",
-          "sha256": "6fd2732bf30e54ac9aa2184bd7c871a128ae4702df8ececd7028edcbd3007686"
+          "sha256": "e848dd8a8004691c3e30f5ec406b9b06736f46b182e798ea4721a9a7ab891854"
         }
       },
       "agregado": "2026-12-14"
@@ -11715,7 +11715,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.12",
+      "version": "0.3.13",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11726,16 +11726,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.12.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.13.exe",
         "tipo": "exe",
-        "sha256": "02f852bf3a6810100d1c52a5b192f883ee14cacbe25cd80b3acccfbe547db064",
+        "sha256": "3af539e6c1e2c5317d1c1eb2fb525feeda8d8068ab0bc81456d1780f463ccf27",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.12.exe",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.13.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -12185,7 +12185,7 @@
       "id": "poe1access",
       "nombre": "PoE1Access (Path of Exile)",
       "juego": "path-of-exile",
-      "version": "0.8.0",
+      "version": "0.9.2",
       "autor": "Random4358",
       "descripcion": "Programa aparte que hace Path of Exile jugable sin ver la pantalla: menús, objetos, radar de paredes y sonidos; habla en español.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con PoE1Access.exe. Necesita el entorno .NET 10 Desktop Runtime de Microsoft (el programa avisa si falta) y Visual C++. La primera vez pide descargar Exile API, el programa que lee el juego, y aparta sus complementos que pulsan teclas. El juego debe estar en ventana o ventana a pantalla completa; se recomienda mando.",
@@ -12206,9 +12206,9 @@
         "origen": "github",
         "repositorio": "Random4358/PoE1Access",
         "patron_archivo": "PoE1Access.zip",
-        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.8.0/PoE1Access.zip",
+        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.9.2/PoE1Access.zip",
         "tipo": "zip",
-        "sha256": "334c3b024ac9c3555fbd78c9381f02da29cd0bcdbfb9e3f993633eb01a6b6a8b",
+        "sha256": "75b365cbe1ce3a853027ee78817362f0ba19831769cb11e5b6606f49d064e9e4",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -14429,7 +14429,7 @@
       "id": "jvpagames",
       "nombre": "JVPAGames",
       "juego": "jvpagames",
-      "version": "2026.12.22.2",
+      "version": "2026.12.29.1",
       "autor": "Asociación JVPA (Jeux Vidéo Pour Aveugles)",
       "descripcion": "Programa de la asociación JVPA que instala juegos de consola accesibles con su emulador: Fire Emblem, Street Fighter II, Pokémon, Final Fantasy y más.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego (desde la versión 0.7.0 del launcher). Está en español y en otros idiomas. La primera vez pide dónde instalar los juegos (C:\\JVPAGames si no eliges otra; evita Archivos de programa). Baja cada juego y su emulador, comprueba los archivos y se actualiza solo. Las ROM de los juegos no vienen incluidas: pon la tuya. También ofrece complementos de NVDA (PokerStars, LocalTranslate, Audio Preview) y el cliente de MUD NTLyntin. Ábrelo con Control+J en la pestaña Juegos. Quitarlo del launcher no borra los juegos que bajó.",
@@ -14447,7 +14447,7 @@
         "origen": "directo",
         "tipo": "exe",
         "url": "https://jeuxvideopouraveugles.fr/partage/JVPAGames/JVPAGames.exe",
-        "sha256": "0b43c9b38aa14c1f886c8a74aa2011362614b4040391609f35852540890485f6",
+        "sha256": "e1b09c092d419866f81c8d6a503c3974ee6befade48510353feab81a27e211ed",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -14469,7 +14469,7 @@
         ],
         "huella": {
           "ruta": "{juego}/JVPAGames.exe",
-          "sha256": "0b43c9b38aa14c1f886c8a74aa2011362614b4040391609f35852540890485f6"
+          "sha256": "e1b09c092d419866f81c8d6a503c3974ee6befade48510353feab81a27e211ed"
         }
       },
       "agregado": "2026-12-17"
@@ -16213,7 +16213,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.240",
+      "version": "0.1.242",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -16238,9 +16238,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.240/WhispersOfBalamb-v0.1.240-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.242/WhispersOfBalamb-v0.1.242-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "814a493490e19c7b14646a34690c23ec6f94f92d0e8d38bd4ba92e2d1e25246b",
+        "sha256": "88533e0568e75dd1857071db77970bcc99b1ecb8488dcb1388c4e57ac7ee7831",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -16701,7 +16701,7 @@
       "id": "fm27-access",
       "nombre": "Football Manager 27 Access",
       "juego": "football-manager-27",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "autor": "leoguimaoficial",
       "descripcion": "Football Manager 27 con lector de pantalla. El instalador y la guía están en varios idiomas.",
       "descripcion_larga": "Su instalador busca el juego y baja el mod (unos 115 MB): elige el idioma y la instalación del juego. Necesita el juego completo actualizado.",
@@ -16713,9 +16713,9 @@
         "origen": "github",
         "repositorio": "leoguimaoficial/Football-Manager-2027-Access",
         "patron_archivo": "FM27Access-Installer.exe",
-        "url": "https://github.com/leoguimaoficial/Football-Manager-2027-Access/releases/download/v0.9.0/FM27Access-Installer.exe",
+        "url": "https://github.com/leoguimaoficial/Football-Manager-2027-Access/releases/download/v0.10.0/FM27Access-Installer.exe",
         "tipo": "exe",
-        "sha256": "5d877685a7a035e6fb3d578327201f76f0cc0c367c8e3c85c17628e8ac4fc5e1",
+        "sha256": "0d84326ccc9d345603807f5b74edbabb31530a42a3acecca0e70e789bf0395b7",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17336,7 +17336,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.37.0",
+      "version": "0.37.2",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17348,9 +17348,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.37.0/RE4Access_Setup_0.37.0.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.37.2/RE4Access_Setup_0.37.2.exe",
         "tipo": "exe",
-        "sha256": "68e9fe0a8fe3d7377a88e0a31e96f2ce7680d96ccb927f9627900376022fbfb8",
+        "sha256": "c498f68498a42433b11567c78be0b2cf70f875e05029477f64af6e46d6d1e13d",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -20387,10 +20387,10 @@
       "id": "pie-access",
       "nombre": "PIE Access (Arctic Labs)",
       "juego": "plague-inc-evolved",
-      "version": "1.9.68",
+      "version": "2.0",
       "autor": "Arctic Labs",
       "descripcion": "Otro mod de Plague Inc: Evolved con NVDA, de Arctic Labs: menús, mapa del mundo y evolución de la enfermedad.",
-      "descripcion_larga": "Habla en inglés. Reemplaza un archivo del juego (Assembly-CSharp.dll); el launcher guarda el original y lo devuelve al desinstalar. Al abrir el juego dice \"Loading PIE access, please wait\" y después \"PIE access loaded with NVDA\".",
+      "descripcion_larga": "Habla en inglés, con NVDA y otros lectores, y también sale en braille. Incluye el creador de escenarios. Desde la versión 2.0 ya no cambia archivos del juego. Si pusiste a mano una versión anterior, primero verifica los archivos del juego en Steam. No lo instales junto con Plague Inc Access. Al abrir el juego debe oírse \"Loading Plague Inc Evolved, please wait\".",
       "idiomas": [
         "en"
       ],
@@ -20399,19 +20399,43 @@
         "origen": "directo",
         "url": "https://store.arctic-labs.com/store/pie-access/download/2.zip",
         "tipo": "zip",
-        "sha256": "0e5f977a37b60f10bbe55fae859d4ab2c31f0c379b4deca051b235ecd3c80e83",
+        "sha256": "98407877f82a4b0ba6355f5d16ef0066b11d3c07a328239704f055e9d7983149",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "extraer",
-            "origen": "PlagueIncEvolved_Data",
+            "origen": "PIE-Access",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "ScenarioCreator",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "winhttp.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "doorstop_config.ini",
             "destino": "{juego}"
           }
         ]
       },
       "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/PIE-Access/Accessibility.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/PIE-Access/Accessibility.dll",
+          "sha256": "352e74d9bc7123b47fc8fd6d3470e604ee5beacb4681359d4974ddad44da60bb"
+        }
+      },
       "agregado": "2026-12-21"
     },
     {
@@ -20779,7 +20803,7 @@
       "id": "sku-wow",
       "nombre": "Sku (World of Warcraft Classic)",
       "juego": "world-of-warcraft-classic",
-      "version": "43.13",
+      "version": "43.15",
       "autor": "Sku75 y colaboradores",
       "descripcion": "Interfaz con voz para jugar World of Warcraft Classic sin ver: menús, combate, misiones y navegación por balizas de sonido.",
       "descripcion_larga": "Es para el servidor The Burning Crusade Classic Anniversary. Se abre el instalador de sus autores, accesible y en inglés, alemán o francés: busca tu carpeta de WoW y baja Sku con todo lo que necesita. Windows pide permiso de administrador. Para actualizar o quitar Sku usa ese mismo instalador. La primera vez que entras al juego hace falta ayuda de alguien que vea para la pantalla de Battle.net y la licencia. La guía completa está en la página del mod.",
@@ -20793,7 +20817,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-WoW-Addon-TBC",
         "patron_archivo": "SkuInstaller.exe",
-        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.13/SkuInstaller.exe",
+        "url": "https://github.com/Sku75/Sku-WoW-Addon-TBC/releases/download/v43.15/SkuInstaller.exe",
         "tipo": "exe",
         "sha256": "3e86843d70ba88c147b2a5fe567683f3def990b490829a7064aaa8aefdeb2f1c",
         "huella_origen": "publicada por GitHub",
@@ -21370,7 +21394,7 @@
       "id": "kingdom-access",
       "nombre": "Kingdom Access",
       "juego": "kingdom-two-crowns",
-      "version": "0.12.0",
+      "version": "0.13.0",
       "autor": "kaminosekai54",
       "descripcion": "Kingdom Two Crowns con lector de pantalla: menús, lo que hay alrededor, caminar a cada lugar y avisos de peligro. En español.",
       "descripcion_larga": "Habla español y otros idiomas. Necesita BepInEx 6 y dos parches, que el launcher instala solos. La primera vez el juego tarda más en abrir. El autor recomienda, en las opciones de Teclado de NVDA, desmarcar que las teclas interrumpan la voz, en un perfil solo para el juego.",
@@ -21396,9 +21420,9 @@
         "origen": "github",
         "repositorio": "kaminosekai54/kingdom-access",
         "patron_archivo": "KingdomAccess-*.zip",
-        "url": "https://github.com/kaminosekai54/kingdom-access/releases/download/v0.12.0/KingdomAccess-0.12.0.zip",
+        "url": "https://github.com/kaminosekai54/kingdom-access/releases/download/v0.13.0/KingdomAccess-0.13.0.zip",
         "tipo": "zip",
-        "sha256": "7b6a4999e0740e146919b923d5c35ff636d289ba3426bab69eabff2dc9a5d66e",
+        "sha256": "df47b1688206f43eb4e5a669864ff366fefc4b8059f5b6c6dda8f4332c45398b",
         "huella_origen": "publicada por GitHub",
         "patron_etiqueta": "v*"
       },
@@ -21418,7 +21442,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/KingdomAccess/KingdomAccess.Core.dll",
-          "sha256": "4617da4fa8753fb1f9129da5cedc44b6e2b3fc61843839617f5b15f15dec78b7"
+          "sha256": "96a11caf2ecf5ddcd748e8945ed3ca840c96cf49fc9a3603c5162ef28f7469ce"
         }
       },
       "agregado": "2026-12-22"
@@ -22140,7 +22164,7 @@
       "id": "wolfenstein-et-access",
       "nombre": "Wolfenstein: Enemy Territory accesible",
       "juego": "wolfenstein-et",
-      "version": "1.4.4.18",
+      "version": "1.4.4.19",
       "autor": "alexzgeorgian",
       "descripcion": "Wolfenstein: Enemy Territory, juego gratis de disparos por equipos, con lector de pantalla y sonidos de guía.",
       "descripcion_larga": "Necesitas ET: Legacy 2.86.2, gratis en etlegacy.com. Su instalador también puede bajar los archivos del juego original. La versión de Steam sola no sirve. Habla en inglés con NVDA o la voz de Windows. En la partida, F5 dice tu estado. El mod avisa en el juego cuando hay una versión nueva.",
@@ -22152,9 +22176,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases",
         "patron_archivo": "wolfenstein-enemy-territory-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases/releases/download/1.4.4.18/wolfenstein-enemy-territory-accessibility-1.4.4.18-windows.zip",
+        "url": "https://github.com/alexzgeorgian/Wolfenstein-Enemy-territory-accessibility-releases/releases/download/1.4.4.19/wolfenstein-enemy-territory-accessibility-1.4.4.19-windows.zip",
         "tipo": "zip",
-        "sha256": "cfee10c424d2c45559bf449b00cb0c9e26d79a21dc75e33f2482f23759418370",
+        "sha256": "18bbdbe9e97a4d3918acab73e1b78d6eb99acb35f83382ee495dd27584bd8758",
         "huella_origen": "publicada por GitHub",
         "patron_etiqueta": "[0-9]*"
       },
@@ -22187,7 +22211,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/legacy/zzz_accessibility.pk3",
-          "sha256": "d04b289962f54599c58ddec7ac8a0ebb3ee5c3e2df0298b5ba32703d6e71e693"
+          "sha256": "01167cd39a3d22c9e4ec201774bb8e2b0266e4106abc476a1efeca3666ede97b"
         }
       },
       "agregado": "2026-12-22"
@@ -22196,7 +22220,7 @@
       "id": "access-dood",
       "nombre": "Access, dood! (Disgaea 5 Complete)",
       "juego": "disgaea-5-complete",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "autor": "zersiax",
       "descripcion": "Disgaea 5 Complete con lector de pantalla y braille: menús, diálogos, tiendas y combates, con guía para moverse.",
       "descripcion_larga": "Versión temprana, para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.",
@@ -22210,9 +22234,9 @@
         "origen": "github",
         "repositorio": "zersiax/AccessDood",
         "patron_archivo": "AccessDood-v*[0-9].zip",
-        "url": "https://github.com/zersiax/AccessDood/releases/download/v0.1.5/AccessDood-v0.1.5.zip",
+        "url": "https://github.com/zersiax/AccessDood/releases/download/v0.1.6/AccessDood-v0.1.6.zip",
         "tipo": "zip",
-        "sha256": "8ba5e7d1eccead8a7b4140bdc0d85c2a3a4cf1fae3ec555a8e3c6fd81dc93775",
+        "sha256": "bef8bf2d3bf254c9e133c608e8c3e99545b22ac0468bdb910fd4c39e24b844a1",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -22234,7 +22258,7 @@
         ],
         "huella": {
           "ruta": "{juego}/d5_accessibility_payload.dll",
-          "sha256": "a7956c3be79b106c6bdd2a9d5541af98c5c1cab80086fd085f233169c161f6ff"
+          "sha256": "860c9b992d2721558311703daaaef8a077651dc62236d269a9179abe69897e40"
         }
       },
       "agregado": "2026-12-28"
@@ -23526,7 +23550,6 @@
       "Unfair Flips con lector de pantalla: lanzar la moneda, mejoras y estado del juego.": "Unfair Flips with a screen reader: flipping the coin, upgrades and game status.",
       "Trae BepInEx incluido. Habla en inglés. Al abrir el juego dice \"Unfair Flips access 0.3.0 loaded\". Espacio lanza la moneda, las flechas leen el juego y H dice todas las teclas.": "Includes BepInEx. It speaks English. When the game opens it says \"Unfair Flips access 0.3.0 loaded\". Space flips the coin, the arrow keys read the game and H tells you all the keys.",
       "Otro mod de Plague Inc: Evolved con NVDA, de Arctic Labs: menús, mapa del mundo y evolución de la enfermedad.": "Another mod for Plague Inc: Evolved with NVDA, from Arctic Labs: menus, world map and disease evolution.",
-      "Habla en inglés. Reemplaza un archivo del juego (Assembly-CSharp.dll); el launcher guarda el original y lo devuelve al desinstalar. Al abrir el juego dice \"Loading PIE access, please wait\" y después \"PIE access loaded with NVDA\".": "It speaks English. It replaces one of the game's files (Assembly-CSharp.dll); the launcher keeps the original and puts it back when you uninstall. When the game opens it says \"Loading PIE access, please wait\" and then \"PIE access loaded with NVDA\".",
       "Otro mod de Cookie Clicker para NVDA, de Arctic Labs: se juega con las teclas de navegación de NVDA.": "Another Cookie Clicker mod for NVDA, from Arctic Labs: it is played with NVDA's navigation keys.",
       "Habla en inglés. Al abrir el juego, NVDA dice \"NVDA accessibility mod loaded successfully\". Se juega con las teclas de NVDA, sobre todo las flechas, H y K. No lo instales junto con el otro Cookie Clicker Access.": "It speaks English. When the game opens, NVDA says \"NVDA accessibility mod loaded successfully\". It is played with NVDA's keys, mainly the arrow keys, H and K. Do not install it together with the other Cookie Clicker Access.",
       "Doom, Heretic y Hexen jugables a ciegas: sonidos para guiarte, narrador, más de 60 niveles pensados para jugar sin ver y combates contra bots.": "Doom, Heretic and Hexen playable without sight: guiding sounds, narrator, more than 60 levels designed for playing without sight and matches against bots.",
@@ -23726,7 +23749,8 @@
       "Abre NVDA y luego el juego desde Steam. Tarda cerca de un minuto: lo primero que debe oírse es \"Burden of Command is starting, this can take a minute\".": "Open NVDA and then the game from Steam. It takes about a minute: the first thing you should hear is \"Burden of Command is starting, this can take a minute\".",
       "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.": "This is another version of the Buckshot Roulette Accessibility Mod, made by Arctic Labs: it adds multiplayer and menus that were not read before, and works with NVDA, JAWS and other screen readers. Before installing, verify the game files in Steam. The launcher backs up the game folder and opens the patcher: press up arrow to check the game folder, then Patch, and close it when it says it has finished. It cannot be used together with the other Buckshot mod in the catalog.",
       "El instalador no terminó de poner el mod en la carpeta del juego.": "The installer did not finish putting the mod in the game folder.",
-      "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Al instalar sale una ventana en inglés sobre los gráficos: pulsa Intro para dejar los tuyos. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.": "For the PC port of Infinity Blade II version 1.0.6b (not for iPhone). As the game is not detected on its own, choose its folder by hand in the Games tab (Control+O): the one with Binaries and SwordGame. The file is on iCloud: the launcher opens the page and you download the zip (no Apple account needed), then choose it. While installing, a window about graphics appears: press Enter to keep yours. Play with the \"Infinity Blade II accesible\" shortcut on the Desktop, with NVDA open."
+      "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Al instalar sale una ventana en inglés sobre los gráficos: pulsa Intro para dejar los tuyos. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.": "For the PC port of Infinity Blade II version 1.0.6b (not for iPhone). As the game is not detected on its own, choose its folder by hand in the Games tab (Control+O): the one with Binaries and SwordGame. The file is on iCloud: the launcher opens the page and you download the zip (no Apple account needed), then choose it. While installing, a window about graphics appears: press Enter to keep yours. Play with the \"Infinity Blade II accesible\" shortcut on the Desktop, with NVDA open.",
+      "Habla en inglés, con NVDA y otros lectores, y también sale en braille. Incluye el creador de escenarios. Desde la versión 2.0 ya no cambia archivos del juego. Si pusiste a mano una versión anterior, primero verifica los archivos del juego en Steam. No lo instales junto con Plague Inc Access. Al abrir el juego debe oírse \"Loading Plague Inc Evolved, please wait\".": "It speaks English, with NVDA and other screen readers, and supports braille. It includes the Scenario Creator. Since version 2.0 it no longer changes the game's files. If you installed an earlier version by hand, verify the game files in Steam first. Do not install it together with Plague Inc Access. When the game opens you should hear \"Loading Plague Inc Evolved, please wait\"."
     }
   }
 }
