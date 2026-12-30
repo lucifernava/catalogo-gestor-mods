@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-30 07:31:12",
+  "actualizado": "2026-12-30 07:44:57",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -11933,10 +11933,10 @@
       "id": "cod4-access",
       "nombre": "CoD4 Access",
       "juego": "call-of-duty-4",
-      "version": "1.15",
+      "version": "1.17",
       "autor": "MadnessInnsmouth",
-      "descripcion": "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare.",
-      "descripcion_larga": "Solo para la campaña de un jugador: no lo uses en el multijugador, que tiene antitrampas. Descarga directa de la página del autor; la huella la calculó el launcher y fue aprobada a mano.",
+      "descripcion": "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare, y también su multijugador en un servidor propio.",
+      "descripcion_larga": "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Para elegir tu nombre en él, usa el instalador de su página. El mod avisa en el juego cuando hay versión nueva.",
       "idiomas": [
         "en"
       ],
@@ -11944,24 +11944,46 @@
       "pagina": "https://madnessinnsmouth.com/cod4-access/",
       "descarga": {
         "origen": "directo",
-        "url": "https://madnessinnsmouth.com/cod4-access/CoD4AccessSetup.exe",
-        "tipo": "exe",
-        "sha256": "335edfb2fc7e81c639a24284f9fbe5fda034b0fb6cdcd4168beadc25d8137e2c",
+        "url": "https://madnessinnsmouth.com/cod4-access/CoD4Access.zip",
+        "tipo": "zip",
+        "sha256": "7fbf28886530c955495303d659d88e13f7c5a1ee7f6480bbb1e591d239a927c3",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "CoD4AccessSetup.exe",
+            "archivo": "install.ps1",
+            "argumentos_silenciosos": [
+              "-GameDir",
+              "{juego}"
+            ],
             "vigilar": [
               "{juego}"
             ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/cod4_access.dll",
+            "mensaje": "No se pudo instalar el mod en tu juego"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\"."
           }
         ]
       },
       "actualizar_desde_github": false,
-      "agregado": "2026-12-14"
+      "agregado": "2026-12-14",
+      "reconocer": {
+        "archivos": [
+          "{juego}/cod4_access.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/cod4_access.dll",
+          "sha256": "3b76bf0c7e993a13104c938c44babd6be6d9d615d0e0e63de3458689d45eea10"
+        }
+      }
     },
     {
       "id": "mgs-delta-a11y",
@@ -23173,8 +23195,6 @@
       "Accesibilidad con lector de pantalla para In Stars And Time.": "Screen reader accessibility for In Stars And Time.",
       "Accesibilidad con lector de pantalla para el musical Stray Gods.": "Screen reader accessibility for the musical Stray Gods.",
       "Accesibilidad con lector de pantalla para Wizardry: The Five Ordeals.": "Screen reader accessibility for Wizardry: The Five Ordeals.",
-      "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare.": "Makes the Call of Duty 4: Modern Warfare campaign playable with a screen reader.",
-      "Solo para la campaña de un jugador: no lo uses en el multijugador, que tiene antitrampas. Descarga directa de la página del autor; la huella la calculó el launcher y fue aprobada a mano.": "Only for the single-player campaign: do not use it in multiplayer, which has anti-cheat. Direct download from the author's page; the launcher calculated the checksum and it was approved by hand.",
       "Lee menús, consejos y más de Metal Gear Solid Delta: Snake Eater con NVDA.": "Reads menus, tips and more in Metal Gear Solid Delta: Snake Eater with NVDA.",
       "Trae UE4SS y se instala en MGSDelta\\Binaries\\Win64. Se baja de Dropbox: si el autor lo actualiza, la huella cambiará y el launcher no lo instalará hasta revisarla de nuevo.": "Includes UE4SS and is installed in MGSDelta\\Binaries\\Win64. It is downloaded from Dropbox: if the author updates it, the checksum will change and the launcher will not install it until it is reviewed again.",
       "Juego de cartas de El Señor de los Anillos con NVDA y mando o teclado; en francés e inglés.": "The Lord of the Rings card game with NVDA and a controller or keyboard; in French and English.",
@@ -23784,7 +23804,11 @@
       "Hace Persona 4 Golden jugable a ciegas: lector, escenas descritas, sonidos para moverse y más; habla en español.": "Makes Persona 4 Golden playable without sight: reader, described scenes, sounds for getting around and more; it speaks Spanish.",
       "Antes se llamaba Persona 4 Golden Access. El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. Habla en el idioma del juego, también en español. F1 abre sus ajustes y la ayuda. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.": "It used to be called Persona 4 Golden Access. The launcher installs Reloaded II, the mod and a shortcut on the Desktop, without opening any windows; you need internet. It speaks in the game's language, Spanish included. F1 opens its settings and help. If you already used Reloaded II for other games, the mod may not load: in that case, add it to your Reloaded II.",
       "Trae el programa UZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La descarga pesa 232 MB. La página del autor está marcada para mayores de 18 por la violencia del juego.": "The UZDoom program is included. It speaks English. You need your own files from The Ultimate Doom and Doom II (Steam or GOG) or, at the very least, the free Freedoom; Heretic and Hexen only for their parts. It is played with the \"Toby\" shortcuts on the Desktop. The download is 232 MB. The author's page is marked as over 18 because of the game's violence.",
-      "Para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.": "For the Steam copy. The mod's own phrases are in English; texts are read in the game's language, which does not include Spanish. If a screen does not speak, press T to hear all its text. The mod's commands are on the keyboard. It conflicts with other mods that use dinput8.dll."
+      "Para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.": "For the Steam copy. The mod's own phrases are in English; texts are read in the game's language, which does not include Spanish. If a screen does not speak, press T to hear all its text. The mod's commands are on the keyboard. It conflicts with other mods that use dinput8.dll.",
+      "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare, y también su multijugador en un servidor propio.": "Makes the Call of Duty 4: Modern Warfare campaign playable with a screen reader, and also its multiplayer on a dedicated server.",
+      "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Para elegir tu nombre en él, usa el instalador de su página. El mod avisa en el juego cuando hay versión nueva.": "For the 2007 Steam version, not the Remastered one. It speaks English and installs without opening any windows; you need internet. Multiplayer opens with the \"Call of Duty 4 Access Multiplayer\" shortcut and joins the author's server; the Steam one does not work for that. To choose your name there, use the installer on the author's page. The mod tells you in the game when there is a new version.",
+      "No se pudo instalar el mod en tu juego": "The mod could not be installed in your game",
+      "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\".": "Open the game from Steam or with the \"Call of Duty 4 Access\" shortcut on the Desktop. You should hear \"Call of Duty 4 Access loaded\"."
     }
   }
 }
