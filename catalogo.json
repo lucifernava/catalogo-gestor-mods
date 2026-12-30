@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-30 08:29:29",
+  "actualizado": "2026-12-30 10:08:08",
   "programa": {
-    "version": "0.11.0",
-    "notas": "Los mods pueden preguntarte tu nombre de multijugador al instalarlos (Call of Duty 4 Access ya lo hace) y quitan sus accesos directos al desinstalarse. Al proponer un mod puedes marcar No tengo enlace y decir quién es el creador.",
-    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.11.0/NecronomiconLauncher-0.11.0.zip",
-    "sha256": "a1e763aa2757a39af80254ff9094e4968988cb3da63394b25eb42671ebba46ab"
+    "version": "0.12.0",
+    "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
+    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.12.0/NecronomiconLauncher-0.12.0.zip",
+    "sha256": "dc29c5814691a4aa95c8d870548953fe1621956114506c3b7f723fa9fba95175"
   },
   "juegos": {
     "112-operator": {
@@ -23821,7 +23821,7 @@
       "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\".": "Open the game from Steam or with the \"Call of Duty 4 Access\" shortcut on the Desktop. You should hear \"Call of Duty 4 Access loaded\".",
       "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Al instalar, el launcher te pregunta tu nombre para jugar en él (desde la versión 0.11.0). El mod avisa en el juego cuando hay versión nueva.": "For the 2007 Steam version, not the Remastered one. It speaks English and installs without opening any windows; you need internet. Multiplayer opens with the \"Call of Duty 4 Access Multiplayer\" shortcut and joins the author's server; the Steam one does not work for that. When installing, the launcher asks for your player name (from version 0.11.0). The mod tells you in the game when there is a new version.",
       "¿Qué nombre quieres usar en el multijugador? Lo verán y oirán los demás. Si lo dejas vacío, se queda el que ya tenías.": "What name do you want to use in multiplayer? Others will see and hear it. If you leave it empty, the one you had stays.",
-      "Los mods pueden preguntarte tu nombre de multijugador al instalarlos (Call of Duty 4 Access ya lo hace) y quitan sus accesos directos al desinstalarse. Al proponer un mod puedes marcar No tengo enlace y decir quién es el creador.": "Mods can ask for your multiplayer name when you install them (Call of Duty 4 Access already does) and remove their shortcuts when uninstalled. When proposing a mod you can check I do not have a link and say who made it."
+      "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.": "When proposing a mod you can now attach it: a zip or its folder, up to 100 MB. It is uploaded encrypted to Filebin and only the person who reviews the catalog can open it. It is optional."
     }
   }
 }
