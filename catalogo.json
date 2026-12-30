@@ -1,11 +1,11 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-30 07:44:57",
+  "actualizado": "2026-12-30 08:29:29",
   "programa": {
-    "version": "0.10.0",
-    "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
-    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.10.0/NecronomiconLauncher-0.10.0.zip",
-    "sha256": "7e7ffdd98b203391e7074fa759e1324b189b7154f6e36b76a6f3861543beb0bb"
+    "version": "0.11.0",
+    "notas": "Los mods pueden preguntarte tu nombre de multijugador al instalarlos (Call of Duty 4 Access ya lo hace) y quitan sus accesos directos al desinstalarse. Al proponer un mod puedes marcar No tengo enlace y decir quién es el creador.",
+    "url": "https://github.com/lucifernava/necronomicon-launcher/releases/download/v0.11.0/NecronomiconLauncher-0.11.0.zip",
+    "sha256": "a1e763aa2757a39af80254ff9094e4968988cb3da63394b25eb42671ebba46ab"
   },
   "juegos": {
     "112-operator": {
@@ -11936,7 +11936,7 @@
       "version": "1.17",
       "autor": "MadnessInnsmouth",
       "descripcion": "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare, y también su multijugador en un servidor propio.",
-      "descripcion_larga": "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Para elegir tu nombre en él, usa el instalador de su página. El mod avisa en el juego cuando hay versión nueva.",
+      "descripcion_larga": "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Al instalar, el launcher te pregunta tu nombre para jugar en él (desde la versión 0.11.0). El mod avisa en el juego cuando hay versión nueva.",
       "idiomas": [
         "en"
       ],
@@ -11960,7 +11960,9 @@
             ],
             "vigilar": [
               "{juego}"
-            ]
+            ],
+            "preguntar": "¿Qué nombre quieres usar en el multijugador? Lo verán y oirán los demás. Si lo dejas vacío, se queda el que ya tenías.",
+            "preguntar_variable": "COD4ACCESS_NAME"
           },
           {
             "accion": "comprobar",
@@ -11970,6 +11972,16 @@
           {
             "accion": "mensaje",
             "texto": "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\"."
+          }
+        ],
+        "desinstalar": [
+          {
+            "accion": "acceso_directo",
+            "nombre": "Call of Duty 4 Access"
+          },
+          {
+            "accion": "acceso_directo",
+            "nombre": "Call of Duty 4 Access Multiplayer"
           }
         ]
       },
@@ -23786,7 +23798,6 @@
       "Habla español si el juego está en español. Es experimental y pide la versión 1.21 de Steam (cualquier 1.21.x) y un lector de pantalla. El juego se abre con el acceso directo \"Crusader Kings III accesible\" del Escritorio, no desde Steam. No lo uses junto con CK3 Access. La versión 14.0 del launcher es la 0.14.0 del autor, que corrigió su numeración.": "It speaks Spanish if the game is in Spanish. It is experimental and needs the Steam version 1.21 (any 1.21.x) and a screen reader. Open the game with the \"Crusader Kings III accesible\" shortcut on the Desktop, not from Steam. Do not use it together with CK3 Access. Version 14.0 in the launcher is the author's 0.14.0, after they corrected their numbering.",
       "Lee menús, diálogos y objetos con tu lector de pantalla y añade señales de sonido. Necesita MelonLoader, que el launcher instala solo. Al abrir el juego debe oírse \"Accessibility Mod Loaded\". La versión 1.2.0.3 del launcher es la 1.0.3 del autor, que es más reciente que su 1.2.0.": "Reads menus, dialogs and objects with your screen reader and adds sound cues. It needs MelonLoader, which the launcher installs automatically. When the game opens you should hear \"Accessibility Mod Loaded\". Version 1.2.0.3 in the launcher is the author's 1.0.3, which is more recent than their 1.2.0.",
       "Necesitas Age of the Ring 10.1.1 en su instalación independiente, con su propio lanzador. Los avisos del mod están en ruso.": "You need Age of the Ring 10.1.1 in its standalone installation, with its own launcher. The mod's announcements are in Russian.",
-      "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.": "New tab, Propose a mod (Control+3): send in mods missing from the catalog, for any game and without creating accounts. The ones you load also show up in Mods and Games.",
       "Su instalador encuentra el juego solo. No lo instales junto con MCI Access. Habla en el idioma del juego, también en español.": "Its installer finds the game by itself. Do not install it together with MCI Access. It speaks the game's language, including Spanish.",
       "Necesita MelonLoader de 64 bits, que el launcher instala solo. Habla en el idioma del juego, también en español, aunque el autor avisa de que nadie nativo ha revisado las traducciones.": "It needs 64-bit MelonLoader, which the launcher installs automatically. It speaks the game's language, including Spanish, although the author says no native speaker has checked the translations.",
       "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. You can also play with the keyboard: it needs ViGEmBus, a free driver, and the mod offers to download it. It speaks the game's ten languages, including Spanish. It updates itself often.",
@@ -23806,9 +23817,11 @@
       "Trae el programa UZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La descarga pesa 232 MB. La página del autor está marcada para mayores de 18 por la violencia del juego.": "The UZDoom program is included. It speaks English. You need your own files from The Ultimate Doom and Doom II (Steam or GOG) or, at the very least, the free Freedoom; Heretic and Hexen only for their parts. It is played with the \"Toby\" shortcuts on the Desktop. The download is 232 MB. The author's page is marked as over 18 because of the game's violence.",
       "Para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.": "For the Steam copy. The mod's own phrases are in English; texts are read in the game's language, which does not include Spanish. If a screen does not speak, press T to hear all its text. The mod's commands are on the keyboard. It conflicts with other mods that use dinput8.dll.",
       "Hace jugable con lector de pantalla la campaña de Call of Duty 4: Modern Warfare, y también su multijugador en un servidor propio.": "Makes the Call of Duty 4: Modern Warfare campaign playable with a screen reader, and also its multiplayer on a dedicated server.",
-      "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Para elegir tu nombre en él, usa el instalador de su página. El mod avisa en el juego cuando hay versión nueva.": "For the 2007 Steam version, not the Remastered one. It speaks English and installs without opening any windows; you need internet. Multiplayer opens with the \"Call of Duty 4 Access Multiplayer\" shortcut and joins the author's server; the Steam one does not work for that. To choose your name there, use the installer on the author's page. The mod tells you in the game when there is a new version.",
       "No se pudo instalar el mod en tu juego": "The mod could not be installed in your game",
-      "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\".": "Open the game from Steam or with the \"Call of Duty 4 Access\" shortcut on the Desktop. You should hear \"Call of Duty 4 Access loaded\"."
+      "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\".": "Open the game from Steam or with the \"Call of Duty 4 Access\" shortcut on the Desktop. You should hear \"Call of Duty 4 Access loaded\".",
+      "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Al instalar, el launcher te pregunta tu nombre para jugar en él (desde la versión 0.11.0). El mod avisa en el juego cuando hay versión nueva.": "For the 2007 Steam version, not the Remastered one. It speaks English and installs without opening any windows; you need internet. Multiplayer opens with the \"Call of Duty 4 Access Multiplayer\" shortcut and joins the author's server; the Steam one does not work for that. When installing, the launcher asks for your player name (from version 0.11.0). The mod tells you in the game when there is a new version.",
+      "¿Qué nombre quieres usar en el multijugador? Lo verán y oirán los demás. Si lo dejas vacío, se queda el que ya tenías.": "What name do you want to use in multiplayer? Others will see and hear it. If you leave it empty, the one you had stays.",
+      "Los mods pueden preguntarte tu nombre de multijugador al instalarlos (Call of Duty 4 Access ya lo hace) y quitan sus accesos directos al desinstalarse. Al proponer un mod puedes marcar No tengo enlace y decir quién es el creador.": "Mods can ask for your multiplayer name when you install them (Call of Duty 4 Access already does) and remove their shortcuts when uninstalled. When proposing a mod you can check I do not have a link and say who made it."
     }
   }
 }
