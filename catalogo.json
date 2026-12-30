@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-29 11:39:00",
+  "actualizado": "2026-12-30 07:31:12",
   "programa": {
     "version": "0.10.0",
     "notas": "Pestaña nueva, Proponer un mod (Control+3): manda los mods que faltan en el catálogo, de cualquier juego y sin crear cuentas. Los que cargues los verás también en Mods y Juegos.",
@@ -2988,6 +2988,7 @@
       "deteccion": {
         "programa": true,
         "ejecutables": [
+          "uzdoom.exe",
           "gzdoom.exe"
         ]
       }
@@ -5705,7 +5706,7 @@
       "id": "persona-3-access",
       "nombre": "Arcana (Persona 3 Reload)",
       "juego": "persona-3-reload",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "autor": "ChipsAhoiMcCoy",
       "descripcion": "Arcana: accesibilidad para Persona 3 Reload con sonidos para moverse; habla en español.",
       "descripcion_larga": "Lee el juego con tu lector de pantalla y añade tonos de pared, sonar de personas y puertas, y caminar solo a cualquier lugar. Versión beta. Ajustes y registros en AppData\\Local\\Arcana. Varios idiomas del mod, incluido el español.",
@@ -5744,9 +5745,9 @@
         "origen": "github",
         "repositorio": "ChipsAhoiMcCoy/persona-3-access",
         "patron_archivo": "arcana-*.zip",
-        "url": "https://github.com/ChipsAhoiMcCoy/arcana/releases/download/v0.13.0/arcana-0.13.0.zip",
+        "url": "https://github.com/ChipsAhoiMcCoy/arcana/releases/download/v0.14.0/arcana-0.14.0.zip",
         "tipo": "zip",
-        "sha256": "a4c2592d9c41183537daa55e55504a89d4e608f0bfc9c57e4bd4a248687a7258",
+        "sha256": "289f3df938e655075762e695c47bb89d4eb3243fbffc8861c930c5059f075fd5",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5769,7 +5770,7 @@
         ],
         "huella": {
           "ruta": "{juego}/P3R/Binaries/Win64/Arcana/arcana.dll",
-          "sha256": "83d1b5f3388e927cf915eb611f5e4016888fec00816254a84f4a752cdbf6c35f"
+          "sha256": "799f43030907b54f6df61c4ed4a1e93e8093b016855492ebb9cbd0e78ff58cc8"
         }
       },
       "agregado": "2026-12-14"
@@ -5931,7 +5932,7 @@
       "id": "chronophone",
       "nombre": "Chronophone (Time Break Chronicles)",
       "juego": "time-break-chronicles",
-      "version": "0.9.83",
+      "version": "0.9.84",
       "autor": "EarthboundPromoter",
       "descripcion": "Accesibilidad para Time Break Chronicles: menús, diálogos, escenas, mapa y batallas.",
       "descripcion_larga": "Mod en beta. No necesita cargador ni cambia archivos del juego: añade lime.dll, prism.dll, un archivo de descripciones y la carpeta Chronophone.",
@@ -5944,9 +5945,9 @@
         "origen": "github",
         "repositorio": "EarthboundPromoter/Chronophone",
         "patron_archivo": "Chronophone-*.zip",
-        "url": "https://github.com/EarthboundPromoter/Chronophone/releases/download/v0.9.83/Chronophone-0.9.83.zip",
+        "url": "https://github.com/EarthboundPromoter/Chronophone/releases/download/v0.9.84/Chronophone-0.9.84.zip",
         "tipo": "zip",
-        "sha256": "32bf29f746483ae63b7ea16aaf7ac8f2ea7739ed2a91ebaace2e30b5a7e09407",
+        "sha256": "97f77b045d043862f06da10e4e3636d0c6c6b17c25af78cfeedbe0d7435316eb",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -5964,7 +5965,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Chronophone/OPTIONS.md",
-          "sha256": "c4488e505249ad56e5bb8f2997973d5eaec9400adf8da742e0bba22bffb6a5a6"
+          "sha256": "1a0817f17c9788d0fe62288299a4edd402f7f36ef19f78d641fe539ee29c71ea"
         }
       },
       "agregado": "2026-12-14"
@@ -8651,7 +8652,7 @@
       "id": "accessiblearena",
       "nombre": "Accessible Arena (MTG Arena)",
       "juego": "mtg-arena",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "autor": "JeanStiletto",
       "descripcion": "Accessible Arena: Magic The Gathering Arena con lector de pantalla y teclado; funciona en español.",
       "descripcion_larga": "Su instalador pone MelonLoader y el mod. Habla en todos los idiomas del juego, también en español; F2 abre los ajustes del mod.",
@@ -8669,9 +8670,9 @@
         "origen": "github",
         "repositorio": "JeanStiletto/AccessibleArena",
         "patron_archivo": "AccessibleArenaInstaller.exe",
-        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7.1/AccessibleArenaInstaller.exe",
+        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7.2/AccessibleArenaInstaller.exe",
         "tipo": "exe",
-        "sha256": "a7007707aa5bca6fb6024dc3b98d74dea73079f8913a642d4b9ed2d7104baef5",
+        "sha256": "e40651a4a57d559635d7839d386527ed169696f0652344c99641bb6c7b062962",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9477,7 +9478,7 @@
       "id": "metaphor-accessibility",
       "nombre": "Metaphor Accessibility",
       "juego": "metaphor-refantazio",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "autor": "Sour-Dev-Home",
       "descripcion": "Lee los diálogos de Metaphor ReFantazio en voz alta, con sonidos para moverte y pelear (solo capítulo 1 por ahora).",
       "descripcion_larga": "Versión temprana: la mayoría de los menús todavía no se leen. El launcher pone Reloaded II y el mod sin abrir ventanas; hace falta internet y el juego instalado con Steam. Se juega con el acceso directo \"Metaphor ReFantazio with accessibility\" del Escritorio.",
@@ -9490,9 +9491,9 @@
         "origen": "github",
         "repositorio": "Sour-Dev-Home/metaphor-accessibility",
         "patron_archivo": "metaphor-accessibility-v*.zip",
-        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.1.1/metaphor-accessibility-v0.1.1.zip",
+        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.2.0/metaphor-accessibility-v0.2.0.zip",
         "tipo": "zip",
-        "sha256": "72e7298e5f4b184fff8ffe8a15f35cc43b92011026e6b3d4b871fc4e4c627e03",
+        "sha256": "b58dbb08a07d24014e2261dda75fc52b43960386104f10d9cb6ab88ac120c4a8",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9833,28 +9834,41 @@
     },
     {
       "id": "persona-4-golden-access",
-      "nombre": "Persona 4 Golden Access",
+      "nombre": "Airwave (Persona 4 Golden)",
       "juego": "persona-4-golden",
-      "version": "2.2.6",
+      "version": "2.5.0",
       "autor": "AquaRose7",
-      "descripcion": "Hace Persona 4 Golden jugable a ciegas: lector, mapas descritos, sonidos en mazmorras y más.",
-      "descripcion_larga": "El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. La voz del mod está en inglés y pide el juego en inglés. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.",
+      "descripcion": "Hace Persona 4 Golden jugable a ciegas: lector, escenas descritas, sonidos para moverse y más; habla en español.",
+      "descripcion_larga": "Antes se llamaba Persona 4 Golden Access. El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. Habla en el idioma del juego, también en español. F1 abre sus ajustes y la ayuda. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.",
       "idiomas": [
-        "en"
+        "en",
+        "es",
+        "fr",
+        "it",
+        "de",
+        "ja",
+        "ko",
+        "zh"
       ],
       "idiomas_juego": [
         "en",
-        "es"
+        "es",
+        "fr",
+        "it",
+        "de",
+        "ja",
+        "ko",
+        "zh"
       ],
       "idioma_principal": "en",
       "pagina": "https://github.com/AquaRose7/Persona-4-Golden-Access",
       "descarga": {
         "origen": "github",
         "repositorio": "AquaRose7/Persona-4-Golden-Access",
-        "patron_archivo": "Persona.4.Golden.Access.v*.zip",
-        "url": "https://github.com/AquaRose7/Persona-4-Golden-Access/releases/download/v2.2.6/Persona.4.Golden.Access.v2.2.6.zip",
+        "patron_archivo": "Airwave.v*.zip",
+        "url": "https://github.com/AquaRose7/Persona-4-Golden-Access/releases/download/v2.5.0/Airwave.v2.5.0.zip",
         "tipo": "zip",
-        "sha256": "2e54308e3e23f0cd2f3ca7b695d7727d51934528d1e4153fc9671b87d9211d02",
+        "sha256": "f178905c97e890b7d0762043d406b4686e311e5b1a2747b050f1e0ca60f8b374",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10012,7 +10026,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -10026,9 +10040,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.3/PokeEssentialsAccess_v1.0.3.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.4/PokeEssentialsAccess_v1.0.4.zip",
         "tipo": "zip",
-        "sha256": "d6a9d99ad90809412f3dd5d90d84f439e9f60888475cb2e0289f04f159505b71",
+        "sha256": "a952a87c47a7abfa0c15b51f4513f0da14853c0a9040ee05d45eaac670db2594",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12714,7 +12728,7 @@
       "id": "gta-access",
       "nombre": "GTA Access (Grand Theft Auto V Legacy)",
       "juego": "gta-v-legacy",
-      "version": "1.0.174",
+      "version": "1.0.178",
       "autor": "Madness Innsmouth",
       "descripcion": "Lector de pantalla para GTA V Legacy en PC: hace el juego jugable sin ver. Se instala con su propio instalador.",
       "descripcion_larga": "Solo para GTA V Legacy, no para la edición Enhanced; Steam o Rockstar (Epic sin probar). Antes hay que descargar Script Hook V de dev-c.com y dejar el zip en la carpeta Descargas, sin abrirlo. El instalador añade lo que falte; responde Sí a sus dos preguntas. Al abrir el juego se oye \"GTA Access ready\". Avisa cuando hay versión nueva y se actualiza con Mayúsculas+U. Versión de prueba.",
@@ -12726,9 +12740,9 @@
       "beta": true,
       "descarga": {
         "origen": "directo",
-        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.174.exe",
+        "url": "https://madnessinnsmouth.com/gta-access/files/GTAAccessSetup-1.0.178.exe",
         "tipo": "exe",
-        "sha256": "44cdb9354c6e0507ff82ec4034fee7acd3b141bbbcaa4015a74e5b64a7f7b2aa",
+        "sha256": "f4fd634f0c768ec3b8927f6ca8a144c7bf42921d4ccba24fa2a3a7a703b2bb56",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -13361,7 +13375,7 @@
       "id": "dicey-a11y",
       "nombre": "Dicey Dungeons Accessibility (DiceyA11y)",
       "juego": "dicey-dungeons",
-      "version": "1.7.2",
+      "version": "1.7.3",
       "autor": "gomods1",
       "descripcion": "Otro mod para Dicey Dungeons: lo lee entero con lector de pantalla y lo maneja con teclado mediante un mando virtual.",
       "descripcion_larga": "Se instala con el instalador accesible del autor: el launcher lo descarga y lo abre, y tú eliges Install en su ventana. Busca el juego en Steam solo. Para actualizar o quitar el mod, vuelve a abrir ese instalador. Habla en el idioma del juego (español hecho a mano). Es distinto de Blindey Dungeons: no instales los dos a la vez.",
@@ -13374,7 +13388,7 @@
         "origen": "github",
         "repositorio": "gomods1/dicey",
         "patron_archivo": "DiceyDungeonsAccessibilityInstaller.exe",
-        "url": "https://github.com/gomods1/dicey/releases/download/v1.7.2/DiceyDungeonsAccessibilityInstaller.exe",
+        "url": "https://github.com/gomods1/dicey/releases/download/v1.7.3/DiceyDungeonsAccessibilityInstaller.exe",
         "tipo": "exe",
         "sha256": "2b3153830e2236028c239b3fdb0f218e811f55b8aa4cf478da41806edf932567",
         "huella_origen": "publicada por GitHub"
@@ -15452,7 +15466,7 @@
       "id": "rtcw-accessibility",
       "nombre": "Return to Castle Wolfenstein accesible",
       "juego": "rtcw",
-      "version": "rtcw-test-412",
+      "version": "rtcw-test-414",
       "autor": "alexzgeorgian",
       "descripcion": "Campaña de Return to Castle Wolfenstein con NVDA: menús, misiones, sonidos de guía y escenas descritas.",
       "descripcion_larga": "Es un motor aparte (iortcw) que usa los archivos de tu copia del juego; el launcher los copia solo. Versión de prueba que cambia casi a diario.",
@@ -15464,9 +15478,9 @@
         "origen": "github",
         "repositorio": "alexzgeorgian/RTCW-accessibility-mode",
         "patron_archivo": "rtcw-accessibility-*-windows.zip",
-        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-412/rtcw-accessibility-rtcw-test-412-windows.zip",
+        "url": "https://github.com/alexzgeorgian/RTCW-accessibility-mode/releases/download/rtcw-test-414/rtcw-accessibility-rtcw-test-414-windows.zip",
         "tipo": "zip",
-        "sha256": "b19756f453427583b4bb8349582e5aeb172829607c37455d800f85d377685527",
+        "sha256": "8411e92e05d785407cf8c194e0ccdcd00dc4891538c6427229f92b058cc5d61d",
         "patron_etiqueta": "rtcw-test-*",
         "huella_origen": "publicada por GitHub"
       },
@@ -16213,7 +16227,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.242",
+      "version": "0.1.243",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -16238,9 +16252,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.242/WhispersOfBalamb-v0.1.242-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.243/WhispersOfBalamb-v0.1.243-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "88533e0568e75dd1857071db77970bcc99b1ecb8488dcb1388c4e57ac7ee7831",
+        "sha256": "e6e1a200c611a5d374c5001b4ed7fd91da544284ac4c23ebad7f7e462e85f07f",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17194,10 +17208,10 @@
       "id": "sky-force-reloaded-access",
       "nombre": "Sky Force Reloaded Access",
       "juego": "sky-force-reloaded",
-      "version": "1.0",
+      "version": "1.1.0",
       "autor": "grybyx",
       "descripcion": "El juego de naves Sky Force Reloaded con menús hablados y sonidos para apuntar y esquivar.",
-      "descripcion_larga": "Al instalar, el mod se prepara para tu copia del juego, y una voz dice cuando termina. Usa las voces de Windows. Se recomienda un mando.",
+      "descripcion_larga": "Al instalar, una voz avisa cuando termina. Usa las voces de Windows y se recomienda un mando. Puede describir la pantalla con una inteligencia artificial en tu propio equipo (Mayúsculas+F11): viene apagado y, si lo activas, baja 1,25 o 3,3 GB una sola vez.",
       "idiomas": [
         "en",
         "de"
@@ -17207,9 +17221,9 @@
         "origen": "github",
         "repositorio": "grybyx/SFRLD-Access",
         "patron_archivo": "SFRLD-Access-*.zip",
-        "url": "https://github.com/grybyx/SFRLD-Access/releases/download/V1.0/SFRLD-Access-1.0.0.zip",
+        "url": "https://github.com/grybyx/SFRLD-Access/releases/download/V1.1.0/SFRLD-Access-1.1.0.zip",
         "tipo": "zip",
-        "sha256": "9c7f74b1cf4892598dedf2b2896343974e559dce8e1ad86cf737244b686ea765",
+        "sha256": "a08d7362edc981fa4a31fbb9a856413abe5109cf0ddfebccd7af2f0f922fcbfd",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17238,9 +17252,12 @@
       "idioma_principal": "en",
       "beta": true,
       "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/SkyForceAccess/SkyForceAccess.dll"
+        ],
         "huella": {
-          "ruta": "{juego}/mod_collect_data.ps1",
-          "sha256": "8a73936ce7e93e1aee7677b8bc73ff8ce8594e66031886df1ba0b90c3f02e7e7"
+          "ruta": "{juego}/BepInEx/plugins/SkyForceAccess/SkyForceAccess.dll",
+          "sha256": "112a2568e6a00a7c6225b3b39875eb9bb6078c6a75a4fb84c8d4179e889394bc"
         }
       },
       "agregado": "2026-12-18"
@@ -17336,7 +17353,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.37.2",
+      "version": "0.37.5",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
@@ -17348,9 +17365,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.37.2/RE4Access_Setup_0.37.2.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.37.5/RE4Access_Setup_0.37.5.exe",
         "tipo": "exe",
-        "sha256": "c498f68498a42433b11567c78be0b2cf70f875e05029477f64af6e46d6d1e13d",
+        "sha256": "bfa9009ea8b2ddf56db60f18dbd9718c927c7f87bad1588faf77ea3697085ec2",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -20473,20 +20490,19 @@
       "id": "toby-accessibility-mod",
       "nombre": "Toby Accessibility Mod",
       "juego": "toby-accessibility-mod",
-      "version": "9.0",
+      "version": "10.0",
       "autor": "Team Toby",
       "descripcion": "Doom, Heretic y Hexen jugables a ciegas: sonidos para guiarte, narrador, más de 60 niveles pensados para jugar sin ver y combates contra bots.",
-      "descripcion_larga": "Trae el programa GZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La página del autor está marcada para mayores de 18 por la violencia del juego.",
+      "descripcion_larga": "Trae el programa UZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La descarga pesa 232 MB. La página del autor está marcada para mayores de 18 por la violencia del juego.",
       "idiomas": [
         "en"
       ],
-      "pagina": "https://alando1.itch.io/toby-accessibility-mod-v10-rc1",
+      "pagina": "https://alando1.itch.io/toby-accessibility-mod-v10",
       "descarga": {
-        "origen": "manual",
+        "origen": "directo",
+        "url": "https://drive.usercontent.google.com/download?id=1AbnVR28IdQNkamG5Zh5WmXjHOzQAUCD6&export=download&confirm=t",
         "tipo": "zip",
-        "pagina_descarga": "https://alando1.itch.io/toby-accessibility-mod-v10-rc1",
-        "instrucciones": "En la página, confirma que tienes 18 años o más y baja \"Toby Accessibility Mod V 9.0 - Official Release\" (TobyAccessibilityMod_V9-0.zip, 162 MB). No hace falta cuenta. Después elige ese archivo.",
-        "sha256": "b951b83c60f463cd083555ec5cca5c6dfcd1a7d7198fa73dc4a1d1d965053fda",
+        "sha256": "6942ed04be02577b851df323ba64fcb7b1760b2c42d70cea14e43842c7755798",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -20499,22 +20515,26 @@
           {
             "accion": "acceso_directo",
             "nombre": "Toby Doom",
-            "programa": "{juego}/gzdoom.exe",
+            "programa": "{juego}/uzdoom.exe",
             "argumentos": [
               "-config",
-              "TobyConfig.ini",
+              "TobyConfig_UZDoom5.ini",
               "-file",
-              "TobyAccMod_V9-0.pk3",
+              "TobyAccMod_V10-0.pk3",
               "-file",
-              "./Addons/DOOM/TobyV9_Guns.pk3",
+              "./Addons/DOOM/TobyV10_Guns.pk3",
               "-file",
-              "./Addons/DOOM/TobyV7_Monsters.pk3",
+              "./Addons/NARRATOR/TobyV10_Guns_Ann.pk3",
               "-file",
-              "./Addons/DOOM/TobyV8_Pickups.pk3",
+              "./Addons/DOOM/TobyV10_Monsters.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV10_Pickups.pk3",
+              "-file",
+              "./Addons/NARRATOR/TobyV10_Pickup_Ann.pk3",
               "-file",
               "./Addons/DOOM/TobyV8_Decorations.pk3",
               "-file",
-              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "./Addons/MENU/TobyV10_SimpleMenu.pk3",
               "-file",
               "./Addons/MENU/TobySoundDirectory_DOOM.pk3",
               "-file",
@@ -20524,22 +20544,26 @@
           {
             "accion": "acceso_directo",
             "nombre": "Toby Doom - juegos clásicos",
-            "programa": "{juego}/gzdoom.exe",
+            "programa": "{juego}/uzdoom.exe",
             "argumentos": [
               "-config",
-              "TobyConfig.ini",
+              "TobyConfig_UZDoom5.ini",
               "-file",
-              "TobyAccMod_V9-0.pk3",
+              "TobyAccMod_V10-0.pk3",
               "-file",
-              "./Addons/DOOM/TobyV9_Guns.pk3",
+              "./Addons/DOOM/TobyV10_Guns.pk3",
               "-file",
-              "./Addons/DOOM/TobyV7_Monsters.pk3",
+              "./Addons/NARRATOR/TobyV10_Guns_Ann.pk3",
               "-file",
-              "./Addons/DOOM/TobyV8_Pickups.pk3",
+              "./Addons/DOOM/TobyV10_Monsters.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV10_Pickups.pk3",
+              "-file",
+              "./Addons/NARRATOR/TobyV10_Pickup_Ann.pk3",
               "-file",
               "./Addons/DOOM/TobyV8_Decorations.pk3",
               "-file",
-              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "./Addons/MENU/TobyV10_SimpleMenu.pk3",
               "-file",
               "./Addons/MENU/TobySoundDirectory_DOOM.pk3"
             ]
@@ -20547,18 +20571,22 @@
           {
             "accion": "acceso_directo",
             "nombre": "Toby Heretic",
-            "programa": "{juego}/gzdoom.exe",
+            "programa": "{juego}/uzdoom.exe",
             "argumentos": [
               "-config",
-              "TobyConfig.ini",
+              "TobyConfig_UZDoom5.ini",
               "-file",
-              "TobyAccMod_V9-0.pk3",
+              "TobyAccMod_V10-0.pk3",
               "-file",
-              "./Addons/HERETIC/TobyHereticWeaponsV9.pk3",
+              "./Addons/HERETIC/TobyHereticWeaponsV10.pk3",
               "-file",
-              "./Addons/HERETIC/TobyHereticMonsters.pk3",
+              "./Addons/NARRATOR/TobyHereticWeaponsV10_Ann.pk3",
               "-file",
-              "./Addons/HERETIC/TobyHereticItemsV8.pk3",
+              "./Addons/HERETIC/TobyHereticMonstersV10.pk3",
+              "-file",
+              "./Addons/HERETIC/TobyHereticItemsV10.pk3",
+              "-file",
+              "./Addons/NARRATOR/TobyHereticItemsV10_Ann.pk3",
               "-file",
               "./Addons/HERETIC/TobyHereticDecorations.pk3",
               "-file",
@@ -20566,7 +20594,7 @@
               "-file",
               "./Addons/HERETIC/TobyHereticBeacons.pk3",
               "-file",
-              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "./Addons/MENU/TobyV10_SimpleMenu.pk3",
               "-file",
               "./Addons/MENU/TobySoundDirectory_Heretic.pk3",
               "-file",
@@ -20576,24 +20604,28 @@
           {
             "accion": "acceso_directo",
             "nombre": "Toby Hexen",
-            "programa": "{juego}/gzdoom.exe",
+            "programa": "{juego}/uzdoom.exe",
             "argumentos": [
               "-config",
-              "TobyConfig.ini",
+              "TobyConfig_UZDoom5.ini",
               "-file",
-              "TobyAccMod_V9-0.pk3",
+              "TobyAccMod_V10-0.pk3",
               "-file",
-              "./Addons/HEXEN/TobyHexenWeaponsV9.pk3",
+              "./Addons/HEXEN/TobyHexenWeaponsV10.pk3",
               "-file",
-              "./Addons/HEXEN/TobyHexenMonsters.pk3",
+              "./Addons/NARRATOR/TobyHexenWeaponsV10_Ann.pk3",
               "-file",
-              "./Addons/HEXEN/TobyHexenItems.pk3",
+              "./Addons/HEXEN/TobyHexenMonstersV10.pk3",
+              "-file",
+              "./Addons/HEXEN/TobyHexenItemsV10.pk3",
+              "-file",
+              "./Addons/NARRATOR/TobyHexenItemsV10_Ann.pk3",
               "-file",
               "./Addons/HEXEN/TobyHexenDecorations.pk3",
               "-file",
               "./Addons/HEXEN/TobyHexenMenu.wad",
               "-file",
-              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "./Addons/MENU/TobyV10_SimpleMenu.pk3",
               "-file",
               "./Addons/MENU/TobySoundDirectory_Hexen.pk3",
               "-file",
@@ -20603,12 +20635,10 @@
           {
             "accion": "acceso_directo",
             "nombre": "Toby Death Arena",
-            "programa": "{juego}/gzdoom.exe",
+            "programa": "{juego}/uzdoom.exe",
             "argumentos": [
               "-config",
-              "TobyConfig.ini",
-              "-file",
-              "TobyAccMod_V9-0.pk3",
+              "TobyConfig_UZDoom5.ini",
               "-altdeath",
               "+fraglimit",
               "20",
@@ -20623,15 +20653,21 @@
               "+dmflags2",
               "1024",
               "-file",
-              "./Addons/DOOM/TobyV9_Guns.pk3",
+              "TobyAccMod_V10-0.pk3",
               "-file",
-              "./Addons/DOOM/TobyV7_Monsters.pk3",
+              "./Addons/DOOM/TobyV10_Guns.pk3",
               "-file",
-              "./Addons/DOOM/TobyV8_Pickups.pk3",
+              "./Addons/NARRATOR/TobyV10_Guns_Ann.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV10_Monsters.pk3",
+              "-file",
+              "./Addons/DOOM/TobyV10_Pickups.pk3",
+              "-file",
+              "./Addons/NARRATOR/TobyV10_Pickup_Ann.pk3",
               "-file",
               "./Addons/DOOM/TobyV8_Decorations.pk3",
               "-file",
-              "./Addons/MENU/TobyV9_SimpleMenu.pk3",
+              "./Addons/MENU/TobyV10_SimpleMenu.pk3",
               "-file",
               "./Addons/MENU/TobySoundDirectory_DOOM.pk3",
               "-file",
@@ -22082,7 +22118,7 @@
       "id": "sku-ever",
       "nombre": "Sku-Ever (World of Warcraft: Forever)",
       "juego": "wow-forever",
-      "version": "1.08",
+      "version": "1.10",
       "autor": "gitana83 y Sku75",
       "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
       "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
@@ -22095,7 +22131,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-Ever",
         "patron_archivo": "Sku-Ever-Installer.exe",
-        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.08/Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.10/Sku-Ever-Installer.exe",
         "tipo": "exe",
         "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
         "huella_origen": "publicada por GitHub"
@@ -22220,23 +22256,22 @@
       "id": "access-dood",
       "nombre": "Access, dood! (Disgaea 5 Complete)",
       "juego": "disgaea-5-complete",
-      "version": "0.1.6",
+      "version": "1.0.0",
       "autor": "zersiax",
       "descripcion": "Disgaea 5 Complete con lector de pantalla y braille: menús, diálogos, tiendas y combates, con guía para moverse.",
-      "descripcion_larga": "Versión temprana, para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.",
+      "descripcion_larga": "Para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.",
       "idiomas": [
         "en"
       ],
       "idioma_principal": "en",
-      "beta": true,
       "pagina": "https://github.com/zersiax/AccessDood",
       "descarga": {
         "origen": "github",
         "repositorio": "zersiax/AccessDood",
         "patron_archivo": "AccessDood-v*[0-9].zip",
-        "url": "https://github.com/zersiax/AccessDood/releases/download/v0.1.6/AccessDood-v0.1.6.zip",
+        "url": "https://github.com/zersiax/AccessDood/releases/download/v1.0.0/AccessDood-v1.0.0.zip",
         "tipo": "zip",
-        "sha256": "bef8bf2d3bf254c9e133c608e8c3e99545b22ac0468bdb910fd4c39e24b844a1",
+        "sha256": "ad510a41957cc7bf9d836c5f49a6e023f52384e2b2521bd39e038c2f8a117655",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -22258,7 +22293,7 @@
         ],
         "huella": {
           "ruta": "{juego}/d5_accessibility_payload.dll",
-          "sha256": "860c9b992d2721558311703daaaef8a077651dc62236d269a9179abe69897e40"
+          "sha256": "8e7a37b993b6bda5a5cc7302ead1c5137d54138d9e5b1ef35035a7ced1f6427a"
         }
       },
       "agregado": "2026-12-28"
@@ -23039,8 +23074,6 @@
       "Para jugar, usa el acceso directo \"OpenRCT2 accesible\" del Escritorio o Abrir el juego (Control+J) en la pestaña Juegos. Antes, abre una vez RollerCoaster Tycoon 2 desde Steam.": "To play, use the \"OpenRCT2 accesible\" shortcut on the Desktop or Open game (Control+J) in the Games tab. First, open RollerCoaster Tycoon 2 from Steam once.",
       "Teclado y lector de pantalla para Paralives.": "Keyboard and screen reader for Paralives.",
       "Trae BepInEx incluido. Instrucciones del mod en inglés (README-ParalivesAccess.md en la carpeta del juego).": "Includes BepInEx. The mod's instructions are in English (README-ParalivesAccess.md in the game's folder).",
-      "Hace Persona 4 Golden jugable a ciegas: lector, mapas descritos, sonidos en mazmorras y más.": "Makes Persona 4 Golden playable without sight: reader, described maps, dungeon sounds and more.",
-      "El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. La voz del mod está en inglés y pide el juego en inglés. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.": "The launcher installs Reloaded II, the mod and a shortcut on the Desktop, without opening any windows; you need internet. The mod's speech is in English and it requires the game in English. If you already used Reloaded II for other games, the mod may not load: in that case, add it to your Reloaded II.",
       "No se pudo descargar Reloaded II. Comprueba la conexión a internet": "Reloaded II could not be downloaded. Check your internet connection",
       "Juega siempre con el acceso directo \"Persona 4 Golden accesible\" del Escritorio, con Steam abierto: desde Steam el mod puede no hablar. Windows pedirá permiso para instalar Reloaded II: acepta.": "Always play with the \"Persona 4 Golden accesible\" shortcut on the Desktop, with Steam open: from Steam, the mod may not speak. Windows will ask for permission to install Reloaded II: accept.",
       "Lector de pantalla para Phoenix Wright Ace Attorney Trilogy: diálogos, menús e interfaz.": "Screen reader for Phoenix Wright Ace Attorney Trilogy: dialogs, menus and interface.",
@@ -23387,7 +23420,6 @@
       "River City Girls con menús hablados, diálogos y un sistema de sonidos para moverse.": "River City Girls with spoken menus, dialogs and a sound system for getting around.",
       "Trae BepInEx incluido. Al abrir sale el menú del mod; \"Save and close\" empieza el juego.": "Includes BepInEx. When it opens, the mod's menu appears; \"Save and close\" starts the game.",
       "El juego de naves Sky Force Reloaded con menús hablados y sonidos para apuntar y esquivar.": "The shoot 'em up Sky Force Reloaded with spoken menus and sounds for aiming and dodging.",
-      "Al instalar, el mod se prepara para tu copia del juego, y una voz dice cuando termina. Usa las voces de Windows. Se recomienda un mando.": "During installation the mod is prepared for your copy of the game, and a voice tells you when it finishes. It uses the Windows voices. A controller is recommended.",
       "No se pudo preparar el mod para tu juego": "The mod could not be prepared for your game",
       "Ultra Street Fighter IV con menús hablados y sonidos para ubicar al rival.": "Ultra Street Fighter IV with spoken menus and sounds for locating your opponent.",
       "Otro mod distinto de Fighting Chance; no uses los dos a la vez.": "A different mod from Fighting Chance; do not use both at once.",
@@ -23553,8 +23585,6 @@
       "Otro mod de Cookie Clicker para NVDA, de Arctic Labs: se juega con las teclas de navegación de NVDA.": "Another Cookie Clicker mod for NVDA, from Arctic Labs: it is played with NVDA's navigation keys.",
       "Habla en inglés. Al abrir el juego, NVDA dice \"NVDA accessibility mod loaded successfully\". Se juega con las teclas de NVDA, sobre todo las flechas, H y K. No lo instales junto con el otro Cookie Clicker Access.": "It speaks English. When the game opens, NVDA says \"NVDA accessibility mod loaded successfully\". It is played with NVDA's keys, mainly the arrow keys, H and K. Do not install it together with the other Cookie Clicker Access.",
       "Doom, Heretic y Hexen jugables a ciegas: sonidos para guiarte, narrador, más de 60 niveles pensados para jugar sin ver y combates contra bots.": "Doom, Heretic and Hexen playable without sight: guiding sounds, narrator, more than 60 levels designed for playing without sight and matches against bots.",
-      "Trae el programa GZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La página del autor está marcada para mayores de 18 por la violencia del juego.": "The GZDoom program is included. It speaks English. You need your own files from The Ultimate Doom and Doom II (Steam or GOG) or, at the very least, the free Freedoom; Heretic and Hexen only for their parts. It is played with the \"Toby\" shortcuts on the Desktop. The author's page is marked as over 18 because of the game's violence.",
-      "En la página, confirma que tienes 18 años o más y baja \"Toby Accessibility Mod V 9.0 - Official Release\" (TobyAccessibilityMod_V9-0.zip, 162 MB). No hace falta cuenta. Después elige ese archivo.": "On the page, confirm that you are 18 or over and download \"Toby Accessibility Mod V 9.0 - Official Release\" (TobyAccessibilityMod_V9-0.zip, 162 MB). You do not need an account. Then choose that file.",
       "Se juega con los accesos directos del Escritorio que empiezan con \"Toby\". Necesitas The Ultimate Doom y Doom II (por ejemplo de Steam) o el Freedoom gratis; para Heretic y Hexen, esos juegos. El manual está en la carpeta \"Documents, Info, Help\" del mod.": "It is played with the shortcuts on the Desktop that start with \"Toby\". You need The Ultimate Doom and Doom II (for example from Steam) or the free Freedoom; for Heretic and Hexen, those games. The manual is in the mod's \"Documents, Info, Help\" folder.",
       "Mario Kart 64 en PC con lector de pantalla y sonidos que te guían por la pista, avisan las curvas y los objetos.": "Mario Kart 64 on PC with a screen reader and sounds that guide you along the track and announce curves and items.",
       "Necesitas tu propia ROM de Mario Kart 64, la versión de Estados Unidos en formato .z64; la europea no sirve. La primera vez pregunta \"No O2R files found. Generate one now?\": responde que sí, elige tu ROM y espera unos minutos. Habla en inglés. Usa auriculares: si el motor suena en el centro, vas bien. Mayúsculas izquierda acelera, las flechas giran y los ajustes están en Options, Accessibility.": "You need your own Mario Kart 64 ROM, the United States version in .z64 format; the European one does not work. The first time, it asks \"No O2R files found. Generate one now?\": answer yes, choose your ROM and wait a few minutes. It speaks English. Use headphones: if the engine sounds in the center, you are on course. Left Shift accelerates, the arrow keys steer and the settings are in Options, Accessibility.",
@@ -23742,7 +23772,6 @@
       "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con Poe2Access.exe, que abre el juego si no está abierto. La primera vez prepara los sonidos y datos de tu instalación (cerca de un minuto). Hecho para jugar con mando de Xbox o PlayStation. También se puede jugar con el teclado: pide ViGEmBus, un controlador gratuito, y el mod ofrece bajarlo. Habla los diez idiomas del juego, también español. Se actualiza solo a menudo.": "A test version, according to its author. It is not installed inside the game: it goes in its own folder in AppData and is opened with Poe2Access.exe, which opens the game if it is not already open. The first time, it prepares the sounds and data from your installation (about a minute). Made for playing with an Xbox or PlayStation controller. You can also play with the keyboard: it needs ViGEmBus, a free driver, and the mod offers to download it. It speaks the game's ten languages, including Spanish. It updates itself often.",
       "Ya no se instala desde el launcher: su autor solo lo ofrece con su propio programa. Si lo tienes, aquí lo puedes desinstalar; el desinstalador del mod vuelve a pedir permiso de administrador.": "It is no longer installed from the launcher: its author only offers it through their own program. If you have it, you can uninstall it here; the mod's uninstaller asks for administrator permission again.",
       "Disgaea 5 Complete con lector de pantalla y braille: menús, diálogos, tiendas y combates, con guía para moverse.": "Disgaea 5 Complete with a screen reader and braille: menus, dialogue, shops and battles, with guidance for moving around.",
-      "Versión temprana, para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.": "Early version, for the Steam copy. The mod's own phrases are in English; texts are read in the game's language, which does not include Spanish. If a screen does not speak, press T to hear all its text. The mod's commands are on the keyboard. It conflicts with other mods that use dinput8.dll.",
       "Abre tu lector de pantalla y luego el juego desde Steam. A los pocos segundos debe oírse \"AccessDood\", su versión e \"is ready\".": "Open your screen reader and then the game from Steam. After a few seconds you should hear \"AccessDood\", its version and \"is ready\".",
       "Burden of Command con NVDA, en voz y braille: historia, menús, cartas, manual y combates por turnos, todo con el teclado.": "Burden of Command with NVDA, in speech and braille: story, menus, letters, manual and turn-based battles, all from the keyboard.",
       "Primera beta. Solo habla con NVDA. El mod y el juego están en inglés. F1 dice las teclas de cada momento, F4 abre el manual y, en combate, Q resume la batalla. Conviene empezar por los tutoriales. El creador del juego dio permiso para el mod, pero los fallos del mod se cuentan a su autor, no a él.": "First beta. It only speaks with NVDA. The mod and the game are in English. F1 tells the keys for each moment, F4 opens the manual and, in battle, Q sums up the fight. It is best to start with the tutorials. The game's creator gave permission for the mod, but problems with the mod should be reported to its author, not to them.",
@@ -23750,7 +23779,12 @@
       "Es otra versión del Buckshot Roulette Accessibility Mod, hecha por Arctic Labs: añade multijugador, menús que antes no se leían y funciona con NVDA, JAWS y otros lectores. Antes de instalar, verifica los archivos del juego en Steam. El launcher respalda la carpeta del juego y abre el parcheador: flecha arriba para comprobar la carpeta del juego, luego Patch, y ciérralo cuando avise que terminó. No se puede tener a la vez que el otro mod de Buckshot del catálogo.": "This is another version of the Buckshot Roulette Accessibility Mod, made by Arctic Labs: it adds multiplayer and menus that were not read before, and works with NVDA, JAWS and other screen readers. Before installing, verify the game files in Steam. The launcher backs up the game folder and opens the patcher: press up arrow to check the game folder, then Patch, and close it when it says it has finished. It cannot be used together with the other Buckshot mod in the catalog.",
       "El instalador no terminó de poner el mod en la carpeta del juego.": "The installer did not finish putting the mod in the game folder.",
       "Para el port de PC de Infinity Blade II versión 1.0.6b (no es para iPhone). Como el juego no se detecta solo, elige su carpeta a mano en la pestaña Juegos (Control+O): la que tiene Binaries y SwordGame. El archivo está en iCloud: el launcher abre la página y tú bajas el zip (sin cuenta de Apple), luego lo eliges. Al instalar sale una ventana en inglés sobre los gráficos: pulsa Intro para dejar los tuyos. Se juega con el acceso directo \"Infinity Blade II accesible\" del Escritorio, con NVDA abierto.": "For the PC port of Infinity Blade II version 1.0.6b (not for iPhone). As the game is not detected on its own, choose its folder by hand in the Games tab (Control+O): the one with Binaries and SwordGame. The file is on iCloud: the launcher opens the page and you download the zip (no Apple account needed), then choose it. While installing, a window about graphics appears: press Enter to keep yours. Play with the \"Infinity Blade II accesible\" shortcut on the Desktop, with NVDA open.",
-      "Habla en inglés, con NVDA y otros lectores, y también sale en braille. Incluye el creador de escenarios. Desde la versión 2.0 ya no cambia archivos del juego. Si pusiste a mano una versión anterior, primero verifica los archivos del juego en Steam. No lo instales junto con Plague Inc Access. Al abrir el juego debe oírse \"Loading Plague Inc Evolved, please wait\".": "It speaks English, with NVDA and other screen readers, and supports braille. It includes the Scenario Creator. Since version 2.0 it no longer changes the game's files. If you installed an earlier version by hand, verify the game files in Steam first. Do not install it together with Plague Inc Access. When the game opens you should hear \"Loading Plague Inc Evolved, please wait\"."
+      "Habla en inglés, con NVDA y otros lectores, y también sale en braille. Incluye el creador de escenarios. Desde la versión 2.0 ya no cambia archivos del juego. Si pusiste a mano una versión anterior, primero verifica los archivos del juego en Steam. No lo instales junto con Plague Inc Access. Al abrir el juego debe oírse \"Loading Plague Inc Evolved, please wait\".": "It speaks English, with NVDA and other screen readers, and supports braille. It includes the Scenario Creator. Since version 2.0 it no longer changes the game's files. If you installed an earlier version by hand, verify the game files in Steam first. Do not install it together with Plague Inc Access. When the game opens you should hear \"Loading Plague Inc Evolved, please wait\".",
+      "Al instalar, una voz avisa cuando termina. Usa las voces de Windows y se recomienda un mando. Puede describir la pantalla con una inteligencia artificial en tu propio equipo (Mayúsculas+F11): viene apagado y, si lo activas, baja 1,25 o 3,3 GB una sola vez.": "During installation, a voice tells you when it finishes. It uses the Windows voices and a controller is recommended. It can describe the screen with an artificial intelligence on your own computer (Shift+F11): it is off by default and, if you turn it on, it downloads 1.25 or 3.3 GB once.",
+      "Hace Persona 4 Golden jugable a ciegas: lector, escenas descritas, sonidos para moverse y más; habla en español.": "Makes Persona 4 Golden playable without sight: reader, described scenes, sounds for getting around and more; it speaks Spanish.",
+      "Antes se llamaba Persona 4 Golden Access. El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. Habla en el idioma del juego, también en español. F1 abre sus ajustes y la ayuda. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.": "It used to be called Persona 4 Golden Access. The launcher installs Reloaded II, the mod and a shortcut on the Desktop, without opening any windows; you need internet. It speaks in the game's language, Spanish included. F1 opens its settings and help. If you already used Reloaded II for other games, the mod may not load: in that case, add it to your Reloaded II.",
+      "Trae el programa UZDoom incluido. Habla en inglés. Necesitas tus propios archivos de The Ultimate Doom y Doom II (Steam o GOG) o, como mínimo, el Freedoom gratis; Heretic y Hexen solo para sus partes. Se juega con los accesos directos \"Toby\" del Escritorio. La descarga pesa 232 MB. La página del autor está marcada para mayores de 18 por la violencia del juego.": "The UZDoom program is included. It speaks English. You need your own files from The Ultimate Doom and Doom II (Steam or GOG) or, at the very least, the free Freedoom; Heretic and Hexen only for their parts. It is played with the \"Toby\" shortcuts on the Desktop. The download is 232 MB. The author's page is marked as over 18 because of the game's violence.",
+      "Para la copia de Steam. Las frases propias del mod están en inglés; los textos se leen en el idioma del juego, que no tiene español. Si una pantalla no habla, pulsa T para oír todo su texto. Los comandos del mod son del teclado. Choca con otros mods que usen dinput8.dll.": "For the Steam copy. The mod's own phrases are in English; texts are read in the game's language, which does not include Spanish. If a screen does not speak, press T to hear all its text. The mod's commands are on the keyboard. It conflicts with other mods that use dinput8.dll."
     }
   }
 }
