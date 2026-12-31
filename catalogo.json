@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-31 08:22:31",
+  "actualizado": "2026-12-31 17:44:23",
   "programa": {
     "version": "0.12.0",
     "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
@@ -364,6 +364,16 @@
         "programa": true,
         "ejecutables": [
           "Play Budokai 3 Access.exe"
+        ]
+      }
+    },
+    "burden-of-command": {
+      "nombre": "Burden of Command",
+      "deteccion": {
+        "steam_appid": "887490",
+        "archivo_clave": "BoC.exe",
+        "ejecutables": [
+          "BoC.exe"
         ]
       }
     },
@@ -777,6 +787,16 @@
         "archivo_clave": "disco.exe",
         "ejecutables": [
           "disco.exe"
+        ]
+      }
+    },
+    "disgaea-5-complete": {
+      "nombre": "Disgaea 5 Complete",
+      "deteccion": {
+        "steam_appid": "803600",
+        "archivo_clave": "disgaea5.exe",
+        "ejecutables": [
+          "disgaea5.exe"
         ]
       }
     },
@@ -2141,6 +2161,15 @@
         ]
       }
     },
+    "pokemon-3ds-access": {
+      "nombre": "Pokémon de 3DS con voz (emulador Azahar, con tu juego)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "pa3ds.exe"
+        ]
+      }
+    },
     "pokemon-desolation": {
       "nombre": "Pokémon Desolation",
       "deteccion": {
@@ -2153,8 +2182,23 @@
         "fangames": true
       }
     },
+    "pokemon-gb-gba-access": {
+      "nombre": "Pokémon de Game Boy y Game Boy Advance con voz (con tu ROM)",
+      "deteccion": {
+        "programa": true,
+        "ejecutables": [
+          "vba.exe"
+        ]
+      }
+    },
     "pokemon-insurgence": {
       "nombre": "Pokémon Insurgence",
+      "deteccion": {
+        "archivo_clave": "Game.exe"
+      }
+    },
+    "pokemon-reborn": {
+      "nombre": "Pokémon Reborn",
       "deteccion": {
         "archivo_clave": "Game.exe"
       }
@@ -2961,6 +3005,16 @@
         ]
       }
     },
+    "thousand-hells": {
+      "nombre": "Thousand Hells: The Underworld Heists",
+      "deteccion": {
+        "steam_appid": "3794210",
+        "archivo_clave": "ThousandHells.exe",
+        "ejecutables": [
+          "ThousandHells.exe"
+        ]
+      }
+    },
     "time-break-chronicles": {
       "nombre": "Time Break Chronicles",
       "deteccion": {
@@ -3311,26 +3365,6 @@
         "ejecutables": [
           "ZafehouseDiaries.exe",
           "ZafeDiag.exe"
-        ]
-      }
-    },
-    "disgaea-5-complete": {
-      "nombre": "Disgaea 5 Complete",
-      "deteccion": {
-        "steam_appid": "803600",
-        "archivo_clave": "disgaea5.exe",
-        "ejecutables": [
-          "disgaea5.exe"
-        ]
-      }
-    },
-    "burden-of-command": {
-      "nombre": "Burden of Command",
-      "deteccion": {
-        "steam_appid": "887490",
-        "archivo_clave": "BoC.exe",
-        "ejecutables": [
-          "BoC.exe"
         ]
       }
     }
@@ -8144,7 +8178,7 @@
       "id": "visions-of-grandshelt",
       "nombre": "Visions of Grandshelt (Final Fantasy Resonance)",
       "juego": "final-fantasy-resonance",
-      "version": "0.2.124",
+      "version": "0.2.125",
       "autor": "buu420",
       "descripcion": "Visions of Grandshelt: lector de pantalla para Final Fantasy Resonance, con caminar solo y baliza de sonido (beta).",
       "descripcion_larga": "Beta para Steam, versiones 1.0.1.0 y 1.0.2.0 del juego. Necesita Microsoft .NET 9 Desktop Runtime x64 instalado.",
@@ -8158,9 +8192,9 @@
         "origen": "github",
         "repositorio": "buu420/visions-of-grandshelt",
         "patron_archivo": "Visions-of-Grandshelt-*-Windows.zip",
-        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.124/Visions-of-Grandshelt-0.2.124-Windows.zip",
+        "url": "https://github.com/buu420/visions-of-grandshelt/releases/download/v0.2.125/Visions-of-Grandshelt-0.2.125-Windows.zip",
         "tipo": "zip",
-        "sha256": "db684b6897a36661137209eac9ccecbbc39373143737c343ce6d6dc3095684a9",
+        "sha256": "2753efda3332e013f6b06869dd197e1b9eed41fd25f517aa6912428a29d60709",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -8187,7 +8221,7 @@
         ],
         "huella": {
           "ruta": "{juego}/ResonanceAccess/Reloaded-II/Mods/Resonance.Access/ResonanceAccess.dll",
-          "sha256": "b9abbc7bdfbabf098994579d6f99fcc46a6fe886cce654fa92b2b572088a05e6"
+          "sha256": "f1413081fdd9f9a44b29b1f4f9c14895d42dcddef748f47ee812e82c00e2920e"
         }
       },
       "agregado": "2026-12-14"
@@ -17393,7 +17427,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.39.0",
+      "version": "0.39.5",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Guía toda la historia, del principio al final: la tecla N lleva al siguiente paso. No lo instales junto con el otro mod de este juego.",
@@ -17405,9 +17439,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.39.0/RE4Access_Setup_0.39.0.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.39.5/RE4Access_Setup_0.39.5.exe",
         "tipo": "exe",
-        "sha256": "955ce8af9dceaf336de0d5be64cc86d81ec2d7ecac22513ba81895bb5569acb5",
+        "sha256": "c1cdde307ba43e2d2bed51f5076d5e0d7ff51ee2cfa3f08e4a6b52ae136f8606",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21696,7 +21730,7 @@
       "id": "soulcalibur-3-access",
       "nombre": "Soulcalibur III Access",
       "juego": "soulcalibur-3-access",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "autor": "Bartholomue",
       "descripcion": "Soul Calibur III en PC con lector de pantalla: menús, historia, tienda, creación de personajes y sonidos en las peleas.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de PlayStation 2, versión de Estados Unidos, en .iso o en .bin con .cue; no viene incluida. La primera vez pregunta si baja la versión de PC del juego (gratis), busca tu disco en Descargas, Escritorio y Documentos o te deja elegirlo, y prepara el juego: tarda unos 20 minutos y va diciendo cada paso. Habla en inglés. Mantener Tab abre sus opciones y G describe lo elegido. Se actualiza solo, preguntando antes. Quitarlo del launcher no borra el juego de PC que bajó.",
@@ -21708,9 +21742,9 @@
         "origen": "github",
         "repositorio": "Bartholomue/Soul-Calibur-3-Access",
         "patron_archivo": "SoulCalibur3Access-*.zip",
-        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v1.0.0/SoulCalibur3Access-1.0.0.zip",
+        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v1.0.1/SoulCalibur3Access-1.0.1.zip",
         "tipo": "zip",
-        "sha256": "ffb131bfd293edb98a4f134cdee0c2f68f7d296b02991e13f571bb6eb8f05d2c",
+        "sha256": "7972b906ef936bb664b62b79cd84fa6c80038242ee544a38ea6256e9859f45ee",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21735,7 +21769,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SC3Access/SC3Access.dll",
-          "sha256": "f82d9cab318dfa13f1489d75af4f6877aae91ef3123680e563f57bc8d41c3104"
+          "sha256": "7c5687159334e6dc92ae87a503c7535e8289580f711822beec72f5e2c2300704"
         }
       },
       "agregado": "2026-12-22"
@@ -22384,6 +22418,361 @@
         }
       },
       "agregado": "2026-12-28"
+    },
+    {
+      "id": "pa3ds",
+      "nombre": "Pokémon Access 3DS (pa3ds)",
+      "juego": "pokemon-3ds-access",
+      "version": "1.1.0",
+      "autor": "pa3ds",
+      "descripcion": "Pokémon X, Y, Rubí Omega, Zafiro Alfa, Sol, Luna, Ultrasol y Ultraluna con lector de pantalla, en el emulador Azahar.",
+      "descripcion_larga": "Es un programa aparte: lee el juego mientras corre en Azahar. Necesitas Azahar y tu propia copia del juego; no vienen incluidos. Lee diálogos, menús, combates y mapa, con guía de caminos, en el idioma de tu partida, también en español (sus frases propias son una traducción automática). Los más completos son Rubí Omega y Zafiro Alfa. La primera vez abre Azahar y ciérralo; con Azahar cerrado, abre pa3ds, que cambia solo los ajustes que necesita, y después abre Azahar y tu juego. Su autor avisa que es una versión muy temprana. Se actualiza solo, preguntando antes. No lo uses a la vez que ORAS Access.",
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "de",
+        "it",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "pagina": "https://github.com/pa3ds/rust-pokemon-access-3ds",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "pa3ds/rust-pokemon-access-3ds",
+        "patron_archivo": "pa3ds-windows.zip",
+        "url": "https://github.com/pa3ds/rust-pokemon-access-3ds/releases/download/v1.1.0/pa3ds-windows.zip",
+        "tipo": "zip",
+        "sha256": "c7553be5083fdf35dfab85d93446c55587c2dba0ebb4b763ffa30530a38a6594",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre Azahar una vez y ciérralo. Después ve a la pestaña Juegos, elige Pokémon de 3DS y pulsa Control+J: debe decir que aplicó los ajustes de Azahar. Luego abre Azahar y tu juego."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "reconocer": {
+        "archivos": [
+          "{juego}/pa3ds.exe"
+        ],
+        "huella": {
+          "ruta": "{juego}/pa3ds.exe",
+          "sha256": "1e7a646097585772411c62f1fdfe47a8316eb8c5515877dfa7cc03d651dad138"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "pokemon-access",
+      "nombre": "Pokémon Access (versión ampliada)",
+      "juego": "pokemon-gb-gba-access",
+      "version": "2026.12.13",
+      "autor": "PatesSoft, a partir de nuive y Tyler Spivey",
+      "descripcion": "Los Pokémon de Game Boy, Color y Advance, y muchos juegos hechos por fans, con lector de pantalla y guía de caminos.",
+      "descripcion_larga": "Es un programa aparte y trae el emulador VBA. Necesitas tus propias ROM; no vienen incluidas. Cada vez: abre la ROM desde el menú File, y después, en Tools, Lua, New Lua Script Window, abre pokemon.lua, de la carpeta lua, y pulsa Run. J, K y L recorren los objetos, P da el camino, T lee la pantalla, M dice el lugar y H la vida del rival. Con Mayúsculas+0 eliges el juego y el idioma: hay español, aunque algunas frases siguen en inglés. Si falta d3dx9_43.dll, instala DirectX de junio de 2010, de Microsoft. Si el autor lo actualiza, el launcher no lo instalará hasta revisarlo de nuevo.",
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "de",
+        "pt",
+        "pl"
+      ],
+      "pagina": "https://patessoft.pl/",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://patessoft.pl/pokemon-access.zip",
+        "tipo": "zip",
+        "sha256": "b48a77b8a68ed90851eae66b77047747c6dd0f1c1dae6a62df12b74e2e9d2cdd",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Falta tu ROM. En la pestaña Juegos elige Pokémon de Game Boy y Game Boy Advance y pulsa Control+J para abrir el emulador. Abre tu ROM y después el guion pokemon.lua, de la carpeta lua, en Tools, Lua, New Lua Script Window."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/lua/pokemon.lua"
+        ],
+        "huella": {
+          "ruta": "{juego}/lua/pokemon.lua",
+          "sha256": "5c86653922d56521971f3ab2794e1c34f7fbc7ee201f114105d4987b13a21fee"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "pkreborn-pathfind",
+      "nombre": "Pokémon Reborn Access: buscador y caminos",
+      "juego": "pokemon-reborn",
+      "version": "4.1.1",
+      "autor": "fclorenzo",
+      "descripcion": "Pokémon Reborn: lista de lo que hay en el mapa y el camino para llegar.",
+      "descripcion_larga": "Es la parte principal de Pokémon Reborn Access. Se usa junto con la contraseña blindstep del propio juego. J, K y L recorren lo que hay en el mapa, P dice el camino, y O e I cambian el filtro. Probado por su autor con la versión 19.6 del juego. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/fclorenzo/pkreborn-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "fclorenzo/pkreborn-access",
+        "patron_archivo": "pra-pathfind.rb",
+        "url": "https://github.com/fclorenzo/pkreborn-access/releases/download/V4.1.1/pra-pathfind.rb",
+        "tipo": "archivo",
+        "sha256": "60b3b243bc522b4d1bbb48e1cc106cc2a96e674b56e7fcc51ad51dee11fe2066",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "pra-pathfind.rb",
+            "destino": "{juego}/patch/Mods"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Al empezar una partida nueva de Pokémon Reborn, di que sí a las instrucciones especiales y escribe la contraseña blindstep."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/patch/Mods/pra-pathfind.rb"
+        ],
+        "huella": {
+          "ruta": "{juego}/patch/Mods/pra-pathfind.rb",
+          "sha256": "60b3b243bc522b4d1bbb48e1cc106cc2a96e674b56e7fcc51ad51dee11fe2066"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "pkreborn-walk",
+      "nombre": "Pokémon Reborn Access: caminar solo",
+      "juego": "pokemon-reborn",
+      "version": "4.1.1",
+      "autor": "fclorenzo",
+      "descripcion": "Pokémon Reborn: el personaje camina solo hasta lo que elijas en el buscador.",
+      "descripcion_larga": "Necesita el buscador y caminos, que el launcher instala solo. Mayúsculas+J lo activa o lo quita; con él activo, P te lleva hasta el objeto elegido. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/fclorenzo/pkreborn-access",
+      "requiere": [
+        "pkreborn-pathfind"
+      ],
+      "descarga": {
+        "origen": "github",
+        "repositorio": "fclorenzo/pkreborn-access",
+        "patron_archivo": "pra-walk.rb",
+        "url": "https://github.com/fclorenzo/pkreborn-access/releases/download/V4.1.1/pra-walk.rb",
+        "tipo": "archivo",
+        "sha256": "0146cdbb99bf3629ce5675aed4939ce6c2c33a898fd526a8d81d0f4cc314e354",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "pra-walk.rb",
+            "destino": "{juego}/patch/Mods"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Al empezar una partida nueva de Pokémon Reborn, di que sí a las instrucciones especiales y escribe la contraseña blindstep."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/patch/Mods/pra-walk.rb"
+        ],
+        "huella": {
+          "ruta": "{juego}/patch/Mods/pra-walk.rb",
+          "sha256": "0146cdbb99bf3629ce5675aed4939ce6c2c33a898fd526a8d81d0f4cc314e354"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "pkreborn-summary",
+      "nombre": "Pokémon Reborn Access: resumen accesible",
+      "juego": "pokemon-reborn",
+      "version": "4.1.1",
+      "autor": "fclorenzo",
+      "descripcion": "Pokémon Reborn: los datos de cada Pokémon del equipo y del PC en texto que se puede leer.",
+      "descripcion_larga": "Añade la opción Accessible Summary al menú de cada Pokémon, en el equipo, el PC y al cambiar en combate: tipo, estadísticas, movimientos y descripción. La primera vez que pides la descripción necesita internet. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/fclorenzo/pkreborn-access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "fclorenzo/pkreborn-access",
+        "patron_archivo": "pra-accessible-summary.rb",
+        "url": "https://github.com/fclorenzo/pkreborn-access/releases/download/V4.1.1/pra-accessible-summary.rb",
+        "tipo": "archivo",
+        "sha256": "918af1d76fcacaadd02682a2e7c8d55743a24a72e02786057185489976bd6875",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "copiar",
+            "origen": "pra-accessible-summary.rb",
+            "destino": "{juego}/patch/Mods"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Al empezar una partida nueva de Pokémon Reborn, di que sí a las instrucciones especiales y escribe la contraseña blindstep."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/patch/Mods/pra-accessible-summary.rb"
+        ],
+        "huella": {
+          "ruta": "{juego}/patch/Mods/pra-accessible-summary.rb",
+          "sha256": "918af1d76fcacaadd02682a2e7c8d55743a24a72e02786057185489976bd6875"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "ftl-access-plus",
+      "nombre": "FTL Access Plus",
+      "juego": "ftl",
+      "version": "1.0.1",
+      "autor": "Arctic Labs",
+      "descripcion": "Complemento para FTL Access: moverse por los menús con la primera letra y teclas rápidas para disparar cada arma.",
+      "descripcion_larga": "Necesita FTL Access 1.2.0, exactamente esa versión; si no lo tienes, el launcher lo instala antes. El juego se abre como siempre, con FTL Access. Las dos teclas a la derecha de la P repasan los mensajes. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/ftl-access-plus",
+      "requiere": [
+        "ftl-access"
+      ],
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/ftl-access-plus/download/12.zip",
+        "tipo": "zip",
+        "sha256": "bf3929bf0d3f8dc5cedc32544df74d0867733175b5a5fca2ca859a75560e8af2",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/FtlAccess.dll",
+            "sha256": "db7fec43a1a8545e4e2b0a6b9dd5c359d7880cfaf31b09eb804e3ec5bd63dfc4",
+            "mensaje": "FTL Access Plus solo funciona con FTL Access 1.2.0, y en esa carpeta hay otra versión o falta"
+          },
+          {
+            "accion": "copiar",
+            "origen": "files/WINMM.dll",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "extraer",
+            "origen": "files/FtlAccessPlus",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre FTL como siempre, con FTL Access."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/FtlAccessPlus/FtlAccessPlus.Boot.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/FtlAccessPlus/FtlAccessPlus.Boot.dll",
+          "sha256": "6bb72185d0c9e31a2f2c5e0822c38cd7907a3b163f70ac59bfeba182f9d8222a"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "darkest-underworlds",
+      "nombre": "Darkest Underworlds",
+      "juego": "thousand-hells",
+      "version": "1.0.0",
+      "autor": "Arctic Labs",
+      "descripcion": "Thousand Hells con lector de pantalla y teclado: menús, creación del héroe, historia, desafíos y equipo.",
+      "descripcion_larga": "Versión alfa, para la 1.0.6 del juego en Steam. F1 dice las teclas de cada pantalla, F2 los recursos, F3 el equipo y F5 lee todo. Si el juego se actualiza y el mod deja de hablar, desinstálalo e instálalo otra vez. Habla en inglés.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://store.arctic-labs.com/store/darkest-underworlds",
+      "descarga": {
+        "origen": "directo",
+        "url": "https://store.arctic-labs.com/store/darkest-underworlds/download/8.zip",
+        "tipo": "zip",
+        "sha256": "796249c9f95b61849ef4b0e586235ac532590dfa0663cb5f03faf94f58d5b523",
+        "huella_origen": "calculada localmente"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "DarkestUnderworlds/DarkestUnderworldsInstaller.exe",
+            "argumentos_silenciosos": [
+              "--game",
+              "{juego}",
+              "--quiet"
+            ],
+            "vigilar": [
+              "{juego}/data_HellHeist_windows_x86_64/HellHeist.dll",
+              "{juego}/data_HellHeist_windows_x86_64/HellHeist.dll.access-backup",
+              "{juego}/override.cfg",
+              "{juego}/DarkestUnderworlds"
+            ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/data_HellHeist_windows_x86_64/HellHeist.dll.access-backup",
+            "mensaje": "El instalador de Darkest Underworlds no terminó. Puede que tu juego sea de otra versión"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre Thousand Hells: debe decir \"Darkest Underworlds loaded\". F1 dice las teclas de cada pantalla."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "beta": true,
+      "agregado": "2026-12-31"
     }
   ],
   "juegos_imagen": {
@@ -23827,7 +24216,35 @@
       "Abre el juego desde Steam o con el acceso directo \"Call of Duty 4 Access\" del Escritorio. Debe oírse \"Call of Duty 4 Access loaded\".": "Open the game from Steam or with the \"Call of Duty 4 Access\" shortcut on the Desktop. You should hear \"Call of Duty 4 Access loaded\".",
       "Para la versión de Steam de 2007, no la Remastered. Habla en inglés y se instala sin abrir ventanas; hace falta internet. El multijugador se abre con el acceso directo \"Call of Duty 4 Access Multiplayer\" y entra en el servidor del autor; el de Steam no sirve para eso. Al instalar, el launcher te pregunta tu nombre para jugar en él (desde la versión 0.11.0). El mod avisa en el juego cuando hay versión nueva.": "For the 2007 Steam version, not the Remastered one. It speaks English and installs without opening any windows; you need internet. Multiplayer opens with the \"Call of Duty 4 Access Multiplayer\" shortcut and joins the author's server; the Steam one does not work for that. When installing, the launcher asks for your player name (from version 0.11.0). The mod tells you in the game when there is a new version.",
       "¿Qué nombre quieres usar en el multijugador? Lo verán y oirán los demás. Si lo dejas vacío, se queda el que ya tenías.": "What name do you want to use in multiplayer? Others will see and hear it. If you leave it empty, the one you had stays.",
-      "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.": "When proposing a mod you can now attach it: a zip or its folder, up to 100 MB. It is uploaded encrypted to Filebin and only the person who reviews the catalog can open it. It is optional."
+      "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.": "When proposing a mod you can now attach it: a zip or its folder, up to 100 MB. It is uploaded encrypted to Filebin and only the person who reviews the catalog can open it. It is optional.",
+      "Pokémon de 3DS con voz (emulador Azahar, con tu juego)": "Pokémon for 3DS with speech (Azahar emulator, with your game)",
+      "Pokémon de Game Boy y Game Boy Advance con voz (con tu ROM)": "Pokémon for Game Boy and Game Boy Advance with speech (with your ROM)",
+      "Pokémon X, Y, Rubí Omega, Zafiro Alfa, Sol, Luna, Ultrasol y Ultraluna con lector de pantalla, en el emulador Azahar.": "Pokémon X, Y, Omega Ruby, Alpha Sapphire, Sun, Moon, Ultra Sun and Ultra Moon with a screen reader, in the Azahar emulator.",
+      "Es un programa aparte: lee el juego mientras corre en Azahar. Necesitas Azahar y tu propia copia del juego; no vienen incluidos. Lee diálogos, menús, combates y mapa, con guía de caminos, en el idioma de tu partida, también en español (sus frases propias son una traducción automática). Los más completos son Rubí Omega y Zafiro Alfa. La primera vez abre Azahar y ciérralo; con Azahar cerrado, abre pa3ds, que cambia solo los ajustes que necesita, y después abre Azahar y tu juego. Su autor avisa que es una versión muy temprana. Se actualiza solo, preguntando antes. No lo uses a la vez que ORAS Access.": "It is a separate program: it reads the game while it runs in Azahar. You need Azahar and your own copy of the game; they are not included. It reads dialogue, menus, battles and the map, with pathfinding, in the language of your save. The most complete ones are Omega Ruby and Alpha Sapphire. The first time, open Azahar and close it; with Azahar closed, open pa3ds, which changes the settings it needs by itself, and then open Azahar and your game. Its author warns that it is a very early version. It updates itself, asking first. Do not use it at the same time as ORAS Access.",
+      "Abre Azahar una vez y ciérralo. Después ve a la pestaña Juegos, elige Pokémon de 3DS y pulsa Control+J: debe decir que aplicó los ajustes de Azahar. Luego abre Azahar y tu juego.": "Open Azahar once and close it. Then go to the Games tab, choose Pokémon for 3DS and press Control+J: it should say that it applied the Azahar settings. Then open Azahar and your game.",
+      "Pokémon Access (versión ampliada)": "Pokémon Access (expanded version)",
+      "PatesSoft, a partir de nuive y Tyler Spivey": "PatesSoft, based on nuive and Tyler Spivey",
+      "Los Pokémon de Game Boy, Color y Advance, y muchos juegos hechos por fans, con lector de pantalla y guía de caminos.": "The Game Boy, Color and Advance Pokémon games, and many fan-made ones, with a screen reader and pathfinding.",
+      "Es un programa aparte y trae el emulador VBA. Necesitas tus propias ROM; no vienen incluidas. Cada vez: abre la ROM desde el menú File, y después, en Tools, Lua, New Lua Script Window, abre pokemon.lua, de la carpeta lua, y pulsa Run. J, K y L recorren los objetos, P da el camino, T lee la pantalla, M dice el lugar y H la vida del rival. Con Mayúsculas+0 eliges el juego y el idioma: hay español, aunque algunas frases siguen en inglés. Si falta d3dx9_43.dll, instala DirectX de junio de 2010, de Microsoft. Si el autor lo actualiza, el launcher no lo instalará hasta revisarlo de nuevo.": "It is a separate program and includes the VBA emulator. You need your own ROMs; they are not included. Each time: open the ROM from the File menu, and then, in Tools, Lua, New Lua Script Window, open pokemon.lua, in the lua folder, and press Run. J, K and L go through the objects, P gives the path, T reads the screen, M says the place and H the opponent's health. With Shift+0 you choose the game and the language. If d3dx9_43.dll is missing, install Microsoft's DirectX from June 2010. If the author updates it, the launcher will not install it until it is reviewed again.",
+      "Falta tu ROM. En la pestaña Juegos elige Pokémon de Game Boy y Game Boy Advance y pulsa Control+J para abrir el emulador. Abre tu ROM y después el guion pokemon.lua, de la carpeta lua, en Tools, Lua, New Lua Script Window.": "Your ROM is missing. In the Games tab choose Pokémon for Game Boy and Game Boy Advance and press Control+J to open the emulator. Open your ROM and then the pokemon.lua script, in the lua folder, in Tools, Lua, New Lua Script Window.",
+      "Pokémon Reborn Access: buscador y caminos": "Pokémon Reborn Access: scanner and paths",
+      "Pokémon Reborn: lista de lo que hay en el mapa y el camino para llegar.": "Pokémon Reborn: a list of what is on the map and the path to get there.",
+      "Es la parte principal de Pokémon Reborn Access. Se usa junto con la contraseña blindstep del propio juego. J, K y L recorren lo que hay en el mapa, P dice el camino, y O e I cambian el filtro. Probado por su autor con la versión 19.6 del juego. Habla en inglés.": "It is the main part of Pokémon Reborn Access. It is used together with the game's own blindstep password. J, K and L go through what is on the map, P says the path, and O and I change the filter. Tested by its author with version 19.6 of the game. It speaks English.",
+      "Al empezar una partida nueva de Pokémon Reborn, di que sí a las instrucciones especiales y escribe la contraseña blindstep.": "When starting a new game of Pokémon Reborn, say yes to the special instructions and type the password blindstep.",
+      "Pokémon Reborn Access: caminar solo": "Pokémon Reborn Access: auto walk",
+      "Pokémon Reborn: el personaje camina solo hasta lo que elijas en el buscador.": "Pokémon Reborn: the character walks by itself to what you choose in the scanner.",
+      "Necesita el buscador y caminos, que el launcher instala solo. Mayúsculas+J lo activa o lo quita; con él activo, P te lleva hasta el objeto elegido. Habla en inglés.": "It needs the scanner and paths, which the launcher installs by itself. Shift+J turns it on or off; when it is on, P takes you to the chosen object. It speaks English.",
+      "Pokémon Reborn Access: resumen accesible": "Pokémon Reborn Access: accessible summary",
+      "Pokémon Reborn: los datos de cada Pokémon del equipo y del PC en texto que se puede leer.": "Pokémon Reborn: the details of each Pokémon in your party and PC as text you can read.",
+      "Añade la opción Accessible Summary al menú de cada Pokémon, en el equipo, el PC y al cambiar en combate: tipo, estadísticas, movimientos y descripción. La primera vez que pides la descripción necesita internet. Habla en inglés.": "It adds the Accessible Summary option to the menu of each Pokémon, in the party, the PC and when switching in battle: type, stats, moves and description. The first time you ask for the description it needs internet. It speaks English.",
+      "Complemento para FTL Access: moverse por los menús con la primera letra y teclas rápidas para disparar cada arma.": "Add-on for FTL Access: move through menus by first letter and use hotkeys to fire each weapon.",
+      "Necesita FTL Access 1.2.0, exactamente esa versión; si no lo tienes, el launcher lo instala antes. El juego se abre como siempre, con FTL Access. Las dos teclas a la derecha de la P repasan los mensajes. Habla en inglés.": "It needs FTL Access 1.2.0, exactly that version; if you do not have it, the launcher installs it first. The game is opened as always, with FTL Access. The two keys to the right of P review the messages. It speaks English.",
+      "FTL Access Plus solo funciona con FTL Access 1.2.0, y en esa carpeta hay otra versión o falta": "FTL Access Plus only works with FTL Access 1.2.0, and in that folder there is another version or it is missing",
+      "Abre FTL como siempre, con FTL Access.": "Open FTL as always, with FTL Access.",
+      "Thousand Hells con lector de pantalla y teclado: menús, creación del héroe, historia, desafíos y equipo.": "Thousand Hells with a screen reader and keyboard: menus, hero creation, story, challenges and team.",
+      "Versión alfa, para la 1.0.6 del juego en Steam. F1 dice las teclas de cada pantalla, F2 los recursos, F3 el equipo y F5 lee todo. Si el juego se actualiza y el mod deja de hablar, desinstálalo e instálalo otra vez. Habla en inglés.": "Alpha version, for 1.0.6 of the game on Steam. F1 says the keys of each screen, F2 the resources, F3 the team and F5 reads everything. If the game updates and the mod stops speaking, uninstall it and install it again. It speaks English.",
+      "El instalador de Darkest Underworlds no terminó. Puede que tu juego sea de otra versión": "The Darkest Underworlds installer did not finish. Your game may be a different version",
+      "Abre Thousand Hells: debe decir \"Darkest Underworlds loaded\". F1 dice las teclas de cada pantalla.": "Open Thousand Hells: it should say \"Darkest Underworlds loaded\". F1 says the keys of each screen."
     }
   }
 }
