@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-30 10:08:08",
+  "actualizado": "2026-12-31 08:00:07",
   "programa": {
     "version": "0.12.0",
     "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
@@ -14177,12 +14177,12 @@
     },
     {
       "id": "itb-access",
-      "nombre": "ITB Access Speech",
+      "nombre": "ITB Access",
       "juego": "into-the-breach",
-      "version": "2.13.31",
+      "version": "3.0.0-beta2",
       "autor": "hasajaza",
       "descripcion": "Into the Breach con lector de pantalla: el tablero, los menús y cada pantalla, con teclado.",
-      "descripcion_larga": "Para Into the Breach 1.2.93. El launcher pone el Into the Breach Mod Loader y el mod. Versión de prueba de un solo jugador. Con JAWS: ciérralo, abre el juego y vuelve a abrir JAWS.",
+      "descripcion_larga": "Para Into the Breach 1.2.93 de Steam. El launcher pone el Into the Breach Mod Loader y el mod. Versión de prueba. Funciona con NVDA, JAWS o la voz de Windows. En el juego, F6 dice las teclas de cada pantalla.",
       "idiomas": [
         "en"
       ],
@@ -14190,10 +14190,10 @@
       "descarga": {
         "origen": "github",
         "repositorio": "hasajaza/ITBAccess",
-        "patron_archivo": "ITB_Access_Installer-*.zip",
-        "url": "https://github.com/hasajaza/ITBAccess/releases/download/v2.13.31/ITB_Access_Installer-2.13.31.zip",
+        "patron_archivo": "ITB_Access-*.zip",
+        "url": "https://github.com/hasajaza/ITBAccess/releases/download/v3.0.0-beta2/ITB_Access-3.0.0-beta2.zip",
         "tipo": "zip",
-        "sha256": "b0999c7424a42cc6c36528fb3188a6b2334c83d95bd7a1dd8d0553941f0a4225",
+        "sha256": "3c4c7c0c05d431d664f6383cdbfe6282bf5c830294efaa1f627fbe328cf09d04",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -14202,18 +14202,16 @@
             "accion": "extraer",
             "origen": "*",
             "destino": "{juego}",
-            "comprimido": "ITB-ModLoader-2.9.6.zip"
+            "comprimido": "ITB_Access-*/installer/ITB-ModLoader-*.zip"
           },
           {
             "accion": "extraer",
-            "origen": "ITB_Speech",
+            "origen": "ITB_Access-*/mod/ITB_Access",
             "destino": "{juego}/mods"
           },
           {
-            "accion": "copiar",
-            "origen": "nvdaControllerClient.dll",
-            "destino": "{juego}/mods/ITB_Speech",
-            "nombre": "nvdaControllerClient32.dll"
+            "accion": "borrar",
+            "ruta": "{juego}/mods/ITB_Speech/scripts/init.lua"
           },
           {
             "accion": "editar",
@@ -14224,7 +14222,7 @@
           },
           {
             "accion": "mensaje",
-            "texto": "La primera vez que abras el juego, el cargador prepara sus archivos y puede tardar. Si no oyes nada, ciérralo y ábrelo otra vez."
+            "texto": "Abre el juego y espera medio minuto: oirás \"ITB Access 3\". Si la primera vez sale \"Restart Required\", pulsa Enter y abre el juego otra vez. Si no oyes nada en dos minutos, ciérralo con Alt+F4 y ábrelo de nuevo. Con JAWS, si Alt con las flechas no funciona en el juego, pulsa antes Insert+3."
           }
         ]
       },
@@ -14232,7 +14230,7 @@
       "idioma_principal": "en",
       "reconocer": {
         "archivos": [
-          "{juego}/mods/ITB_Speech/scripts/init.lua"
+          "{juego}/mods/ITB_Access/scripts/init.lua"
         ]
       },
       "agregado": "2026-12-17"
@@ -23310,8 +23308,8 @@
       "Monster Prom 3: Monster Roadtrip con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.": "Monster Prom 3: Monster Roadtrip with a screen reader or the Windows voice: menus, dialogs, choices, stats and image descriptions.",
       "Monster Prom 2: Monster Camp con lector de pantalla o voz de Windows: menús, diálogos, elecciones, estadísticas y descripción de imágenes.": "Monster Prom 2: Monster Camp with a screen reader or the Windows voice: menus, dialogs, choices, stats and image descriptions.",
       "Into the Breach con lector de pantalla: el tablero, los menús y cada pantalla, con teclado.": "Into the Breach with a screen reader: the board, the menus and every screen, using the keyboard.",
-      "Para Into the Breach 1.2.93. El launcher pone el Into the Breach Mod Loader y el mod. Versión de prueba de un solo jugador. Con JAWS: ciérralo, abre el juego y vuelve a abrir JAWS.": "For Into the Breach 1.2.93. The launcher adds the Into the Breach Mod Loader and the mod. Single-player test version. With JAWS: close it, open the game and open JAWS again.",
-      "La primera vez que abras el juego, el cargador prepara sus archivos y puede tardar. Si no oyes nada, ciérralo y ábrelo otra vez.": "The first time you open the game, the loader prepares its files and may take a while. If you hear nothing, close it and open it again.",
+      "Para Into the Breach 1.2.93 de Steam. El launcher pone el Into the Breach Mod Loader y el mod. Versión de prueba. Funciona con NVDA, JAWS o la voz de Windows. En el juego, F6 dice las teclas de cada pantalla.": "For Into the Breach 1.2.93 from Steam. The launcher adds the Into the Breach Mod Loader and the mod. Test version. Works with NVDA, JAWS or the Windows voice. In the game, F6 tells you the keys for each screen.",
+      "Abre el juego y espera medio minuto: oirás \"ITB Access 3\". Si la primera vez sale \"Restart Required\", pulsa Enter y abre el juego otra vez. Si no oyes nada en dos minutos, ciérralo con Alt+F4 y ábrelo de nuevo. Con JAWS, si Alt con las flechas no funciona en el juego, pulsa antes Insert+3.": "Open the game and wait half a minute: you will hear \"ITB Access 3\". If \"Restart Required\" appears the first time, press Enter and open the game again. If you hear nothing within two minutes, close it with Alt+F4 and open it again. With JAWS, if Alt with the arrow keys does not work in the game, press Insert+3 first.",
       "Programa aparte: Battle for Wesnoth 1.18.8 para jugar con JAWS, NVDA o voz de Windows.": "Separate program: Battle for Wesnoth 1.18.8 for playing with JAWS, NVDA or the Windows voice.",
       "Necesita Battle for Wesnoth 1.18.8 ya instalado (Steam o la página oficial). No cambia tu juego: queda en AppData\\Local\\GestorMods\\programas\\WesnothAccess, con el acceso directo Wesnoth Access en el Escritorio. F2 en el juego dice las teclas.": "It needs Battle for Wesnoth 1.18.8 already installed (Steam or the official page). It does not change your game: it is kept in AppData\\Local\\GestorMods\\programas\\WesnothAccess, with the Wesnoth Access shortcut on the Desktop. F2 in the game tells you the keys.",
       "Juega con el acceso directo Wesnoth Access del Escritorio.": "Play with the Wesnoth Access shortcut on the Desktop.",
