@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-31 08:00:07",
+  "actualizado": "2026-12-31 08:22:31",
   "programa": {
     "version": "0.12.0",
     "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
@@ -6829,7 +6829,7 @@
       "id": "ffpr-screen-reader-ff1",
       "nombre": "Final Fantasy Pixel Remaster Screen Reader (FF I)",
       "juego": "final-fantasy-1",
-      "version": "1.2",
+      "version": "1.2.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy I Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFI_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
@@ -6843,9 +6843,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/FFPRCore-Screen-Reader",
         "patron_archivo": "Final.Fantasy.Pixel.Master.Core.Screen.Reader.V*.zip",
-        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.zip",
+        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2.1/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.1.zip",
         "tipo": "zip",
-        "sha256": "641216744522bd401f2f67771cbaf40dd4f6b5b73369ed71bc67a715a8861564",
+        "sha256": "0328949e904fe04ab968c563a13be5f8af4c9f8efd30940c0104d91646155de9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -6861,7 +6861,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/hid.dll",
-          "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
+          "sha256": "ac855af6a1c215ccf30ed0cd350207f6e26795bc361e1bb0772b1bb49076179d"
         }
       },
       "agregado": "2026-12-14"
@@ -6870,7 +6870,7 @@
       "id": "ffpr-screen-reader-ff2",
       "nombre": "Final Fantasy Pixel Remaster Screen Reader (FF II)",
       "juego": "final-fantasy-2",
-      "version": "1.2",
+      "version": "1.2.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy II Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFII_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
@@ -6884,9 +6884,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/FFPRCore-Screen-Reader",
         "patron_archivo": "Final.Fantasy.Pixel.Master.Core.Screen.Reader.V*.zip",
-        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.zip",
+        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2.1/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.1.zip",
         "tipo": "zip",
-        "sha256": "641216744522bd401f2f67771cbaf40dd4f6b5b73369ed71bc67a715a8861564",
+        "sha256": "0328949e904fe04ab968c563a13be5f8af4c9f8efd30940c0104d91646155de9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -6902,7 +6902,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/hid.dll",
-          "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
+          "sha256": "ac855af6a1c215ccf30ed0cd350207f6e26795bc361e1bb0772b1bb49076179d"
         }
       },
       "agregado": "2026-12-14"
@@ -6911,7 +6911,7 @@
       "id": "ffpr-screen-reader-ff3",
       "nombre": "Final Fantasy Pixel Remaster Screen Reader (FF III)",
       "juego": "final-fantasy-3",
-      "version": "1.2",
+      "version": "1.2.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy III Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFIII_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
@@ -6925,9 +6925,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/FFPRCore-Screen-Reader",
         "patron_archivo": "Final.Fantasy.Pixel.Master.Core.Screen.Reader.V*.zip",
-        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.zip",
+        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2.1/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.1.zip",
         "tipo": "zip",
-        "sha256": "641216744522bd401f2f67771cbaf40dd4f6b5b73369ed71bc67a715a8861564",
+        "sha256": "0328949e904fe04ab968c563a13be5f8af4c9f8efd30940c0104d91646155de9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -6943,7 +6943,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/hid.dll",
-          "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
+          "sha256": "ac855af6a1c215ccf30ed0cd350207f6e26795bc361e1bb0772b1bb49076179d"
         }
       },
       "agregado": "2026-12-14"
@@ -6952,7 +6952,7 @@
       "id": "ffpr-screen-reader-ff4",
       "nombre": "Final Fantasy Pixel Remaster Screen Reader (FF IV)",
       "juego": "final-fantasy-4",
-      "version": "1.2",
+      "version": "1.2.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy IV Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFIV_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
@@ -6966,9 +6966,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/FFPRCore-Screen-Reader",
         "patron_archivo": "Final.Fantasy.Pixel.Master.Core.Screen.Reader.V*.zip",
-        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.zip",
+        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2.1/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.1.zip",
         "tipo": "zip",
-        "sha256": "641216744522bd401f2f67771cbaf40dd4f6b5b73369ed71bc67a715a8861564",
+        "sha256": "0328949e904fe04ab968c563a13be5f8af4c9f8efd30940c0104d91646155de9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -6984,7 +6984,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/hid.dll",
-          "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
+          "sha256": "ac855af6a1c215ccf30ed0cd350207f6e26795bc361e1bb0772b1bb49076179d"
         }
       },
       "agregado": "2026-12-14"
@@ -6993,7 +6993,7 @@
       "id": "ffpr-screen-reader-ff5",
       "nombre": "Final Fantasy Pixel Remaster Screen Reader (FF V)",
       "juego": "final-fantasy-5",
-      "version": "1.2",
+      "version": "1.2.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy V Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFV_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
@@ -7007,9 +7007,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/FFPRCore-Screen-Reader",
         "patron_archivo": "Final.Fantasy.Pixel.Master.Core.Screen.Reader.V*.zip",
-        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.zip",
+        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2.1/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.1.zip",
         "tipo": "zip",
-        "sha256": "641216744522bd401f2f67771cbaf40dd4f6b5b73369ed71bc67a715a8861564",
+        "sha256": "0328949e904fe04ab968c563a13be5f8af4c9f8efd30940c0104d91646155de9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7025,7 +7025,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/hid.dll",
-          "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
+          "sha256": "ac855af6a1c215ccf30ed0cd350207f6e26795bc361e1bb0772b1bb49076179d"
         }
       },
       "agregado": "2026-12-14"
@@ -7034,7 +7034,7 @@
       "id": "ffpr-screen-reader-ff6",
       "nombre": "Final Fantasy Pixel Remaster Screen Reader (FF VI)",
       "juego": "final-fantasy-6",
-      "version": "1.2",
+      "version": "1.2.1",
       "autor": "bladestorm360",
       "descripcion": "Lector de pantalla nativo para Final Fantasy VI Pixel Remaster de Steam.",
       "descripcion_larga": "Mismo mod para FF I a VI Pixel Remaster: menús, diálogos, batallas, navegación y caminar solo. No necesita MelonLoader ni BepInEx. Si tenías el lector antiguo (FFVI_ScreenReader.dll en Mods), quítalo antes. El jugador que lo prueba terminó FF I a V con él.",
@@ -7048,9 +7048,9 @@
         "origen": "github",
         "repositorio": "bladestorm360/FFPRCore-Screen-Reader",
         "patron_archivo": "Final.Fantasy.Pixel.Master.Core.Screen.Reader.V*.zip",
-        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.zip",
+        "url": "https://github.com/bladestorm360/FFPRCore-Screen-Reader/releases/download/v1.2.1/Final.Fantasy.Pixel.Master.Core.Screen.Reader.V1.2.1.zip",
         "tipo": "zip",
-        "sha256": "641216744522bd401f2f67771cbaf40dd4f6b5b73369ed71bc67a715a8861564",
+        "sha256": "0328949e904fe04ab968c563a13be5f8af4c9f8efd30940c0104d91646155de9",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -7066,7 +7066,7 @@
       "reconocer": {
         "huella": {
           "ruta": "{juego}/hid.dll",
-          "sha256": "b4883b3aa900e960cd3f374e593cbfdd9689c6907e8bd8c98dbf892bc68ab14a"
+          "sha256": "ac855af6a1c215ccf30ed0cd350207f6e26795bc361e1bb0772b1bb49076179d"
         }
       },
       "agregado": "2026-12-14"
@@ -8652,7 +8652,7 @@
       "id": "accessiblearena",
       "nombre": "Accessible Arena (MTG Arena)",
       "juego": "mtg-arena",
-      "version": "1.7.2",
+      "version": "1.7.3",
       "autor": "JeanStiletto",
       "descripcion": "Accessible Arena: Magic The Gathering Arena con lector de pantalla y teclado; funciona en español.",
       "descripcion_larga": "Su instalador pone MelonLoader y el mod. Habla en todos los idiomas del juego, también en español; F2 abre los ajustes del mod.",
@@ -8670,9 +8670,9 @@
         "origen": "github",
         "repositorio": "JeanStiletto/AccessibleArena",
         "patron_archivo": "AccessibleArenaInstaller.exe",
-        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7.2/AccessibleArenaInstaller.exe",
+        "url": "https://github.com/JeanStiletto/AccessibleArena/releases/download/v1.7.3/AccessibleArenaInstaller.exe",
         "tipo": "exe",
-        "sha256": "e40651a4a57d559635d7839d386527ed169696f0652344c99641bb6c7b062962",
+        "sha256": "c5009ac18de66aebb80130bb48a25097682cd612ccca981c9ae64a1cdbbc6dcc",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9478,7 +9478,7 @@
       "id": "metaphor-accessibility",
       "nombre": "Metaphor Accessibility",
       "juego": "metaphor-refantazio",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "autor": "Sour-Dev-Home",
       "descripcion": "Lee los diálogos de Metaphor ReFantazio en voz alta, con sonidos para moverte y pelear (solo capítulo 1 por ahora).",
       "descripcion_larga": "Versión temprana: la mayoría de los menús todavía no se leen. El launcher pone Reloaded II y el mod sin abrir ventanas; hace falta internet y el juego instalado con Steam. Se juega con el acceso directo \"Metaphor ReFantazio with accessibility\" del Escritorio.",
@@ -9491,9 +9491,9 @@
         "origen": "github",
         "repositorio": "Sour-Dev-Home/metaphor-accessibility",
         "patron_archivo": "metaphor-accessibility-v*.zip",
-        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.2.0/metaphor-accessibility-v0.2.0.zip",
+        "url": "https://github.com/Sour-Dev-Home/metaphor-accessibility/releases/download/v0.2.1/metaphor-accessibility-v0.2.1.zip",
         "tipo": "zip",
-        "sha256": "b58dbb08a07d24014e2261dda75fc52b43960386104f10d9cb6ab88ac120c4a8",
+        "sha256": "1b0a4529927416e3c6d978af9911ba2840054612e7ec05f1eca6e2ca89883d68",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9653,7 +9653,7 @@
       "id": "nocturne-access",
       "nombre": "Nocturne Access",
       "juego": "smt-nocturne",
-      "version": "1.0.6",
+      "version": "1.0.8",
       "autor": "Artemis626",
       "descripcion": "Hace Shin Megami Tensei III Nocturne HD Remaster jugable de principio a fin con NVDA.",
       "descripcion_larga": "Paquete completo con MelonLoader 0.6.1 incluido. Se recomienda el DLC gratuito Chronicle Pack. La guía y las teclas quedan en la carpeta Nocturne Access del juego.",
@@ -9666,9 +9666,9 @@
         "origen": "github",
         "repositorio": "Artemis626/nocturne-access",
         "patron_archivo": "NocturneAccess-*-full.zip",
-        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.6/NocturneAccess-1.0.6-full.zip",
+        "url": "https://github.com/Artemis626/nocturne-access/releases/download/v1.0.8/NocturneAccess-1.0.8-full.zip",
         "tipo": "zip",
-        "sha256": "83ea09127cc5c08c5c0f4dddf76e17b1b173502da39b9c3eb80db4f2703b5f01",
+        "sha256": "9afc75df8e9c8cf5cea42be699a3a71c23c282ffe0d871f6d55718a232759ab3",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -9686,7 +9686,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Mods/NocturneAccess.dll",
-          "sha256": "3a8d92e18a5346d192413eb32e79626b7ab8d080289fe93df66325b55166a8f1"
+          "sha256": "406dc973d79d1ef0feb1f837bcf336c9ce87477d6bb779724fc57bfe26ebaab4"
         }
       },
       "agregado": "2026-12-14"
@@ -9836,7 +9836,7 @@
       "id": "persona-4-golden-access",
       "nombre": "Airwave (Persona 4 Golden)",
       "juego": "persona-4-golden",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "autor": "AquaRose7",
       "descripcion": "Hace Persona 4 Golden jugable a ciegas: lector, escenas descritas, sonidos para moverse y más; habla en español.",
       "descripcion_larga": "Antes se llamaba Persona 4 Golden Access. El launcher pone Reloaded II, el mod y un acceso directo en el Escritorio, sin abrir ventanas; hace falta internet. Habla en el idioma del juego, también en español. F1 abre sus ajustes y la ayuda. Si ya usabas Reloaded II para otros juegos, puede que el mod no cargue: en ese caso agrégalo en tu Reloaded II.",
@@ -9866,9 +9866,9 @@
         "origen": "github",
         "repositorio": "AquaRose7/Persona-4-Golden-Access",
         "patron_archivo": "Airwave.v*.zip",
-        "url": "https://github.com/AquaRose7/Persona-4-Golden-Access/releases/download/v2.5.0/Airwave.v2.5.0.zip",
+        "url": "https://github.com/AquaRose7/Persona-4-Golden-Access/releases/download/v2.5.1/Airwave.v2.5.1.zip",
         "tipo": "zip",
-        "sha256": "f178905c97e890b7d0762043d406b4686e311e5b1a2747b050f1e0ca60f8b374",
+        "sha256": "3501563bc020f3d20a8e57c628f3760e9453e88a62891b7bb11cbee4f46e3483",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -10026,7 +10026,7 @@
       "id": "pokeessentialsaccess",
       "nombre": "PokeEssentialsAccess (fangames de Pokémon)",
       "juego": "pokemon-essentials",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "autor": "tiflojuegos-com",
       "descripcion": "Lector de pantalla, navegación por sonido y rutas para fangames de Pokémon Essentials; en español.",
       "descripcion_larga": "Es un programa aparte (lanzador accesible en español) que se guarda en AppData\\Local\\GestorMods\\programas\\PokeEssentialsAccess. Desde él añades cada fangame (Control+A), lo instalas (Control+I) y juegas (Control+J). Pon los juegos en carpetas de ruta corta, como C:\\Juegos.",
@@ -10040,9 +10040,9 @@
         "origen": "github",
         "repositorio": "tiflojuegos-com/PokeEssentialsAccess",
         "patron_archivo": "PokeEssentialsAccess_v*.zip",
-        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.4/PokeEssentialsAccess_v1.0.4.zip",
+        "url": "https://github.com/tiflojuegos-com/PokeEssentialsAccess/releases/download/v1.0.5/PokeEssentialsAccess_v1.0.5.zip",
         "tipo": "zip",
-        "sha256": "a952a87c47a7abfa0c15b51f4513f0da14853c0a9040ee05d45eaac670db2594",
+        "sha256": "4dd5ae4d7ec3451a09bd039762968e00b5ae1b78a1dc385c9ff61b6c544b8322",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -11729,7 +11729,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.13",
+      "version": "0.3.14",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11740,16 +11740,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.13.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.14.exe",
         "tipo": "exe",
-        "sha256": "3af539e6c1e2c5317d1c1eb2fb525feeda8d8068ab0bc81456d1780f463ccf27",
+        "sha256": "01352bc646c0965b25310d4a13099d0ad0cf656c85c7f3303ab70edd6326bccb",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.13.exe",
+            "archivo": "8BitAdventuresAccess_Setup_0.3.14.exe",
             "vigilar": [
               "{juego}"
             ]
@@ -12118,7 +12118,7 @@
       "id": "xcom2access",
       "nombre": "X2Access",
       "juego": "xcom-2",
-      "version": "dev-6048728",
+      "version": "20261230-43bb3b5",
       "autor": "alex19EP",
       "descripcion": "Hace XCOM 2: War of the Chosen jugable con lector de pantalla (Steam o GOG).",
       "descripcion_larga": "Solo funciona con la expansión War of the Chosen. Además necesita el mod X2WOTC Community Highlander del Workshop de Steam (suscribirse y activarlo). Se baja del servidor propio del autor: cada versión nueva cambia el archivo, y el launcher no la instalará hasta revisar su huella de nuevo. La huella la calculó el launcher y fue aprobada a mano.",
@@ -12133,9 +12133,9 @@
       ],
       "descarga": {
         "origen": "directo",
-        "url": "https://git.alex19ep.me/alex19EP/xcom2access/releases/download/dev/X2Access-dev-6048728.zip",
+        "url": "https://git.alex19ep.me/alex19EP/xcom2access/releases/download/dev/X2Access-dev-43bb3b5.zip",
         "tipo": "zip",
-        "sha256": "9f563dc7db89db4e070f253220094553d4c8f762b1e4cab98815dfafc2682937",
+        "sha256": "35a5a9df3c41c7ca17e88335548b945e5255adf5a03e7a1053e5e26780d5d9b0",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
@@ -12171,7 +12171,7 @@
         ],
         "huella": {
           "ruta": "{juego}/XCom2-WarOfTheChosen/Binaries/Win64/scripts/X2Access.asi",
-          "sha256": "1cda499f69ee3034f5cf54f86843260387891f0ec3229c06926e03ef86eafaa9"
+          "sha256": "ba5f13c8fcfbbf4c7b051db290c2427de8274cab6b8b40b59ecd46cf8895ded9"
         }
       },
       "agregado": "2026-12-14"
@@ -12233,7 +12233,7 @@
       "id": "poe1access",
       "nombre": "PoE1Access (Path of Exile)",
       "juego": "path-of-exile",
-      "version": "0.9.2",
+      "version": "0.10.0",
       "autor": "Random4358",
       "descripcion": "Programa aparte que hace Path of Exile jugable sin ver la pantalla: menús, objetos, radar de paredes y sonidos; habla en español.",
       "descripcion_larga": "Versión de prueba según su autor. No se instala dentro del juego: va a su propia carpeta en AppData; se abre con PoE1Access.exe. Necesita el entorno .NET 10 Desktop Runtime de Microsoft (el programa avisa si falta) y Visual C++. La primera vez pide descargar Exile API, el programa que lee el juego, y aparta sus complementos que pulsan teclas. El juego debe estar en ventana o ventana a pantalla completa; se recomienda mando.",
@@ -12246,7 +12246,9 @@
         "de",
         "ru",
         "th",
-        "ja"
+        "ja",
+        "ko",
+        "zh"
       ],
       "idioma_principal": "es",
       "beta": true,
@@ -12254,9 +12256,9 @@
         "origen": "github",
         "repositorio": "Random4358/PoE1Access",
         "patron_archivo": "PoE1Access.zip",
-        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.9.2/PoE1Access.zip",
+        "url": "https://github.com/Random4358/PoE1Access/releases/download/v0.10.0/PoE1Access.zip",
         "tipo": "zip",
-        "sha256": "75b365cbe1ce3a853027ee78817362f0ba19831769cb11e5b6606f49d064e9e4",
+        "sha256": "4b38bba235fccf36e0c039239bc912b093bfed56cc9a8576a1dbc4dea579d4a8",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12873,22 +12875,28 @@
       "id": "probably-accessible",
       "nombre": "Probably Accessible",
       "juego": "probably-stolen",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "autor": "gomods1",
       "descripcion": "Lee todo Probably Stolen con tu lector de pantalla y da teclado a cada pantalla.",
-      "descripcion_larga": "Para la versión de Steam (probada con la 1.0.1.5). Trae BepInEx incluido. Al abrir el juego debe oírse \"Probably Accessible loaded\"; F1 en cualquier pantalla dice sus teclas.",
+      "descripcion_larga": "Para la versión de Steam (probada con la 1.0.2.2). Trae BepInEx incluido. Al abrir el juego debe oírse \"Probably Accessible loaded\"; F1 en cualquier pantalla dice sus teclas.",
       "idiomas": [
         "en",
-        "es"
+        "es",
+        "fr",
+        "de",
+        "pl",
+        "ru",
+        "ja",
+        "zh"
       ],
       "pagina": "https://github.com/gomods1/probably_accessible",
       "descarga": {
         "origen": "github",
         "repositorio": "gomods1/probably_accessible",
         "patron_archivo": "ProbablyAccessible-v*.zip",
-        "url": "https://github.com/gomods1/probably_accessible/releases/download/v0.2.1/ProbablyAccessible-v0.2.1.zip",
+        "url": "https://github.com/gomods1/probably_accessible/releases/download/v0.3.0/ProbablyAccessible-v0.3.0.zip",
         "tipo": "zip",
-        "sha256": "9f81cd144264ee4a32a38ab8069c30d41c54eaeabaee32e8b0a29d03e3ad7b1c",
+        "sha256": "dc7799688666355ec6e9c51d28a058752bdb4c21664eae3c981eb177ad7392f4",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -12907,7 +12915,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/ProbablyAccessible/ProbablyAccessible.dll",
-          "sha256": "f2a258ee1d32f5f27c720dbb8047b6686ddbf91558031764c6a702152da8b456"
+          "sha256": "d0b26b513dffdfcc51069163a582c22458866fe20470c0ed425c4ccfc036e05a"
         }
       },
       "agregado": "2026-12-17"
@@ -16747,7 +16755,7 @@
       "id": "fm27-access",
       "nombre": "Football Manager 27 Access",
       "juego": "football-manager-27",
-      "version": "0.10.0",
+      "version": "0.12.0",
       "autor": "leoguimaoficial",
       "descripcion": "Football Manager 27 con lector de pantalla. El instalador y la guía están en varios idiomas.",
       "descripcion_larga": "Su instalador busca el juego y baja el mod (unos 115 MB): elige el idioma y la instalación del juego. Necesita el juego completo actualizado.",
@@ -16759,9 +16767,9 @@
         "origen": "github",
         "repositorio": "leoguimaoficial/Football-Manager-2027-Access",
         "patron_archivo": "FM27Access-Installer.exe",
-        "url": "https://github.com/leoguimaoficial/Football-Manager-2027-Access/releases/download/v0.10.0/FM27Access-Installer.exe",
+        "url": "https://github.com/leoguimaoficial/Football-Manager-2027-Access/releases/download/v0.12.0/FM27Access-Installer.exe",
         "tipo": "exe",
-        "sha256": "0d84326ccc9d345603807f5b74edbabb31530a42a3acecca0e70e789bf0395b7",
+        "sha256": "bf8708568953f49ba8f045cd7a92a0ed101827f60d0db5468aa35080485fb4ad",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17195,7 +17203,7 @@
       "id": "rcg-access",
       "nombre": "River City Girls Access",
       "juego": "river-city-girls",
-      "version": "0.5.5",
+      "version": "0.6.0",
       "autor": "grybyx",
       "descripcion": "River City Girls con menús hablados, diálogos y un sistema de sonidos para moverse.",
       "descripcion_larga": "Trae BepInEx incluido. Al abrir sale el menú del mod; \"Save and close\" empieza el juego.",
@@ -17208,9 +17216,9 @@
         "origen": "github",
         "repositorio": "grybyx/RCGAccess",
         "patron_archivo": "RCGAccess_*.zip",
-        "url": "https://github.com/grybyx/RCGAccess/releases/download/V0.5.5/RCGAccess_0.5.5.zip",
+        "url": "https://github.com/grybyx/RCGAccess/releases/download/V0.6.0/RCGAccess_0.6.0.zip",
         "tipo": "zip",
-        "sha256": "717130243191f3587c52ec28d5f57c285fe686ab9ca2a4994dfe58087beab237",
+        "sha256": "143d8088c8f41629ed2d3a4d86850411ebd00c3290dc454f9a1ee439934ee6a8",
         "huella_origen": "publicada por GitHub",
         "patron_etiqueta": "V*.*.*"
       },
@@ -17231,7 +17239,7 @@
         ],
         "huella": {
           "ruta": "{juego}/BepInEx/plugins/RCGAccess/RCGAccess.dll",
-          "sha256": "d9b940e0687306456d377c4d636e2058ba7cfb790b555150caf5d1e97611a3c1"
+          "sha256": "53ed110393b4a303a926202c91bb05c8b6e0c50d4dab800fa1dbbac5b0f977f8"
         }
       },
       "agregado": "2026-12-18"
@@ -17385,10 +17393,10 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.37.5",
+      "version": "0.39.0",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
-      "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.",
+      "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Guía toda la historia, del principio al final: la tecla N lleva al siguiente paso. No lo instales junto con el otro mod de este juego.",
       "idiomas": [
         "en"
       ],
@@ -17397,9 +17405,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.37.5/RE4Access_Setup_0.37.5.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.39.0/RE4Access_Setup_0.39.0.exe",
         "tipo": "exe",
-        "sha256": "bfa9009ea8b2ddf56db60f18dbd9718c927c7f87bad1588faf77ea3697085ec2",
+        "sha256": "955ce8af9dceaf336de0d5be64cc86d81ec2d7ecac22513ba81895bb5569acb5",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19537,7 +19545,7 @@
       "id": "echoes-unseen",
       "nombre": "Echoes Unseen (Guild Wars 2)",
       "juego": "echoes-unseen",
-      "version": "2.0",
+      "version": "2.1",
       "autor": "Quinn80",
       "descripcion": "Ayuda para Guild Wars 2, pensada para baja visión: lee textos en voz alta, marca rutas y busca objetos.",
       "descripcion_larga": "Programa aparte que se abre después del juego. Está pensado sobre todo para baja visión: lee lo que hay bajo el ratón. Puede hablar con su propia voz o con NVDA. Alt+Flecha abajo abre su menú.",
@@ -19549,9 +19557,9 @@
         "origen": "github",
         "repositorio": "Quinn80/EchoesUnseen",
         "patron_archivo": "Echoes.Unseen.exe",
-        "url": "https://github.com/Quinn80/EchoesUnseen/releases/download/2.0/Echoes.Unseen.exe",
+        "url": "https://github.com/Quinn80/EchoesUnseen/releases/download/2.1/Echoes.Unseen.exe",
         "tipo": "exe",
-        "sha256": "7d45b98b2b5950cadd8cb23f685886c310271b09bca30203c250aabd430c27ef",
+        "sha256": "5010c87ab293b486804b6a46cd4263b9a5ba037b29ccc87ba51fda6fe46055a3",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -19575,7 +19583,7 @@
         ],
         "huella": {
           "ruta": "{juego}/Echoes.Unseen.exe",
-          "sha256": "7d45b98b2b5950cadd8cb23f685886c310271b09bca30203c250aabd430c27ef"
+          "sha256": "5010c87ab293b486804b6a46cd4263b9a5ba037b29ccc87ba51fda6fe46055a3"
         }
       },
       "agregado": "2026-12-18"
@@ -21688,7 +21696,7 @@
       "id": "soulcalibur-3-access",
       "nombre": "Soulcalibur III Access",
       "juego": "soulcalibur-3-access",
-      "version": "0.9.17",
+      "version": "1.0.0",
       "autor": "Bartholomue",
       "descripcion": "Soul Calibur III en PC con lector de pantalla: menús, historia, tienda, creación de personajes y sonidos en las peleas.",
       "descripcion_larga": "Es un programa aparte: no necesita la carpeta de ningún juego. Necesitas tu propia imagen de disco de PlayStation 2, versión de Estados Unidos, en .iso o en .bin con .cue; no viene incluida. La primera vez pregunta si baja la versión de PC del juego (gratis), busca tu disco en Descargas, Escritorio y Documentos o te deja elegirlo, y prepara el juego: tarda unos 20 minutos y va diciendo cada paso. Habla en inglés. Mantener Tab abre sus opciones y G describe lo elegido. Se actualiza solo, preguntando antes. Quitarlo del launcher no borra el juego de PC que bajó.",
@@ -21700,9 +21708,9 @@
         "origen": "github",
         "repositorio": "Bartholomue/Soul-Calibur-3-Access",
         "patron_archivo": "SoulCalibur3Access-*.zip",
-        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v0.9.17/SoulCalibur3Access-0.9.17.zip",
+        "url": "https://github.com/Bartholomue/Soul-Calibur-3-Access/releases/download/v1.0.0/SoulCalibur3Access-1.0.0.zip",
         "tipo": "zip",
-        "sha256": "429e93f3d8309282436c9656c808da46fc618cfd315762e131f72d634a2ed3a7",
+        "sha256": "ffb131bfd293edb98a4f134cdee0c2f68f7d296b02991e13f571bb6eb8f05d2c",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -21727,7 +21735,7 @@
         ],
         "huella": {
           "ruta": "{juego}/SC3Access/SC3Access.dll",
-          "sha256": "612e34d49b9d4afb3f5fc9d8269806eaae1c4f04ffc98ff74bda15b22682ef5b"
+          "sha256": "f82d9cab318dfa13f1489d75af4f6877aae91ef3123680e563f57bc8d41c3104"
         }
       },
       "agregado": "2026-12-22"
@@ -22150,7 +22158,7 @@
       "id": "sku-ever",
       "nombre": "Sku-Ever (World of Warcraft: Forever)",
       "juego": "wow-forever",
-      "version": "1.10",
+      "version": "1.12",
       "autor": "gitana83 y Sku75",
       "descripcion": "Interfaz con voz para jugar World of Warcraft: Forever sin ver: menús, combate, misiones y navegación por sonido.",
       "descripcion_larga": "Es la versión de Sku para WoW: Forever. Se abre el instalador de sus autores, accesible y en inglés o alemán: busca tu carpeta de WoW y baja todo lo necesario. Ten WoW instalado y cerrado. Windows pide permiso de administrador. Para actualizarlo usa el acceso directo \"Sku-Ever Updater\".",
@@ -22163,7 +22171,7 @@
         "origen": "github",
         "repositorio": "Sku75/Sku-Ever",
         "patron_archivo": "Sku-Ever-Installer.exe",
-        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.10/Sku-Ever-Installer.exe",
+        "url": "https://github.com/Sku75/Sku-Ever/releases/download/v1.12/Sku-Ever-Installer.exe",
         "tipo": "exe",
         "sha256": "9354f7c21b5c6b6d4b964af475992629ba61af1d80b50a9d754570d5ba20269b",
         "huella_origen": "publicada por GitHub"
@@ -23249,7 +23257,7 @@
       "Para la versión de Microsoft Store. El launcher comprueba la versión del juego, activa el vigilante que arranca con Windows y crea el acceso directo \"Candy Crush accesible\" del Escritorio. No necesita permisos de administrador. Una actualización de la Tienda puede pedir una versión nueva del mod. Queda en Documentos\\AccessiCrush.": "For the Microsoft Store version. The launcher checks the game's version, turns on the watcher that starts with Windows and creates the \"Candy Crush accesible\" shortcut on the Desktop. It does not need administrator permission. A Store update may require a new version of the mod. It is kept in Documents\\AccessiCrush.",
       "Para jugar, abre NVDA y después el acceso directo \"Candy Crush accesible\" del Escritorio.": "To play, open NVDA and then the \"Candy Crush accesible\" shortcut on the Desktop.",
       "Lee todo Probably Stolen con tu lector de pantalla y da teclado a cada pantalla.": "Reads all of Probably Stolen with your screen reader and adds keyboard control to every screen.",
-      "Para la versión de Steam (probada con la 1.0.1.5). Trae BepInEx incluido. Al abrir el juego debe oírse \"Probably Accessible loaded\"; F1 en cualquier pantalla dice sus teclas.": "For the Steam version (tested with 1.0.1.5). Includes BepInEx. When the game opens you should hear \"Probably Accessible loaded\"; F1 on any screen tells you its keys.",
+      "Para la versión de Steam (probada con la 1.0.2.2). Trae BepInEx incluido. Al abrir el juego debe oírse \"Probably Accessible loaded\"; F1 en cualquier pantalla dice sus teclas.": "For the Steam version (tested with 1.0.2.2). Includes BepInEx. When the game opens you should hear \"Probably Accessible loaded\"; F1 on any screen tells you its keys.",
       "Menús con lector de pantalla y combates convertidos en sonidos para el juego de boxeo Undisputed.": "Screen reader menus and fights turned into sound for the boxing game Undisputed.",
       "Trae MelonLoader 0.7.3 y un mando virtual: se juega con teclado o con cualquier mando. Habla en el idioma del juego (también español). La primera vez el juego tarda unos minutos más en abrir; luego debe oírse \"Undisputed Access loaded\".": "Includes MelonLoader 0.7.3 and a virtual controller: you can play with the keyboard or any controller. It speaks the game's language (including Spanish). The first time, the game takes a few extra minutes to open; then you should hear \"Undisputed Access loaded\".",
       "Hace Tangledeep jugable con lector de pantalla: lectura completa, escáner, caminar solo y más.": "Makes Tangledeep playable with a screen reader: full reading, scanner, auto-walk and more.",
@@ -23456,7 +23464,7 @@
       "Resident Evil 4 Remake con lector de pantalla.": "Resident Evil 4 Remake with a screen reader.",
       "Trae REFramework incluido. La guía queda en RE4Access\\USER_GUIDE.html. No lo instales junto con el otro mod de este juego.": "Includes REFramework. The guide is in RE4Access\\USER_GUIDE.html. Do not install it together with the other mod for this game.",
       "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.": "Resident Evil 4 Remake with speech, movement guidance and help for each chapter.",
-      "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Trae guías escritas de varios capítulos. No lo instales junto con el otro mod de este juego.": "Its installer finds the game by itself. Afterwards, in the game's controls, set aim to L and shoot to K. Includes written guides for several chapters. Do not install it together with the other mod for this game.",
+      "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Guía toda la historia, del principio al final: la tecla N lleva al siguiente paso. No lo instales junto con el otro mod de este juego.": "Its installer finds the game by itself. Afterwards, in the game's controls, set aim to L and shoot to K. It guides you through the whole story, from start to end: the N key takes you to the next step. Do not install it together with the other mod for this game.",
       "El juego de baloncesto Hoop Land con voz, avisos de cancha y menús leídos.": "The basketball game Hoop Land with speech, court announcements and menus read aloud.",
       "Habla con JAWS o NVDA. Las teclas están en docs\\HoopLand_Keys.txt, en la carpeta del juego.": "It speaks through JAWS or NVDA. The keys are in docs\\HoopLand_Keys.txt, in the game's folder.",
       "El juego espacial Underspace con voz: vuelo, atraque, comercio y combate.": "The space game Underspace with speech: flight, docking, trade and combat.",
