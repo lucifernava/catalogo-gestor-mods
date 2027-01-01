@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-31 18:06:04",
+  "actualizado": "2027-01-01 07:27:26",
   "programa": {
     "version": "0.12.0",
     "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
@@ -16351,7 +16351,7 @@
       "id": "whispers-of-balamb",
       "nombre": "Whispers of Balamb (Final Fantasy VIII)",
       "juego": "final-fantasy-8-remastered",
-      "version": "0.1.243",
+      "version": "0.1.244",
       "autor": "buu420",
       "descripcion": "Final Fantasy VIII Remastered con voz, descripciones y guía para moverse. Habla español.",
       "descripcion_larga": "Antes instala .NET 9 Runtime de Microsoft en su versión x86 (de 32 bits), aunque tu Windows sea de 64. Solo para la versión de Steam. El idioma de la voz se elige en las opciones de accesibilidad.",
@@ -16376,9 +16376,9 @@
         "origen": "github",
         "repositorio": "buu420/whispers-of-balamb",
         "patron_archivo": "WhispersOfBalamb-v*-windows.zip",
-        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.243/WhispersOfBalamb-v0.1.243-beta-windows.zip",
+        "url": "https://github.com/buu420/whispers-of-balamb/releases/download/v0.1.244/WhispersOfBalamb-v0.1.244-beta-windows.zip",
         "tipo": "zip",
-        "sha256": "e6e1a200c611a5d374c5001b4ed7fd91da544284ac4c23ebad7f7e462e85f07f",
+        "sha256": "1e48407e95363d1b2e66bae52c29ae0626578892d070806af7aca2c9c43da37a",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
@@ -17477,7 +17477,7 @@
       "id": "re4-access-mmaslo",
       "nombre": "RE4 Access (Mmaslo1)",
       "juego": "resident-evil-4",
-      "version": "0.39.5",
+      "version": "0.39.6",
       "autor": "Mmaslo1",
       "descripcion": "Resident Evil 4 Remake con voz, guía para moverse y ayuda por capítulos.",
       "descripcion_larga": "Su instalador encuentra el juego solo. Después, en los controles del juego, pon apuntar en la L y disparar en la K. Guía toda la historia, del principio al final: la tecla N lleva al siguiente paso. No lo instales junto con el otro mod de este juego.",
@@ -17489,9 +17489,9 @@
         "origen": "github",
         "repositorio": "Mmaslo1/RE4-Access",
         "patron_archivo": "RE4Access_Setup_*.exe",
-        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.39.5/RE4Access_Setup_0.39.5.exe",
+        "url": "https://github.com/Mmaslo1/RE4-Access/releases/download/v0.39.6/RE4Access_Setup_0.39.6.exe",
         "tipo": "exe",
-        "sha256": "c1cdde307ba43e2d2bed51f5076d5e0d7ff51ee2cfa3f08e4a6b52ae136f8606",
+        "sha256": "d9b05f031e5e281754379ad6fdd573dfe0b3829cee1450744aaf8e9a09eb09eb",
         "huella_origen": "publicada por GitHub"
       },
       "manifiesto": {
