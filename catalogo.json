@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2026-12-31 17:44:23",
+  "actualizado": "2026-12-31 18:06:04",
   "programa": {
     "version": "0.12.0",
     "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
@@ -512,6 +512,16 @@
         ]
       }
     },
+    "cloverpit": {
+      "nombre": "CloverPit",
+      "deteccion": {
+        "steam_appid": "3314790",
+        "archivo_clave": "CloverPit.exe",
+        "ejecutables": [
+          "CloverPit.exe"
+        ]
+      }
+    },
     "coffee-talk": {
       "nombre": "Coffee Talk",
       "deteccion": {
@@ -807,6 +817,16 @@
         "archivo_clave": "dffnt.exe",
         "ejecutables": [
           "dffnt.exe"
+        ]
+      }
+    },
+    "do-not-feed-the-monkeys": {
+      "nombre": "Do Not Feed the Monkeys",
+      "deteccion": {
+        "steam_appid": "658850",
+        "archivo_clave": "dnftm.exe",
+        "ejecutables": [
+          "dnftm.exe"
         ]
       }
     },
@@ -1497,6 +1517,16 @@
         ]
       }
     },
+    "it-never-ends": {
+      "nombre": "I.T. Never Ends",
+      "deteccion": {
+        "steam_appid": "4225400",
+        "archivo_clave": "ITNeverEnds.exe",
+        "ejecutables": [
+          "ITNeverEnds.exe"
+        ]
+      }
+    },
     "jitsu-squad": {
       "nombre": "Jitsu Squad",
       "deteccion": {
@@ -1521,6 +1551,26 @@
       "deteccion": {
         "steam_appid": "3068300",
         "archivo_clave": "Katawa Shoujo.exe"
+      }
+    },
+    "keep-on-mining": {
+      "nombre": "Keep on Mining!",
+      "deteccion": {
+        "steam_appid": "3769130",
+        "archivo_clave": "Keep on Mining!.exe",
+        "ejecutables": [
+          "Keep on Mining!.exe"
+        ]
+      }
+    },
+    "keep-on-mining-worlds": {
+      "nombre": "Keep on Mining! - Worlds",
+      "deteccion": {
+        "steam_appid": "4286550",
+        "archivo_clave": "Keep on Mining! - Worlds.exe",
+        "ejecutables": [
+          "Keep on Mining! - Worlds.exe"
+        ]
       }
     },
     "killer-frequency": {
@@ -22773,6 +22823,428 @@
       "idioma_principal": "en",
       "beta": true,
       "agregado": "2026-12-31"
+    },
+    {
+      "id": "cloverpit-access",
+      "nombre": "CloverPit Access",
+      "juego": "cloverpit",
+      "version": "1.0.1",
+      "autor": "gomods1",
+      "descripcion": "CloverPit entero con lector de pantalla y teclado o mando: la celda, la tragaperras, la tienda, el teléfono y los finales.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en el idioma del juego, también en español, y describe lo que solo se ve. También cubre el añadido Unholy Fusion. Tabulador cambia de sección, Espacio tira de la palanca, M dice tus monedas, D la deuda, R los rodillos y F1 la ayuda. El ratón queda desactivado mientras el mod funciona. No cubre las votaciones de Twitch.",
+      "idiomas": [
+        "en",
+        "es",
+        "it",
+        "fr",
+        "de",
+        "pt",
+        "ru",
+        "zh",
+        "ja",
+        "ko"
+      ],
+      "pagina": "https://github.com/gomods1/accessible_clover",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/accessible_clover",
+        "patron_archivo": "CloverPitAccess-v*.zip",
+        "url": "https://github.com/gomods1/accessible_clover/releases/download/v1.0.1/CloverPitAccess-v1.0.1.zip",
+        "tipo": "zip",
+        "sha256": "d7ec1beb3e79d67dc32d500cd1f3da10f49551e3a6ea7b517cf480233df82dfa",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/CloverPitAccess/CloverPitAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/CloverPitAccess/CloverPitAccess.dll",
+          "sha256": "1118fb388b5207462597c16d73c0fa7affdf443ff650e7242b8b4679a2a76646"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "do-not-feed-the-access",
+      "nombre": "Do Not Feed the Access",
+      "juego": "do-not-feed-the-monkeys",
+      "version": "0.1.0",
+      "autor": "gomods1",
+      "descripcion": "Do Not Feed the Monkeys entero con lector de pantalla: cámaras, pistas, cuaderno, llamadas, chats, comida y finales.",
+      "descripcion_larga": "Solo para la versión de Steam 1.0.6.10; con otra, avisa y no cambia nada. Habla en el idioma del juego, también en español, y describe cada cámara. F1 da ayuda, C busca pistas, F2 lleva a lo que está esperando y F3 detiene las respuestas con tiempo. Usa tus partidas normales: Partida nueva puede borrar tu progreso. Si Steam actualiza el juego y el mod deja de hablar, desinstálalo, verifica los archivos del juego en Steam e instálalo de nuevo. Es su primera versión.",
+      "idiomas": [
+        "en",
+        "es",
+        "de",
+        "ru",
+        "zh",
+        "ko"
+      ],
+      "pagina": "https://github.com/gomods1/do_not_feed_the_access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/do_not_feed_the_access",
+        "patron_archivo": "DoNotFeedTheAccess-v*.zip",
+        "url": "https://github.com/gomods1/do_not_feed_the_access/releases/download/v0.1.0/DoNotFeedTheAccess-v0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "754f607425942ee81a5fa8252c48114933df89f4749fba83496a455d0a30fb4c",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          },
+          {
+            "accion": "ejecutar",
+            "archivo": "{juego}/DoNotFeedTheAccess/Setup/Prepare.exe",
+            "argumentos_silenciosos": [
+              "install",
+              "{juego}"
+            ],
+            "vigilar": [
+              "{juego}/dnftm_Data/Managed/Assembly-UnityScript.dll",
+              "{juego}/dnftm_Data/Managed/Assembly-CSharp.dll",
+              "{juego}/DoNotFeedTheAccess/Original"
+            ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/DoNotFeedTheAccess/Original/Assembly-CSharp.dll",
+            "mensaje": "Do Not Feed the Access no terminó de instalarse. Puede que tu juego sea de otra versión"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre primero tu lector de pantalla y después el juego desde Steam. Debe decir que Do Not Feed the Access está cargado."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/dnftm_Data/Managed/DoNotFeedTheAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/dnftm_Data/Managed/DoNotFeedTheAccess.dll",
+          "sha256": "825d890028a59722c46b0bbc48691c2e8dede76b2c7c7f4811126eed6c4687e5"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "itneverends-a11y",
+      "nombre": "I.T. Never Ends accesible",
+      "juego": "it-never-ends",
+      "version": "0.2.0",
+      "autor": "gomods1",
+      "descripcion": "I.T. Never Ends con lector de pantalla: tiques, mensajes, diálogos y todos los minijuegos por sonido.",
+      "descripcion_larga": "El juego se lee como una página web, con el modo exploración y el modo foco de tu lector. Usa auriculares en los minijuegos. En inglés, como el juego. Está hecho para la versión 2.7.85. Su autor avisa que ningún jugador ciego lo ha probado todavía y que el minijuego del enrutador es difícil. Si Steam actualiza el juego y el mod deja de funcionar, desinstálalo, verifica los archivos del juego en Steam e instálalo de nuevo.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/gomods1/itneverends-a11y",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/itneverends-a11y",
+        "patron_archivo": "itneverends-a11y-v*.zip",
+        "url": "https://github.com/gomods1/itneverends-a11y/releases/download/v0.2.0/itneverends-a11y-v0.2.0.zip",
+        "tipo": "zip",
+        "sha256": "88b700246506c29e30c72714a21cd043e0621257389f4f0d22d50939db9efd6e",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "ejecutar",
+            "archivo": "itneverends-a11y/install.ps1",
+            "argumentos_silenciosos": [
+              "-Game",
+              "{juego}"
+            ],
+            "vigilar": [
+              "{juego}/resources/app/electron-preload.js",
+              "{juego}/resources/app/a11y"
+            ]
+          },
+          {
+            "accion": "comprobar",
+            "ruta": "{juego}/resources/app/a11y/a11y.js",
+            "mensaje": "El instalador de I.T. Never Ends accesible no terminó"
+          },
+          {
+            "accion": "mensaje",
+            "texto": "Abre el juego desde Steam, como siempre. En cada tique, las dos respuestas son botones: muévete con Tabulador y pulsa Intro."
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/resources/app/a11y/a11y.js"
+        ]
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "keep-on-mining-access",
+      "nombre": "Keep on Accessing (Keep on Mining!)",
+      "juego": "keep-on-mining",
+      "version": "0.1.0",
+      "autor": "gomods1",
+      "descripcion": "Keep on Mining! con lector de pantalla y sonidos: menús, talentos, mercado y las rondas en la mina, donde oyes las rocas.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en el idioma del juego, también en español. En la mina, mantén las flechas para mover la mano, Espacio salta a la roca más cercana, T dice el tiempo y R las rocas que quedan. F1 da ayuda y F4 abre los ajustes, con una guía de sonidos y el minado automático. Es solo para teclado y es una versión temprana. Todavía no anuncia los efectos de pociones, flores y carteles durante una ronda.",
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "de",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "zh"
+      ],
+      "pagina": "https://github.com/gomods1/keep_on_accessing",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/keep_on_accessing",
+        "patron_archivo": "KeepOnMiningAccess-v*.zip",
+        "url": "https://github.com/gomods1/keep_on_accessing/releases/download/v0.1.0/KeepOnMiningAccess-v0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "12a3cb1ff996f0dc7c30ee81eb29897f71eb64760f6fdc20d7454ce5fa6e79ee",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Keep on Mining!/*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/KomAccess/KeepOnMiningAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/KomAccess/KeepOnMiningAccess.dll",
+          "sha256": "b077bdbe56695b5f0fc4884abffe80ef4d2847838bd5756598abb72eccdcc5bd"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "keep-on-mining-worlds-access",
+      "nombre": "Keep on Accessing (Keep on Mining! - Worlds)",
+      "juego": "keep-on-mining-worlds",
+      "version": "0.1.0",
+      "autor": "gomods1",
+      "descripcion": "Keep on Mining! - Worlds con lector de pantalla y sonidos: menús, talentos, mercado y las rondas en la mina, donde oyes las rocas.",
+      "descripcion_larga": "Trae BepInEx incluido. Habla en el idioma del juego, también en español. En la mina, mantén las flechas para mover la mano, Espacio salta a la roca más cercana, T dice el tiempo y R las rocas que quedan. F1 da ayuda y F4 abre los ajustes, con una guía de sonidos y el minado automático. Es solo para teclado y es una versión temprana. Todavía no suenan los sucesos propios de algunos mundos.",
+      "idiomas": [
+        "en",
+        "es",
+        "fr",
+        "it",
+        "de",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "zh",
+        "tr"
+      ],
+      "pagina": "https://github.com/gomods1/keep_on_accessing",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/keep_on_accessing",
+        "patron_archivo": "KeepOnMiningAccess-v*.zip",
+        "url": "https://github.com/gomods1/keep_on_accessing/releases/download/v0.1.0/KeepOnMiningAccess-v0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "12a3cb1ff996f0dc7c30ee81eb29897f71eb64760f6fdc20d7454ce5fa6e79ee",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "Keep on Mining! - Worlds/*",
+            "destino": "{juego}",
+            "quitar_carpeta_raiz": true
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/KomAccess/KeepOnMiningWorldsAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/KomAccess/KeepOnMiningWorldsAccess.dll",
+          "sha256": "1984bfd8dff8eb6efa5b20df7469a6e37b006484dffe1e71089dddc1fb276e04"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "slots-and-access",
+      "nombre": "Slots and Access",
+      "juego": "slots-and-daggers",
+      "version": "0.1.0",
+      "autor": "gomods1",
+      "descripcion": "Slots & Daggers con lector de pantalla, en español: lee cada pantalla, cuenta los combates y describe las imágenes.",
+      "descripcion_larga": "Es otro mod, más nuevo que el de Lirin111, que ya no se mantiene. No los pongas juntos: desinstala antes el otro. Trae BepInEx incluido y habla en el idioma del juego. Intro o Espacio paran cada rueda, P dice tu vida, E el enemigo, R las ruedas y F1 la ayuda. También funciona con mando.",
+      "idiomas": [
+        "en",
+        "es",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "ru",
+        "zh",
+        "ja",
+        "ko"
+      ],
+      "pagina": "https://github.com/gomods1/slots_and_access",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/slots_and_access",
+        "patron_archivo": "SlotsAndAccess-v*.zip",
+        "url": "https://github.com/gomods1/slots_and_access/releases/download/v0.1.0/SlotsAndAccess-v0.1.0.zip",
+        "tipo": "zip",
+        "sha256": "c32fb550f0413136ce96d8a931cee55c6a8f92f4c8da362929f167f8f644c087",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/SlotsAndAccess/SlotsAndAccess.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/SlotsAndAccess/SlotsAndAccess.dll",
+          "sha256": "77f22eb03844e3469726d85493b2e4dac526012a65953dc7aba0e1f25d9ae52e"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "death-and-tokens",
+      "nombre": "Death and Tokens",
+      "juego": "death-and-taxes",
+      "version": "0.2.0",
+      "autor": "gomods1",
+      "descripcion": "Death and Taxes con lector de pantalla y teclado, en español: perfiles, escritorio, conversaciones, tienda y cómics descritos.",
+      "descripcion_larga": "Es otro mod, distinto de Death and Access. No los pongas juntos: hablarían los dos, así que desinstala antes el otro. Trae BepInEx incluido y habla en el idioma del juego. Tabulador cambia de sección, Izquierda y Derecha mueven las cosas del escritorio, Control+Arriba da más detalles y F1 la ayuda. Es una versión temprana, aunque su autor probó el juego entero.",
+      "idiomas": [
+        "en",
+        "es",
+        "pt",
+        "ru",
+        "tr",
+        "zh",
+        "ja"
+      ],
+      "pagina": "https://github.com/gomods1/death_and_tokens",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "gomods1/death_and_tokens",
+        "patron_archivo": "DeathAndTokens-v*.zip",
+        "url": "https://github.com/gomods1/death_and_tokens/releases/download/v0.2.0/DeathAndTokens-v0.2.0.zip",
+        "tipo": "zip",
+        "sha256": "a039ae411acd8b7f7f03ad8b36e2c3f5ff8358866c8061de7322b5054afb8c2c",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/DeathAndTokens/DeathAndTokens.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/DeathAndTokens/DeathAndTokens.dll",
+          "sha256": "0fd731731c1a451b20ccae944ea82db5f9075f07c279d8ed22064a4287f75584"
+        }
+      },
+      "agregado": "2026-12-31"
+    },
+    {
+      "id": "monster-traina11y2",
+      "nombre": "Monster Train 2 Accessibility",
+      "juego": "monster-train-2",
+      "version": "3.0.0",
+      "autor": "ogomez92",
+      "descripcion": "Monster Train 2 con lector de pantalla y teclado: menús, mapa, tiendas, cartas, pisos y enemigos.",
+      "descripcion_larga": "Es otro mod, distinto de Monster Train 2 Access. No los pongas juntos: desinstala antes el otro. Trae BepInEx incluido. Al abrir el juego debe oírse \"Monster Train Accessibility loaded\". F1 da ayuda, F7 lee tu mano, F2 los pisos, F3 los enemigos, R tus recursos y F12 termina el turno.",
+      "idiomas": [
+        "en"
+      ],
+      "pagina": "https://github.com/ogomez92/monster_traina11y2",
+      "descarga": {
+        "origen": "github",
+        "repositorio": "ogomez92/monster_traina11y2",
+        "patron_archivo": "MonsterTrain2Accessibility-v*.zip",
+        "url": "https://github.com/ogomez92/monster_traina11y2/releases/download/v3.0.0/MonsterTrain2Accessibility-v3.0.0.zip",
+        "tipo": "zip",
+        "sha256": "dc6af5684161b524ca409848d3c756ae18bec35850227ee41e4259a070eb6f1f",
+        "huella_origen": "publicada por GitHub"
+      },
+      "manifiesto": {
+        "instalar": [
+          {
+            "accion": "extraer",
+            "origen": "*",
+            "destino": "{juego}"
+          }
+        ]
+      },
+      "idioma_principal": "en",
+      "reconocer": {
+        "archivos": [
+          "{juego}/BepInEx/plugins/MonsterTrainAccessibility.dll"
+        ],
+        "huella": {
+          "ruta": "{juego}/BepInEx/plugins/MonsterTrainAccessibility.dll",
+          "sha256": "460b2ca1c91f158c40f3ea3174d3b3c7c3c20d6e7f8a0da3f91efd27e8ce09d3"
+        }
+      },
+      "agregado": "2026-12-31"
     }
   ],
   "juegos_imagen": {
@@ -24244,7 +24716,28 @@
       "Thousand Hells con lector de pantalla y teclado: menús, creación del héroe, historia, desafíos y equipo.": "Thousand Hells with a screen reader and keyboard: menus, hero creation, story, challenges and team.",
       "Versión alfa, para la 1.0.6 del juego en Steam. F1 dice las teclas de cada pantalla, F2 los recursos, F3 el equipo y F5 lee todo. Si el juego se actualiza y el mod deja de hablar, desinstálalo e instálalo otra vez. Habla en inglés.": "Alpha version, for 1.0.6 of the game on Steam. F1 says the keys of each screen, F2 the resources, F3 the team and F5 reads everything. If the game updates and the mod stops speaking, uninstall it and install it again. It speaks English.",
       "El instalador de Darkest Underworlds no terminó. Puede que tu juego sea de otra versión": "The Darkest Underworlds installer did not finish. Your game may be a different version",
-      "Abre Thousand Hells: debe decir \"Darkest Underworlds loaded\". F1 dice las teclas de cada pantalla.": "Open Thousand Hells: it should say \"Darkest Underworlds loaded\". F1 says the keys of each screen."
+      "Abre Thousand Hells: debe decir \"Darkest Underworlds loaded\". F1 dice las teclas de cada pantalla.": "Open Thousand Hells: it should say \"Darkest Underworlds loaded\". F1 says the keys of each screen.",
+      "CloverPit entero con lector de pantalla y teclado o mando: la celda, la tragaperras, la tienda, el teléfono y los finales.": "All of CloverPit with a screen reader and keyboard or gamepad: the cell, the slot machine, the store, the phone and the endings.",
+      "Trae BepInEx incluido. Habla en el idioma del juego, también en español, y describe lo que solo se ve. También cubre el añadido Unholy Fusion. Tabulador cambia de sección, Espacio tira de la palanca, M dice tus monedas, D la deuda, R los rodillos y F1 la ayuda. El ratón queda desactivado mientras el mod funciona. No cubre las votaciones de Twitch.": "It includes BepInEx. It speaks the language of the game and describes what is only seen. It also covers the Unholy Fusion add-on. Tab changes section, Space pulls the lever, M says your coins, D the debt, R the reels and F1 the help. The mouse is off while the mod is active. It does not cover Twitch votes.",
+      "Do Not Feed the Access no terminó de instalarse. Puede que tu juego sea de otra versión": "Do Not Feed the Access did not finish installing. Your game may be a different version",
+      "Abre primero tu lector de pantalla y después el juego desde Steam. Debe decir que Do Not Feed the Access está cargado.": "Open your screen reader first and then the game from Steam. It should say that Do Not Feed the Access is loaded.",
+      "Do Not Feed the Monkeys entero con lector de pantalla: cámaras, pistas, cuaderno, llamadas, chats, comida y finales.": "All of Do Not Feed the Monkeys with a screen reader: cameras, clues, notebook, calls, chats, food and endings.",
+      "Solo para la versión de Steam 1.0.6.10; con otra, avisa y no cambia nada. Habla en el idioma del juego, también en español, y describe cada cámara. F1 da ayuda, C busca pistas, F2 lleva a lo que está esperando y F3 detiene las respuestas con tiempo. Usa tus partidas normales: Partida nueva puede borrar tu progreso. Si Steam actualiza el juego y el mod deja de hablar, desinstálalo, verifica los archivos del juego en Steam e instálalo de nuevo. Es su primera versión.": "Only for Steam version 1.0.6.10; with another one, it warns you and changes nothing. It speaks the language of the game and describes every camera. F1 gives help, C finds clues, F2 goes to whatever is waiting and F3 holds timed replies. It uses your normal saves: New Game can erase your progress. If Steam updates the game and the mod stops speaking, uninstall it, verify the game files in Steam and install it again. It is its first version.",
+      "El instalador de I.T. Never Ends accesible no terminó": "The I.T. Never Ends accessibility installer did not finish",
+      "Abre el juego desde Steam, como siempre. En cada tique, las dos respuestas son botones: muévete con Tabulador y pulsa Intro.": "Open the game from Steam, as always. On each ticket, the two replies are buttons: move with Tab and press Enter.",
+      "I.T. Never Ends con lector de pantalla: tiques, mensajes, diálogos y todos los minijuegos por sonido.": "I.T. Never Ends with a screen reader: tickets, messages, dialogs and every minigame by sound.",
+      "El juego se lee como una página web, con el modo exploración y el modo foco de tu lector. Usa auriculares en los minijuegos. En inglés, como el juego. Está hecho para la versión 2.7.85. Su autor avisa que ningún jugador ciego lo ha probado todavía y que el minijuego del enrutador es difícil. Si Steam actualiza el juego y el mod deja de funcionar, desinstálalo, verifica los archivos del juego en Steam e instálalo de nuevo.": "The game is read like a web page, with your screen reader's browse mode and focus mode. Use headphones in the minigames. In English, like the game. It is made for version 2.7.85. Its author warns that no blind player has tested it yet and that the router minigame is hard. If Steam updates the game and the mod stops working, uninstall it, verify the game files in Steam and install it again.",
+      "I.T. Never Ends accesible": "I.T. Never Ends accessible",
+      "Keep on Mining! con lector de pantalla y sonidos: menús, talentos, mercado y las rondas en la mina, donde oyes las rocas.": "Keep on Mining! with a screen reader and sounds: menus, talents, market and the mining rounds, where you hear the rocks.",
+      "Trae BepInEx incluido. Habla en el idioma del juego, también en español. En la mina, mantén las flechas para mover la mano, Espacio salta a la roca más cercana, T dice el tiempo y R las rocas que quedan. F1 da ayuda y F4 abre los ajustes, con una guía de sonidos y el minado automático. Es solo para teclado y es una versión temprana. Todavía no anuncia los efectos de pociones, flores y carteles durante una ronda.": "It includes BepInEx. It speaks the language of the game. In the mine, hold the arrows to move the hand, Space jumps to the nearest rock, T says the time and R the rocks left. F1 gives help and F4 opens the settings, with a sound guide and auto-mining. It is keyboard only and an early version. It does not yet announce the effects of potions, flowers and signs during a round.",
+      "Keep on Mining! - Worlds con lector de pantalla y sonidos: menús, talentos, mercado y las rondas en la mina, donde oyes las rocas.": "Keep on Mining! - Worlds with a screen reader and sounds: menus, talents, market and the mining rounds, where you hear the rocks.",
+      "Trae BepInEx incluido. Habla en el idioma del juego, también en español. En la mina, mantén las flechas para mover la mano, Espacio salta a la roca más cercana, T dice el tiempo y R las rocas que quedan. F1 da ayuda y F4 abre los ajustes, con una guía de sonidos y el minado automático. Es solo para teclado y es una versión temprana. Todavía no suenan los sucesos propios de algunos mundos.": "It includes BepInEx. It speaks the language of the game. In the mine, hold the arrows to move the hand, Space jumps to the nearest rock, T says the time and R the rocks left. F1 gives help and F4 opens the settings, with a sound guide and auto-mining. It is keyboard only and an early version. The events of some worlds make no sound yet.",
+      "Slots & Daggers con lector de pantalla, en español: lee cada pantalla, cuenta los combates y describe las imágenes.": "Slots & Daggers with a screen reader: it reads every screen, tells the fights and describes the pictures.",
+      "Es otro mod, más nuevo que el de Lirin111, que ya no se mantiene. No los pongas juntos: desinstala antes el otro. Trae BepInEx incluido y habla en el idioma del juego. Intro o Espacio paran cada rueda, P dice tu vida, E el enemigo, R las ruedas y F1 la ayuda. También funciona con mando.": "It is another mod, newer than the one by Lirin111, which is no longer maintained. Do not use them together: uninstall the other one first. It includes BepInEx and speaks the language of the game. Enter or Space stop each wheel, P says your health, E the enemy, R the wheels and F1 the help. It also works with a gamepad.",
+      "Death and Taxes con lector de pantalla y teclado, en español: perfiles, escritorio, conversaciones, tienda y cómics descritos.": "Death and Taxes with a screen reader and keyboard: profiles, desk, conversations, shop and described comics.",
+      "Es otro mod, distinto de Death and Access. No los pongas juntos: hablarían los dos, así que desinstala antes el otro. Trae BepInEx incluido y habla en el idioma del juego. Tabulador cambia de sección, Izquierda y Derecha mueven las cosas del escritorio, Control+Arriba da más detalles y F1 la ayuda. Es una versión temprana, aunque su autor probó el juego entero.": "It is another mod, different from Death and Access. Do not use them together: both would speak, so uninstall the other one first. It includes BepInEx and speaks the language of the game. Tab changes section, Left and Right move things on the desk, Ctrl+Up gives more details and F1 the help. It is an early version, although its author tested the whole game.",
+      "Monster Train 2 con lector de pantalla y teclado: menús, mapa, tiendas, cartas, pisos y enemigos.": "Monster Train 2 with a screen reader and keyboard: menus, map, shops, cards, floors and enemies.",
+      "Es otro mod, distinto de Monster Train 2 Access. No los pongas juntos: desinstala antes el otro. Trae BepInEx incluido. Al abrir el juego debe oírse \"Monster Train Accessibility loaded\". F1 da ayuda, F7 lee tu mano, F2 los pisos, F3 los enemigos, R tus recursos y F12 termina el turno.": "It is another mod, different from Monster Train 2 Access. Do not use them together: uninstall the other one first. It includes BepInEx. When the game opens you should hear \"Monster Train Accessibility loaded\". F1 gives help, F7 reads your hand, F2 the floors, F3 the enemies, R your resources and F12 ends the turn."
     }
   }
 }
