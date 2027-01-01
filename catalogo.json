@@ -1,6 +1,6 @@
 {
   "formato": 1,
-  "actualizado": "2027-01-01 07:27:26",
+  "actualizado": "2027-01-01 07:35:11",
   "programa": {
     "version": "0.12.0",
     "notas": "Al proponer un mod ya puedes adjuntarlo: un zip o su carpeta, de hasta 100 MB. Se sube cifrado a Filebin y solo puede abrirlo quien revisa el catálogo. Es opcional.",
@@ -11813,7 +11813,7 @@
       "id": "8bitadventures-access",
       "nombre": "8-Bit Adventures Access",
       "juego": "8-bit-adventures",
-      "version": "0.3.14",
+      "version": "1.0.1",
       "autor": "Howling Wolf Game Works",
       "descripcion": "Accesibilidad con lector de pantalla para 8-Bit Adventures 1.",
       "descripcion_larga": "Descarga directa de la página del autor (no de GitHub); la huella la calculó el launcher y fue aprobada a mano. Su instalador busca el juego y pone el mod.",
@@ -11824,16 +11824,16 @@
       "pagina": "https://www.howlingwolfgameworks.com/mods.html",
       "descarga": {
         "origen": "directo",
-        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_0.3.14.exe",
+        "url": "https://www.howlingwolfgameworks.com/downloads/8BitAdventuresAccess_Setup_1.0.1.exe",
         "tipo": "exe",
-        "sha256": "01352bc646c0965b25310d4a13099d0ad0cf656c85c7f3303ab70edd6326bccb",
+        "sha256": "92dd22401106844afbfb1c46d76e00633d460707b5bd21e781e0eb2b10c734c5",
         "huella_origen": "calculada localmente"
       },
       "manifiesto": {
         "instalar": [
           {
             "accion": "ejecutar",
-            "archivo": "8BitAdventuresAccess_Setup_0.3.14.exe",
+            "archivo": "8BitAdventuresAccess_Setup_1.0.1.exe",
             "vigilar": [
               "{juego}"
             ]
